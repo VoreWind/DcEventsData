@@ -1,0 +1,119 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Yuri Erokhin,Zürich,CH,Олеся Ярош,Санкт-Петербург,RU,1,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Thomas Jouanny,Turku,FI,MARIA NIEDZIALEK,Warsaw,PL,2,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Ats Nisov,Helsinki,FI,Emmi Viinamaki,Helsinki,FI,4,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Olli Rasi,Tampere,FI,Saana Perala,Tampere,FI,5,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Juuso Latva-Kiskola,Helsinki,FI,Marika Vepsalainen,Helsinki,FI,6,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Ari Huttunen,Helsinki,FI,Disa Sjogren,Turku,FI,7,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Jouni Suuronen,Jyväskylä,FI,******* *******,*******,**,8,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Ingus Steinbergs,Riga,LV,Annija Lindemane,Riga,LV,9,
+1017510,1017601,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,1590540,Finals,True,LEADER,Linards Goldsteins,Riga,LV,Kristine Freimane,Riga,LV,10,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,Inga Kurcisa,Riga,LV,1,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Ekaterina Wolff,Freiburg,DE,2,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Thomas Bachmann,Munich,DE,Daria Komkina,Санкт-Петербург,RU,3,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Markus Mast,Tampere,FI,Matleena Haapalainen,Oulu,FI,4,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Renars Sirotins,Riga,LV,Алеся Ковалева,Poznań,PL,5,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Ville Immonen,Oulu,FI,Jennina Farm,Tampere,FI,6,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Mikhalina Malinovskaya,Санкт-Петербург,RU,7,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590542,Finals,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Irina Popovichenko,Moscow,RU,8,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Андрей Юрков,Ростов-на-Дону,RU,Любовь Волкова,Rostov-on-Don,RU,9,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Kevin Rocher,Lyon,FR,Heli Mustalahti,Turku,FI,10,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Tuomas Sillanpaa,Helsinki,FI,Reetta Koivuniemi,Helsinki,FI,11,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Mika Vakiparta,Helsinki,FI,Hanna Tuominen,Parola,FI,12,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Tero Rahko,Helsinki,FI,Outi Salonen,Helsinki,FI,13,
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Olli Rasi,Tampere,FI,Niina Ala-Krekola,Riga,FI,14,4
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Ольга Демидова,Саратов,RU,14,4
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Jakub Jagodzinski,Warsaw,PL,Cindy Bailly,Fontès,FR,14,4
+1017510,1017603,Open Strictly,Strictly Open,OPEN_COUPLE,1590543,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,Hanna Kiminki,-,FI,14,4
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Марина Щербакова,Санкт-Петербург,RU,Ingus Steinbergs,Riga,LV,1,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Annija Lindemane,Riga,LV,Linards Goldsteins,Riga,LV,2,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,******* *******,*******,**,Алексей Митрофанов,Санкт-Петербург,RU,3,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Triin Raamat,Tallinn,EE,Linards Goldsteins,Riga,LV,4,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Tiina Karhu,Helsinki,FI,******* *******,*******,**,5,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Marjaana Mutila,Turku,FI,Martins Jansons,Riga,LV,6,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590544,Finals,True,FOLLOWER,Anna Niedzialek,Warsaw,PL,Aleksandrs Ivanovs,Tallinn,EE,7,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1595510,Prelims,False,FOLLOWER,Alicja Stankiewicz,Wrocław,PL,,,,8,2
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1595510,Prelims,False,FOLLOWER,София Котельникова,Санкт-Петербург,RU,,,,8,2
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1595510,Prelims,False,FOLLOWER,Tanja Turunen,Joensuu,FI,,,,10,
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1595510,Prelims,False,FOLLOWER,Anastasia Nikolaeva,Saint Petersburg,RU,,,,11,2
+1017510,1017604,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,1595510,Prelims,False,FOLLOWER,Terhi Mahlamaki,Turku,FI,,,,11,2
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Yuri Erokhin,Zürich,CH,Reetta Koivuniemi,Helsinki,FI,1,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Tuomas Sillanpaa,Helsinki,FI,Emmi Viinamaki,Helsinki,FI,2,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Ats Nisov,Helsinki,FI,Valerie Freund,Paris,FR,3,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Thomas Jouanny,Turku,FI,Мария Нардова,Санкт-Петербург,RU,4,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Lauri Laitinen,Espoo,FI,******* *******,*******,**,5,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Otmar Kirchgaessner,Augsburg,DE,Hanna-Kaisa Hietajarvi,Salo,FI,6,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Mikael Molsa,Helsinki,FI,Marika Vepsalainen,Helsinki,FI,7,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,******* *******,*******,**,Virginie Saddier,Saint Laurent,FR,8,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Olli Rasi,Tampere,FI,Ольга Демидова,Саратов,RU,9,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590545,Finals,True,LEADER,Ivars Zalitis,Riga,LV,Олеся Ярош,Санкт-Петербург,RU,10,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Juuso Latva-Kiskola,Helsinki,FI,,,,11,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Алексей Васик,Saint Petersburg,RU,,,,12,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Joonas Kainulainen,Pori,FI,,,,13,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,******* *******,*******,**,,,,14,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Ossian Hartig,Helsinki,FI,,,,15,2
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,15,2
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Mark Abraham,Bromma,SE,,,,17,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Andris Sirons,Riga,LV,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Михаил Попов,Санкт-Петербург,RU,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Vasili Simanov,Helsinki,FI,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Emmanuel Cousin,-unspecified-,FR,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Ari Huttunen,Helsinki,FI,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Андрей Петрик,Москва,RU,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Tuukka Norri,Helsinki,FI,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Jouni Suuronen,Jyväskylä,FI,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Hakon Nilsen,Bergen,NO,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Bartłomiej Szczesniak,Wrocław,PL,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,LEADER,Maksim Lazeba,Tallinn,EE,,,,18,11
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Inna Mironova,Москва,RU,,,,11,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Jeanette Gredvall,Stockholm,SE,,,,12,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,MARIA NIEDZIALEK,Warsaw,PL,,,,13,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Ольга Авдеева,Санкт-Петербург,RU,,,,13,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Disa Sjogren,Turku,FI,,,,13,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Saana Perala,Tampere,FI,,,,17,
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Мария Ерохина,Санкт-Петербург,RU,,,,18,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Kateryna Kopylova,Киев,UA,,,,18,3
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Katja Posti,Turku,FI,,,,21,5
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Ester Kortekaas,Stockholm County,SE,,,,21,5
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Aleksandra Kazakova,Moscow,RU,,,,21,5
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Alda Zeila,Riga,LV,,,,21,5
+1017510,1017605,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,1590546,Prelims,False,FOLLOWER,Jaroslava Arsenjeva,Riga,LV,,,,21,5
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Kevin Rocher,Lyon,FR,Janine Seth,Bergen,NO,1,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Андрей Юрков,Ростов-на-Дону,RU,Maria Podolskaia,Moscow,RU,2,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Guy Benron,Tel Aviv,IL,Olʹga Zenʹko,Saint Petersburg,RU,3,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Tero Rahko,Helsinki,FI,Sanna Myllymaki,Helsinki,FI,4,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Любовь Волкова,Rostov-on-Don,RU,5,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Robert Edman,Stockholm,SE,Hilma Kiuru,Helsinki,FI,6,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Dace Zunda,Riga,LV,7,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590547,Finals,True,LEADER,Thierry Lou,Paris,FR,Anne-Riina Hurskainen,Tavinsalmi,FI,8,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,LEADER,Michael Bonsang,Blegny,BE,,,,9,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,,,,10,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,LEADER,Egil Mannerheim,Stockholm,SE,,,,11,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,LEADER,Jakub Jagodzinski,Warsaw,PL,,,,12,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Heli Mustalahti,Turku,FI,,,,9,2
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Cindy Bailly,Fontès,FR,,,,9,2
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Johanna Lahdenpera,Tornio,FI,,,,11,
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Niina Ala-Krekola,Riga,FI,,,,12,3
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Ksenia Chuykova,Москва,RU,,,,12,3
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Ayla Hotich,Adelaide,AU,,,,12,3
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Diane Hemon,Geneva,CH,,,,15,3
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,Hanna Kiminki,-,FI,,,,15,3
+1017510,1017606,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,1590548,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590549,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,Inga Kurcisa,Riga,LV,1,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590549,Finals,True,LEADER,Ville Immonen,Oulu,FI,Irina Popovichenko,Moscow,RU,2,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590549,Finals,True,LEADER,Renars Sirotins,Riga,LV,Ekaterina Wolff,Freiburg,DE,3,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590549,Finals,True,LEADER,Thomas Bachmann,Munich,DE,Daria Komkina,Санкт-Петербург,RU,4,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590549,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Алеся Ковалева,Poznań,PL,5,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,LEADER,Dirk Haage,Munich,DE,,,,6,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,,,,7,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,LEADER,Markus Mast,Tampere,FI,,,,8,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Nastya Leonenko,Moscow,RU,,,,6,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Jennina Farm,Tampere,FI,,,,7,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Mikhalina Malinovskaya,Санкт-Петербург,RU,,,,8,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Matleena Haapalainen,Oulu,FI,,,,9,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Hanna Tuominen,Parola,FI,,,,10,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,
+1017510,1017607,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,1590570,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,12,

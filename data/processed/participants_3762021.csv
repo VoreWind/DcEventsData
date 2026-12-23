@@ -1,0 +1,87 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Emil Lau,Singapore,SG,Saskia Mosimann,Perth,AU,1,
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Phil Calley,Perth,AU,Sash Fernando,Western Australia,AU,2,
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Ruchira Wijesinghe,Perth,AU,Jenny Hawkins,Scarborough,AU,3,
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Alejandro Del Mar,Scarborough,AU,Tammy Tran,Perth WA,AU,4,
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Darren Mircev,Perth,AU,Elena Gerginov,Perth,AU,5,
+3762021,3765959,Newcomers Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093229,Newcomers - Jack n Jill - Finals,True,LEADER,Vincent Lim,WA,AU,Riana Young,Perth,AU,6,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,David Phan,Perth,AU,******* *******,*******,**,1,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Byeong Cheol Lee,Seoul,KR,Gemma Graffin,Perth,AU,2,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Alex Lebrun,Perth WA,AU,Wendy Green,Perth,AU,3,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Jiten Bhatt,Perth,AU,Fanny Jacquemin,Lyon,FR,4,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,John Broertjes,Perth,AU,Ysabel Peikert,"Perth, Western Australia ",AU,5,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Adam Baldwin,Perth,AU,Marsha Tsang,Perth,AU,6,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Jack Mullin,Perth,AU,Audrey Isautier,Perth,AU,7,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Emil Lau,Singapore,SG,******* *******,*******,**,8,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Alan Moody,,,Asia Lewis,Atwell,AU,9,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093224,Jack n Jill Novice - Final,True,LEADER,Phil Calley,Perth,AU,Erin Nichols,Perth,AU,10,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Peter Delaney,Perth,AU,,,,11,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Alejandro Del Mar,Scarborough,AU,,,,12,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,kim Reynolds,Perth,AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Nasser Malekloo,Perth,AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Scott Davies,Perth,AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Luke Lebrasse,Perth,AU,,,,16,2
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Vincent Lim,WA,AU,,,,16,2
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,John Hepi,Perth,AU,,,,18,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Steve Loneragan,Perth,AU,,,,19,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Ruchira Wijesinghe,Perth,AU,,,,20,5
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Andrew Pingault,Maddington,AU,,,,20,5
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Darren Mircev,Perth,AU,,,,20,5
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Julius Peikert,"Perth, WA",AU,,,,20,5
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,LEADER,Andries Bekker,Perth,AU,,,,20,5
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Louisa Twigg,Perth,AU,,,,11,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Rachel Van Der Zee,Perth,AU,,,,12,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Claire Aung,Perth,AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Sarah Russell,Perth,AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Dorothy Hatch,"Swanbourne, WA",AU,,,,13,3
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Jane Porter,Perth,AU,,,,16,2
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Teniele Gabriel,"Huntingdale, WA",AU,,,,16,2
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Ainslie Davies,"Woodlands, WA",AU,,,,18,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Sandra CONSTANT,Lyons,FR,,,,19,
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Malinda Shoosmith,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,natalie Brown,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Tammy Tran,Perth WA,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Elena Gerginov,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Jenny Hawkins,Scarborough,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Sash Fernando,Western Australia,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Karen Ball,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Keerthanarangan Muthurangan,Albany,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Riana Young,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Gisele West,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Jimena (mena) Garcia Vega,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Jill Farrant,Perth,AU,,,,20,13
+3762021,3765991,Novice Jack n Jill,Jack & Jill Novice,RANDOM_PARTNER,5093226,Novice J&J - Prelims,False,FOLLOWER,Saskia Mosimann,Perth,AU,,,,20,13
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Emmanuelle Bertrand,Lyon,FR,Sung Jae Byun,Seoul,KR,1,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Jung Kang,Seoul,KR,Moe Aung,Perth,AU,2,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Amanda Nullmeyers,Perth,AU,Leanne Landels,Sydney,AU,3,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Erica Nicoletti,Trissino vi,IT,Moe Aung,Perth,AU,4,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Stephanie Brown,Perth,AU,Frederic Raffin-Caboisse,Lyon,FR,5,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Young Mi Park,Seoul,KR,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,6,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,******* *******,*******,**,Leanne Landels,Sydney,AU,7,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Paula Squibb,Perth,AU,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,8,
+3762021,3765992,Intermediate Jack n Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5093227,Intermediate J&J - Finals,True,FOLLOWER,Cindy Baldwin,Perth,AU,John Squibb,Perth,AU,9,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Davide Tonizzo,Perth,AU,Gemma Graffin,Perth,AU,1,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Jiten Bhatt,Perth,AU,Audrey Isautier,Perth,AU,2,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Frederic Raffin-Caboisse,Lyon,FR,Sandra CONSTANT,Lyons,FR,3,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Scott Davies,Perth,AU,Ainslie Davies,"Woodlands, WA",AU,4,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Adam Baldwin,Perth,AU,Sarah Russell,Perth,AU,5,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,John Hepi,Perth,AU,natalie Brown,Perth,AU,6,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Jack Mullin,Perth,AU,******* *******,*******,**,7,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Luke Lebrasse,Perth,AU,Jimena (mena) Garcia Vega,Perth,AU,8,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,kim Reynolds,Perth,AU,Claire Aung,Perth,AU,9,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Julius Peikert,"Perth, WA",AU,Ysabel Peikert,"Perth, Western Australia ",AU,10,
+3762021,3780994,Strictly Novice,Strictly Novice,OPEN_COUPLE,5093222,Strictly Swing - Novice Final,True,LEADER,Peter Delaney,Perth,AU,Sa Lai,Perth,AU,11,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,Sung Jae Byun,Seoul,KR,Jung Kang,Seoul,KR,1,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,Vincent Jacquemin,Lyon,FR,Fanny Jacquemin,Lyon,FR,2,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Emmanuelle Bertrand,Lyon,FR,3,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,David Phan,Perth,AU,Amanda Nullmeyers,Perth,AU,4,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,Moe Aung,Perth,AU,******* *******,*******,**,5,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,Byeong Cheol Lee,Seoul,KR,Young Mi Park,Seoul,KR,6,
+3762021,3780995,Strictly Open,Strictly Open,OPEN_COUPLE,5093223,Strictly Open - Finals,True,LEADER,John Squibb,Perth,AU,Paula Squibb,Perth,AU,7,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Alex Lebrun,Perth WA,AU,Elena Gerginov,Perth,AU,1,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Darren Mircev,Perth,AU,Gemma Graffin,Perth,AU,2,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Ruchira Wijesinghe,Perth,AU,Amy Quach,Perth,AU,3,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Thomas Schefer,Perth,AU,Tammy Tran,Perth WA,AU,4,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Peter Delaney,Perth,AU,Riana Young,Perth,AU,5,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Javier Mellado,Perth,AU,Saskia Mosimann,Perth,AU,6,
+3762021,4553521,ZOUK Novice Jack n Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,5093228,Zouk Jack n Jill - Finals,True,LEADER,Geoffrey Kopaczewskyj,Perth,AU,Cassie Tanner,Perth,AU,7,

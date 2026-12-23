@@ -1,0 +1,366 @@
+section,key,value
+events_per_year,2013,1
+events_per_year,2014,3
+events_per_year,2015,12
+events_per_year,2016,22
+events_per_year,2017,29
+events_per_year,2018,33
+events_per_year,2019,30
+events_per_year,2020,24
+events_per_year,2021,10
+events_per_year,2022,17
+events_per_year,2023,29
+events_per_year,2024,28
+events_per_year,2025,29
+events_per_year,2026,20
+participants_per_year,2013,62
+participants_per_year,2014,195
+participants_per_year,2015,1132
+participants_per_year,2016,1875
+participants_per_year,2017,2247
+participants_per_year,2018,2405
+participants_per_year,2019,2490
+participants_per_year,2020,990
+participants_per_year,2021,1063
+participants_per_year,2022,1744
+participants_per_year,2023,2461
+participants_per_year,2024,2611
+participants_per_year,2025,2473
+participants_per_year,2026,2082
+participants_per_event,770,62
+participants_per_event,1191,89
+participants_per_event,29670,48
+participants_per_event,88070,99
+participants_per_event,147173,73
+participants_per_event,180610,94
+participants_per_event,188740,0
+participants_per_event,205400,0
+participants_per_event,211480,394
+participants_per_event,236910,409
+participants_per_event,291060,0
+participants_per_event,310090,129
+participants_per_event,338710,72
+participants_per_event,361020,130
+participants_per_event,87130,104
+participants_per_event,98900,56
+participants_per_event,192000,82
+participants_per_event,288061,225
+participants_per_event,344380,59
+participants_per_event,346985,109
+participants_per_event,419866,190
+participants_per_event,425386,0
+participants_per_event,427382,159
+participants_per_event,427619,196
+participants_per_event,428643,71
+participants_per_event,458200,177
+participants_per_event,470410,81
+participants_per_event,471220,103
+participants_per_event,491571,238
+participants_per_event,505080,107
+participants_per_event,511311,78
+participants_per_event,544130,62
+participants_per_event,548080,45
+participants_per_event,586621,226
+participants_per_event,614180,275
+participants_per_event,630090,166
+participants_per_event,701810,71
+participants_per_event,706520,175
+participants_per_event,1007160,89
+participants_per_event,1017510,113
+participants_per_event,1029330,10
+participants_per_event,1055981,335
+participants_per_event,1055982,188
+participants_per_event,1072110,226
+participants_per_event,516130,306
+participants_per_event,541940,163
+participants_per_event,638250,101
+participants_per_event,638251,68
+participants_per_event,644111,165
+participants_per_event,693662,172
+participants_per_event,703090,25
+participants_per_event,721960,206
+participants_per_event,724750,0
+participants_per_event,778250,147
+participants_per_event,793420,66
+participants_per_event,804460,98
+participants_per_event,816230,175
+participants_per_event,829740,55
+participants_per_event,850840,158
+participants_per_event,852360,165
+participants_per_event,885060,90
+participants_per_event,885061,125
+participants_per_event,924212,110
+participants_per_event,940161,116
+participants_per_event,953390,245
+participants_per_event,979050,142
+participants_per_event,991120,0
+participants_per_event,1161840,69
+participants_per_event,1161842,173
+participants_per_event,1286280,60
+participants_per_event,1373350,0
+participants_per_event,1489730,40
+participants_per_event,1546230,300
+participants_per_event,1601070,69
+participants_per_event,1614840,210
+participants_per_event,1638080,0
+participants_per_event,1766390,62
+participants_per_event,1768410,142
+participants_per_event,1843130,235
+participants_per_event,1849590,121
+participants_per_event,2029850,104
+participants_per_event,2220260,49
+participants_per_event,2224080,160
+participants_per_event,2249070,0
+participants_per_event,2313560,85
+participants_per_event,2393060,131
+participants_per_event,2484010,138
+participants_per_event,2502950,261
+participants_per_event,2537580,141
+participants_per_event,2537581,32
+participants_per_event,2540220,81
+participants_per_event,2663820,119
+participants_per_event,2726672,448
+participants_per_event,2870240,188
+participants_per_event,3066320,48
+participants_per_event,3086080,0
+participants_per_event,3224750,68
+participants_per_event,3224751,178
+participants_per_event,858890,181
+participants_per_event,924211,284
+participants_per_event,2723920,304
+participants_per_event,3028440,98
+participants_per_event,3117770,73
+participants_per_event,3194810,316
+participants_per_event,3194811,210
+participants_per_event,3261600,249
+participants_per_event,3696760,88
+participants_per_event,3762020,0
+participants_per_event,3762021,76
+participants_per_event,3904000,137
+participants_per_event,3916910,154
+participants_per_event,3916911,95
+participants_per_event,3955120,104
+participants_per_event,3959290,263
+participants_per_event,4029720,111
+participants_per_event,4104080,360
+participants_per_event,4491130,65
+participants_per_event,4500360,174
+participants_per_event,4521940,0
+participants_per_event,4604001,0
+participants_per_event,4604002,142
+participants_per_event,4639100,151
+participants_per_event,4665690,77
+participants_per_event,4681220,0
+participants_per_event,4688030,104
+participants_per_event,5267720,203
+participants_per_event,5307672,440
+participants_per_event,5356001,186
+participants_per_event,5786601,40
+participants_per_event,6023470,156
+participants_per_event,4290650,0
+participants_per_event,4872360,289
+participants_per_event,5246530,0
+participants_per_event,5307671,98
+participants_per_event,5323131,88
+participants_per_event,5519730,0
+participants_per_event,5629690,307
+participants_per_event,5800760,0
+participants_per_event,5960370,0
+participants_per_event,6094830,42
+participants_per_event,6132150,0
+participants_per_event,6155170,0
+participants_per_event,6161440,0
+participants_per_event,6184330,0
+participants_per_event,6194770,61
+participants_per_event,6241540,0
+participants_per_event,6241541,0
+participants_per_event,6270421,0
+participants_per_event,6276520,0
+participants_per_event,6309220,77
+participants_per_event,6321530,0
+participants_per_event,6433340,0
+participants_per_event,6552080,135
+participants_per_event,6595120,126
+participants_per_event,5339700,101
+participants_per_event,6185730,177
+participants_per_event,6384051,144
+participants_per_event,6588591,116
+participants_per_event,6676470,37
+participants_per_event,6680060,471
+participants_per_event,6808690,165
+participants_per_event,6824990,314
+participants_per_event,6835740,0
+participants_per_event,6880470,114
+participants_per_event,6270420,154
+participants_per_event,6457710,359
+participants_per_event,6821320,199
+participants_per_event,6971222,0
+participants_per_event,6979300,0
+participants_per_event,7003340,87
+participants_per_event,7011370,470
+participants_per_event,7038850,0
+participants_per_event,7043400,105
+participants_per_event,7047370,151
+participants_per_event,7049490,61
+participants_per_event,7050110,74
+participants_per_event,7062920,475
+participants_per_event,7122400,140
+participants_per_event,7176960,71
+participants_per_event,7229412,170
+participants_per_event,7368330,142
+participants_per_event,7155770,161
+participants_per_event,7185840,46
+participants_per_event,7229410,203
+participants_per_event,7252340,101
+participants_per_event,7262860,243
+participants_per_event,7278000,120
+participants_per_event,7299300,268
+participants_per_event,7364030,196
+participants_per_event,7364031,81
+participants_per_event,7367380,150
+participants_per_event,7435540,318
+participants_per_event,7452200,198
+participants_per_event,7465870,90
+participants_per_event,7495090,108
+participants_per_event,7504330,84
+participants_per_event,7608520,114
+participants_per_event,7608521,125
+participants_per_event,7608522,169
+participants_per_event,7704450,97
+participants_per_event,7760630,63
+participants_per_event,7764441,100
+participants_per_event,7786140,0
+participants_per_event,7801530,172
+participants_per_event,7818260,347
+participants_per_event,7833840,538
+participants_per_event,7860080,63
+participants_per_event,7903950,0
+participants_per_event,8059020,146
+participants_per_event,8120880,0
+participants_per_event,299934330,498
+participants_per_event,299961040,93
+participants_per_event,300093870,257
+participants_per_event,7764440,183
+participants_per_event,8041720,0
+participants_per_event,8048580,61
+participants_per_event,8072780,234
+participants_per_event,8086041,63
+participants_per_event,8086042,307
+participants_per_event,8121800,100
+participants_per_event,8123000,0
+participants_per_event,8196920,180
+participants_per_event,8197760,328
+participants_per_event,8229460,288
+participants_per_event,8329680,631
+participants_per_event,8340690,288
+participants_per_event,8340691,174
+participants_per_event,8355090,88
+participants_per_event,8357560,152
+participants_per_event,8357940,129
+participants_per_event,8391900,23
+participants_per_event,8410280,254
+participants_per_event,8411212,119
+participants_per_event,8421430,176
+participants_per_event,8424950,93
+participants_per_event,8429990,0
+participants_per_event,8474380,0
+participants_per_event,8669330,0
+participants_per_event,299999902,69
+participants_per_event,300011200,106
+participants_per_event,300047750,287
+participants_per_event,300069421,0
+participants_per_event,300096840,271
+participants_per_event,300139570,167
+participants_per_event,300146691,63
+participants_per_event,300163900,144
+participants_per_event,300180840,294
+participants_per_event,300225910,189
+participants_per_event,300349130,122
+participants_per_event,300368331,166
+participants_per_event,300388070,0
+participants_per_event,300426000,191
+participants_per_event,300439991,0
+participants_per_event,300454680,305
+participants_per_event,300454681,0
+participants_per_event,300460020,186
+participants_per_event,300472730,107
+participants_per_event,300599470,376
+participants_per_event,300632160,251
+participants_per_event,300647280,0
+participants_per_event,300650011,120
+participants_per_event,300698151,117
+participants_per_event,300821000,485
+participants_per_event,300926550,238
+participants_per_event,8590830,420
+participants_per_event,8637240,42
+participants_per_event,8652740,183
+participants_per_event,300760260,175
+participants_per_event,300766630,148
+participants_per_event,300797311,124
+participants_per_event,300804490,269
+participants_per_event,300818670,191
+participants_per_event,301107621,180
+participants_per_event,301107622,130
+participants_per_event,301108262,175
+participants_per_event,301179240,108
+participants_per_event,301179241,207
+participants_per_event,301189300,148
+participants_per_event,301226821,0
+participants_per_event,301273270,175
+participants_per_event,301273271,265
+participants_per_event,301367300,332
+participants_per_event,301368170,59
+participants_per_event,301399040,489
+participants_per_event,301399041,217
+participants_per_event,301439540,162
+participants_per_event,301638680,245
+top_overlaps,chris pugmire,62
+top_overlaps,andrey shenayev,62
+top_overlaps,artem shapovalov,61
+top_overlaps,aleksey vorotnikov,61
+top_overlaps,ilmira galieva,60
+top_overlaps,юлия шаповалова,59
+top_overlaps,sergey khakhlev,58
+top_overlaps,elena logashina,58
+top_overlaps,anna novinskaya,58
+top_overlaps,irina popovichenko,57
+top_overlaps,artur radzikhovskiy,57
+top_overlaps,zachary skinner,55
+top_overlaps,daria komkina,55
+top_overlaps,алексей артемьев,53
+top_overlaps,samantha pugmire,51
+top_overlaps,pavel katunin,51
+top_overlaps,gulnara arkhipova,51
+top_overlaps,дина аслямова,50
+top_overlaps,reasmey tith,50
+top_overlaps,john-paul masson,49
+top_overlaps,софья волкова,48
+top_overlaps,scott clausen,48
+top_overlaps,nathan walsh,48
+top_overlaps,madeleine skinner,48
+top_overlaps,konstantin baranov,48
+top_overlaps,игорь ежов,47
+top_overlaps,pavel levchenko,47
+top_overlaps,maria arkhandopulo,47
+top_overlaps,илья мелихов,46
+top_overlaps,nina yershova,46
+top_overlaps,evgeniya akhmadeeva,45
+top_overlaps,ekaterina goryanaya,45
+top_overlaps,yevgeniya karachentsova,44
+top_overlaps,олег фомин,43
+top_overlaps,vladimir leonov,43
+top_overlaps,khayree jones,43
+top_overlaps,emma collyer,43
+top_overlaps,мария нардова,42
+top_overlaps,raushaniya maksudova,42
+top_overlaps,olga malafeevskaya,42
+top_overlaps,aleksandra telenkova,42
+top_overlaps,сергей ефремов,41
+top_overlaps,анастасия телегина,41
+top_overlaps,yelizaveta romanova,41
+top_overlaps,aleksey grigoriev,41
+top_overlaps,artem dmitriyev,40
+top_overlaps,andrey navolotskiy,40
+top_overlaps,александр микитин,39
+top_overlaps,sharon bradshaw,39
+top_overlaps,ilyas galiev,39

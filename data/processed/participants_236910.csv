@@ -1,0 +1,500 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Valentin Dhote,Paris,FR,Laurène Ah-Sing,Paris,FR,1,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Gilles Kus,Saulxures-lès-Nancy,FR,Violaine LEPERTEL,Montrouge,FR,2,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Guilhem Leblon,Saint-Denis,FR,Carla Conti Daniel,Geneva,CH,3,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Nicolas Duport,Besancon,FR,Alesia Grall,Cesson,FR,4,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Olivier MOREAU,Ans,BE,Delphine MOLINA,Élancourt,FR,5,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Edouard Siegel,Paris,FR,Emilie BROUHARD,Eysines,FR,6,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,marc vidaud,paris,FR,Marie LAURENT,Épinal,FR,7,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Guillaume Doucet,Le Mesnil-au-Val,FR,Manon DESCUSSE,Champagne-sur-Seine,FR,8,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Ricardo De Oliveira,Paris,FR,Sophie Dupaquier,Paris,FR,9,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,david hu,Paris,FR,Ingrid Lucas,Éragny,FR,10,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Charles MICHEL,Paris,FR,marion lemoine,paris,FR,11,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Olivier Husser,Liège,BE,Christine Huang,Saint-Ouen,FR,12,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Arnaud Dars,Paris,FR,Julie MARGUERIE,Équeurdreville-Hainneville,FR,13,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Sebastien Cousin,Paris,FR,Katie Dalmaijer,East Saint Paul,CA,14,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260631,Finals,True,LEADER,Jean-Luc Jauvert,Paris,FR,Celine Mathieu,Paris,FR,15,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Clement Galandrin,Loriol-sur-Drôme,FR,,,,16,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,ALEXIS LAMBERT,Paris,FR,,,,17,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Clement MOURENS,Châtenay-Malabry,FR,,,,18,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,FRED YA AMBHAND,Paris,FR,,,,19,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,laurent chojnowski,paris,FR,,,,19,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Thien-An NGUYEN,Paris,FR,,,,19,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,franck ledoux,Fontenay-sous-Bois,FR,,,,22,2
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Cyril Nguyen Huu,Ivry-sur-Seine,FR,,,,22,2
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Fabrice FERT,Grabels,FR,,,,24,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,LEADER,Olivier Lambert,Marcq-en-Barœul,FR,,,,25,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Мария Усова,Москва,RU,,,,16,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Melissa Smith,Winnipeg,CA,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Alice ROGER,Lieusaint,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Marion Schmidt,Valence,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Amelie PENE,Issy-les-Moulineaux,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Sindy Trudo,Paris,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Alize Dhote,Paris,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Flavie Maitre-Pierre,paris,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Diane Beaudenon,Paris,FR,,,,17,8
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,NATHALIE DOUVILLE,Paris,FR,,,,25,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Charlotte Mennetrey,Meudon,FR,,,,26,
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Lydia Giannesini,Villejuif,FR,,,,27,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Isadora BOURDEAUX,Vincennes,FR,,,,27,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Amelie Combier,Paris,FR,,,,27,3
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Fanny De Baere,Paris,FR,,,,30,5
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Camille Clipet,Massy,FR,,,,30,5
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Thi Loan Nguyen,Tournan-en-Brie,FR,,,,30,5
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Sophie Genne,Tinlot,BE,,,,30,5
+236910,236912,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,260630,Prelims,False,FOLLOWER,Pahrida Bouissou,paris,FR,,,,30,5
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,MARTIAL ROUX,Villaz,FR,Sandie Bouchet,Tours,FR,1,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Juliane Wogram,Hamburg,DE,2,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Benjamin PERRIGAUD,Orvault,FR,Alexandra Pasti,Nantes,FR,3,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Frederick NORBERT,Lyon,FR,Gaelle Boissat,Annecy,FR,4,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Axel Robin,Montpellier,FR,Agnes Palat,Paris,FR,5,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Stephane Guijarro,Lyon,FR,Elodie Chapon,Villeurbanne,FR,6,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,John Ribeiro Santos,Lyon,FR,Laetitia-lou Andreo,Chaponnay,FR,7,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Julien Cantineau,Coudun,FR,Julie Salanon,Charny-Orée-de-Puisaye,FR,8,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Romain Fernandez,Charnas,FR,Annalisa Scarale,Milan,IT,9,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Byron Brunelie,Lyon,FR,Nelly QUERUEL,Genas,FR,10,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,fabrice baux,paris,FR,Emma Mandin,AIX EN PROVENCE,FR,11,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Laurent Terracol,Blois,FR,Savana Barreau,Annemasse,FR,12,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Vincent Compagnon,Lyon,FR,Amandine LACROIX,Lyon,FR,13,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Marvin Gelie,Avon,FR,JEHL Virginie,Strasbourg,FR,14,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266472,Finals,True,LEADER,Gabriel Assogba,Lille,FR,Антонина Тюрина,Москва,RU,15,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Thomas Wagner,Geesthacht,DE,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Sing-Joe Shek,Paris,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,******* *******,*******,**,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Jeremy Legendre,Saint-Ouen-l'Aumône,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Remi D'Agostino,Beyne-Heusay,BE,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,James Bartlett,Birmingham,GB,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Diego Poli,Petit-Lancy,CH,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,nizard Maharsi,Paris,FR,,,,23,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Sylvin Zoenen,Ixelles,BE,,,,24,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Julien Hamiche,Bruz,FR,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Rui Fernandes,Grand-Lancy,CH,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Nicolas Chabaud,Rognonas,FR,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,******* *******,*******,**,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,******* *******,*******,**,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Emile BOKALLY,Beuvry,FR,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Ian Manson,Wellington,NZ,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Richard Ngo,Paris,FR,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Laurent Le Gall,La Chapelle-sur-Erdre,FR,,,,25,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,QUENTIN EMMANUEL DELAGE,Gond-Pontouvre,FR,,,,34,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,BRAHIM HOUHOU,Vertou,FR,,,,35,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Vincent Croquet,Paris,FR,,,,35,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Lukas Kolbener,Zurich,CH,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Guilhem Leblon,Saint-Denis,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Armando Del Bene,Paris,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,David Perez,Cugnaux,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Geoffrey Seguy,Rouen,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Joel Reuter,Ugine,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,denis seneca,Le Plessis-Bouchard,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Philippe SALANON,CHAMPS SUR MARNE,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,PASCAL ARRIGNON,Champigny-sur-Marne,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Charles Loevenbruck,Joinville-le-Pont,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Lucio Ughi,Rome,IT,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Damien Lasson,Beaugency,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,LEADER,Romain Meynier,Paris,FR,,,,37,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Melisandre Caure,Caen,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Maria HOUHOU,Vertou,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Elena Logashina,Saint Petersburg,RU,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Marie Perrin,Annecy,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Алеся Ковалева,Poznań,PL,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,laure quienne,Olivet,FR,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Sabrina Flury,Bottighofen,CH,,,,16,7
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,valerie mangote,Écluzelles,FR,,,,23,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Laurence POILLON,PARIS,FR,,,,23,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,laetitia seneca,Le Plessis-Bouchard,FR,,,,25,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Elodie Blessemaille,Lyon,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Coralie CONNILHERE,Nantes,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,coralie morand,Toulouse,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Giulia Rusch,Düsseldorf,DE,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Noemie Bonnin,Paris,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Cindy Bailly,Fontès,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Melanie Fradet,Paris,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Emmanuelle Florentin,Le Luc,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Lucie RENAUD,Léguevin,FR,,,,26,9
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,MARIE GABRIELLE CYLLA,Champmotteux,FR,,,,35,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,******* *******,-,-,,,,35,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Maria Podolskaia,Moscow,RU,,,,37,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Tamara Schittli,Zürich,CH,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,LUDIVINE BONNET,Gond-Pontouvre,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Alexandra Tomic,Paris,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,celine malartic,La Chapelle-des-Pots,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Stephanie Perrotey,Paris,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,******* *******,*******,**,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Alexandra Garot,Villeurbanne,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Gabriela Messias,São Paulo,BR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Amaury Bleuse,Salies-de-Béarn,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Melissa Grellety,Petit-Mars,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Sarah FALLOT,Chilly-Mazarin,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Wendy Cavalca,Charnas,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266471,Semis,False,FOLLOWER,Vanessa Sauzer,Toulouse,FR,,,,38,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Guillaume Lebegue,Bordeaux,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,MAXIME FEBREY,Marseille,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Jean-Philippe Nicolas,Salon-de-Provence,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Jean-Andre BASCH,Cherbourg,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Franck Dhaese,Aix-en-Provence,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Aurelian Lavric,Herblay,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Florian Lemoine,Paris,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Thibaut BRUNEL,Lyon,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Olivier RIONDET,Béthune,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Olivier Raynal,Toulouse,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Bili Arnaud,Nouméa,NC,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Bertrand Sorin,Tours,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,LOIC LE BOURVELEC,Saint-Just-Chaleyssin,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Fabien Noyaret,Les Côtes-d'Arey,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Xavier Crener,Marseille,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,FILIBERT MUNARON,Pérols,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Fabrice Archer,Avrillé,FR,,,,51,18
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Lucien Blaise,Fabregues,FR,,,,69,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,MICHAEL BONSANG,Blegny,BE,,,,70,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Adrian de Toro Diaz,Blagnac,FR,,,,71,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Ludovic Zannier,Antibes,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Justin Petersen,London,GB,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Santino Bonanno,Lyon,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Guillaume Brun,Caluire-et-Cuire,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Ned Gould,London,GB,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Stephane Tostivin,Puteaux,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Romain DUSSIER,Sénas,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Valentin Dhote,Paris,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Sitthirith PHAY,Marseille,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Benoit I Lecland,Orléans,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Philippe Chatard,La Seyne-sur-Mer,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,diego huescar,Lyon,FR,,,,72,13
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Bruno Kressmann,Punaauia,PF,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Simon CHARBIT,Charenton-le-Pont,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Nang Pov,Fontenay aux roses,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Michel Joie,Paris,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,XXXXX Fernandez 2,Marseille,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,ALAIN CORNEC,Massy,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Tony Russell,Sioux Falls,US,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,FRED YA AMBHAND,Paris,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Stephane Pillevesse,Aix-en-Provence,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Norman Coontz,Sonoma,US,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Alain Guibert,Clamart,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Edouard Siegel,Paris,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Cyrille dupuis,Paris,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,LEADER,Nicolas Capron,Villeurbanne,FR,,,,85,14
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,AMANDINE COUDERT,Aix-en-Provence,FR,,,,51,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Vanessa Aubin,Le Plessis-Robinson,FR,,,,52,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,CAROLE MORDELLES,Angoulême,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Prisca Dalle,Dammartin-en-Goële,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Astrid VAN RUYMBEKE,Paris,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Eveline Lauchenauer,Lanzenneunforn,CH,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Katell Proyart,Saint-Herblain,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Morgane BESSON,Chamalières,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Melanie Ringert,Geesthacht,DE,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,carole damhet,Grand lancy,CH,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Julie Andre,Aix-en-Provence,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Марина Дубовицкая,Москва,RU,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Cyrielle JACOB,Paris,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Marion D'angelo,Aix-en-Provence,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Maryse ANY,,,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Anais Attias,Rueil-Malmaison,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Sarah Rolland,La Chapelle-sur-Erdre,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Nathalie Barbarin,Saint-Martin-de-Ré,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Charlotte Durand,Montréal,CA,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Myriam Bouhadid,Bourges,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Fanny PIERRAT,Fegersheim ,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Laurine Montel,Baillargues,FR,,,,53,20
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,laurine padilla,Roville-devant-Bayon,FR,,,,73,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Cindy SANCHEZ,Nanterre,FR,,,,74,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Isabelle Dumaine,Lyon,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,MYRIAM LAFON,Boissy-aux-Cailles,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Christine Defossez,Montrouge,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Julie Coulomb,Marseille,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Sabine Bouleux,Saint-Jean-le-Blanc,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Melissa Smith,Winnipeg,CA,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,HINANO CAROLINE COURBON,Puna'auia,PF,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Marie-Laure Michon,Villeurbanne,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Hermance MORIN,Toulouse,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Audrey Gazzotti,venelles,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,VIRGINIE REMOISSENET,Le Kremlin-Bicètre,FR,,,,75,11
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,HOUNTONDJI Christine,Champigny-sur-Marne,FR,,,,86,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Valerie Freund,Paris,FR,,,,87,
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Anna Fedorova,Moskva,RU,,,,88,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Fanny MONTECOT,Cherbourg-Octeville,FR,,,,88,2
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Delphine MOLINA,Élancourt,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,LILI BONNIER,Champagne-au-Mont-d'Or,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Magali Lambert,Paris,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Emma Bond,Rushden,GB,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Faustine Coulombel,Antibes,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,camille durand,Perpignan,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Blandine Leveque,Thonon-les-Bains,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,******* *******,*******,**,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Julie Rabouin,Paris,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Estelle Capelo,Fribourg,CH,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Katie Dalmaijer,East Saint Paul,CA,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Amelie Combier,Paris,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,******* *******,*******,**,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,anne claudie hornung,Le Plessis-Bouchard,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Gaelle Heynen,Lille,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Vanessa CHAPELIER,La Seyne-sur-Mer,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Manon DESCUSSE,Champagne-sur-Seine,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Oksana Girier,Lyon,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Diane Beaudenon,Paris,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Наталья Лазарева,Москва,RU,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Priscilla Bellet,Lyon,FR,,,,90,23
+236910,236914,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,266470,Prelims,False,FOLLOWER,Eva Karoly,Érd,HU,,,,90,23
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Jerome TANGHa,Strasbourg,FR,MAYA ABRAMOWICZ,LYON,FR,1,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Quentin Ducret,Lyon,FR,Laurena Houhou,Vertou,FR,2,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,Татьяна Кизеева,Киев,UA,3,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Patrick Rodrigues,Genève,CH,celine fournier,Montbrison,FR,4,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Achile Dinga,Paris,FR,Barbara Oliva Lanza,Vendargues,FR,5,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Suliman Lescot,Paris,FR,Альбина Кравченко,Киев,UA,6,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,STEPHANE HOUIS,Maurecourt,FR,Maina Vila Cobarsi,Rouen,FR,7,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Julien MANOUKIAN,Saint-Symphorien-d'Ozon,FR,Romandine Norbert,La Flotte,FR,8,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Mickael Boissard,Nantes,FR,JENNIFER MOLLE,Vaulx-en-Velin,FR,9,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Kevin Town,England,GB,Anais SALTANI,Villeurbanne,FR,10,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Alvin Arevalo,Paris,FR,Magali Boissard,Saint-Colomban,FR,11,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,267630,Finals,True,LEADER,Vivien Meublat,Annecy,FR,Ира Поликовская,Киев,UA,12,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,alexandre tiano,Montagny,FR,,,,13,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Johan BELINA,Bron,FR,,,,13,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Cyril Milon,Le Puy-en-Velay,FR,,,,13,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,******* *******,*******,**,,,,16,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Daric Lion,Jouxtens-Mézery,CH,,,,16,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Erich Soares,São Paulo,BR,,,,18,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Tommaso Piemontese,Milan,IT,,,,18,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Thierry Boitelle,Couëron,FR,,,,20,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Benoit Chartier,Clermont-Ferrand,FR,,,,21,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Arnaud Thomas,Olivet,FR,,,,22,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,,,,22,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,maelle jacoulet,Lyon,FR,,,,13,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Melanie Vallier,Lyon,FR,,,,14,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Nataliia Gorodnia,Kiev,UA,,,,15,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Aggie Town,London,GB,,,,16,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Caroline Jehl,Strasbourg,FR,,,,16,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Fabienne Querol,Aix-en-Provence,FR,,,,16,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Marine Guillard,Aix-en-Provence,FR,,,,19,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Delphine Asselineau,Paris,FR,,,,19,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Melanie DONDONI,Équeurdreville-Hainneville,FR,,,,21,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,Polina Radchenko,Brisbane,AU,,,,21,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266475,Semis,False,FOLLOWER,OCEANE GARCIA,BRON,FR,,,,21,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,thomas beranger,Cholet,FR,,,,24,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Stephane Gazzotti,Venelles,FR,,,,25,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Paulo Pereira,Lyon,FR,,,,25,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,25,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Eric Fama,Geneva,CH,,,,28,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,,,,29,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Herve Cabuzel,Bois Le Roi,FR,,,,30,5
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Romaric Vancon,Paris,FR,,,,30,5
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Fabrice PERDEREAU,Balma,FR,,,,30,5
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Stryder Crown,Omaha,US,,,,30,5
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Pierre Yves JACOB,Paris,FR,,,,30,5
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Francesco Castigliego,Milan,IT,,,,35,4
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Fabio Beltramini,"Boca Raton, FL",US,,,,35,4
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Ed Halladay,"Springville, Utah",US,,,,35,4
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,LEADER,Vincent Morand,Toulouse,FR,,,,35,4
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Алла Мосякина,Москва,RU,,,,24,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,MURIEL HOUIS,Maurecourt,FR,,,,25,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Gaelle Rebboah,Gardanne,FR,,,,25,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Stephanie Larue,Paris,FR,,,,27,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Johanna Elie,Valognes,FR,,,,28,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,virginie duplay,Villeurbanne,FR,,,,29,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Anna Kurynova,Kazan,RU,,,,29,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Zoe Rigby,Quinton,GB,,,,31,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Mindy Halladay,Springville,US,,,,31,2
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Tenia Worick,Los Angeles,US,,,,33,
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Marianne Low,Singapore,SG,,,,34,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Emeline Gorce,Aix-en-Provence,FR,,,,34,3
+236910,236916,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,266473,Prelims,False,FOLLOWER,Julie Meliot,Paris,FR,,,,34,3
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Christelle Antenucci,Carouge,CH,1,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Amandine Favier,Arrondissement de Clermont-Ferrand,FR,2,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Nicolas Bourgeais,Toulouse,FR,Sylvie Burgnard,L'Isle-d'Abeau,FR,3,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Nechadi djessim,lyon,FR,Lena Rummel,Courbevoie,FR,4,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Sven Allegaert,Ixelles,BE,Elsa DRAI,Villeurbanne,FR,5,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Denis BELEKIAN,Villemandeur,FR,Dalena Lee,Singapore,SG,6,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,DAVID KHALIFA,Nanterre,FR,Angelique Pernotte,Pusignan,FR,7,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,ONYA OPOTA,Lausanne,CH,Eszter Moricz,Zurich,CH,8,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Kofi AHIANYO-AKAKPO,NOISY-LE-GRAND,FR,Delphine COTTET,Chanteloup les Vignes,FR,9,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266477,Finals,True,LEADER,Damien Elie,Valognes,FR,Nathalie Asseline,Paris,FR,10,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Gyuri Dorko,Zurich,CH,,,,11,2
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Olivier Deprez,Paris,FR,,,,11,2
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,******* *******,*******,**,,,,13,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Brad Wheeler,Pennsylvania,US,,,,14,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Dirk Haage,Munich,DE,,,,15,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Jerome Chanchom,Toulouse,FR,,,,16,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Pierre Katz,Puteaux,FR,,,,17,3
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,17,3
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,LEADER,Marc Heldt,Düsseldorf,DE,,,,17,3
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Alison Duchatel,Lyon,FR,,,,11,2
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Camille Fumanal,Lyon,FR,,,,11,2
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Alexanne ANDREIS,Paris,FR,,,,13,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Ekaterina Wolff,Freiburg,DE,,,,14,
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Sarah Wheeler,Pennsylvania,ET,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Veronique Dupont,Schiltigheim,FR,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Virginie Escaravage,Viry-Châtillon,FR,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Olga Malafeevskaya,"Moscow, Moscow",RU,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Terra Summers,Denver,US,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Cynthia GROSBOIS,Villenave-d'Ornon,FR,,,,15,8
+236910,236918,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,266476,Prelims,False,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,,,,15,8
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Damien Favier,Clermont-Ferrand,FR,Emeline Rochefeuille,Paris,FR,1,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Connor Goodmanson,Vallejo,US,Emeline Rochefeuille,Paris,FR,2,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Alexandre Biesse,Clermont-Ferrand,FR,Estelle Bonnaire,"Berkeley, CA",US,3,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Stephane Dominguez,Montpellier,FR,Beverly Brunerie,Paris,FR,4,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,celine sully,Lyon,FR,5,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,Irina Puzanova,Санкт-Петербург,RU,6,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Stanley Seguy,Rouen,FR,Coleen Man,Orpington,GB,7,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Steven Hall,London,GB,celine sully,Lyon,FR,8,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Browly Adjavon,Strasbourg,FR,Ekaterina Avlasevich,Москва,RU,9,
+236910,236940,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,266478,Finals,True,LEADER,Julien Vallier,Lyon,FR,Ekaterina Avlasevich,Москва,RU,10,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Virginie Escaravage,Viry-Châtillon,FR,1,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,STEPHANE HOUIS,Maurecourt,FR,Sabine Bouleux,Saint-Jean-le-Blanc,FR,2,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,rodolphe ASSE,ISSY LES MOULINEAUX,FR,Nathalie Barbarin,Saint-Martin-de-Ré,FR,3,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,didier sellam,Neuilly-sur-Seine,FR,Mindy Halladay,Springville,US,4,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,Jean-Paul CHEYNET,Lyon,FR,Maria HOUHOU,Vertou,FR,5,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,anne claudie hornung,Le Plessis-Bouchard,FR,6,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,Thierry Boitelle,Couëron,FR,Christine Defossez,Montrouge,FR,7,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,fabrice baux,paris,FR,Rachel Boitelle,Couëron,FR,8,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,BRAHIM HOUHOU,Vertou,FR,Marie Perrin,Annecy,FR,9,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260633,Finals,True,LEADER,Guillaume Lebegue,Bordeaux,FR,valerie mangote,Écluzelles,FR,10,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Xavier Crener,Marseille,FR,,,,11,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Francesco Castigliego,Milan,IT,,,,12,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Benoit I Lecland,Orléans,FR,,,,13,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,FILIBERT MUNARON,Pérols,FR,,,,14,3
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Vincent Croquet,Paris,FR,,,,14,3
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Armando Del Bene,Paris,FR,,,,14,3
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Lucien Blaise,Fabregues,FR,,,,17,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Bruno Kressmann,Punaauia,PF,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Ed Halladay,"Springville, Utah",US,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Gilles Kus,Saulxures-lès-Nancy,FR,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Michel Joie,Paris,FR,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,denis seneca,Le Plessis-Bouchard,FR,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,ALAIN CORNEC,Massy,FR,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,LEADER,Santino Bonanno,Lyon,FR,,,,18,7
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,FOLLOWER,MYRIAM LAFON,Boissy-aux-Cailles,FR,,,,11,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,FOLLOWER,Marie LAURENT,Épinal,FR,,,,12,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,FOLLOWER,camille durand,Perpignan,FR,,,,13,
+236910,236942,Masters Jack-N-Jill,Masters Jack & Jill,RANDOM_PARTNER,260632,Prelims,False,FOLLOWER,LILI BONNIER,Champagne-au-Mont-d'Or,FR,,,,14,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,******* *******,*******,**,Sandie Bouchet,Tours,FR,1,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,MARTIAL ROUX,Villaz,FR,Marie Perrin,Annecy,FR,2,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Benjamin PERRIGAUD,Orvault,FR,Coralie CONNILHERE,Nantes,FR,3,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Stephane Guijarro,Lyon,FR,Nelly QUERUEL,Genas,FR,4,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Thomas Wagner,Geesthacht,DE,Juliane Wogram,Hamburg,DE,5,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Laurent Terracol,Blois,FR,Алеся Ковалева,Poznań,PL,6,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Julien Cantineau,Coudun,FR,Julie Salanon,Charny-Orée-de-Puisaye,FR,7,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,******* *******,*******,**,******* *******,-,-,8,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Marvin Gelie,Avon,FR,Maryse ANY,,,9,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,John Ribeiro Santos,Lyon,FR,Laetitia-lou Andreo,Chaponnay,FR,10,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Joel Reuter,Ugine,FR,Gaelle Boissat,Annecy,FR,11,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Jeremy Legendre,Saint-Ouen-l'Aumône,FR,laetitia seneca,Le Plessis-Bouchard,FR,12,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,David Perez,Cugnaux,FR,coralie morand,Toulouse,FR,13,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Fabrice Archer,Avrillé,FR,Alexandra Pasti,Nantes,FR,14,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260636,Finals,True,LEADER,Olivier RIONDET,Béthune,FR,Maria Podolskaia,Moscow,RU,15,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,fabrice baux,paris,FR,Anais Attias,Rueil-Malmaison,FR,16,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Olivier Raynal,Toulouse,FR,Giulia Rusch,Düsseldorf,DE,17,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Nicolas Chabaud,Rognonas,FR,Elena Logashina,Saint Petersburg,RU,18,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Frederick NORBERT,Lyon,FR,Alexandra Robert,Décines-Charpieu,FR,18,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Diego Poli,Petit-Lancy,CH,Alexandra Garot,Villeurbanne,FR,18,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Damien Lasson,Beaugency,FR,Elodie Chapon,Villeurbanne,FR,18,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Rui Fernandes,Grand-Lancy,CH,Laurence POILLON,PARIS,FR,18,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,Lucie RENAUD,Léguevin,FR,23,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Franck Dhaese,Aix-en-Provence,FR,Julie Andre,Aix-en-Provence,FR,24,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Allan Thivoz,Lyon,FR,laurine padilla,Roville-devant-Bayon,FR,25,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Bertrand Sorin,Tours,FR,Noemie Bonnin,Paris,FR,26,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,James Bartlett,Birmingham,GB,Annalisa Scarale,Milan,IT,27,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Axel Robin,Montpellier,FR,Cindy Bailly,Fontès,FR,28,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,nizard Maharsi,Paris,FR,Gaelle Heynen,Lille,FR,28,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Jean-Paul CHEYNET,Lyon,FR,Anne Croizier,Lyon,FR,28,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260635,Semis,False,LEADER,Lucien Blaise,Fabregues,FR,Morgane BESSON,Chamalières,FR,31,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Lukas Kolbener,Zurich,CH,Eveline Lauchenauer,Lanzenneunforn,CH,32,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Christophe Pujol,Saint-Maur-des-Fossés,FR,Delphine ZINCK,Vélizy-Villacoublay,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Guillaume Lebegue,Bordeaux,FR,Laurène Ah-Sing,Paris,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Laurent Le Gall,La Chapelle-sur-Erdre,FR,Sarah Rolland,La Chapelle-sur-Erdre,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Florian Lemoine,Paris,FR,Agnes Palat,Paris,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,nicolas massart,Ivry-sur-Seine,FR,Marion D'angelo,Aix-en-Provence,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,LOIC LE BOURVELEC,Saint-Just-Chaleyssin,FR,Nathaelle BOUVIER,Vénissieux,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,Stephanie Perrotey,Paris,FR,33,7
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Guillaume Brun,Caluire-et-Cuire,FR,Marion Cure,Lyon,FR,40,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Stephane Pillevesse,Aix-en-Provence,FR,Emma Mandin,AIX EN PROVENCE,FR,41,4
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Guilhem Leblon,Saint-Denis,FR,Pascale PLUMET,Paris,FR,41,4
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Thibaut BRUNEL,Lyon,FR,Elodie Blessemaille,Lyon,FR,41,4
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Sylvin Zoenen,Ixelles,BE,Emmanuelle Florentin,Le Luc,FR,41,4
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,HOUNTONDJI Christine,Champigny-sur-Marne,FR,PASCAL ARRIGNON,Champigny-sur-Marne,FR,45,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,PASCAL ARRIGNON,Champigny-sur-Marne,FR,HOUNTONDJI Christine,Champigny-sur-Marne,FR,45,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Bruno Kressmann,Punaauia,PF,HINANO CAROLINE COURBON,Puna'auia,PF,46,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Richard Ngo,Paris,FR,******* *******,*******,**,46,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Armando Del Bene,Paris,FR,MYRIAM LAFON,Boissy-aux-Cailles,FR,46,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Romain DUSSIER,Sénas,FR,Julie Coulomb,Marseille,FR,46,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,denis seneca,Le Plessis-Bouchard,FR,anne claudie hornung,Le Plessis-Bouchard,FR,46,5
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Xavier Crener,Marseille,FR,Blandine Leveque,Thonon-les-Bains,FR,51,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Emile BOKALLY,Beuvry,FR,Sabrina Flury,Bottighofen,CH,52,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Gabriel Assogba,Lille,FR,celine malartic,La Chapelle-des-Pots,FR,52,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Fabien Noyaret,Les Côtes-d'Arey,FR,Laetitia MOLTO,Saint-Georges-d'Espéranche,FR,52,3
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Guillaume Doucet,Le Mesnil-au-Val,FR,Julie MARGUERIE,Équeurdreville-Hainneville,FR,55,
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Valentin Dhote,Paris,FR,Alize Dhote,Paris,FR,56,6
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,QUENTIN EMMANUEL DELAGE,Gond-Pontouvre,FR,CAROLE MORDELLES,Angoulême,FR,56,6
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,GARY GOUDAL,Saint-Pierre-de-Chandieu,FR,Emilie VILAIN,Décines-Charpieu,FR,56,6
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Nang Pov,Fontenay aux roses,FR,Diane Beaudenon,Paris,FR,56,6
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Charles Loevenbruck,Joinville-le-Pont,FR,Sindy Trudo,Paris,FR,56,6
+236910,236944,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,260634,Prelims,False,LEADER,Arnaud Dars,Paris,FR,Sophie Dupaquier,Paris,FR,56,6
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Connor Goodmanson,Vallejo,US,Coleen Man,Orpington,GB,1,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,Amandine Favier,Arrondissement de Clermont-Ferrand,FR,2,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Emeline Rochefeuille,Paris,FR,3,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Alexandre Biesse,Clermont-Ferrand,FR,MAYA ABRAMOWICZ,LYON,FR,4,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Stanley Seguy,Rouen,FR,Beverly Brunerie,Paris,FR,5,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Browly Adjavon,Strasbourg,FR,Delphine COTTET,Chanteloup les Vignes,FR,6,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Damien Favier,Clermont-Ferrand,FR,Irina Puzanova,Санкт-Петербург,RU,7,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Steven Hunt,London,GB,Iryna Polikovska,Киев,UA,8,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Nechadi djessim,lyon,FR,Alison Duchatel,Lyon,FR,9,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260638,Finals,True,LEADER,Steven Hall,London,GB,Dalena Lee,Singapore,SG,10,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Julien Vallier,Lyon,FR,Melanie Vallier,Lyon,FR,11,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Stephane Dominguez,Montpellier,FR,Ekaterina Avlasevich,Москва,RU,12,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Sven Allegaert,Ixelles,BE,celine sully,Lyon,FR,13,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Denis BELEKIAN,Villemandeur,FR,maelle jacoulet,Lyon,FR,14,3
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Patrick Rodrigues,Genève,CH,Ekaterina Wolff,Freiburg,DE,14,3
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Erich Soares,São Paulo,BR,Estelle Bonnaire,"Berkeley, CA",US,14,3
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Dirk Haage,Munich,DE,Альбина Кравченко,Киев,UA,17,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Kofi AHIANYO-AKAKPO,NOISY-LE-GRAND,FR,Татьяна Кизеева,Киев,UA,18,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Jérôme Fernandez,Marseille,FR,Marine Guillard,Aix-en-Provence,FR,19,
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Pierre Katz,Puteaux,FR,OCEANE GARCIA,BRON,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Alvin Arevalo,Paris,FR,Cindy Bailly,Fontès,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Pierre Yves JACOB,Paris,FR,celine fournier,Montbrison,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Francois GASTINE,Nantes,FR,Alexandra Pasti,Nantes,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,ONYA OPOTA,Lausanne,CH,Nathalie Asseline,Paris,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Fabrice PERDEREAU,Balma,FR,Magali Boissard,Saint-Colomban,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,alexandre tiano,Montagny,FR,Virginie Escaravage,Viry-Châtillon,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,Olga Malafeevskaya,"Moscow, Moscow",RU,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Achile Dinga,Paris,FR,Savana Barreau,Annemasse,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Quentin Ducret,Lyon,FR,JENNIFER MOLLE,Vaulx-en-Velin,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Delphine Asselineau,Paris,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,Julie Meliot,Paris,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Vivien Meublat,Annecy,FR,Fabienne Querol,Aix-en-Provence,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Olivier Deprez,Paris,FR,Cynthia GROSBOIS,Villenave-d'Ornon,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Suliman Lescot,Paris,FR,Vanessa Sauzer,Toulouse,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Mickael Boissard,Nantes,FR,Camille Fumanal,Lyon,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Diego Poli,Petit-Lancy,CH,Sylvie Burgnard,L'Isle-d'Abeau,FR,20,18
+236910,236946,Open Strictly,Strictly Open,OPEN_COUPLE,260637,Prelims,False,LEADER,Damien Elie,Valognes,FR,Johanna Elie,Valognes,FR,20,18
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Julien Vallier,Lyon,FR,Angelique Pernotte,Pusignan,FR,1,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,Beverly Brunerie,Paris,FR,2,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Kevin Town,England,GB,Aggie Town,London,GB,3,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,Laura Conforti-roussel,Montpellier,FR,4,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Quentin Ducret,Lyon,FR,celine fournier,Montbrison,FR,5,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Erich Soares,São Paulo,BR,Gabriela Messias,São Paulo,BR,6,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,DAVID KHALIFA,Nanterre,FR,amelie rohail,Marseille,FR,7,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,Fabienne Querol,Aix-en-Provence,FR,8,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Benoit Chartier,Clermont-Ferrand,FR,Elodie Chapon,Villeurbanne,FR,9,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Melvin FAURE,Paris,FR,JENNIFER MOLLE,Vaulx-en-Velin,FR,10,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,BRAHIM HOUHOU,Vertou,FR,Maria HOUHOU,Vertou,FR,11,
+236910,236948,West Coast Swing Classic,West Coast Swing Classic,PERM_COUPLE,266479,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,celine sully,Lyon,FR,12,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Diego BORGES,Rio Grande City,BR,Jessica Pacheco,Fortaleza,BR,1,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Arnaud Perga,Lyon ,FR,maelle jacoulet,Lyon,FR,2,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Alexandre Biesse,Clermont-Ferrand,FR,Irina Puzanova,Санкт-Петербург,RU,3,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Damien Favier,Clermont-Ferrand,FR,Amandine Favier,Arrondissement de Clermont-Ferrand,FR,4,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,didier sellam,Neuilly-sur-Seine,FR,melodie geneste,Montpellier,FR,5,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Philippe SALANON,CHAMPS SUR MARNE,FR,Julie Salanon,Charny-Orée-de-Puisaye,FR,6,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Armando Del Bene,Paris,FR,Delphine ZINCK,Vélizy-Villacoublay,FR,7,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Romain Fernandez,Charnas,FR,Wendy Cavalca,Charnas,FR,8,
+236910,236950,West Coast Swing Showcase,West Coast Swing Showcase,PERM_COUPLE,260639,Finals,True,LEADER,Stephane Bernad,Saint-Maur-des-Fossés,FR,Magali Naval-Bernad,Saint-Maur-des-Fossés,FR,9,
+236910,236952,Young Adult Division,Young Adult,PERM_COUPLE,266480,Finals,True,LEADER,John Ribeiro Santos,Lyon,FR,OCEANE GARCIA,BRON,FR,1,
+236910,236952,Young Adult Division,Young Adult,PERM_COUPLE,266480,Finals,True,LEADER,Byron Brunelie,Lyon,FR,laurine padilla,Roville-devant-Bayon,FR,2,
+236910,236952,Young Adult Division,Young Adult,PERM_COUPLE,266480,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Oksana Girier,Lyon,FR,3,
+236910,236952,Young Adult Division,Young Adult,PERM_COUPLE,266480,Finals,True,LEADER,hugo vericel,Roville-devant-Bayon,FR,Caroline Pasqual,Roville-devant-Bayon,FR,4,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,LEADER,Frederick NORBERT,Lyon,FR,,,,1,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,,,,2,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,FOLLOWER,maelle jacoulet,Lyon,FR,,,,3,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,FOLLOWER,Delphine COTTET,Chanteloup les Vignes,FR,,,,4,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,LEADER,Mathieu DUBOIS,Athis-Mons,FR,,,,5,
+236910,236954,Team Division,Team,TEAM,262630,Finals,True,FOLLOWER,CAROLE MORDELLES,Angoulême,FR,,,,6,

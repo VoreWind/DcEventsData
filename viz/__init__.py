@@ -1,0 +1,1 @@
+# Пакет визуализации DcContests (VIZ_SPEC.md).

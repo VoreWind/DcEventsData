@@ -1,0 +1,281 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,Jimmy Lamboley,Paris,FR,Marina Lelievre,Antony,FR,1,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,2,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,Quentin Berrahal,Paris,FR,Laetitia Iung,Reims,FR,3,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,Adrien Rondeaux,Paris,FR,Heloisa Vallerio,Boulogne-Billancourt,FR,4,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,Guillaume de Longuemar,Paris,FR,Muriel MONTETAGAUD,Clermont-Ferrand,FR,5,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319780,Finals,True,LEADER,Kamal Kherchouch,Paris,FR,Helene Curchod,Ivry-sur-Seine,FR,6,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,LEADER,Yann-Gael Debroise,Mennecy,FR,,,,7,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,LEADER,Guillaume FRANQUE,Paris,FR,,,,8,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,LEADER,Olivier Supplisson,Palaiseau,FR,,,,9,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,LEADER,******* *******,*******,**,,,,10,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,Marianne MAILLET,Paris,FR,,,,7,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,Anne Paris-Gazerian,Lyon,FR,,,,8,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,Aude Vallee,Boulogne-Billancourt,FR,,,,9,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,Lise Rodero,Zwolle,NL,,,,11,2
+858890,859009,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319789,Prelims,False,FOLLOWER,Nathalie PEDRO,Montreuil,FR,,,,11,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Cecil Pham,Grenoble,FR,******* *******,*******,**,1,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Antoine Cantin,Lyon,FR,Cyndie PETIT,Montpellier,FR,2,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Thomas Jouanny,Turku,FI,Tatjana Winkler,Vienna,AT,3,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Pierre Frachette,Paris ,FR,Floriane Lacoste,Clermont-Ferrand,FR,4,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Ludovic Zannier,Antibes,FR,Jessica Crochot,Paris,FR,5,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Stephane Ruscade,Vert-Saint-Denis,FR,laetitia seneca,Le Plessis-Bouchard,FR,6,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Sandra Alefsen,Zurich,CH,7,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Charles Loevenbruck,Joinville-le-Pont,FR,Lea Cimelli,Paris,FR,8,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Simon Perrat,Paris,FR,Marine Le Dudal,Paris,FR,9,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Alexandra Branco,Lyon,FR,10,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Remi Varloot,Palaiseau,FR,Celine Lagache,Taverny,FR,11,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,******* *******,*******,**,Renee Kusler,Pompano Beach,US,12,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Eric Cao,Paris,FR,Karine Verhaeghe,Paris,FR,13,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,bastien DA ROCHA,Thuret,FR,Jacinthe Richaud,Paris,FR,14,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319781,Finals,True,LEADER,Jean-Daniel Ruiz,Châtillon,FR,Julie Vanhecke,Paris,FR,15,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,LEADER,Edouard Siegel,Paris,FR,,,,16,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,LEADER,Hector Chillitupa Munoz,Cusco,PE,,,,16,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,LEADER,******* *******,*******,**,,,,18,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,LEADER,******* *******,*******,**,,,,19,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,LEADER,Maxime Derome,Morangis,FR,,,,20,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,FOLLOWER,Elizabeth Minneci,Jacksonville,US,,,,16,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,FOLLOWER,Pamela CHANTEUX,Paris,FR,,,,17,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,FOLLOWER,Nathalie Biganzoli,Massy,FR,,,,18,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,FOLLOWER,Arantxa Lebon,Toulon,FR,,,,19,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2321605,Semis,False,FOLLOWER,Charline Grossard,PARIS,FR,,,,19,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Cyrille dupuis,Paris,FR,,,,21,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,21,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,jeremy levasseur,Toulouse,FR,,,,21,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Christophe Goulven,PARIS,FR,,,,21,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Theo Laurent,Rousson,FR,,,,25,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Sebastian Poell,Vienna,AT,,,,26,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,26,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Leo Planzi,Antony,FR,,,,26,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,ludovic robert,Niort,FR,,,,29,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Alain Bouleux,Saint Jean le Blanc,FR,,,,30,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Vania EMPHOUX,Villeparisis,FR,,,,31,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Olli Liikonen,Jyväskylä,FI,,,,31,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Mikael Molsa,Helsinki,FI,,,,31,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Gilles VOLOCH,Montigny-le-Bretonneux,FR,,,,31,4
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Yunsang Lee,Seoul,KR,,,,35,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Fabien Depraetre,Paris,FR,,,,36,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Nicolas Duport,Besancon,FR,,,,37,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,37,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,37,3
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Adrien Daniel,Montreuil,FR,,,,40,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Pierre-Adrien Bonhomme,Paris,FR,,,,41,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Alexandre Zaag,Paris,FR,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Florian Briand,Paris,FR,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Jean-Claude Loyez,MARCK,FR,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Paul Burkner,Münster,DE,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Matthieu CHIPPONI,Levallois-Perret,FR,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,Nicolas SANDRE,Paris,FR,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,LEADER,******* *******,*******,**,,,,42,8
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Aurelie Soares,Avon,FR,,,,21,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,23,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Laura Diaz,Paris,FR,,,,24,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,catherine berrier,Épinay-sur-Orge,FR,,,,25,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Anne-Flore GAIGEOT,BORDEAUX,FR,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Alicia Speckmann,Bonn,DE,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Sujeong Choi,Seoul,KR,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Johanna Lecomte,Paris,FR,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Aude Courbis,PARIS,FR,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Kathrin Schallenberg,Muenster,DE,,,,26,9
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Lydia Giannesini,Villejuif,FR,,,,35,
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Julie Nong,Paris,FR,,,,36,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Linda PECCHIA,Villeparisis,FR,,,,38,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Severine WALLOIS,MARCK,FR,,,,38,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Vanessa Aubin,Le Plessis-Robinson,FR,,,,40,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Ines Secourgeon,Paris,FR,,,,40,2
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Marie-Charlotte Burtin,Paris,FR,,,,42,6
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,******* *******,*******,**,,,,42,6
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Sandrine Nelet,Ozoir-la-Ferrière,FR,,,,42,6
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Marie Lamontagne,Samoreau,FR,,,,42,6
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Laurence Benichou,Paris,FR,,,,42,6
+858890,859008,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,2319782,Prelims,False,FOLLOWER,Coralie Noirot Belouet,Besançon,FR,,,,42,6
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Suliman Lescot,Paris,FR,Emma Mandin,AIX EN PROVENCE,FR,1,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,******* *******,-,-,2,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Joris Mourre,Mons,FR,Kassandra Picaud,Surat,FR,3,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,******* *******,*******,**,4,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Rodrigo Campos,"São Paulo, State of São Paulo",BR,Manon MORAND,Bordeaux,FR,5,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Marvin Gelie,Avon,FR,Alexandra Pasti,Nantes,FR,6,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Asher Tenn-McClellan,Salt Lake City,US,MARIE GABRIELLE CYLLA,Champmotteux,FR,7,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,Lily Auclair,Saint Louis,US,8,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Gerald Imbratta,Paris,FR,Elodie Blessemaille,Lyon,FR,9,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319783,Finals,True,LEADER,Cliff Pereira,Düsseldorf,DE,Liron Dvir,Tel Aviv Region,IL,10,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Herve Cabuzel,Bois Le Roi,FR,,,,11,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Florian Lemoine,Paris,FR,,,,11,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Uriya Rosenbaum,Tel Aviv,IL,,,,11,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,,,,14,2
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,******* *******,*******,**,,,,14,2
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Allan Thivoz,Lyon,FR,,,,16,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Simon Henry,Ottawa,CA,,,,17,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Sing-Joe Shek,Paris,FR,,,,18,4
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Quentin-Emmanuel Delage,Angoulême,FR,,,,18,4
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,sebastien Draux,Moulins,FR,,,,18,4
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Thierry Lou,Paris,FR,,,,18,4
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Valentin Dhote,Paris,FR,,,,22,2
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Laurent Terracol,Blois,FR,,,,22,2
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,24,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,Chris Leopoldo,Paris,FR,,,,24,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,LEADER,******* *******,*******,**,,,,24,3
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Felicia Bylund,Stockholm,SE,,,,11,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,,,,12,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Camille Bontems,Ottawa,CA,,,,14,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Emeline Gorce,Aix-en-Provence,FR,,,,15,5
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Delphine Cornet-Vernet,Punaauia,PF,,,,15,5
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Julia Mildenberger,London,GB,,,,15,5
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,5
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Pauline Alvarez,Paris,FR,,,,15,5
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Jessica Johnson,Ridgefield Park,US,,,,20,
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,2
+858890,859001,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,2319784,Prelims,False,FOLLOWER,Helene Bury,Rennes,FR,,,,21,2
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319785,Finals,True,LEADER,STEPHANE HOUIS,Maurecourt,FR,Coralie Chastel,Lezoux,FR,1,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319785,Finals,True,LEADER,Sylvain Pele,Paris,FR,Charlotte Mennetrey,Meudon,FR,2,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319785,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Magali Boissard,Saint-Colomban,FR,3,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319785,Finals,True,LEADER,alexandre tiano,Montagny,FR,Benedikte Østbø Sørensen,Oslo,NO,4,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319785,Finals,True,LEADER,Tomasz Koniarz,Krakow,PL,******* *******,*******,**,5,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,Jerome Chanchom,Toulouse,FR,,,,6,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,Mickael Boissard,Nantes,FR,,,,7,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,******* *******,*******,**,,,,8,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,David Clavilier,Clermont-Ferrand,FR,,,,9,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,10,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,LEADER,Markus Mast,Tampere,FI,,,,11,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Agnieszka Filipowicz,Krakow,PL,,,,6,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,,,,7,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Tuire Mast,Tampere,FI,,,,8,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Agathe Wasch,Clermont-Ferrand,FR,,,,9,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Jennifer Norris,"Jacksonville, FL",US,,,,10,
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Orhiane Dang,BOIS LE ROI,FR,,,,11,2
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Agnes Palat,Paris,FR,,,,11,2
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,Gwendoline LASSON,ORLEANS,FR,,,,13,3
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,3
+858890,859000,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,2319786,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,3
+858890,1273400,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,2321606,Finals,True,LEADER,Philippe Berne,Montreal,CA,Karin Kakun,Tel Aviv,IL,1,
+858890,1273400,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,2321606,Finals,True,LEADER,"Raine ""rake"" Salo",Sastamala,FI,Flore Berne,Laval,CA,2,
+858890,1273400,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,2321606,Finals,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,3,
+858890,1273400,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,2321606,Finals,True,LEADER,Sebastien Cadet,Montpelier,FR,Derek Leyva,"Jacksonville, Florida",US,4,
+858890,1273400,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,2321606,Finals,True,LEADER,Chris Bojovic,Paris,FR,Matilda Tuomela,Tyresö,SE,5,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319787,Finals,True,LEADER,Gerald Imbratta,Paris,FR,******* *******,-,-,1,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319787,Finals,True,LEADER,STEPHANE HOUIS,Maurecourt,FR,******* *******,*******,**,2,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319787,Finals,True,LEADER,Markus Mast,Tampere,FI,Tuire Mast,Tampere,FI,3,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319787,Finals,True,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,4,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319787,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,Jennifer Norris,"Jacksonville, FL",US,5,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,Herve Cabuzel,Bois Le Roi,FR,,,,6,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,Jakub Jagodzinski,Warsaw,PL,,,,7,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,******* *******,*******,**,,,,8,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,jeremy levasseur,Toulouse,FR,,,,9,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,ludovic robert,Niort,FR,,,,10,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,LEADER,******* *******,*******,**,,,,11,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,******* *******,*******,**,,,,6,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,,,,7,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,******* *******,*******,**,,,,9,2
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Muriel Houis,Maurecourt,FR,,,,9,2
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,11,2
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Elodie Blessemaille,Lyon,FR,,,,11,2
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Laurel Bruch,"Del Mar, California",US,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,VERONIQUE SCULIER,Épinay-sur-Orge,FR,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Sandra Alefsen,Zurich,CH,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Vanessa Aubin,Le Plessis-Robinson,FR,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Helene Bury,Rennes,FR,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,catherine berrier,Épinay-sur-Orge,FR,,,,14,7
+858890,859003,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,2319788,Prelims,False,FOLLOWER,Muriel MONTETAGAUD,Clermont-Ferrand,FR,,,,14,7
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,Thomas Jouanny,Turku,FI,Tatjana Winkler,Vienna,AT,1,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,******* *******,*******,**,Anna Khomyn,Versailles ,FR,2,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,bastien DA ROCHA,Thuret,FR,Floriane Lacoste,Clermont-Ferrand,FR,3,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,Cyrille dupuis,Paris,FR,******* *******,*******,**,4,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,Eric Cao,Paris,FR,Laetitia Iung,Reims,FR,5,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,Theo Laurent,Rousson,FR,Lea Cimelli,Paris,FR,6,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,Pierre Frachette,Paris ,FR,Karine Verhaeghe,Paris,FR,7,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,******* *******,*******,**,Charline Grossard,PARIS,FR,8,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321607,Finals,True,LEADER,******* *******,*******,**,Jacinthe Richaud,Paris,FR,9,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Jean-Daniel Ruiz,Châtillon,FR,Ines Secourgeon,Paris,FR,10,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Simon Perrat,Paris,FR,Marine Le Dudal,Paris,FR,11,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,******* *******,*******,**,laetitia seneca,Le Plessis-Bouchard,FR,12,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,13,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,14,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Antoine Cantin,Lyon,FR,Anne Paris-Gazerian,Lyon,FR,15,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Remi Varloot,Palaiseau,FR,Sandrine Nelet,Ozoir-la-Ferrière,FR,16,
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Kamal Kherchouch,Paris,FR,Heloisa Vallerio,Boulogne-Billancourt,FR,17,6
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,17,6
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Olivier Supplisson,Palaiseau,FR,******* *******,*******,**,17,6
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Jean-Claude Loyez,MARCK,FR,Severine WALLOIS,MARCK,FR,17,6
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Jakub Jagodzinski,Warsaw,PL,Marie Lamontagne,Samoreau,FR,17,6
+858890,859002,Novice Strictly,Strictly Novice,OPEN_COUPLE,2321608,Prelims,False,LEADER,Leo Planzi,Antony,FR,Marianne MAILLET,Paris,FR,17,6
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Kassandra Picaud,Surat,FR,1,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Joris Mourre,Mons,FR,Cyndie PETIT,Montpellier,FR,2,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Suliman Lescot,Paris,FR,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,3,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Herve Cabuzel,Bois Le Roi,FR,Emma Mandin,AIX EN PROVENCE,FR,4,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,******* *******,*******,**,5,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,Manon MORAND,Bordeaux,FR,6,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Florian Lemoine,Paris,FR,Alexandra Pasti,Nantes,FR,7,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2321609,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Liron Dvir,Tel Aviv Region,IL,8,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,Raphael Ettedgui,Paris,FR,Pauline Alvarez,Paris,FR,9,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,sebastien Draux,Moulins,FR,******* *******,*******,**,10,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,Remi Varloot,Palaiseau,FR,Camille Bontems,Ottawa,CA,11,2
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Emeline Gorce,Aix-en-Provence,FR,11,2
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,Simon Henry,Ottawa,CA,Delphine Cornet-Vernet,Punaauia,PF,13,
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,Sing-Joe Shek,Paris,FR,Laura Diaz,Paris,FR,14,2
+858890,859006,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,2323990,Prelims,False,LEADER,Thierry Lou,Paris,FR,Elodie Blessemaille,Lyon,FR,14,2
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,David Clavilier,Clermont-Ferrand,FR,Coralie Chastel,Lezoux,FR,1,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Sylvain Pele,Paris,FR,Karin Kakun,Tel Aviv,IL,2,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Matilda Tuomela,Tyresö,SE,3,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Allan Thivoz,Lyon,FR,******* *******,*******,**,4,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,Agathe Wasch,Clermont-Ferrand,FR,5,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,Agnes Palat,Paris,FR,6,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,"Raine ""rake"" Salo",Sastamala,FI,Magali Boissard,Saint-Colomban,FR,7,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Alexandra Pasti,Nantes,FR,8,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Mickael Boissard,Nantes,FR,Gwendoline LASSON,ORLEANS,FR,10,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,alexandre tiano,Montagny,FR,Charlotte Mennetrey,Meudon,FR,11,
+858890,859005,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,2323991,Finals,True,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,Orhiane Dang,BOIS LE ROI,FR,12,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Derek Leyva,"Jacksonville, Florida",US,Cliff Pereira,Düsseldorf,DE,1,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Sandra Alefsen,Zurich,CH,Matthew Auclair,Saint Louis,US,2,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,******* *******,*******,**,Stephen White,"Seattle, WA",US,3,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Gwendoline LASSON,ORLEANS,FR,Gerald Imbratta,Paris,FR,4,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,"Raine ""rake"" Salo",Sastamala,FI,5,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Blandine Iche,Montpellier,FR,Jimmy Lamboley,Paris,FR,6,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Flore Berne,Laval,CA,Thomas Jouanny,Turku,FI,7,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Emma Mandin,AIX EN PROVENCE,FR,Suliman Lescot,Paris,FR,8,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Kathrin Schallenberg,Muenster,DE,Markus Mast,Tampere,FI,9,
+858890,859007,All European,All European,RANDOM_COUPLE,2315371,Finals,True,FOLLOWER,Miranda Lam,Huizen,NL,Jeff Mumford,Harwood Heights,US,10,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Matilda Tuomela,Tyresö,SE,Quentin-Emmanuel Delage,Angoulême,FR,11,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,Mickael Boissard,Nantes,FR,12,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Magali Boissard,Saint-Colomban,FR,Eric Cao,Paris,FR,13,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Jennifer Norris,"Jacksonville, FL",US,Paul Burkner,Münster,DE,14,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Tatjana Winkler,Vienna,AT,Remi Varloot,Palaiseau,FR,15,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,Alicia Speckmann,Bonn,DE,16,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,Pierre Frachette,Paris ,FR,17,4
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Caroline Kopecz-Muller,Paris,FR,Remi Varloot,Palaiseau,FR,17,4
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,Damien Lasson,Beaugency,FR,17,4
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Alexandra Pasti,Nantes,FR,******* *******,*******,**,17,4
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Nelly Frankenberg,Paris,FR,******* *******,*******,**,21,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Laurence Benichou,Paris,FR,Daniel Pavlov,St. Petersburg,RU,22,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Jessica Johnson,Ridgefield Park,US,Antoine Cantin,Lyon,FR,23,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,Simon Perrat,Paris,FR,24,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Jacinthe Richaud,Paris,FR,FREDERIC JOVER,Aix-en-Provence,FR,25,
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Helene Curchod,Ivry-sur-Seine,FR,Damien Lasson,Beaugency,FR,26,2
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Emeline Gorce,Aix-en-Provence,FR,Chris Leopoldo,Paris,FR,26,2
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,******* *******,*******,**,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Pamela CHANTEUX,Paris,FR,******* *******,*******,**,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,*******,**,jeremy levasseur,Toulouse,FR,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,Jakub Jagodzinski,Warsaw,PL,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Anne Paris-Gazerian,Lyon,FR,******* *******,*******,**,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,******* *******,-,-,Sebastian Poell,Vienna,AT,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Marine Le Dudal,Paris,FR,******* *******,*******,**,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Camille Bontems,Ottawa,CA,******* *******,*******,**,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Marie Lamontagne,Samoreau,FR,Jean-Daniel Ruiz,Châtillon,FR,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Delphine Cornet-Vernet,Punaauia,PF,Asher Tenn-McClellan,Salt Lake City,US,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Laetitia Iung,Reims,FR,Quentin Berrahal,Paris,FR,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,Elizabeth Minneci,Jacksonville,US,Thierry Lou,Paris,FR,28,13
+858890,859007,All European,All European,RANDOM_COUPLE,2315372,Semifinals,False,FOLLOWER,VERONIQUE SCULIER,Épinay-sur-Orge,FR,******* *******,*******,**,28,13
+858890,859004,Rising Star,Rising Star,PERM_COUPLE,2315370,Finals,True,LEADER,Derek Leyva,"Jacksonville, Florida",US,Jennifer Norris,"Jacksonville, FL",US,1,
+858890,859004,Rising Star,Rising Star,PERM_COUPLE,2315370,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Gwendoline LASSON,ORLEANS,FR,2,
+858890,859004,Rising Star,Rising Star,PERM_COUPLE,2315370,Finals,True,LEADER,Pierre-Adrien Bonhomme,Paris,FR,Celine Lagache,Taverny,FR,3,
+858890,859004,Rising Star,Rising Star,PERM_COUPLE,2315370,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,Laura Conforti-roussel,Montpellier,FR,4,

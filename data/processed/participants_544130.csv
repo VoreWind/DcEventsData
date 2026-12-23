@@ -1,0 +1,71 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+544130,545934,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,745342,Finals,True,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Виктория Провоторова,"Saint Petersburg, Saint Petersburg",RU,1,
+544130,545934,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,745342,Finals,True,LEADER,Popov Mikhail,Saint Petersburg,RU,Мария Нардова,Санкт-Петербург,RU,2,
+544130,545934,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,745342,Finals,True,LEADER,Andrei Kasabutski,Kraków,PL,Татьяна Башилова,Минск,BY,3,
+544130,545934,Strictly Newcomer/Novice,Strictly Novice,OPEN_COUPLE,745342,Finals,True,LEADER,Guillaume Lecorps,Massy,FR,Charline Grossard,PARIS,FR,4,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Renars Sirotins,Riga,LV,Inga Kurcisa,Riga,LV,1,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Александр Микитин,Санкт-Петербург,RU,Татьяна Рультына,Санкт-Петербург,RU,2,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Oksana Aleksandrovich,Saint Petersburg,RU,3,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Ville Immonen,Oulu,FI,Daria Komkina,Санкт-Петербург,RU,4,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Ekaterina Wolff,Freiburg,DE,5,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Alex Leyzer,Tel Aviv,IL,Алеся Ковалева,Poznań,PL,6,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Anatoliy Kurichev,Екатеринбург,RU,Maria Podolskaia,Moscow,RU,7,
+544130,545935,Open Strictly,Strictly Open,OPEN_COUPLE,745343,Finals,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Tatiana Kucherova,Москва,RU,8,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,Jemina Lehto,Turku,FI,Ats Nisov,Helsinki,FI,1,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,******* *******,*******,**,Niko Keurulainen,Helsinki,FI,2,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,Kristiina Makinen,Turku,FI,******* *******,*******,**,3,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,******* *******,*******,**,Arnel Pallo,Tallinn,EE,4,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,******* *******,*******,**,******* *******,*******,**,5,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,Pille Aruvee,Tallinn,EE,Aleksandrs Ivanovs,Tallinn,EE,6,
+544130,545936,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,745344,Finals,True,FOLLOWER,Piret Meos,Tallinn,EE,Niko Keurulainen,Helsinki,FI,7,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Anna Novinskaya,Заря,RU,1,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Lauri Laitinen,Espoo,FI,Elena Shabanova,München,DE,2,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,******* *******,*******,**,Наталья Миронова,Зеленоград,RU,3,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Ola Lansman,Helsinki,FI,Miia Elo,Uusikaupunki,FI,4,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Ari Huttunen,Helsinki,FI,Мария Нардова,Санкт-Петербург,RU,5,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Popov Mikhail,Saint Petersburg,RU,Татьяна Башилова,Минск,BY,6,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745345,Finals,True,LEADER,Алексей Васик,Saint Petersburg,RU,Олеся Ярош,Санкт-Петербург,RU,7,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,Tero Leinonen,Kouvola,FI,,,,8,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,******* *******,*******,**,,,,9,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,Tal Dim,Ramat Hasharon ,IL,,,,9,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,Petri Kannisto,Tampere,FI,,,,11,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,12,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,LEADER,Guillaume Lecorps,Massy,FR,,,,12,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,Charline Grossard,PARIS,FR,,,,8,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,Виктория Провоторова,"Saint Petersburg, Saint Petersburg",RU,,,,10,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,Heli Korhonen,Vantaa,FI,,,,11,
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,12,2
+544130,545937,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,745346,Prelims,False,FOLLOWER,Ольга Авдеева,Санкт-Петербург,RU,,,,12,2
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745347,Finals,True,LEADER,Alex Leyzer,Tel Aviv,IL,Татьяна Рультына,Санкт-Петербург,RU,1,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745347,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Алеся Ковалева,Poznań,PL,2,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745347,Finals,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Maria Podolskaia,Moscow,RU,3,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745347,Finals,True,LEADER,Александр Микитин,Санкт-Петербург,RU,Svetlana Sukhushina,Kiev,UA,4,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745347,Finals,True,LEADER,Юрий Сысоев,Санкт-Петербург,RU,Hilma Kiuru,Helsinki,FI,5,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,6,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Tatiana Kucherova,Москва,RU,,,,7,2
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Елена Назарова,Минск,BY,,,,7,2
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Irina Popovichenko,Moscow,RU,,,,9,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Tuire Mast,Tampere,FI,,,,10,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Dace Zunda,Riga,LV,,,,11,
+544130,545938,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,745348,Prelims,False,FOLLOWER,Sanna Myllymaki,Helsinki,FI,,,,12,
+544130,545939,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,745349,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Inga Kurcisa,Riga,LV,1,
+544130,545939,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,745349,Finals,True,LEADER,Ville Immonen,Oulu,FI,Ekaterina Wolff,Freiburg,DE,2,
+544130,545939,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,745349,Finals,True,LEADER,Markus Mast,Tampere,FI,Oksana Aleksandrovich,Saint Petersburg,RU,3,
+544130,545939,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,745349,Finals,True,LEADER,Renars Sirotins,Riga,LV,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,4,
+544130,545939,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,745349,Finals,True,LEADER,Anatoliy Kurichev,Екатеринбург,RU,Daria Komkina,Санкт-Петербург,RU,5,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Christopher Dumond,"Portland, OR",US,Maria Podolskaia,Moscow,RU,1,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Ville Immonen,Oulu,FI,Алеся Ковалева,Poznań,PL,2,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Renars Sirotins,Riga,LV,Oksana Aleksandrovich,Saint Petersburg,RU,3,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Irina Popovichenko,Moscow,RU,4,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Markus Mast,Tampere,FI,Татьяна Башилова,Минск,BY,5,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Elena Shabanova,München,DE,6,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,7,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,******* *******,*******,**,Miia Elo,Uusikaupunki,FI,8,
+544130,546620,All European,All European,RANDOM_COUPLE,745340,Finals,True,LEADER,Niko Keurulainen,Helsinki,FI,Tara Trafzer,Yucaipa,US,9,
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Ari Huttunen,Helsinki,FI,Ekaterina Wolff,Freiburg,DE,10,
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Petri Kannisto,Tampere,FI,Tuire Mast,Tampere,FI,11,5
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Tero Leinonen,Kouvola,FI,Daria Komkina,Санкт-Петербург,RU,11,5
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,Анна Волошина,Саратов,RU,11,5
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Alex Leyzer,Tel Aviv,IL,******* *******,*******,**,11,5
+544130,546620,All European,All European,RANDOM_COUPLE,745341,Prelims,False,LEADER,Ola Lansman,Helsinki,FI,Олеся Ярош,Санкт-Петербург,RU,11,5

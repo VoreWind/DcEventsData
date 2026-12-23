@@ -1,0 +1,84 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Gal Kashi,Rishon LeTsiyon,IL,1,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,yael elgarat,Ramat Gan,IL,2,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Gal Gureni,Petach Tikva,IL,Hila Kojokaro,Tel Aviv,IL,3,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Guy Frenkel,Hod Hasharon,IL,Chen Friedman,Netanya,IL,4,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Yuval Fledel,Tel Aviv-Yafo,IL,Tana Abeni,Tel Aviv-Yafo,IL,5,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Yali Sela,Ramat Gan,IL,Gal Ben Shimol,Haifa,IL,6,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Gal Romem Porat,Jerusalem,IL,7,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Rámi Rózenblium,Tel Aviv-Yafo,IL,Dana Vereanu,Ramat Gan,IL,8,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Jeremy Sasportas,Jerusalem,IL,Marlene Ouazana,Toulouse,FR,9,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Yuval Yaary,Vienna,AT,Liel Shimonv,Tel Aviv,IL,10,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Remi Carneiro,Prévessin Moens,FR,Jenica Radack,Denver,US,11,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Shmuel Bialy,Tel Aviv,IL,shiran natan,Tel Aviv-Yafo,IL,12,
+2313560,3093991,Strictly Novice ,Strictly Novice,OPEN_COUPLE,3112082,Finals,True,LEADER,Ori Ziv,Tel-Aviv,IL,Vivian Morad,Ra'anana,IL,13,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3135714,Finals,True,LEADER,Shachar Sapir,Ramat Ishay,IL,Lihi Milgrom,Even Yehuda,IL,1,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3135714,Finals,True,LEADER,Karbowy Nikodem,Kraków,PL,Kalina Kwiatkowska,Warsaw,PL,2,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3135714,Finals,True,LEADER,Michael Milgrom,NY,US,Hadas Rozanka,hod hasharon,IL,3,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3135714,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,Stavit Abish,tel aviv,IL,4,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3135714,Finals,True,LEADER,Uriya Rosenbaum,Tel Aviv,IL,Maria Niedzialek,Warsaw,PL,5,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Kevin Rocher,Lyon,FR,elit shaked,Tel Aviv-Yafo,IL,6,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Igal Korb,Netanya,IL,Or Marx,Rehovot,IL,7,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Guy Livneh,Tel Aviv,IL,Michal Avraham,Givatayim,IL,8,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Nir David,Nahariya,IL,Dominika Zołotarew,Łódź,PL,9,4
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Udi Eylat,Tel Aviv,IL,Paulina Gorka,Kraków,PL,9,4
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Adam Zeira,Tel Aviv,IL,Gal Ben Shimol,Haifa,IL,9,4
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Maria Ryabtsov,Petah Tiqwa,IL,9,4
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Rafał Skiba,Kraków,PL,Anna Niedzialek,Warsaw,PL,13,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Stas Yasinov,Tel Aviv,IL,Liron Dvir,Tel Aviv Region,IL,14,
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Eitan Niv,Tel Aviv,IL,Gal Gureni,Petach Tikva,IL,15,2
+2313560,3119622,Strictly open,Strictly Open,OPEN_COUPLE,3174095,Strictly open prelim ,False,LEADER,Remi Carneiro,Prévessin Moens,FR,inbar shachar,Netanya,IL,15,2
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Shmuel Bialy,Tel Aviv,IL,Joanna Brud,Poland,PL,1,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Galit Bitterfeld,Nahariya,IL,Liel Shimonv,Tel Aviv,IL,2,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Dawid Leszczynski,Kraków,PL,Naama Farber,haifa,IL,3,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Antoni Kosch,Tel Aviv,IL,shiran natan,Tel Aviv-Yafo,IL,4,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Oskar kosch,Tel Aviv,IL,Daria Klimovitskaya,Tel Aviv-Yafo,IL,5,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135713,Finals,True,LEADER,Ariel Ben-Yehuda,Ramat Gan,IL,Revital Glaubach,Jerusalem,IL,6,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174096,Prelims,False,FOLLOWER,Yarden Wiesenfeld,Scarsdale,US,,,,7,
+2313560,2329754,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174096,Prelims,False,FOLLOWER,Vivian Morad,Ra'anana,IL,,,,8,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,yael elgarat,Ramat Gan,IL,1,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Gal Gureni,Petach Tikva,IL,Gal Kashi,Rishon LeTsiyon,IL,2,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Tana Abeni,Tel Aviv-Yafo,IL,3,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,Or Marx,Rehovot,IL,4,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Guy Frenkel,Hod Hasharon,IL,Hila Kojokaro,Tel Aviv,IL,5,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Aleksander Paszkiewicz,Wrocław,PL,Eliana Abraham,Bonn,DE,6,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Aviv Brina,Tel Aviv,IL,Dana Vereanu,Ramat Gan,IL,7,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Rámi Rózenblium,Tel Aviv-Yafo,IL,Aleksandra Chowaniec,Kraków,PL,8,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Gal Romem Porat,Jerusalem,IL,9,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3135712,Finals,True,LEADER,Yuval Fledel,Tel Aviv-Yafo,IL,Marlene Ouazana,Toulouse,FR,10,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Yuval Yaary,Vienna,AT,,,,11,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Remi Carneiro,Prévessin Moens,FR,,,,12,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,,,,13,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Matan Ziv,Tel Aviv,IL,,,,14,3
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,******* *******,*******,**,,,,14,3
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Avishay Lavie,Tel Aviv,IL,,,,14,3
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Noam Epstain,Tel Aviv-Yafo,IL,,,,17,2
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Yair Taboch,Ganei Tikva,IL,,,,17,2
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Jeremy Sasportas,Jerusalem,IL,,,,19,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,sinai yoktan,tel aviv,IL,,,,20,2
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,LEADER,Ori Ziv,Tel-Aviv,IL,,,,20,2
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,FOLLOWER,Joanna Lisowska,Wrocław,PL,,,,11,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,FOLLOWER,Bogumila Niedzialek,Warsaw,PL,,,,12,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,FOLLOWER,Gal Ben Shimol,Haifa,IL,,,,13,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,FOLLOWER,Jenica Radack,Denver,US,,,,14,
+2313560,2329755,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,3174097,Prelims,False,FOLLOWER,natalie zilber.,Tel Aviv,IL,,,,15,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Nir David,Nahariya,IL,Anna Niedzialek,Warsaw,PL,1,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,inbar shachar,Netanya,IL,2,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Guy Livneh,Tel Aviv,IL,Paulina Gorka,Kraków,PL,3,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Eitan Niv,Tel Aviv,IL,ayelet kalderon,Yehud,IL,4,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Jonas Nicklas,Gothenburg,SE,Stavit Abish,tel aviv,IL,5,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,elit shaked,Tel Aviv-Yafo,IL,6,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,Uriya Rosenbaum,Tel Aviv,IL,Maria Niedzialek,Warsaw,PL,7,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3135711,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Michal Avraham,Givatayim,IL,8,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,LEADER,Igal Korb,Netanya,IL,,,,9,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,10,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,FOLLOWER,Hanna Sundell,Göteborg,SE,,,,9,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,FOLLOWER,Miri Zohar,Tel Aviv,IL,,,,10,
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,,,,11,3
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,FOLLOWER,Maria Ryabtsov,Petah Tiqwa,IL,,,,11,3
+2313560,2329756,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,3174098,Prelims,False,FOLLOWER,Dominika Zołotarew,Łódź,PL,,,,11,3
+2313560,2329757,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,3135710,Finals,True,LEADER,Karbowy Nikodem,Kraków,PL,Kalina Kwiatkowska,Warsaw,PL,1,
+2313560,2329757,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,3135710,Finals,True,LEADER,Michael Milgrom,NY,US,Lee Hoory,Tel Aviv,IL,2,
+2313560,2329757,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,3135710,Finals,True,LEADER,Shachar Sapir,Ramat Ishay,IL,Lihi Milgrom,Even Yehuda,IL,3,
+2313560,2329757,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,3135710,Finals,True,LEADER,Guy Benron,Tel Aviv,IL,Hadas Rozanka,hod hasharon,IL,4,
+2313560,2329757,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,3135710,Finals,True,LEADER,Kevin Rocher,Lyon,FR,Santolina Savannet,Paris,FR,5,

@@ -1,0 +1,76 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Kim Pear,Brisbane,AU,Desley Brimblecombe,Brisbane,AU,1,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Willemijn Passtoors,Brisbane,AU,Nicole Liu,Sydney,AU,2,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Kevin Formosa,"Mentone, VIC",AU,Danielle Chojnacki,Brisbane,AU,3,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Brent Harding,Gold Coast,AU,Charlotte Marbus,Riverwood,AU,4,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Sarah Gilmour,Brisbane,NZ,5,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Robert Du Plooy,-unspecified-,AU,Sharon Bradshaw,Brisbane,AU,6,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,David Gleeson,Brisbane,AU,Marsha Tsang,Perth,AU,7,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604100,Finals,True,LEADER,Clayton Baxter,Bankstown,AU,Des Du Plooy,Brisbane,AU,8,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Catherine McDowall,Brisbane,AU,,,,9,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Natasha Johnstone,Brisbane,AU,,,,10,
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,6
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Teodora Dale,Gold Coast,AU,,,,11,6
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Kim Morton,Victoria,AU,,,,11,6
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Rachael Cathcart,Melbourne,AU,,,,11,6
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Lara Arden,"Brisbane City, QLD",AU,,,,11,6
+6194770,6194839,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6604110,Prelims,False,FOLLOWER,Ruth Byrnes,Brisbane,AU,,,,11,6
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604111,Finals,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Diana Jenkins,Brisbane,AU,1,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604111,Finals,True,LEADER,Farhad Mahmoudi,QLD,AU,Georgina Craft,Brisbane,AU,2,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604111,Finals,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Courtney Roper,Brisbane,AU,3,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604111,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Kylie Roots,Brisbane,AU,4,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604111,Finals,True,LEADER,Lauro Flores,NSW,AU,Emma Keating,Gold Coast,AU,5,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,LEADER,Tristan Lewis,Brisbane,AU,,,,6,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,LEADER,Alan Smith,Brisbane,AU,,,,7,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,LEADER,Robert Little,Brisbane,AU,,,,8,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,,,,9,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,FOLLOWER,Tanya Turner,Brisbane,AU,,,,6,
+6194770,6194836,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6604114,Prelims,False,FOLLOWER,Melissa Sands,Brisbane,AU,,,,7,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Kylie Fisher,"Gold Coast, QLD",AU,1,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,Oliver Monroy,Gold Coast,AU,Lucilla Ronai,"Melbourne, VIC",AU,2,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,Anthony Truong,Sydney,AU,Emma Collyer,Sydney,AU,3,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Nicole Rebic,"Sydney, NSW",AU,4,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Raushaniya Maksudova,Brisbane,AU,5,
+6194770,6194880,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6604101,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Ely King,"Sydney, NSW",AU,6,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Tanya Turner,Brisbane,AU,1,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Leilani Sharp,"Acacia Ridge, QLD",AU,2,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Brad Whelan,Gold Coast,AU,Desley Brimblecombe,Brisbane,AU,3,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Willemijn Passtoors,Brisbane,AU,Emma Collyer,Sydney,AU,4,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Kylie Roots,Brisbane,AU,5,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Oliver Monroy,Gold Coast,AU,Nicole Liu,Sydney,AU,6,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Sujit Menon,Brisbane City,AU,Ely King,"Sydney, NSW",AU,7,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Catherine McDowall,Brisbane,AU,8,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604112,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Bec Weaver,Brisbane,AU,9,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Robert Want,"Upper Coomera, QLD",AU,Kim Morton,Victoria,AU,10,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Edward Truong,"Melbourne, VIC",AU,Rachael Cathcart,Melbourne,AU,10,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Alan Smith,Brisbane,AU,Christine Inglis,Gold Coast,AU,12,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Lauro Flores,NSW,AU,Danielle Chojnacki,Brisbane,AU,12,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Melissa Sands,Brisbane,AU,14,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Kim Pear,Brisbane,AU,Sarah Gilmour,Brisbane,NZ,15,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Robert Little,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,15,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Kevin Formosa,"Mentone, VIC",AU,Diana Jenkins,Brisbane,AU,17,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Brent Harding,Gold Coast,AU,Charlotte Marbus,Riverwood,AU,18,
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Tristan Lewis,Brisbane,AU,******* *******,*******,**,19,2
+6194770,6194838,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6604113,Prelims,False,LEADER,Clayton Baxter,Bankstown,AU,Raushaniya Maksudova,Brisbane,AU,19,2
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Teodora Dale,Gold Coast,AU,1,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Christine Inglis,Gold Coast,AU,2,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Nicole Liu,Sydney,AU,3,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Anthony Truong,Sydney,AU,Leilani Sharp,"Acacia Ridge, QLD",AU,4,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Kim Pear,Brisbane,AU,Diana Jenkins,Brisbane,AU,5,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Clint Glasgow,Qld,AU,Marion Charvin,Broadbeach Waters,AU,6,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604102,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Sarah Gilmour,Brisbane,NZ,7,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Melissa Sands,Brisbane,AU,8,4
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Kevin Formosa,"Mentone, VIC",AU,Mackenzie Sharp,Brisbane,AU,8,4
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Mervin Almeida,Gold Coast,AU,Bec Weaver,Brisbane,AU,8,4
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Willemijn Passtoors,Brisbane,AU,Courtney Roper,Brisbane,AU,8,4
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Robert Want,"Upper Coomera, QLD",AU,Danielle Chojnacki,Brisbane,AU,12,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Oliver Monroy,Gold Coast,AU,Rachael Cathcart,Melbourne,AU,13,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Lauro Flores,NSW,AU,Charlotte Marbus,Riverwood,AU,14,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Zachariah Buckley,Gold Coast,AU,Emma Keating,Gold Coast,AU,15,
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Clayton Baxter,Bankstown,AU,Ely King,"Sydney, NSW",AU,16,2
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Brent Harding,Gold Coast,AU,Kylie Roots,Brisbane,AU,16,2
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,Sharon Bradshaw,Brisbane,AU,18,5
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Alan Smith,Brisbane,AU,Louisa Wood,-unspecified-,AU,18,5
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Tristan Lewis,Brisbane,AU,Catherine McDowall,Brisbane,AU,18,5
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Robert Little,Brisbane,AU,Lara Arden,"Brisbane City, QLD",AU,18,5
+6194770,6194837,High-Low Strictimate,High Low Strictimate,OPEN_COUPLE,6604120,Prelims,False,LEADER,Ty Randle,Brisbane,AU,Kim Morton,Victoria,AU,18,5

@@ -1,0 +1,225 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Chase Warner,San Diego,US,melissa weinisch,san francisco,US,1,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Kyle Monahan,"Warsaw, Masovian Voivodeship",PL,Danyah Bray,Hollywood,US,2,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Erich Kramer,Seattle,US,Jong Char,San Francisco,US,3,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Chien-Kai Wang,San Jose,US,******* *******,*******,**,4,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Patrick Haggerty,San Jose,US,Jennifer Liu,"Vancouver, BC",CA,5,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Ken Ng,Sacramento,US,Lisa LaCroix,San Francisco,US,6,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Brynna Hayes,San Jose,US,Melissa Liao,San Francisco,US,7,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Winston Liu,Foster City,US,******* *******,*******,**,8,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Jamie Lach,Seoul,KR,******* *******,*******,**,9,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024272,Finals,True,LEADER,Alan Herber,"Rohnert Park, CA",US,Jeffrey Huynh,San Jose,US,10,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Joni Rivera,Roseville,US,,,,11,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Elgin Santos,Sacramento,US,,,,11,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Arthur Scott,Santa Rosa,US,,,,13,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Dave Madrigal,"Escondido, CA",US,,,,14,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Sarah Rempel,"San Mateo, CA",US,,,,15,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Brittany Wood,San Diego,US,,,,15,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,******* *******,*******,**,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,David Cooper,Santa Rosa,US,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,LEADER,Alex Berlanga,Santa Rosa,US,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Marlee Raible,Tucson,US,,,,11,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,12,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Lisa Maynes,Albuquerque,US,,,,13,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Anastasia Mysina,"San Diego, CA",US,,,,14,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Brenda Shatto,Santa Rosa,US,,,,14,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Stacie Allen,Sunnyvale,US,,,,14,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Sandy Kurtz,Castro Valley,US,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7024273,Semifinals,False,FOLLOWER,Morgan Kavanagh,Pleasanton,US,,,,17,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,David Augusto Villa,Redwood City,US,,,,20,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Dan Iparraguirre,Portland,US,,,,20,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Elbert He,San Diego,US,,,,22,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Kala Sanchez,Las Vegas,US,,,,23,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Yang Xiao,San Jose,US,,,,24,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Koby Allard,"Seattle, WA",US,,,,24,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,******* *******,*******,**,,,,26,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Ivan Nuno,California,US,,,,26,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Chris Minick,Mill Valley,US,,,,26,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,Isaac Matzner,California,US,,,,29,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,LEADER,******* *******,*******,**,,,,29,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,Anne Snell,Corvallis,US,,,,20,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,SUSAN KUCHLENZ,Roseville,US,,,,20,2
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,Shannon Ramirez,Hayward,US,,,,22,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,Aaron Sy,San Francisco,US,,,,23,
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,April McKenzie,Santa Rosa,US,,,,24,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,Eli Schlenker,San Francisco,US,,,,24,3
+6270420,6270901,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7018584,Prelims,False,FOLLOWER,Hannah Knapp,Portland,US,,,,24,3
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Austin Layne,Denver,US,Susan Durst,"San Leandro, CA",US,1,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,John Collini,Silver Spring,US,Morgan Orsolini,Escondido,US,2,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Jong Char,San Francisco,US,Benjamin Yang,"Seattle, WA",US,3,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Alex Randick,Santa Rosa,US,Laura Thompson,Santa Rosa,US,4,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,James Tolson,Petaluma,US,Jessica Davidson,San Jose,US,5,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Matthew Snook,Santa Rosa,US,Margaret Moreno,SAN FRANCISCO,US,6,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Steven Lee,Pomona,US,Jocelyn Mobley,Santa Rosa,US,7,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Jacob Hunter,San Luis Obispo,US,Connie Hu,Redwood City,US,8,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Jason Ha,Saigon,VN,Karen Gee,Campbell,US,9,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Jeffrey Huynh,San Jose,US,Jamie Lach,Seoul,KR,10,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Cameron Schaeffer,Mountain View,US,Angeline Huang,Oakland,US,11,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,******* *******,*******,**,Patty Houston,Danville,US,12,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,James Irving,San Diego,US,Nicole Heuga,Watsonville,US,13,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Ryan Santos,San Jose CA,US,Joni Rivera,Roseville,US,14,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7018585,Finals,True,LEADER,Hewson Ju,Berkeley,US,Koryn Tsang,Portland,US,15,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Andrei Dumitriu,"Martinez, CA",US,,,,16,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Helen Zhou,Rancho Cordova,US,,,,17,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Brock Daniels,"Fairfield, ca",US,,,,18,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Jonathan Hsieh,San Francisco,US,,,,19,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Linda Drake,San Luis Obispo,US,,,,20,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,LEADER,Shane Russell,San Francisco,US,,,,21,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Ashley Broussard,Costa Mesa,US,,,,16,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Kala Sanchez,Las Vegas,US,,,,17,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Justin Tomas,Long Beach,US,,,,18,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,19,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Erika Dane,San Diego,US,,,,20,2
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,2
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Sarah Rempel,"San Mateo, CA",US,,,,22,
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Paul Gudeman,Santa Rosa,US,,,,23,5
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,23,5
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Helen Tang,San Jose,US,,,,23,5
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Jesse Brummett,Ridgefield,US,,,,23,5
+6270420,6270902,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7024274,Prelims,False,FOLLOWER,Anna-Lena Clark,Busan,KR,,,,23,5
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Jesse Brummett,Ridgefield,US,******* *******,*******,**,1,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Paul Gudeman,Santa Rosa,US,Mara Flores,Maryland,US,2,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Jp Walker,Sebastopol CA,US,Za Thomaier,Seattle,US,3,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,William Hughes,Berkeley,US,Amber O'Connell,"Irvine, CA",US,4,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,David Kono,Singapore,SG,Jodie Tarpo,San Francisco,US,5,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Johnny Lee,Rancho Cordova,US,Bella Bierezowiec,San Francisco,US,6,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Srikar Bhagavatula,Tustin,US,Ellen Peck,Denver,US,7,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Justin Tomas,Long Beach,US,Alicia Marshall,Vancouver,US,8,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018586,Finals,True,LEADER,Rogerio Storani,Atascadero,US,Rose Soiland,California,US,10,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,LEADER,David Dobyns,Spokane Valley,US,,,,11,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,LEADER,Samuel Anspach,San Francisco,US,,,,12,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,LEADER,Michael Arulfo,Bloomington,US,,,,13,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Talia Colon,Austin,US,,,,11,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Rebecca Raible,California,US,,,,12,2
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Helen Zhou,Rancho Cordova,US,,,,12,2
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Ariel Navarro,California,US,,,,14,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Rassamy (rahd-sah-mee) Mone (mawn),Seattle,US,,,,15,2
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,2
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Cassandra Winter,Beaverton,US,,,,17,
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Julie Epplett,Toronto,CA,,,,18,4
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Lina Egutkina,San Jose,US,,,,18,4
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Linda Drake,San Luis Obispo,US,,,,18,4
+6270420,6270903,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7018456,Prelims,False,FOLLOWER,Julia Lambert,Rohnert Park,US,,,,18,4
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Za Thomaier,Seattle,US,Anna Wallace,Seattle,US,1,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Paul Nunez,"San Francisco, CA",US,******* *******,*******,**,2,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,David Young,"Austin, TX",US,Brittany Schiro,San Francisco,US,3,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Joel Jimenez,Lake Forest,US,Tim Kenny,"Sunnyvale, CA",US,4,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Jacob Albritton,San Francisco,US,Kathleen Sun,San Francisco,US,5,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Khayree Jones,Sydney,AU,Anna Brinckmann,Sebastopol,US,6,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Joseph Tong,Austin,US,Joanna Meinl,Richmond ,US,7,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Frank Jiang,San Francisco,US,******* *******,*******,**,8,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Aidan Keith-Hynes,Los Angeles,US,Jp Walker,Sebastopol CA,US,9,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018587,Finals,True,LEADER,Daniel Romero,Sherman Oaks,US,Aubrey Rosso,"San Francisco, CA",US,10,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018457,Prelims,False,LEADER,Joshu Creel,"Chicago, IL",US,,,,11,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018457,Prelims,False,LEADER,David Mulford,Mountain View,US,,,,12,
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018457,Prelims,False,FOLLOWER,Angeline Lucia,Vacaville,US,,,,11,2
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018457,Prelims,False,FOLLOWER,Katie Smiley-Oyen,Los Angeles,US,,,,11,2
+6270420,6270904,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7018457,Prelims,False,FOLLOWER,Kira Kalliomaa,CA,US,,,,13,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,John Collini,Silver Spring,US,melissa weinisch,san francisco,US,1,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Jeffrey Huynh,San Jose,US,Lisa LaCroix,San Francisco,US,2,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Alex Randick,Santa Rosa,US,Kait Nevers,Santa Rosa,US,3,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Jacob Hunter,San Luis Obispo,US,******* *******,*******,**,4,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Alan Herber,"Rohnert Park, CA",US,Margaret Moreno,SAN FRANCISCO,US,5,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Erich Kramer,Seattle,US,Jamie Lach,Seoul,KR,6,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Brynna Hayes,San Jose,US,Jessica Davidson,San Jose,US,7,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Ken Ng,Sacramento,US,Susan Durst,"San Leandro, CA",US,8,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Cameron Schaeffer,Mountain View,US,Melissa Liao,San Francisco,US,9,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018581,Finals,True,LEADER,Elbert He,San Diego,US,******* *******,*******,**,10,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Chase Warner,San Diego,US,Erika Dane,San Diego,US,11,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Shane Russell,San Francisco,US,******* *******,*******,**,12,2
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,James Irving,San Diego,US,Anastasia Mysina,"San Diego, CA",US,12,2
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Kyle Monahan,"Warsaw, Masovian Voivodeship",PL,******* *******,*******,**,14,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Dave Madrigal,"Escondido, CA",US,Joni Rivera,Roseville,US,15,
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Patrick Haggerty,San Jose,US,Karen Gee,Campbell,US,16,3
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Matthew Snook,Santa Rosa,US,April McKenzie,Santa Rosa,US,16,3
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,******* *******,*******,**,Patty Houston,Danville,US,16,3
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Brock Daniels,"Fairfield, ca",US,******* *******,*******,**,19,2
+6270420,6270905,Strictly Swing Duck Season,Strictly Swing Duck Season,OPEN_COUPLE,7018452,Prelims,False,LEADER,Ryan Santos,San Jose CA,US,******* *******,*******,**,19,2
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Conor McClure,San Jose,US,Ellen Peck,Denver,US,1,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Frank Jiang,San Francisco,US,******* *******,*******,**,2,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Khayree Jones,Sydney,AU,Bella Bierezowiec,San Francisco,US,3,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Paul Gudeman,Santa Rosa,US,Anna Brinckmann,Sebastopol,US,4,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Joshu Creel,"Chicago, IL",US,Mara Flores,Maryland,US,5,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,David Kono,Singapore,SG,******* *******,*******,**,6,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Joseph Tong,Austin,US,Julia Lambert,Rohnert Park,US,7,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Jacob Albritton,San Francisco,US,Jodie Tarpo,San Francisco,US,8,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Joel Jimenez,Lake Forest,US,******* *******,*******,**,9,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018488,Finals,True,LEADER,Aidan Keith-Hynes,Los Angeles,US,Rassamy (rahd-sah-mee) Mone (mawn),Seattle,US,10,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Jp Walker,Sebastopol CA,US,Katie Smiley-Oyen,Los Angeles,US,11,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Natasha Flowers,"Menlo Park, CA",US,Kathleen Sun,San Francisco,US,12,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Jesse Brummett,Ridgefield,US,Anna Wallace,Seattle,US,13,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Srikar Bhagavatula,Tustin,US,Aubrey Rosso,"San Francisco, CA",US,14,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Michael Cheng,Vancouver,US,Carlie O'Brien,Vancouver Washington,US,15,
+6270420,6270906,Strictly Swing Rabbit Season,Strictly Swing Rabbit Season,OPEN_COUPLE,7018582,Prelims,False,LEADER,Paul Nunez,"San Francisco, CA",US,Helen Zhou,Rancho Cordova,US,16,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Kathleen Sun,San Francisco,US,David Mulford,Mountain View,US,1,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Mia Primavera,Fresno,US,Joshu Creel,"Chicago, IL",US,2,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Nicole Heuga,Watsonville,US,Khayree Jones,Sydney,AU,3,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Lia Brown,Seattle,US,Matthew Snook,Santa Rosa,US,4,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Angeline Lucia,Vacaville,US,Jacob Albritton,San Francisco,US,5,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Rassamy (rahd-sah-mee) Mone (mawn),Seattle,US,Za Thomaier,Seattle,US,6,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Anna Wallace,Seattle,US,Kyle Monahan,"Warsaw, Masovian Voivodeship",PL,7,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Anna Brinckmann,Sebastopol,US,William Hughes,Berkeley,US,8,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Patty Houston,Danville,US,Paul Nunez,"San Francisco, CA",US,9,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,******* *******,*******,**,Ryan Santos,San Jose CA,US,10,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Aubrey Rosso,"San Francisco, CA",US,Srikar Bhagavatula,Tustin,US,11,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Julie Epplett,Toronto,CA,John Collini,Silver Spring,US,12,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Joni Rivera,Roseville,US,******* *******,*******,**,13,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Ashley Broussard,Costa Mesa,US,******* *******,*******,**,14,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Kala Sanchez,Las Vegas,US,Arthur Scott,Santa Rosa,US,15,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018588,Finals,True,FOLLOWER,Joanna Meinl,Richmond ,US,Andrei Dumitriu,"Martinez, CA",US,16,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Linda Drake,San Luis Obispo,US,Jesse Brummett,Ridgefield,US,17,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Connie Hu,Redwood City,US,William Hughes,Berkeley,US,18,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,Za Thomaier,Seattle,US,19,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Sandy Kurtz,Castro Valley,US,Jacob Albritton,San Francisco,US,20,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,Khayree Jones,Sydney,AU,21,2
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,Joshu Creel,"Chicago, IL",US,21,2
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,******* *******,*******,**,23,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Angeline Huang,Oakland,US,John Collini,Silver Spring,US,24,3
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,SUSAN KUCHLENZ,Roseville,US,Alan Herber,"Rohnert Park, CA",US,24,3
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Mara Flores,Maryland,US,Arthur Scott,Santa Rosa,US,24,3
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,Elbert He,San Diego,US,27,2
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,April McKenzie,Santa Rosa,US,Kyle Monahan,"Warsaw, Masovian Voivodeship",PL,27,2
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Brenda Shatto,Santa Rosa,US,Jesse Brummett,Ridgefield,US,29,
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Helen Tang,San Jose,US,Ryan Santos,San Jose CA,US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Sarah Rempel,"San Mateo, CA",US,Matthew Snook,Santa Rosa,US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,******* *******,*******,**,Elgin Santos,Sacramento,US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Soha Sadeghinejad,Santa Barbara,US,David Kono,Singapore,SG,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Lisa LaCroix,San Francisco,US,James Sepeda,Hayward,US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Danyah Bray,Hollywood,US,******* *******,*******,**,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Erich Kramer,Seattle,US,Alan Herber,"Rohnert Park, CA",US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Laura Thompson,Santa Rosa,US,James Sepeda,Hayward,US,30,9
+6270420,6270907,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,7018589,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,David Kono,Singapore,SG,30,9
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,David Mulford,Mountain View,US,Joanna Meinl,Richmond ,US,1,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,David Cooper,Santa Rosa,US,Julie Epplett,Toronto,CA,2,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,David Dobyns,Spokane Valley,US,Rassamy (rahd-sah-mee) Mone (mawn),Seattle,US,3,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,Hareesh Kapoor,San Francisco,US,Patty Houston,Danville,US,4,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,William Hughes,Berkeley,US,******* *******,*******,**,5,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,Elgin Santos,Sacramento,US,Joni Rivera,Roseville,US,6,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,Willie Brown,Palo Alto,US,Lisa LaCroix,San Francisco,US,7,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7025481,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,8,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,LEADER,Brock Daniels,"Fairfield, ca",US,,,,9,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,LEADER,Jarman Massie,Novato,US,,,,10,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,LEADER,Dave Madrigal,"Escondido, CA",US,,,,11,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,LEADER,******* *******,*******,**,,,,12,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,******* *******,*******,**,,,,9,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,,,,10,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Danyah Bray,Hollywood,US,,,,11,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Helen Tang,San Jose,US,,,,12,
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,6
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Karen Gee,Campbell,US,,,,13,6
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,SUSAN KUCHLENZ,Roseville,US,,,,13,6
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,April McKenzie,Santa Rosa,US,,,,13,6
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Brenda Shatto,Santa Rosa,US,,,,13,6
+6270420,6275701,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,7024275,Prelims,False,FOLLOWER,Linda Drake,San Luis Obispo,US,,,,13,6
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Tim Kenny,"Sunnyvale, CA",US,Riley Crozier,Oakland,US,1,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Glen Acheampong,Brooklyn,US,******* *******,*******,**,2,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Austin Kois,Petaluma,US,******* *******,*******,**,3,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Thomas Carter,Seattle,US,Mia Primavera,Fresno,US,4,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Khayree Jones,Sydney,AU,Lisa Picard,San Diego,US,5,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Stephen Weltz,Torrance,US,Kathleen Sun,San Francisco,US,6,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Raymond Byun,Vallejo,US,Anna Wallace,Seattle,US,7,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Eric Jacobson,Saint Paul,US,Lia Brown,Seattle,US,8,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Za Thomaier,Seattle,US,Phoenix Grey,Portland,US,9,
+6270420,7025690,Invitational J&J Spotlight,Invitational Jack & Jill Spotlight,RANDOM_PARTNER,7024276,Finals,True,LEADER,Joel Jimenez,Lake Forest,US,Hannah Guttman,Sebastopol,US,10,

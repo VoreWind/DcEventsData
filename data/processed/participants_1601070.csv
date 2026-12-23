@@ -1,0 +1,55 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,David Phan,Perth,AU,Wendy Jorgensen,Queens Park,AU,1,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Jiten Bhatt,Perth,AU,Erin Nichols,Perth,AU,2,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Joshua Grant,Perth,AU,Stephanie Jefferies,Parkerville,AU,3,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Andrea Rindone,Perth,AU,Marsha Tsang,Perth,AU,4,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Jacinta Law,Perth,AU,5,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Alexandre Lebrun,Perth ,AU,Carrie Flux,Brisbane,AU,6,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Ben Banerjee,Perth,AU,Rachel Van Der Zee,Perth,AU,7,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Guy Bentley,Perth,AU,Emma Caddy,Perth,AU,8,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,Moe Aung,Perth,AU,Jei Li'Rann,Melbourne,AU,9,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477440,Final,True,LEADER,_ Witanto,Perth,AU,Sarah Russell,Perth,AU,10,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Ben Stowell,Perth,AU,,,,11,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Scott Davies,Perth,AU,,,,12,2
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Paul Denniss,Perth,AU,,,,12,2
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Julian Metcalf,Perth,AU,,,,14,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Will Archer,perth,AU,,,,15,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Jason Buisman,Perth,AU,,,,15,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Paul Jensen,Perth,AU,,,,15,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,kim Reynolds,Perth,AU,,,,15,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Lindsay Chambers,Adelaide,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Anthony Woad,Perth,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Brett Cross,Perth,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Steve Loneragan,Perth,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Andrew Pingault,Maddington,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,LEADER,Barry Watkins,Perth,AU,,,,19,6
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Claire Aung,Perth,AU,,,,11,2
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Wendy Green,Perth,AU,,,,11,2
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Sheena Melrose,Perth,AU,,,,13,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Carol Jones,Brisbane,AU,,,,14,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,zoie caporn,Perth,AU,,,,14,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Louise Hoar,"Perth, Western Australia",AU,,,,14,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Sue Toh,Perth,AU,,,,14,4
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Sasha Quahe,Perth,AU,,,,18,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Sandra Dowley,"Mayfield East, NSW",AU,,,,19,
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Ainslie Heathcoate,Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Vicki Harney,Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Megan Lehmann,Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Chye In Curtis,Newcastle,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Malinda Shoosmith,Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Anita Farac,Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Cathy MacDonald,High Wycombe,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,I-Ly Joanna Chua,West Perth,AU,,,,20,9
+1601070,1607871,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,2477441,Prelim,False,FOLLOWER,Charlotte Mack,Armidale,AU,,,,20,9
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477442,Final,True,LEADER,Robert Buehrig,Brisbane,AU,Amanda Nullmeyers,Perth,AU,1,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477442,Final,True,LEADER,Leanne Landels,Sydney,AU,Raushaniya Maksudova,Brisbane,AU,2,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477442,Final,True,LEADER,Justin Zadro,Brisbane,AU,Tarlia Gee,Brisbane,AU,3,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477442,Final,True,LEADER,Adrian Doczy,TORONTO,AU,Tanya Dodi,Brukunga,AU,4,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477442,Final,True,LEADER,Peter Versaci,Perth,AU,Emily Allen-Rose,Perth,AU,5,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,LEADER,Katie Montgomery,Brisbane,AU,,,,6,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,LEADER,Will Hallam,Chatswood,AU,,,,7,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,FOLLOWER,Laura Mackie,Perth,AU,,,,6,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,FOLLOWER,Caroline Versaci,Perth WA ,AU,,,,7,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,FOLLOWER,Karina Acosta,Perth,AU,,,,8,
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,FOLLOWER,Cassandra Hicks,Adelaide,AU,,,,9,2
+1601070,1607872,Intermediate/Advanced Jack and Jill,Intermediate Advanced Jack & Jill,RANDOM_PARTNER,2477443,Prelim,False,FOLLOWER,Laura Masson,Sydney,AU,,,,9,2

@@ -1,0 +1,562 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,TaeHoon Jun,Seongnam-si,KR,Jungmi Park,Seoul,KR,1,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,jihyun park,,,Yihwa Yoon,Seoul,KR,2,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Wuma Ichi,Tokyo,JP,Ayako Oikawa,Tokyo,JP,3,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Jun Heo,Seoul,KR,Keum-ryoung Lee,Seoul,KR,4,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Victor Tay,Singapore,SG,Jess Mar,Sydney,AU,5,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Sok Hui Tay,Singapore,SG,Thomas Yap,Subang Jaya,MY,6,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,******* *******,*******,**,KIM YURI,Seoul,KR,7,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Namwoo Song,Anyang,KR,******* *******,*******,**,8,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,******* *******,*******,**,Melissa Parrinello,Singapore,SG,9,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Seonglyul Kang,Seoulteugbyeolsi,KR,******* *******,*******,**,10,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Gabriel Rogers,Setagaya,JP,******* *******,*******,**,11,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Minttu Raudasoja Heinola,Jyväskylä,FI,Terhi Mahlamaki,Turku,FI,12,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521125,Finals,True,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,Si Hyun Lee,Seoul,KR,13,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Seth Pearson,Fort Collins,US,Priscilla Josh,Kuala Lumpur,MY,14,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Gyucheol Jeong,Suwon,KR,Suehyun Kim,Seoul,KR,15,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Jungpil Choi,Seoul,KR,Juhee Lee,Seoul,KR,16,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,******* *******,*******,**,YU TAMURA,Tokyo,JP,17,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Nataniel Wong,Singapore,SG,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,18,2
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Aizu H,Kuala Lumpur,MY,******* *******,*******,**,18,2
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Jaehoon Lee,Seoul,KR,Hana.kim Hana.kim,Seoul,KR,20,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Aeron Ho,Kuala Lumpur,MY,Rie Shinagawa,"Shinagawa City, Tokyo",JP,21,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Rick Baker,Fort Lauderdale,US,Miyeon Yoo,Goyang-si,KR,22,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Thomas Goodwin,Wellington,NZ,******* *******,*******,**,23,
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,24,2
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Hideno KIBA,Kawasaki Town,JP,24,2
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Gordon Lu,Singapore,SG,Hyekyung Kang,Seoul,KR,26,3
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Delesh Chandrakant,Kuala Lumpur,MY,Margaret Tan Soo Gie,Subang Jaya,MY,26,3
+8086042,8097916,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,8521126,Prelims,False,LEADER,Tetsuya Osada,Tokyo,JP,SHINOBU OSADA,Tokyo,JP,26,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Vasilii Zemlianov,Moscow,RU,Kyungmi Oh,Seoul,KR,1,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Brady Richter,Brooklyn,US,Yun Ju Hwang,Seoul,KR,2,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Hanyang Toh,Kuala Lumpur,MY,Gilyen Hwang,Yongin,KR,4,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Nikolai Kolesnichenko,Beograd,RS,KIM YURI,Seoul,KR,5,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Jungpil Choi,Seoul,KR,Sae Nakagomi,Tokyo,JP,6,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Aizu H,Kuala Lumpur,MY,******* *******,*******,**,7,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Dongjo Park,Seoul,KR,******* *******,*******,**,8,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Takuya Narasaki,Osaka,JP,******* *******,*******,**,9,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8525689,Finals,True,LEADER,Gukrae Jo,Pyeongtaek,KR,Erika Yokoyama,Kobe,JP,10,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,LEADER,******* *******,*******,**,,,,11,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,LEADER,******* *******,*******,**,,,,12,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Kingpai Koosakulnirund,Bangkok,TH,,,,11,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Shino Naka,Yokohama,JP,,,,12,2
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Nyah Casper,Salt Lake City,US,,,,12,2
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Alexandra Pinto,"Saint-Cloud, IDF",FR,,,,14,
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Joanna Hsueh,Taitung City,TW,,,,15,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Yoshiko Sato,Osaka,JP,,,,18,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Kate Kramer,Washington D.C.,US,,,,18,3
+8086042,8097960,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,8533210,Prelims,False,FOLLOWER,Jayeong Im,Seoul,KR,,,,18,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Ats Nisov,Helsinki,FI,Nina Yershova,Заря,RU,1,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Hyojin Kim,Seoul,KR,Haley Hauglum,Dallas,US,2,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Donghee Kang,Seoul,KR,Eunice Wong,Singapore,SG,3,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Kwangho Shin,Seoul,KR,Emily Schubert,Dallas,US,4,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,John Su,Milpitas,US,Anna Novinskaya,Заря,RU,5,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,******* *******,*******,**,Lara Deni,Falls Church,US,6,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Борис Сизов,Москва,RU,Soyoung Kim,Seoul,KR,7,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Thomas Yap,Subang Jaya,MY,Jung Kang,Seoul,KR,8,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Kwangil Kim,Seoul,KR,Louise Capps,Brisbane City,AU,9,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533213,Finals,True,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Ying Yi Siow,Singapore,SG,10,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Byeong Cheol Lee,Seoul,KR,,,,11,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,******* *******,*******,**,,,,12,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,******* *******,*******,**,,,,12,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,12,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Brett Rhyne,Charlotte,US,,,,12,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,16,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Jun Heo,Seoul,KR,,,,17,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,******* *******,*******,**,,,,18,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Jeongbae Kim,Seoul,KR,,,,18,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,,,,18,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Sangmin Lee,Seoul,KR,,,,18,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Melissa Miller,"Acton, MA",US,,,,22,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Jonathan Uy,"Vancouver, BC",CA,,,,23,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,LEADER,Kyoung Min Lee,Seoul,KR,,,,23,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,jihyun park,,,,,,11,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Sonyeo Yun,Seoul,KR,,,,11,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,11,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,******* *******,*******,**,,,,14,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Emily Richardson,Auckland,NZ,,,,15,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,15,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Akane Hashino,Tokyo,JP,,,,17,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Hyunmi Kim,Seoul,KR,,,,17,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Sol Lee,Seoul,KR,,,,17,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,******* *******,*******,**,,,,17,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,LEE SUINGWOO,Seoul,KR,,,,21,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,,,,22,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,Helen Lee,Seoul,KR,,,,22,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8533214,Semis,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,,,,22,3
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,25,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,David Walker,Sydney,AU,,,,26,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,27,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,Todd Irzyk,Watertown,US,,,,28,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,Wendall McClellan,Beltsville,US,,,,29,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,LEADER,Gordon Lu,Singapore,SG,,,,29,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,25,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,27,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Catherine Cogut,Watertown,US,,,,28,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Sae-Ra Son,Seoul,KR,,,,28,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Amy Leung,Metuchen,US,,,,30,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Mina Lee,Seoul,KR,,,,30,2
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,NATSUKO Yamamoto,"Nishinomiya, Hyogo",JP,,,,32,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,32,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,32,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Hyunju Park,Seoul,KR,,,,32,4
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Екатерина Коровкина,Москва,RU,,,,37,
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Noriko Shintani,Tokyo,JP,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Rie Shinagawa,"Shinagawa City, Tokyo",JP,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,******* *******,*******,**,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Rita Betro,Toronto,CA,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,Kazumi Hoshino,Tokyo,JP,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,YUKAKO HAMANO,Osaka,JP,,,,38,10
+8086042,8118622,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,8544311,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,38,10
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,******* *******,*******,**,Wan Yu Lin,Taipei,TW,1,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Michael Barreto,Saint Paul,US,Carmen Chan,Kuala Lumpur,MY,2,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,TaeHoon Jun,Seongnam-si,KR,Haruka Okada,Chiba,JP,3,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Gyucheol Jeong,Suwon,KR,Margaret Tan Soo Gie,Subang Jaya,MY,4,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Jun Heo,Seoul,KR,******* *******,*******,**,5,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Irene Bivas,Paris,FR,Rafaela Kramer,Nürnberg,DE,6,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Seonglyul Kang,Seoulteugbyeolsi,KR,Ayako Oikawa,Tokyo,JP,7,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Sok Hui Tay,Singapore,SG,Jess Mar,Sydney,AU,8,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Jack Huang,New Taipei City,TW,Ting Lu,Taipei,TW,9,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Wuma Ichi,Tokyo,JP,Kanae Kuba,Tokyo,JP,10,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,11,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Victor Tay,Singapore,SG,YU TAMURA,Tokyo,JP,12,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Namwoo Song,Anyang,KR,Anjelika Thieves,"Brisbane, QLD",AU,13,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,******* *******,*******,**,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,14,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521142,Finals,True,LEADER,Tama Mitchell,Auckland,NZ,Janis Klavins,Taipei,TW,15,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Mark Xavier,Kuala Lumpur,MY,,,,16,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Gabriel Rogers,Setagaya,JP,,,,16,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Kiah Corrin,Minneapolis,US,,,,18,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Grace Clarricoats,Palmerston North,NZ,,,,18,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,******* *******,*******,**,,,,20,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Desmond Shu Wei Hsu,Taipei City,TW,,,,20,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Chinnapa Pattamada,Tokyo,JP,,,,22,3
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Inga Lisa Axman Sara,Östersund,SE,,,,22,3
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Nataniel Wong,Singapore,SG,,,,22,3
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Thomas Goodwin,Wellington,NZ,,,,25,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Teng Chek Lim,Singapore,SG,,,,25,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,27,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,,,,27,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Florencetina Chew,Petaling Jaya,MY,,,,16,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Jean Lee,Singapore,SG,,,,16,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,jang kyung hwa,Seoul,KR,,,,16,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Marilyn Leo,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,,,,16,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Mina Lee,Seoul,KR,,,,21,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,carole yver,Villejuif,FR,,,,22,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Go-Eun Kim,Seoul,KR,,,,23,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Akane Hashino,Tokyo,JP,,,,24,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Thomas Yap,Subang Jaya,MY,,,,24,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Mar Burgess,Oregon,US,,,,26,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Mariah Levin,California,US,,,,27,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521144,Semifinals,False,FOLLOWER,Rie Shinagawa,"Shinagawa City, Tokyo",JP,,,,27,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,******* *******,*******,**,,,,29,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Delesh Chandrakant,Kuala Lumpur,MY,,,,30,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,James Kao,Redwood City,US,,,,30,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Seth Pearson,Fort Collins,US,,,,32,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Glen Mangan,"Central Coast, NSW",AU,,,,33,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Mathias Langfeld,Karlsruhe,DE,,,,33,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Sarah Hutchins,Berlin,DE,,,,35,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Jesse Sheehan,Auckland,NZ,,,,35,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,37,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Jaehoon Lee,Seoul,KR,,,,38,4
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Ethan Bravin,West Hartford,US,,,,38,4
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Joel Loong,Carefree,SG,,,,38,4
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Tetsuya Osada,Tokyo,JP,,,,38,4
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Denis Kovacs,Osakasayama,JP,,,,42,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Rick Baker,Fort Lauderdale,US,,,,43,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Paul Denniss,Perth,AU,,,,43,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Aeron Ho,Kuala Lumpur,MY,,,,43,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Gordon Lu,Singapore,SG,,,,43,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,LEADER,Andrew Su,Brisbane,AU,,,,43,5
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Hyekyung Kang,Seoul,KR,,,,29,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Jungmi Park,Seoul,KR,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Melissa Parrinello,Singapore,SG,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Miyeon Yoo,Goyang-si,KR,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Sarah Baldwin,Porto,PT,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Екатерина Коровкина,Москва,RU,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Kazumi Hoshino,Tokyo,JP,,,,30,7
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Reo Wang,Singapore,SG,,,,37,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Szuyu Lin,New Taipei City,TW,,,,38,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Kumiko Kanno,"Shibuya, Tokyo",JP,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Masumi Sato,Tokyo,JP,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,NATSUKO Yamamoto,"Nishinomiya, Hyogo",JP,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Yoon Jeong Park,Seoul,KR,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Natalya Andrianova,Moscow,RU,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Ee Lin Tek,Kuala Lumpur,MY,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Abby Weaver,Kansas City,US,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Mika Choi,Seoul,KR,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Catherine Kiss,Hong Kong,HK,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Ji Yeon Ku,Seoul,KR,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Amy Woodcock,Sasebo,JP,,,,39,15
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Timothy Nall,Pensacola,US,,,,54,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Rita Betro,Toronto,CA,,,,55,
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Shao-Ting Lee,Taipei,TW,,,,56,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,56,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,,,,58,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Noriko Shintani,Tokyo,JP,,,,58,2
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Zoe Kronish,Philadelphia,US,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Anett Soti,Budapest,HU,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Marlene Teo,Singapore,SG,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Terhi Mahlamaki,Turku,FI,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Hana.kim Hana.kim,Seoul,KR,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Priscilla Josh,Kuala Lumpur,MY,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,YUKAKO HAMANO,Osaka,JP,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Yanyan Yang,Tokyo,JP,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,******* *******,*******,**,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Suehyun Kim,Seoul,KR,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Ritsuko Fukuyama,Osaka,JP,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Angela Tunison,Spring Hill,US,,,,60,19
+8086042,8097915,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,8521143,Prelims,False,FOLLOWER,Juhee Lee,Seoul,KR,,,,60,19
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Alicia Viera,Canyon Country,US,1,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,******* *******,*******,**,Masumi Sato,Tokyo,JP,2,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Wendall McClellan,Beltsville,US,Marsha Tsang,Perth,AU,3,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Tetsuya Osada,Tokyo,JP,Miranda Lam,Huizen,NL,4,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Aya Sugihira,"Koto City, Tokyo",JP,6,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,Sharon Bradshaw,Brisbane,AU,7,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,David Walker,Sydney,AU,******* *******,*******,**,8,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Todd Irzyk,Watertown,US,Jennifer Chen,Placentia,US,9,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521145,Finals,True,LEADER,Johnny Bennett,Chino,US,Masumi Seki,OSAKA,JP,10,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Kazumi Hoshino,Tokyo,JP,,,,11,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Noriko Shintani,Tokyo,JP,,,,12,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,2
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,13,2
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Rita Betro,Toronto,CA,,,,15,2
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Angela Tunison,Spring Hill,US,,,,15,2
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,,,,17,
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Yoshiko Sato,Osaka,JP,,,,18,3
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,YUKAKO HAMANO,Osaka,JP,,,,18,3
+8086042,8097918,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,8521087,Prelims,False,FOLLOWER,Ritsuko Fukuyama,Osaka,JP,,,,18,3
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Gus Takow,-unspecified-,MY,Kar Men Siow,Petaling Jaya,MY,1,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Maksim Zhukovich,Москва,RU,******* *******,*******,**,2,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Ngoc Walter,Munich,DE,Minttu Raudasoja Heinola,Jyväskylä,FI,3,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Jeongbae Kim,Seoul,KR,Jungeun Youn,Seoul,KR,4,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Thomas Yap,Subang Jaya,MY,Soyoung Kim,Seoul,KR,5,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,******* *******,*******,**,Misun Kim,Seoul,KR,6,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Борис Сизов,Москва,RU,Svetlana Egorshina,Москва,RU,7,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Donghee Kang,Seoul,KR,******* *******,*******,**,8,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Jihun Chang,Seoul,KR,semi ahn,Seoul,KR,9,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Kim Pear,Brisbane,AU,Danielle Chojnacki,Brisbane,AU,10,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,******* *******,*******,**,Hyunmi Kim,Seoul,KR,11,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Jacob Pernell,Seoul,KR,Helen Lee,Seoul,KR,12,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526307,Finals,True,LEADER,Sangmin Lee,Seoul,KR,Yihwa Yoon,Seoul,KR,13,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Brandon Julian,Virginia,US,jihyun park,,,14,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Jun Heo,Seoul,KR,******* *******,*******,**,14,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Brett Rhyne,Charlotte,US,Irene Bivas,Paris,FR,16,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,Anna Mischenko,St Petersburg,RU,16,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,Young Mi Park,Seoul,KR,18,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Thomas Sturman,Christchurch,NZ,Grace Clarricoats,Palmerston North,NZ,19,3
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Logan Clarricoats,Palmerston North,NZ,Frances Ferguson,Auckland,NZ,19,3
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Joun Young Lee,Namyangju-si,KR,Ying Yi Siow,Singapore,SG,19,3
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Kwangil Kim,Seoul,KR,Sewon Kang,Seoul,KR,22,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,Rachel Stuart,Auckland,NZ,23,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Thomas Grefsrud,Oslo,NO,Melissa Miller,"Acton, MA",US,23,2
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Timothy Nall,Pensacola,US,YEONJU CHO,Seoulteugbyeolsi,KR,25,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Namwoo Song,Anyang,KR,Hyunjoo Chang,Seoul,KR,26,
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,27,5
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,David Walker,Sydney,AU,Mino Hisaki,"Ota City, Tokyo",JP,27,5
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Choi Jungjin,seoul,KR,jang kyung hwa,Seoul,KR,27,5
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Jaehyuk Jung,Seoulsi,KR,******* *******,*******,**,27,5
+8086042,8107635,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8526308,Prelims,False,LEADER,Scott Paynter,Sydney,AU,Lilian Chia,Sydney,AU,27,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Yongmin Choi,Seoulteugbyeolsi,KR,Soyoung Kim,Seoul,KR,1,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Janis Klavins,Taipei,TW,Kar Men Siow,Petaling Jaya,MY,2,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Thomas Sturman,Christchurch,NZ,Mackenzie Sharp,Brisbane,AU,3,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Ngoc Walter,Munich,DE,Rachel Stuart,Auckland,NZ,4,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Donghee Kang,Seoul,KR,Minttu Raudasoja Heinola,Jyväskylä,FI,5,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Jacob Pernell,Seoul,KR,Ying Yi Siow,Singapore,SG,6,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Maksim Zhukovich,Москва,RU,Anna Mischenko,St Petersburg,RU,7,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,******* *******,*******,**,Young Mi Park,Seoul,KR,8,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Jeongbae Kim,Seoul,KR,Keighlee Baker,Christchurch,NZ,9,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Gus Takow,-unspecified-,MY,Jungeun Youn,Seoul,KR,10,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Andres Cedeno,Cypress,US,Sonyeo Yun,Seoul,KR,11,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Brett Rhyne,Charlotte,US,Hyunmi Kim,Seoul,KR,12,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Brandon Julian,Virginia,US,Irene Bivas,Paris,FR,13,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Byeong Cheol Lee,Seoul,KR,******* *******,*******,**,14,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526309,Finals,True,LEADER,Kim Pear,Brisbane,AU,Kiah Corrin,Minneapolis,US,15,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Sangmin Lee,Seoul,KR,,,,16,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Jamie Lach,Seoul,KR,,,,16,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Felix Kramer,Erlangen,DE,,,,16,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,19,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Борис Сизов,Москва,RU,,,,20,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,20,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Wilsen Hadiwikarsa,Seattle,US,,,,20,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Kwangil Kim,Seoul,KR,,,,20,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Thomas Yap,Subang Jaya,MY,,,,20,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Scott Clausen,Auckland,NZ,,,,25,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,******* *******,*******,**,,,,26,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,LEADER,Jihun Chang,Seoul,KR,,,,27,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Svetlana Egorshina,Москва,RU,,,,16,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,17,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Amy Leung,Metuchen,US,,,,18,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,LEE SUINGWOO,Seoul,KR,,,,18,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Mino Hisaki,"Ota City, Tokyo",JP,,,,18,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,David Phan,Perth,AU,,,,21,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Emily Richardson,Auckland,NZ,,,,21,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Grace Clarricoats,Palmerston North,NZ,,,,23,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,******* *******,*******,**,,,,24,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,semi ahn,Seoul,KR,,,,24,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,24,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8526347,Semis,False,FOLLOWER,Songhyun Nam,Seoul,KR,,,,27,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Miranda Lam,Huizen,NL,,,,28,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Thomas Grefsrud,Oslo,NO,,,,29,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Clayton Simms,Annandale,US,,,,29,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Logan Clarricoats,Palmerston North,NZ,,,,31,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Kyoung Min Lee,Seoul,KR,,,,31,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,,,,31,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,31,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Timothy Nall,Pensacola,US,,,,31,5
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Choi Jungjin,seoul,KR,,,,36,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Kuoli Hung,Taipei,TW,,,,37,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Shelly Callaghan,"Bend, OR",US,,,,37,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Chris Leopoldo,Paris,FR,,,,37,3
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,David Walker,Sydney,AU,,,,40,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Scott Paynter,Sydney,AU,,,,41,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,LEADER,Todd Irzyk,Watertown,US,,,,41,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Yihwa Yoon,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Helen Lee,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Amy Sleeper,"San Diego, CA",US,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Misun Kim,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,******* *******,*******,**,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Chaeyu Geun,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Hyunjoo Chang,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Mindy Choong,Petaling Jaya,MY,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Melissa Miller,"Acton, MA",US,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,jihyun park,,,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,******* *******,*******,**,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sol Lee,Seoul,KR,,,,28,13
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,41,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Inae Kim,Seoul,KR,,,,42,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,******* *******,*******,**,,,,42,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sarah Hutchins,Berlin,DE,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Danielle Chojnacki,Brisbane,AU,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Marsha Tsang,Perth,AU,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Hyunju Park,Seoul,KR,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,******* *******,*******,**,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Anna-Lena Clark,Busan,KR,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Frances Ferguson,Auckland,NZ,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Lilian Chia,Sydney,AU,,,,44,8
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sae-Ra Son,Seoul,KR,,,,52,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Inga Lisa Axman Sara,Östersund,SE,,,,52,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Minnie Lahoti,TX,US,,,,54,
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sewon Kang,Seoul,KR,,,,55,2
+8086042,8097913,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,8533211,Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,55,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Anastasiya Yuzhakova,Москва,RU,Raphael Krauthann,Augsburg,DE,1,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Grace Clarricoats,Palmerston North,NZ,Christopher Dumond,"Portland, OR",US,2,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Karolina Gabara,Warszawa,PL,Tze Ming Wee,Singapore,SG,3,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Emeline Rochefeuille,Paris,FR,Jun Heo,Seoul,KR,4,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Helen Lee,Seoul,KR,Clement Turpain,Berlin,DE,5,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Ying Yi Siow,Singapore,SG,Frank Jiang,San Francisco,US,6,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Carmen Hyunsook Kim,Seoul,KR,Jacob Albritton,San Francisco,US,7,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Margaret Moreno,SAN FRANCISCO,US,Keita Sumikawa,Irvine,US,8,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Althea Lew,Singapore,SG,Jaehyuk Jung,Seoulsi,KR,9,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Eunice Wong,Singapore,SG,Tschen Fung Wang,,,10,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Haley Hauglum,Dallas,US,Yie Hahn Hwong,Kuala Lumpur,MY,11,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Emily Huang,Austin,US,Ilya Obshadko,"Discovery Bay, CA",US,12,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Yuna Ma,seoul,KR,Kwangho Shin,Seoul,KR,13,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Danielle Chojnacki,Brisbane,AU,Ats Nisov,Helsinki,FI,14,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534840,Finals,True,FOLLOWER,Ariel Peck,Kansas City,US,******* *******,*******,**,15,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Charlotte Forster,Auckland,NZ,Mark Xavier,Kuala Lumpur,MY,16,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Noriko Shintani,Tokyo,JP,Youngwan Kim,Yongin-si,KR,17,4
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Cherise von Mulert,Wellington,NZ,Scott Paynter,Sydney,AU,17,4
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Jungeun Youn,Seoul,KR,Leonardo Vidal,Denton,US,17,4
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,******* *******,*******,**,John Carrez,Annecy,FR,17,4
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Jess Mar,Sydney,AU,******* *******,*******,**,21,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Sok Hui Tay,Singapore,SG,Florian Grabe,Karlsruhe,DE,21,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534841,Semis,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,Guido von Mulert,Wellington,NZ,23,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Jamie Lach,Seoul,KR,Brandon Julian,Virginia,US,24,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Melissa Miller,"Acton, MA",US,Barry Goh,Singapore,SG,24,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,Yie Hahn Hwong,Kuala Lumpur,MY,26,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,Tschen Fung Wang,,,27,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Marsha Tsang,Perth,AU,Leonardo Vidal,Denton,US,28,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Emily Schubert,Dallas,US,Wuma Ichi,Tokyo,JP,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Jungmi Park,Seoul,KR,Joun Young Lee,Namyangju-si,KR,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Chaeyu Geun,Seoul,KR,Jonathan Uy,"Vancouver, BC",CA,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Ilmira Galieva,"Moscow, Moscow",RU,Louise Capps,Brisbane City,AU,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Joun Young Lee,Namyangju-si,KR,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Kanae Kuba,Tokyo,JP,Sangmin Lee,Seoul,KR,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Sonyeo Yun,Seoul,KR,******* *******,*******,**,29,7
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,jihyun park,,,Matt Nicholls,Sacramento,US,36,3
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,David James,Houston,US,36,3
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Yihwa Yoon,Seoul,KR,Logan Clarricoats,Palmerston North,NZ,36,3
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,YUKAKO HAMANO,Osaka,JP,Jesse Lopez,Kansas City,US,39,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Sol Lee,Seoul,KR,Brett Rhyne,Charlotte,US,39,2
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Sae-Ra Son,Seoul,KR,Wuma Ichi,Tokyo,JP,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Haruka Okada,Chiba,JP,******* *******,*******,**,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,NATSUKO Yamamoto,"Nishinomiya, Hyogo",JP,Gyuri Dorko,Zurich,CH,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Abby Weaver,Kansas City,US,Bernard Phua,Singapore,SG,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Priscilla Josh,Kuala Lumpur,MY,Youngwan Kim,Yongin-si,KR,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Hyunjoo Chang,Seoul,KR,Thomas Yap,Subang Jaya,MY,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Marlene Teo,Singapore,SG,******* *******,*******,**,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Ritsuko Fukuyama,Osaka,JP,Scott Clausen,Auckland,NZ,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,Min Kyu Kang,Seoul,KR,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,Mark Xavier,Kuala Lumpur,MY,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Grant Walker,Sydney,AU,41,11
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Jung Kang,Seoul,KR,Kelvin Bradshaw,Brisbane,AU,52,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Casey Margules,Minneapolis,US,Seth Pearson,Fort Collins,US,53,
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Tetsuya Osada,Tokyo,JP,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Gilyen Hwang,Yongin,KR,******* *******,*******,**,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Misun Kim,Seoul,KR,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Timothy Nall,Pensacola,US,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Samantha Tan,Singapore,SG,Gordon Lu,Singapore,SG,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Ji Yeon Ku,Seoul,KR,Jihun Chang,Seoul,KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Emily Richardson,Auckland,NZ,Teng Chek Lim,Singapore,SG,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Erika Yokoyama,Kobe,JP,Kwangil Kim,Seoul,KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,******* *******,*******,**,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Nina Yershova,Заря,RU,Michael Barreto,Saint Paul,US,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Yoshiko Sato,Osaka,JP,John Su,Milpitas,US,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,Henry Phan,Redmond,US,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Mar Burgess,Oregon,US,Brett Rhyne,Charlotte,US,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Lilian Chia,Sydney,AU,Борис Сизов,Москва,RU,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Donghee Kang,Seoul,KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Si Hyun Lee,Seoul,KR,Victor Tay,Singapore,SG,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Mika Choi,Seoul,KR,Moojin Lee,Seoulteugbyeolsi,KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,******* *******,*******,**,Hyojin Kim,Seoul,KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,KIM YURI,Seoul,KR,David Walker,Sydney,AU,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Kumiko Kanno,"Shibuya, Tokyo",JP,Chinnapa Pattamada,Tokyo,JP,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Mara Flores,Maryland,US,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Masumi Sato,Tokyo,JP,Raphael Krauthann,Augsburg,DE,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Yoon Jeong Park,Seoul,KR,Борис Сизов,Москва,RU,54,24
+8086042,8097962,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,8534581,Prelims,False,FOLLOWER,Yun Ju Hwang,Seoul,KR,Jesse Lopez,Kansas City,US,54,24
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Maksim Zhukovich,Москва,RU,Anastasiya Yuzhakova,Москва,RU,1,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Andrew Mullan,Auckland,NZ,Samantha Tan,Singapore,SG,2,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Florian Grabe,Karlsruhe,DE,Michelle Braun,Karlsruhe,DE,3,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Ats Nisov,Helsinki,FI,Karolina Gabara,Warszawa,PL,4,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Anna Suzuki,Tokyo,JP,5,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Masatoshi Okada,Tokyo,JP,Haruka Okada,Chiba,JP,6,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Henry Phan,Redmond,US,Althea Lew,Singapore,SG,7,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Hannu-Pekka Schukov,Turku,FI,Nina Yershova,Заря,RU,8,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Yie Hahn Hwong,Kuala Lumpur,MY,Wiktoria Weimert,Stuttgart,DE,9,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525686,Finals,True,LEADER,Leonardo Vidal,Denton,US,Carmen Hyunsook Kim,Seoul,KR,10,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,David Phan,Perth,AU,Yuna Ma,seoul,KR,11,4
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,******* *******,*******,**,11,4
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Guido von Mulert,Wellington,NZ,Charlotte Forster,Auckland,NZ,11,4
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Manon Esparcieux,Lyon,FR,11,4
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Youngwan Kim,Yongin-si,KR,Chaeyu Geun,Seoul,KR,15,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Grant Walker,Sydney,AU,Cherise von Mulert,Wellington,NZ,16,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Yuki Tamura,Tokyo,JP,Miranda Lam,Huizen,NL,17,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Gyuri Dorko,Zurich,CH,Jung Kang,Seoul,KR,18,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,******* *******,*******,**,Sol Lee,Seoul,KR,19,2
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Nathan Walsh,Sydney,AU,Reasmey Tith,Sydney,AU,19,2
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Heejun Kim,Seoul,KR,Misung Lee,-unspecified-,KR,21,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Bernard Phua,Singapore,SG,Hyunmi Kim,Seoul,KR,22,
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,23,5
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Kwangho Shin,Seoul,KR,Louise Capps,Brisbane City,AU,23,5
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,Minkyu Kang,"Wonju-si, Gangwon-do",KR,23,5
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,Dean Fields,Arizona,US,Lillian Young,Surprise,US,23,5
+8086042,8112364,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,8525687,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,23,5
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Raushaniya Maksudova,Brisbane,AU,1,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,John Carrez,Annecy,FR,Aymeline Felmy,Lyon,FR,2,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,Joseph Tong,Austin,US,Selina Her,San Francisco,US,3,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,Clement Turpain,Berlin,DE,Raisa Khismatullina,Москва,RU,4,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,Florian Hamm,"Berlin, BE",DE,Vanessa Bachmann,,,5,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8526346,Finals,True,LEADER,Kyle FitzGerald,Toronto,CA,Lucie RENAUD,Léguevin,FR,6,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Richard Chung,Seoul,KR,Nam Lim Kim,South Korea,KR,7,2
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Tschen Fung Wang,,,Haley Hauglum,Dallas,US,7,2
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,******* *******,*******,**,Emily Schubert,Dallas,US,9,2
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Tze Ming Wee,Singapore,SG,Mara Flores,Maryland,US,9,2
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,******* *******,*******,**,11,
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Frank Jiang,San Francisco,US,Carmen Hyunsook Kim,Seoul,KR,12,4
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Jacob Albritton,San Francisco,US,Marianne Low,Singapore,SG,12,4
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Raphael Krauthann,Augsburg,DE,Michelle Braun,Karlsruhe,DE,12,4
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Ville Immonen,Oulu,FI,Jennina Farm,Tampere,FI,12,4
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,Barry Goh,Singapore,SG,Lara Deni,Falls Church,US,16,2
+8086042,8097914,All-star Strictly,All Star Strictly,OPEN_COUPLE,8525688,Prelims,False,LEADER,John Su,Milpitas,US,Eunice Wong,Singapore,SG,16,2
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,David Phan,Perth,AU,Cherise von Mulert,Wellington,NZ,1,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Jasmin Klee,Karlsruhe,DE,2,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Andrew Mullan,Auckland,NZ,Anastasiya Yuzhakova,Москва,RU,3,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Tze Ming Wee,Singapore,SG,Wiktoria Weimert,Stuttgart,DE,4,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Grant Walker,Sydney,AU,Althea Lew,Singapore,SG,5,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Jodie Tarpo,San Francisco,US,6,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Ats Nisov,Helsinki,FI,******* *******,*******,**,7,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Harold Baker,London,GB,Michelle Braun,Karlsruhe,DE,8,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Florian Grabe,Karlsruhe,DE,Samantha Tan,Singapore,SG,9,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526348,Finals,True,LEADER,Masatoshi Okada,Tokyo,JP,Manon Esparcieux,Lyon,FR,10,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Shanon Coxall-Jones,Auckland,NZ,,,,11,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Gyuri Dorko,Zurich,CH,,,,11,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Yuki Tamura,Tokyo,JP,,,,11,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Hannu-Pekka Schukov,Turku,FI,,,,11,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Bernard Phua,Singapore,SG,,,,11,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,,,,16,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Guido von Mulert,Wellington,NZ,,,,17,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Kwangho Shin,Seoul,KR,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Yie Hahn Hwong,Kuala Lumpur,MY,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Nathan Walsh,Sydney,AU,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,******* *******,*******,**,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Youngwan Kim,Yongin-si,KR,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,David James,Houston,US,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Henry Phan,Redmond,US,,,,18,7
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,,,,25,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Jonathan Uy,"Vancouver, BC",CA,,,,26,2
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Dean Fields,Arizona,US,,,,26,2
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Stas Yasinov,Tel Aviv,IL,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Keita Sumikawa,Irvine,US,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Heejun Kim,Seoul,KR,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,******* *******,*******,**,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,******* *******,*******,**,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Michael Mathieu,Berlin,DE,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,Leonardo Vidal,Denton,US,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,LEADER,******* *******,*******,**,,,,28,8
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Charlotte Forster,Auckland,NZ,,,,11,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,******* *******,*******,**,,,,12,4
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Nina Yershova,Заря,RU,,,,12,4
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Carmen Hyunsook Kim,Seoul,KR,,,,12,4
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Anna Suzuki,Tokyo,JP,,,,12,4
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Lillian Young,Surprise,US,,,,16,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Elena Shabanova,München,DE,,,,17,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Louise Capps,Brisbane City,AU,,,,17,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Jamie Lach,Seoul,KR,,,,17,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Misung Lee,-unspecified-,KR,,,,17,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Jung Kang,Seoul,KR,,,,17,5
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,22,
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,,,,23,3
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Clement Turpain,Berlin,DE,,,,23,3
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Reasmey Tith,Sydney,AU,,,,23,3
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,3
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Yuna Ma,seoul,KR,,,,26,3
+8086042,8097961,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,8526349,Prelims,False,FOLLOWER,Catherine Cogut,Watertown,US,,,,26,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,John Carrez,Annecy,FR,Aymeline Felmy,Lyon,FR,1,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Kyle FitzGerald,Toronto,CA,Raushaniya Maksudova,Brisbane,AU,2,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Joseph Tong,Austin,US,Raisa Khismatullina,Москва,RU,3,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Frank Jiang,San Francisco,US,Sharon Her,Long Beach,US,4,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Richard Chung,Seoul,KR,Marianne Low,Singapore,SG,5,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Clement Turpain,Berlin,DE,Selina Her,San Francisco,US,6,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,******* *******,*******,**,Karolina Gabara,Warszawa,PL,7,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Florian Hamm,"Berlin, BE",DE,Haley Hauglum,Dallas,US,8,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Tschen Fung Wang,,,Vanessa Bachmann,,,9,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8533212,Finals,True,LEADER,Ville Immonen,Oulu,FI,Lara Deni,Falls Church,US,10,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,LEADER,Barry Goh,Singapore,SG,,,,11,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,LEADER,Raphael Krauthann,Augsburg,DE,,,,12,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,LEADER,John Su,Milpitas,US,,,,13,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,LEADER,Jacob Albritton,San Francisco,US,,,,14,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,LEADER,Matt Nicholls,Sacramento,US,,,,15,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Mara Flores,Maryland,US,,,,11,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Ilmira Galieva,"Moscow, Moscow",RU,,,,12,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Casey Margules,Minneapolis,US,,,,12,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Emily Schubert,Dallas,US,,,,12,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Nam Lim Kim,South Korea,KR,,,,15,2
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,2
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Margaret Moreno,SAN FRANCISCO,US,,,,17,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Jennina Farm,Tampere,FI,,,,18,
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Lucie RENAUD,Léguevin,FR,,,,19,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Anastasia Sidko,Bat Yam,IL,,,,19,3
+8086042,8097919,All-Star J&J,All Star Jack & Jill,RANDOM_PARTNER,8534580,Prelims,False,FOLLOWER,Eunice Wong,Singapore,SG,,,,19,3

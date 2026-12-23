@@ -1,0 +1,66 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Eamon French,Brisbane,AU,Yoshie Kaga,Gold Coast,AU,1,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Melissa Sands,Brisbane,AU,2,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Robert Little,Brisbane,AU,Desley Brimblecombe,Brisbane,AU,3,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Martyn Foreman,Adelaide,AU,Danielle Chojnacki,Brisbane,AU,4,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Tony Stanton,Adelaide,AU,Ruth Byrnes,Brisbane,AU,5,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Diana Jenkins,Brisbane,AU,6,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Brent Harding,Gold Coast,AU,Natasha Johnstone,Brisbane,AU,7,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Lauro Flores,NSW,AU,Marsha Tsang,Perth,AU,8,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Alan Moody,,,Willemijn Passtoors,Brisbane,AU,9,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628372,Final,True,LEADER,Hock Siew Goh,Runcorn,AU,Charlotte Marbus,Riverwood,AU,10,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,LEADER,Paul Denniss,Perth,AU,,,,11,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Liz Maleevsky,Brisbane,AU,,,,11,2
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Bronwen Evans,Adelaide,AU,,,,11,2
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,13,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Nicole Liu,Sydney,AU,,,,14,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,15,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Alexia Lennon,Brisbane,AU,,,,16,
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,******* *******,*******,**,,,,17,2
+4491130,4491211,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5628373,Prelim,False,FOLLOWER,Alissia De Leeuw,Qld,AU,,,,17,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542170,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Polina Radchenko,Brisbane,AU,1,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542170,Final,True,LEADER,James Patrick,Perth,AU,Emma Keating,Gold Coast,AU,2,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542170,Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Allison Davis,"Holland Park, QLD",AU,3,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542170,Final,True,LEADER,Taylor King,Sydney,AU,Brianna Want,Gold Coast,AU,4,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542170,Final,True,LEADER,Juan Rando,Perth,AU,Jessica Winsor,Gold Coast,AU,5,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,Sam Wilksch,Adelaide,AU,,,,6,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,Jon Ham,Melbourne,AU,,,,6,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,Farhad Mahmoudi,QLD,AU,,,,8,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,Ty Randle,Brisbane,AU,,,,8,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,Sujit Menon,Brisbane City,AU,,,,10,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,LEADER,John Squibb,Perth,AU,,,,10,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Georgina Craft,Brisbane,AU,,,,6,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Leanne Landels,Sydney,AU,,,,6,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Stephanie Brown,Perth,AU,,,,8,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Krystal Murphy,Sydney,AU,,,,9,
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Courtney Roper,Brisbane,AU,,,,10,2
+4491130,4491212,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5542171,Prelim,False,FOLLOWER,Karen Starr,Perth,AU,,,,10,2
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Zachary Skinner,Brisbane,AU,Rebecca Wilksch,Adelaide,AU,1,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Craig Schubert,Adelaide,AU,Reasmey Tith,Sydney,AU,2,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Nathan Walsh,Sydney,AU,Dani Cosford,Sydney,AU,3,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Ely King,"Sydney, NSW",AU,4,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Tarlia Gee,Brisbane,AU,5,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,William Wu,Sydney,AU,Kimberley Patrick,Perth,AU,6,
+4491130,4491214,Advanced/Allstar Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5542172,Final,True,LEADER,Matt Grevett,Brisbane,AU,Michelle Fletcher,Sydney,AU,7,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Paula Squibb,Perth,AU,1,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Courtney Roper,Brisbane,AU,2,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Melissa Sands,Brisbane,AU,3,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Juan Rando,Perth,AU,Desley Brimblecombe,Brisbane,AU,4,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Jon Ham,Melbourne,AU,Ruth Byrnes,Brisbane,AU,5,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Tony Stanton,Adelaide,AU,Karen Starr,Perth,AU,6,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Ty Randle,Brisbane,AU,Allison Davis,"Holland Park, QLD",AU,7,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628370,Final,True,LEADER,Brent Harding,Gold Coast,AU,Marsha Tsang,Perth,AU,8,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,John Squibb,Perth,AU,,,,9,2
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,Lauro Flores,NSW,AU,,,,9,2
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,Robert Little,Brisbane,AU,,,,11,
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,Hock Siew Goh,Runcorn,AU,,,,12,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,12,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,LEADER,Alan Moody,,,,,,12,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Bronwen Evans,Adelaide,AU,,,,9,2
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Natasha Johnstone,Brisbane,AU,,,,9,2
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Charlotte Marbus,Riverwood,AU,,,,11,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,11,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,******* *******,*******,**,,,,11,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Alissia De Leeuw,Qld,AU,,,,14,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Nicole Liu,Sydney,AU,,,,14,3
+4491130,4491213,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5628371,Prelim,False,FOLLOWER,Willemijn Passtoors,Brisbane,AU,,,,14,3

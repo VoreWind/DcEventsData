@@ -1,0 +1,271 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Максим Феоктистов,Москва,RU,Ekaterina Goryanaya,Moscow,RU,1,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Ilyas Galiev,Москва,RU,Oksana Aleksandrovich,Saint Petersburg,RU,2,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Pavel Kozlov,Moscow,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,3,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Илья Мелихов,Заря,RU,Elena Logashina,Saint Petersburg,RU,4,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Aleksey Vorotnikov,Заря,RU,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,5,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Дина Аслямова,Москва,RU,6,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Екатерина Орлова,Москва,RU,7,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Мария Борисова,Самара,RU,8,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Игорь Городничев,Москва,RU,Гульназ Убасева,Казань,RU,9,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Вячеслав Волков,Moscow,RU,Nina Yershova,Заря,RU,10,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459351,Finals,True,LEADER,Aleksey Grigoriev,Moscow,RU,******* *******,*******,**,11,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Михаил Борисов,Самара,RU,,,,12,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Евгений Перфильев,"Moscow, Moscow",RU,,,,13,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Владимир Шиков,Санкт-Петербург,RU,,,,14,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Роман Андреев,Саратов,RU,,,,15,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Олег Фомин,Москва,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Михаил Коваленко,Санкт-Петербург,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Юрий Оводов,Москва,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Игорь Ежов,Самара,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Александр Фотов,"Moscow, Moscow",RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Никита Паричук,Москва,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Александр Засорин,"Moscow, Moscow",RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Максим Заидов,Самара,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,******* *******,*******,**,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,LEADER,Александр Борисенко,Екатеринбург,RU,,,,16,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,12,4
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,12,4
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,******* *******,*******,**,,,,12,4
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Нина Гусева,Москва,RU,,,,12,4
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Софья Волкова,Москва,RU,,,,17,
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Мария Горбунова,Москва,RU,,,,18,2
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,18,2
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Надежда Исаенко,Moscow,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Mariya Polyanskaya,Moscow,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Виктория Сомова,Саратов,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Марина Чиненова,Москва,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Альбина Гайнутдинова,Москва,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Марина Кибардина,Екатеринбург,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Лариса Гатауллина,Уфа,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Гульнара Пронина,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Альфира Паладьева,Самара,RU,,,,20,12
+301108262,301124013,JnJ  sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,301459352,Prelims,False,FOLLOWER,Екатерина Коваленко,Москва,RU,,,,20,12
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Антон Терехин,"Central Administrative Okrug, Moscow",RU,Татьяна Филиппова,Москва,RU,1,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Альбина Гайнутдинова,Москва,RU,******* *******,*******,**,2,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Мария Денисова,"Moscow, Moscow",RU,Юлия Крылова,"Reutov, МО",RU,3,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Александр Засорин,"Moscow, Moscow",RU,Светлана Пирюшова,"Tolyatti, Samara Oblast",RU,4,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Никита Шебеко,Moscow,RU,Екатерина Грязнова,"Samara, Samara Oblast",RU,5,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457602,Finals,True,LEADER,Дмитрий Ольхов,"Samara, Samara Oblast",RU,Анна Давидян,Moscow,RU,6,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,Юлия Свиридова,Самара,RU,,,,7,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,Vladimir Dorokhov,"Ufa, Republic of Bashkortostan",RU,,,,8,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,Николай Аббакумов,"Samara, Samara Oblast",RU,,,,9,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,Даниил Попов,Moscow,RU,,,,10,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,******* *******,*******,**,,,,11,2
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,LEADER,Алексей Кельм,"Shchyolkovo, МО",RU,,,,11,2
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,FOLLOWER,Александр Фотов,"Moscow, Moscow",RU,,,,7,
+301108262,301124022,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,301457761,Prelims,False,FOLLOWER,Дарья Павлова,"South-Eastern Administrative District, Moscow",RU,,,,8,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Алёна Косточкина,"Ярославль, Yaroslavl Oblast",RU,Спиридонова Анна,,,1,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Мария Денисова,"Moscow, Moscow",RU,Логашина Елена,,,2,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Даниил Баскаков,"Tver, Tver Oblast",RU,Архандопуло Мария,,,3,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Александр Засорин,"Moscow, Moscow",RU,Феоктистова Юлия,,,4,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Dmitri Tagaev,Ульяновск,RU,Орлова Екатерина,,,5,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,LEADER,Vladimir Dorokhov,"Ufa, Republic of Bashkortostan",RU,Убасева Гульназ,,,6,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Софья Кравчук,"Vniissok, Moscow Oblast",RU,,,,1,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Юлия Гурьянова,Москва,RU,,,,2,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Альфира Паладьева,Самара,RU,,,,3,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Анастасия Кокшарова,Уфа,RU,,,,4,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Анна Шестерикова,"Moscow, Moscow",RU,,,,5,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Анна Убасева,Москва,RU,,,,6,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Анна Быкова,"Moscow, Moscow",RU,,,,7,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301443215,Finals,True,FOLLOWER,Надежда Исаенко,Moscow,RU,,,,8,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Дмитрий Ольхов,"Samara, Samara Oblast",RU,,,,7,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Антон Терехин,"Central Administrative Okrug, Moscow",RU,,,,8,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Даниил Ясырев,"Saint Petersburg, Saint Petersburg",RU,,,,9,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,******* *******,*******,**,,,,10,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Алексей Кельм,"Shchyolkovo, МО",RU,,,,11,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Олег Кокорев,Самара,RU,,,,12,2
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,LEADER,Игорь Большаков,Самара,RU,,,,12,2
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Mariya Polyanskaya,Moscow,RU,,,,9,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Дарья Сорокина,Тольятти,RU,,,,10,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Polina Ivanova,"Moscow, Moscow",RU,,,,11,
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Юлия Свиридова,Самара,RU,,,,12,3
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Светлана Мулица,Самара,RU,,,,12,3
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Ирина Светличная,"Samara, Samara Oblast",RU,,,,12,3
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Александра Антипова,"Tolyatti, Samara Oblast",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Наталия Крылова,Saratov Oblast,RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Ирина Баскакова,"Tver, Tver Oblast",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Анна Давидян,Moscow,RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Olga Stepanova,Moscow,RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Екатерина Грязнова,"Samara, Samara Oblast",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Дарья Павлова,"South-Eastern Administrative District, Moscow",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Мария Горбунова,Москва,RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Марина Чиненова,Москва,RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Светлана Пирюшова,"Tolyatti, Samara Oblast",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,Елена Хабарова,"Moscow, Moscow",RU,,,,15,12
+301108262,301405450,JnJ ProAm newcomer / novice 0,Pro Am Jack & Jill Novice,PROAM_JNJ,301457601,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,12
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Сергей Епифанцев,Уфа,RU,Софья Кравчук,"Vniissok, Moscow Oblast",RU,1,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Никита Паричук,Москва,RU,Alexandra Kleymenova,"Moscow, Moscow",RU,2,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Руслан Мукмензянов,Самара,RU,Наталья Ветчинова,Уфа,RU,3,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Artur Gareev,Ufa,RU,Варя Хавторина,"Moscow, Moscow",RU,4,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Evgeniya Akhmadeeva,Moscow,RU,Polina Ivanova,"Moscow, Moscow",RU,5,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Андрей Ушаков,Москва,RU,Svetlana Boychenko,Москва,RU,6,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Евгений Перфильев,"Moscow, Moscow",RU,Дарья Сорокина,Тольятти,RU,7,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Константин Чайкун,г. Санкт-Петербург,RU,Анастасия Кокшарова,Уфа,RU,8,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Екатерина Кошелева,"Balashikha, МО",RU,Эльвира Гафарова,"Moscow, Moscow",RU,9,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,Mariya Polyanskaya,Moscow,RU,10,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Юрий Оводов,Москва,RU,Анна Убасева,Москва,RU,11,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457762,Finals,True,LEADER,Андрей Попов,"Krasnogorsk, МО",RU,Анна Шестерикова,"Moscow, Moscow",RU,12,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Мария Чичелёва,"Moscow, Moscow",RU,,,,13,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Алена Иванова,Москва,RU,,,,14,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Ольга Михеева,Санкт-Петербург,RU,,,,14,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Олег Фомин,Москва,RU,,,,16,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Николай Неоменко,Екатеринбург,RU,,,,16,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Aleksey Pavlov,Москва,RU,,,,16,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Айрат Галлямов,Уфа,RU,,,,16,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,20,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,,,,21,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Валерий Пирогов,Самара,RU,,,,22,5
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Александр Фотов,"Moscow, Moscow",RU,,,,22,5
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Алиса Петрушина,Самара,RU,,,,22,5
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Алексей Мокров,Тольятти,RU,,,,22,5
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,LEADER,Мурат Байчоров,Москва,RU,,,,22,5
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Альбина Гафарова,Казань,RU,,,,13,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Светлана Мулица,Самара,RU,,,,13,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Альбина Хасанова,Казань,RU,,,,15,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Гульнара Пронина,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,15,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Юлия Гурьянова,Москва,RU,,,,15,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Алёна Косточкина,"Ярославль, Yaroslavl Oblast",RU,,,,18,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Наталия Крылова,Saratov Oblast,RU,,,,19,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Galina Glazkova,Moscow,RU,,,,20,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,20,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Светлана Будзинская,Москва,RU,,,,20,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Дарья Силютина,"Kazan, Republic of Tatarstan",RU,,,,20,4
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Никита Моргось,Москва,RU,,,,24,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Надежда Исаенко,Moscow,RU,,,,24,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457763,Semifinals,False,FOLLOWER,Виктория Сомова,Саратов,RU,,,,24,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Вячеслав Лозовой,Санкт-Петербург,RU,,,,27,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Михаил Шляпников,Москва,RU,,,,28,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Даниил Баскаков,"Tver, Tver Oblast",RU,,,,28,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Dmitri Tagaev,Ульяновск,RU,,,,30,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Александр Николаев,Казань,RU,,,,31,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Даниил Ясырев,"Saint Petersburg, Saint Petersburg",RU,,,,31,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Евгений Ахтемиров,Самара,RU,,,,33,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Юрий Любомирский,St. Petersburg,RU,,,,34,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Игорь Большаков,Самара,RU,,,,35,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,LEADER,Олег Кокорев,Самара,RU,,,,36,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Кристина Истомина,"Saint Petersburg, Saint Petersburg",RU,,,,27,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Виктория Сафронова,Moscow,RU,,,,28,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Екатерина Коваленко,Москва,RU,,,,28,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Алёна Добромыслова,Москва,RU,,,,30,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Елена Баяндина,"Yekaterinburg, Sverdlovsk Oblast",RU,,,,30,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Ирина Светличная,"Samara, Samara Oblast",RU,,,,30,3
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Лариса Гатауллина,Уфа,RU,,,,33,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Альбина Гайнутдинова,Москва,RU,,,,34,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Elvira Bagautdinova,Ufa,RU,,,,34,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Ирина Баскакова,"Tver, Tver Oblast",RU,,,,37,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Марина Чиненова,Москва,RU,,,,37,2
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Мария Горбунова,Москва,RU,,,,39,
+301108262,301123913,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,301457603,Prelims,False,FOLLOWER,Александра Антипова,"Tolyatti, Samara Oblast",RU,,,,40,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Андрей Попов,"Krasnogorsk, МО",RU,Александрович Оксана,,,1,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Теленкова Александра,,,2,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Евгений Перфильев,"Moscow, Moscow",RU,Малафеевская Ольга,,,3,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Игорь Ежов,Самара,RU,Убасева Гульназ,,,4,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Александр Борисенко,Екатеринбург,RU,Горяная Екатерина,,,5,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Константин Чайкун,г. Санкт-Петербург,RU,Спиридонова Анна,,,6,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Екатерина Кошелева,"Balashikha, МО",RU,Орлова Екатерина,,,7,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Евгений Талаев,Moscow,RU,Южакова Анастасия,,,8,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Сергей Епифанцев,Уфа,RU,Феоктистова Юлия,,,9,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,LEADER,Валерий Пирогов,Самара,RU,Шаповалова Юлия,,,10,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Anastasiya Lishtovnaya,Санкт-Петербург,RU,,,,1,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Lilia Anchutina,Екатеринбург,RU,,,,2,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,******* *******,*******,**,,,,3,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Дарья Фомченко,Москва,RU,,,,4,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Мария Чичелёва,"Moscow, Moscow",RU,,,,5,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Наталия Бабак,Москва,RU,,,,6,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Екатерина Домбровская,"Saratov, Saratov Oblast",RU,,,,7,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Дина Аслямова,Москва,RU,,,,8,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Ольга Михеева,Санкт-Петербург,RU,,,,9,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457550,Finals,True,FOLLOWER,Алена Иванова,Москва,RU,,,,10,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,11,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,,,,12,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Никита Паричук,Москва,RU,,,,12,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Юрий Оводов,Москва,RU,,,,14,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,******* *******,*******,**,,,,14,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Владимир Шиков,Санкт-Петербург,RU,,,,16,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,LEADER,Мурат Байчоров,Москва,RU,,,,17,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Алёна Никольская,"Samara, Samara Oblast",RU,,,,11,
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Эллина Калинина,"Balashikha, МО",RU,,,,12,3
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Мария Борисова,Самара,RU,,,,12,3
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,12,3
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Эльвира Гафарова,"Moscow, Moscow",RU,,,,15,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Варя Хавторина,"Moscow, Moscow",RU,,,,15,2
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Виктория Сафронова,Moscow,RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Илона Боже,Санкт-Петербург ,RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Гульнара Пронина,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Ксения Моренова,Самара,RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Софья Волкова,Москва,RU,,,,17,8
+301108262,301404172,JnJ ProAm novice + / intermediate,Pro Am Jack & Jill Intermediate Novice,PROAM_JNJ,301457760,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,17,8
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Вячеслав Волков,Moscow,RU,Елизавета Дмитриева,Самара,RU,1,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Maria Arkhandopulo,Moscow,RU,Дарья Фомченко,Москва,RU,2,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Наталия Бабак,Москва,RU,3,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Клим Борисов,Москва,RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,4,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Михаил Борисов,Самара,RU,Нина Бондарь,Москва,RU,5,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Никита Моргось,Москва,RU,Екатерина Домбровская,"Saratov, Saratov Oblast",RU,6,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Владимир Шиков,Санкт-Петербург,RU,Lilia Anchutina,Екатеринбург,RU,7,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Александр Борисенко,Екатеринбург,RU,Мария Чичелёва,"Moscow, Moscow",RU,8,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Игорь Городничев,Москва,RU,Evgeniya Akhmadeeva,Moscow,RU,9,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457764,Finals,True,LEADER,Игорь Ежов,Самара,RU,Лариса Мастерова,Самара,RU,10,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,11,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Евгений Талаев,Moscow,RU,,,,12,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Георгий Голев,Набережные Челны,RU,,,,13,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Elena Logashina,Saint Petersburg,RU,,,,14,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,******* *******,*******,**,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,******* *******,*******,**,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Максим Заидов,Самара,RU,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Vasily Zaytsev,Moscow,RU,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,LEADER,Михаил Коваленко,Санкт-Петербург,RU,,,,15,6
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,11,4
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Тамара Батталова,Уфа,RU,,,,11,4
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,4
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,,,,11,4
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,15,
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Ольга Михеева,Санкт-Петербург,RU,,,,16,2
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Tim Ejov,Самара,RU,,,,16,2
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Эллина Калинина,"Balashikha, МО",RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Artem Shapovalov,Москва,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Мария Борисова,Самара,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Алёна Никольская,"Samara, Samara Oblast",RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Софья Волкова,Москва,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Марина Кибардина,Екатеринбург,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Екатерина Ежова,Самара,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Алена Иванова,Москва,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Илона Боже,Санкт-Петербург ,RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Наиля Голева,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,18,13
+301108262,301122015,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,301457765,Prelims,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,18,13
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Pavel Kozlov,Moscow,RU,Elena Logashina,Saint Petersburg,RU,1,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Ilyas Galiev,Москва,RU,Карина Журина,Ufa,RU,2,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Tim Ejov,Самара,RU,Ekaterina Grigorieva,Санкт-Петербург,RU,3,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Максим Феоктистов,Москва,RU,Гульназ Убасева,Казань,RU,4,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Vasiliy Skurydin,Москва,RU,Nina Yershova,Заря,RU,5,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301457766,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,6,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,******* *******,*******,**,,,,7,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,Илья Мелихов,Заря,RU,,,,8,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,Anna Danilova,Москва,RU,,,,9,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,Роман Андреев,Саратов,RU,,,,10,3
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,Айдар Тукаев,Казань,RU,,,,10,3
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,LEADER,Almaz XXL,"Kazan, Republic of Tatarstan",RU,,,,10,3
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Oksana Aleksandrovich,Saint Petersburg,RU,,,,7,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Екатерина Орлова,Москва,RU,,,,8,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Aleksandra Telenkova,Москва,RU,,,,9,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Нина Гусева,Москва,RU,,,,10,
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Ксения Оськина,Тольятти,RU,,,,11,4
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,Andrey Shenayev,Москва,RU,,,,11,4
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,4
+301108262,301122016,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,301459350,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,4
+301108262,301124012,JnJ All Star,All Star Jack & Jill,RANDOM_PARTNER,301457604,Finals,True,LEADER,Aleksey Vorotnikov,Заря,RU,Maria Arkhandopulo,Moscow,RU,1,
+301108262,301124012,JnJ All Star,All Star Jack & Jill,RANDOM_PARTNER,301457604,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,2,
+301108262,301124012,JnJ All Star,All Star Jack & Jill,RANDOM_PARTNER,301457604,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,3,
+301108262,301124012,JnJ All Star,All Star Jack & Jill,RANDOM_PARTNER,301457604,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Anastasiya Yuzhakova,Москва,RU,4,
+301108262,301124012,JnJ All Star,All Star Jack & Jill,RANDOM_PARTNER,301457604,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Ekaterina Goryanaya,Moscow,RU,5,

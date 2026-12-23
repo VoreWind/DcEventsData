@@ -1,0 +1,133 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Anna Danilova,Москва,RU,Татьяна Бойкова,Москва,RU,1,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Евгений Скориков,Moscow,RU,******* *******,*******,**,2,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Игорь Ежов,Самара,RU,******* *******,*******,**,3,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Вячеслав Санду,Москва,RU,Инна Нечаева,Москва,RU,4,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,******* *******,*******,**,Evgenia Zemskova,Saint Petersburg,RU,5,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Aleksandr Chushkin,Moscow,RU,Дарья Добровольская,Москва,RU,6,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Mikhalina Malinovskaya,Санкт-Петербург,RU,Надежда Ехилевская,Москва,RU,7,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Алексей Артемьев,Москва,RU,Татьяна Киселева,Moscow,RU,8,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Alexander Karasev,Москва,RU,Елена Малоросиянцева,Moscow,RU,9,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000863,Finals,True,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,Гульназ Убасева,Казань,RU,10,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,11,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,Софья Волкова,Москва,RU,12,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Олег Фомин,Москва,RU,Юлия Прокопьева,Москва,RU,13,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Григорий Кочнев,Москва,RU,Mariia Sokolova,Moscow,RU,14,2
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Сергей Гизатуллин,Москва,RU,Yana Litinskaya,Saint Petersburg,RU,14,2
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,Нина Гусева,Москва,RU,16,
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Maxim Yatskovskiy,Москва,RU,******* *******,*******,**,17,6
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Павел Валиахметов,Санкт-Петербург,RU,Злата Валиахметова,Санкт-Петербург,RU,17,6
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Кристина Якубова,Москва,RU,Екатерина Шувалова,Москва,RU,17,6
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Александр Сытов,Balashikha,RU,Ирина Громенко,Москва,RU,17,6
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,Альбина Хасанова,Казань,RU,17,6
+7608520,7671631,Novice + Intermediate Strictly,Novice Intermediate Strictly,OPEN_COUPLE,8000872,Prelims,False,LEADER,Данис Гумеров,Уфа,RU,Ольга Музафарова,Уфа,RU,17,6
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Roman Trifonov,Kazan,RU,Гульназ Убасева,Казань,RU,1,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Sergei Chekulaev,Москва,RU,Инга Усольцева,Москва,RU,2,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Дарья Добровольская,Москва,RU,3,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Андрей Ушаков,Москва,RU,Нина Гусева,Москва,RU,4,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Евгений Скориков,Moscow,RU,Альбина Хасанова,Казань,RU,5,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,******* *******,*******,**,Natalia Fomina,Kazan,RU,6,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Игорь Городничев,Москва,RU,Елена Малоросиянцева,Moscow,RU,7,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Руслан Мукмензянов,Самара,RU,Ольга Самойлова,Москва,RU,8,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,9,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Михаил Виноградов,Москва,RU,Надежда Жирикова,Санкт-Петербург,RU,10,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Александр Парфененко,-,RU,Yana Litinskaya,Saint Petersburg,RU,11,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Сергей Гизатуллин,Москва,RU,Evgenia Zemskova,Saint Petersburg,RU,12,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Валерий Пирогов,Самара,RU,******* *******,*******,**,13,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Максим Родионов,Казань,RU,Валерия Глухова,Казань,RU,14,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000882,Finals,True,LEADER,Maxim Yatskovskiy,Москва,RU,Елизавета Дмитриева,Самара,RU,15,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Антон Герасимов,Москва,RU,,,,16,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,******* *******,*******,**,,,,17,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Григорий Кочнев,Москва,RU,,,,17,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Степан Брус,Москва,RU,,,,19,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Dmitriy Panov,Санкт-Петербург,RU,,,,19,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,******* *******,*******,**,,,,19,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Кристина Якубова,Москва,RU,,,,22,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Василий Мороко,Москва,RU,,,,23,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,LEADER,Александр Новиков,Санкт-Петербург,RU,,,,24,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,******* *******,*******,**,,,,16,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,17,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Дарья Крамаренко,Санкт-Петербург,RU,,,,17,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Наталья Арюкова,Москва,RU,,,,19,4
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,******* *******,*******,**,,,,19,4
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Evgeniya Kilkis,"Moscow, Moscow",RU,,,,19,4
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Mariia Sokolova,Moscow,RU,,,,19,4
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Anastasia Okhapkina,Москва,RU,,,,23,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000884,Semis,False,FOLLOWER,Арина Апетян,Санкт-Петербург,RU,,,,24,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Павел Валиахметов,Санкт-Петербург,RU,,,,25,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Kamil Sagidoullin,Ufa,RU,,,,26,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Dmitry Dmitriev,Moscow,RU,,,,26,2
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Данис Гумеров,Уфа,RU,,,,28,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,29,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Мария Сорокина,Казань,RU,,,,30,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,LEADER,Айрат Галлямов,Уфа,RU,,,,31,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Злата Валиахметова,Санкт-Петербург,RU,,,,25,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Маргарита Жейгур,Самара,RU,,,,25,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Виталий Ермаков,Moscow,RU,,,,25,3
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Ксения Ротарь,Санкт-Петербург,RU,,,,28,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,29,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Ирина Громенко,Москва,RU,,,,30,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Lucy Ivanova,Moscow,RU,,,,31,5
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Ольга Музафарова,Уфа,RU,,,,31,5
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Ася Мороко,"Central Administrative Okrug, Moscow",RU,,,,31,5
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,******* *******,*******,**,,,,31,5
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Екатерина Шувалова,Москва,RU,,,,31,5
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Татьяна Голубева,Москва,RU,,,,37,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Руфина Шайхиева,Казань,RU,,,,38,
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Natalya Bulanovskaya,Москва,RU,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Лариса Звягинцева,"Moscow, Moscow",RU,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Полина Ольховская,Москва,RU,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Наталья Деревянко,Moscow,RU,,,,39,7
+7608520,7657531,JnJ Novice,Jack & Jill Novice,RANDOM_PARTNER,8000865,Prelims,False,FOLLOWER,Dzhamilia Muksinova,"Akademgorodok, Novosibirsk Oblast",RU,,,,39,7
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8000881,Finals,True,LEADER,Tim Ejov,Самара,RU,******* *******,*******,**,1,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8000881,Finals,True,LEADER,Artem Shapovalov,Москва,RU,******* *******,*******,**,2,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8000881,Finals,True,LEADER,Евгений Скориков,Moscow,RU,Mikhalina Malinovskaya,Санкт-Петербург,RU,3,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8000881,Finals,True,LEADER,Илья Мелихов,Заря,RU,Татьяна Киселева,Moscow,RU,4,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8000881,Finals,True,LEADER,Arsen Enikeev,Ufa,RU,Yelizaveta Romanova,Зеленоград,RU,5,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8005291,Prelims,False,LEADER,Aleksandr Chushkin,Moscow,RU,Анастасия Найденова,Москва,RU,6,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8005291,Prelims,False,LEADER,Григорий Кочнев,Москва,RU,Evgenia Zemskova,Saint Petersburg,RU,7,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8005291,Prelims,False,LEADER,******* *******,*******,**,Надежда Ехилевская,Москва,RU,8,
+7608520,7671632,Open Strictly,Strictly Open,OPEN_COUPLE,8005291,Prelims,False,LEADER,Kamil Sagidoullin,Ufa,RU,******* *******,*******,**,9,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Arsen Enikeev,Ufa,RU,Анастасия Найденова,Москва,RU,1,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Mikhalina Malinovskaya,Санкт-Петербург,RU,Anastasia Sarkeeva,Kazan,RU,2,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Pavel Lipatov,Москва,RU,Анна Тарасенко,Санкт-Петербург,RU,3,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Alexander Karasev,Москва,RU,Екатерина Орлова,Москва,RU,4,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Anna Danilova,Москва,RU,Natalya Bykova,Москва,RU,5,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Вячеслав Санду,Москва,RU,Yelizaveta Romanova,Зеленоград,RU,6,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Виталий Ермаков,Moscow,RU,Миля Ахметзянова,Казань,RU,7,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Айдар Тукаев,Казань,RU,******* *******,*******,**,8,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Максим Заидов,Самара,RU,Инна Нечаева,Москва,RU,9,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Павел Сыроваткин,Краснодар,RU,Светлана Зырянова,Москва,RU,10,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000873,Finals,True,LEADER,Aleksandr Chushkin,Moscow,RU,Олеся Ярош,Санкт-Петербург,RU,11,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,******* *******,*******,**,,,,12,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Игорь Ежов,Самара,RU,,,,13,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Артур Мурзаянов,Уфа,RU,,,,14,2
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,,,,14,2
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,******* *******,*******,**,,,,16,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Олег Фомин,Москва,RU,,,,17,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,******* *******,*******,**,,,,17,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,,,,17,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,,,,17,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Татьяна Киселева,Moscow,RU,,,,12,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Надежда Ехилевская,Москва,RU,,,,13,2
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,13,2
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Екатерина Ежова,Самара,RU,,,,15,3
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Artem Shapovalov,Москва,RU,,,,15,3
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Софья Волкова,Москва,RU,,,,18,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Марина Кибардина,Екатеринбург,RU,,,,19,
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Liudmila Dmitrieva,Moscow,RU,,,,20,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,20,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Ekaterina Grigorieva,Санкт-Петербург,RU,,,,20,4
+7608520,7671630,JnJ Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8000885,Prelims,False,FOLLOWER,Юлия Прокопьева,Москва,RU,,,,20,4
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,Artem Shapovalov,Москва,RU,1,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Nina Yershova,Заря,RU,Илья Мелихов,Заря,RU,2,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Alena Kozlova,Москва,RU,Pavel Kozlov,Moscow,RU,3,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Anastasiya Ivanova,Санкт-Петербург,RU,Tim Ejov,Самара,RU,4,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,******* *******,*******,**,Almaz XXL,"Kazan, Republic of Tatarstan",RU,5,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Mikhalina Malinovskaya,Санкт-Петербург,RU,Almaz XXL,"Kazan, Republic of Tatarstan",RU,6,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,Aleksandra Telenkova,Москва,RU,Александр Мухин,Саратов,RU,7,
+7608520,7671661,JnJ Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8000874,Finals,True,FOLLOWER,******* *******,*******,**,Pavel Levchenko,Санкт-Петербург,RU,8,

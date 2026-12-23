@@ -1,0 +1,123 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Jiten Bhatt,Perth,AU,Beth Andrews,Christchurch,NZ,1,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Matt Nolan,"Longford, VIC",AU,Willemijn Passtoors,Brisbane,AU,2,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Jack Mullin,Perth,AU,Charlotte Forster,Auckland,NZ,3,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Matthew Csillag,Melbourne,AU,Alice Finch,Christchurch,NZ,4,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Luke Lebrasse,Perth,AU,Danielle Chojnacki,Brisbane,AU,5,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Trevor Hobbs,Canberra,AU,Leigh Stanley,Sydney,AU,6,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Robert Little,Brisbane,AU,Nicole Liu,Sydney,AU,7,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Peter Fuller,Auckland,NZ,Marsha Tsang,Perth,AU,8,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,David Walker,Sydney,AU,Ysabel Peikert,"Perth, Western Australia ",AU,9,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Alan Moody,,,Melissa Sands,Brisbane,AU,10,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985684,Final,True,LEADER,Paul Denniss,Perth,AU,Freya Pieroz,Canberra,AU,11,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,LEADER,Andrew Camp,Sale,AU,,,,12,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,12,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,LEADER,David Kirby,Sydney NSW,AU,,,,14,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,LEADER,Matthew Higgins,Sale,AU,,,,15,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Cheryl Watson,Floraville ,AU,,,,12,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,12,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Chye In Curtis,Newcastle,AU,,,,14,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Shreeya Smith,Sydney,AU,,,,14,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Marika Osmotherly,Newcastle,AU,,,,17,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Catherine McDowall,Brisbane,AU,,,,17,2
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Thi Tam Nguyen,Singapore,SG,,,,19,
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Madhura Killedar,Newcastle,AU,,,,20,3
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Ingrid van der Aa,Sydney,AU,,,,20,3
+3696760,3696868,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,5985685,Prelims,False,FOLLOWER,Candice Kriegler,Stratford,AU,,,,20,3
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Zachary Skinner,Brisbane,AU,Lai Yee Yeow,Singapore,SG,1,
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Madeleine Skinner,Brisbane,AU,2,
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Tom Swarbrick,Christchurch,NZ,Amanda Truong,Sydney,AU,3,
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Jiten Bhatt,Perth,AU,Libby Collins,Sale ,AU,4,
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Stephanie Brown,Perth,AU,5,
+3696760,6032282,Pro Am JnJ Finals,Pro Am Jack & Jill,OPEN_COUPLE,6033122,Pro Am Final,True,LEADER,Oliver Monroy,San Diego,US,Beth Andrews,Christchurch,NZ,6,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Lidia Lucic,Sydney,AU,1,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Kylie Roots,Brisbane,AU,2,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Juan Rando,Perth,AU,Tracey Neate,"Sydney, NSW",AU,3,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Chris Pugmire,albany,NZ,Paula Squibb,Perth,AU,4,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Jiten Bhatt,Perth,AU,Marsha Tsang,Perth,AU,5,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986420,Final,True,LEADER,Adrian Doczy,TORONTO,AU,Danielle Chojnacki,Brisbane,AU,6,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,Robert Little,Brisbane,AU,,,,7,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,Anthony Schembri,Sydney,AU,,,,8,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,Farhad Mahmoudi,QLD,AU,,,,9,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,Alan Moody,,,,,,10,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,David Walker,Sydney,AU,,,,11,4
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,John Squibb,Perth,AU,,,,11,4
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,David Kirby,Sydney NSW,AU,,,,11,4
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,11,4
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Rebecca Hammett,Newcastle,AU,,,,7,
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Melissa Sands,Brisbane,AU,,,,8,2
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Karen Starr,Perth,AU,,,,8,2
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Marika Osmotherly,Newcastle,AU,,,,10,6
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Shreeya Smith,Sydney,AU,,,,10,6
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Ingrid van der Aa,Sydney,AU,,,,10,6
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Willemijn Passtoors,Brisbane,AU,,,,10,6
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Nicole Liu,Sydney,AU,,,,10,6
+3696760,3696861,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,5986421,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,10,6
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Juan Rando,Perth,AU,Liron Dvir,Tel Aviv Region,IL,1,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Tracey Neate,"Sydney, NSW",AU,2,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Lai Yee Yeow,Singapore,SG,3,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Caitlin Solomon,Christchurch,NZ,4,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,James Patrick,Perth,AU,Brianna Want,Gold Coast,AU,5,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Tom Swarbrick,Christchurch,NZ,Kylie Roots,Brisbane,AU,6,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985687,Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,******* *******,*******,**,7,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,LEADER,Tristan Lewis,Brisbane,AU,,,,8,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,LEADER,Anthony Schembri,Sydney,AU,,,,9,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,LEADER,John Squibb,Perth,AU,,,,10,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Lidia Lucic,Sydney,AU,,,,8,2
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Leanne Landels,Sydney,AU,,,,8,2
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Krystal Murphy,Sydney,AU,,,,10,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Yoshie Kaga,Gold Coast,AU,,,,11,2
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Stephanie Brown,Perth,AU,,,,11,2
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Rebecca Hammett,Newcastle,AU,,,,13,
+3696760,3696880,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,5985688,Prelims,False,FOLLOWER,Karen Starr,Perth,AU,,,,14,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986424,Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Amanda Truong,Sydney,AU,1,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986424,Final,True,LEADER,William Wu,Sydney,AU,Louise Horton,Sydney,AU,2,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986424,Final,True,LEADER,Craig Schubert,Adelaide,AU,Dani Cosford,Sydney,AU,3,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986424,Final,True,LEADER,Charles Gil,Sydney,AU,Kimberley Patrick,Perth,AU,4,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986424,Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Tarlia Gee,Brisbane,AU,5,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986425,Prelims,False,LEADER,Darryn Solomon,Christchurch,NZ,,,,6,2
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986425,Prelims,False,LEADER,Charles Pizzato,Brisbane,AU,,,,6,2
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986425,Prelims,False,LEADER,Justin Zadro,Brisbane,AU,,,,8,
+3696760,3696865,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,5986425,Prelims,False,LEADER,Chris Pugmire,albany,NZ,,,,9,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Madeleine Skinner,Brisbane,AU,Zachary Skinner,Brisbane,AU,1,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Michelle Fletcher,Sydney,AU,Zachary Skinner,Brisbane,AU,2,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Libby Collins,Sale ,AU,Anthony Truong,Sydney,AU,3,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Raushaniya Maksudova,Brisbane,AU,Oliver Monroy,San Diego,US,4,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Emma Collyer,Sydney,AU,John-Paul Masson,"Artarmon, NSW",AU,5,
+3696760,3696860,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,5986422,Final,True,FOLLOWER,Ely King,"Sydney, NSW",AU,Peter Fradley,Adelaide,AU,6,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,David Walker,Sydney,AU,Melissa Sands,Brisbane,AU,1,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Robert Little,Brisbane,AU,Danielle Chojnacki,Brisbane,AU,2,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Matthew Csillag,Melbourne,AU,Leigh Stanley,Sydney,AU,3,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Alan Moody,,,Marsha Tsang,Perth,AU,4,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Jack Mullin,Perth,AU,Ingrid van der Aa,Sydney,AU,5,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,6,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Trevor Hobbs,Canberra,AU,Shreeya Smith,Sydney,AU,7,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Joel Beencke,Newcastle,AU,Marika Osmotherly,Newcastle,AU,8,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Richard Kiejda,East Maitland,AU,Cheryl Watson,Floraville ,AU,9,
+3696760,3696869,Novice Strictly,Strictly Novice,OPEN_COUPLE,5985681,Final,True,LEADER,Matthew Higgins,Sale,AU,Thi Tam Nguyen,Singapore,SG,10,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,James Patrick,Perth,AU,Lai Yee Yeow,Singapore,SG,1,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Caitlin Solomon,Christchurch,NZ,2,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Juan Rando,Perth,AU,Stephanie Brown,Perth,AU,3,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Brianna Want,Gold Coast,AU,4,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Anthony Schembri,Sydney,AU,Tracey Neate,"Sydney, NSW",AU,5,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Tom Swarbrick,Christchurch,NZ,Kylie Roots,Brisbane,AU,6,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Alice Finch,Christchurch,NZ,7,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Krystal Murphy,Sydney,AU,8,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Matt Nolan,"Longford, VIC",AU,Leanne Landels,Sydney,AU,9,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Adrian Doczy,TORONTO,AU,Rebecca Hammett,Newcastle,AU,10,
+3696760,3696866,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,5985682,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Lidia Lucic,Sydney,AU,11,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,William Wu,Sydney,AU,Raushaniya Maksudova,Brisbane,AU,1,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Zachary Skinner,Brisbane,AU,Libby Collins,Sale ,AU,2,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Madeleine Skinner,Brisbane,AU,3,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Craig Schubert,Adelaide,AU,Amanda Truong,Sydney,AU,4,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Tarlia Gee,Brisbane,AU,5,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Anthony Truong,Sydney,AU,Emma Collyer,Sydney,AU,6,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Charles Gil,Sydney,AU,Louise Horton,Sydney,AU,7,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Dani Cosford,Sydney,AU,8,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,******* *******,*******,**,9,
+3696760,3696867,Advanced/ All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,5985683,Final,True,LEADER,Chris Pugmire,albany,NZ,Kimberley Patrick,Perth,AU,10,
+3696760,3696882,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6022870,Final,True,FOLLOWER,Kylie Roots,Brisbane,AU,Darryn Solomon,Christchurch,NZ,1,
+3696760,3696882,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6022870,Final,True,FOLLOWER,Beth Andrews,Christchurch,NZ,Darryn Solomon,Christchurch,NZ,2,
+3696760,3696882,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6022870,Final,True,FOLLOWER,Melissa Sands,Brisbane,AU,Zachary Skinner,Brisbane,AU,3,
+3696760,3696862,Rising Star,Rising Star,PERM_COUPLE,5986427,Final,True,LEADER,James Patrick,Perth,AU,Kimberley Patrick,Perth,AU,1,

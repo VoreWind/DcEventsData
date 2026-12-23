@@ -1,0 +1,83 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Mikko Kivekäs,Jyväskylä,FI,******* *******,*******,**,2,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Sini Pessala,Nummela,FI,Auri Lampela,Kuopio,FI,3,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Juho Teperi,Tampere,FI,Tanja Turunen,Joensuu,FI,4,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Franck Marquilie,Kokkola,FI,Jonna Nyrhinen,,,5,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,6,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Tuomas Jaakkola,Tampere,FI,Hanna Rautio,Oulu,FI,7,
+5307671,5783257,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,6370910,Finals,True,LEADER,Petteri Ervasti,Kuopio,FI,Katja Paakki,Joensuu,FI,8,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Panu Pesonen,Kerava,FI,Jaana Saarijarvi,Helsinki,FI,1,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Joni Pakarinen,Joensuu,FI,Elisa Lehtilahti,Helsinki,FI,2,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Ossian Hartig,Helsinki,FI,Johanna Karhu,Kuopio,FI,3,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Tero Hietaranta,Kangasala,FI,Heidi Mutanen,Joensuu,FI,4,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Samuel Sydanlammi,Helsinki,FI,Katri Renkonen,Tampere,FI,5,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Teemu Kankaanpaa,Hämeenlinna,FI,Minna Mutanen,Kuopio,FI,6,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Juhapekka Helo,Helsinki,FI,Evgeniya Kilkis,"Moscow, Moscow",RU,7,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Teppo Hakkinen,Lappeenranta,FI,******* *******,*******,**,8,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Joni Jurvanen,Jyväskylä,FI,Heli Korhonen,Vantaa,FI,9,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Lauri Ahlroth,Helsinki,FI,Sonja Kaita,HELSINKI,FI,10,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,******* *******,*******,**,Marie-Charlotte Burtin,Paris,FR,11,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370911,Finals,True,LEADER,Topi Salmi,Espoo,FI,Kaisa Katka,HELSINKI,FI,12,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Antero Seppanen,Kaarina,FI,,,,13,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Владимир андриянов,Москва,RU,,,,14,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Antti Happonen,Lappeenranta,FI,,,,15,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Mika Pekkonen,Kuopio,FI,,,,16,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,******* *******,*******,**,,,,17,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Johannes Dahlstrom,Tampere,FI,,,,17,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,LEADER,Erkki Vanninen,Helsinki,FI,,,,19,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Kirsi Jarvenpaa,Espoo,FI,,,,13,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Saara Nolvi,Turku,FI,,,,13,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Hanna-Maire Leppänen,Jyväskylä,FI,,,,15,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Reetta Ranne,Espoo,FI,,,,15,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Johanna Aho,Jyväskylä,FI,,,,17,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Tuuli Teittinen,Helsinki,FI,,,,18,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Elena Herbers,Helsinki,FI,,,,18,2
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Tiia Isohanni-Pynnonen,Jyvaskyla,FI,,,,20,
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Terhi Mahlamaki,Turku,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Mirva Huovinen,Jyväskylä,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Sonja Lindroos,Helsinki,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Päivi Lappi,Ruovesi,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Veera Korkeamaki,Jyväskylä,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Riitta Kosunen,Oulu,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Senni Nissila,Pälkäne,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Susanna Laari,Hämeenlinna,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Tiia Koivurinne,Tampere,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Merja Keinänen,Kuopio,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,Henri Karvinen,Jyväskylä,FI,,,,21,16
+5307671,5783258,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,6370912,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,16
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Ats Nisov,Helsinki,FI,Kaisa Salminen,Tuusula,FI,1,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Ola Lansman,Helsinki,FI,Coralie BUSSEUIL,Le Rouret,FR,2,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Juuso Latva-Kiskola,Helsinki,FI,Suvi Leskinen,Helsinki,FI,3,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Tapani Hasa,Tavinsalmi,FI,Mari Salonen,Turku,FI,4,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Teemu Lujala,Tampere,FI,Johanna Lahdenpera,Tornio,FI,5,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Peter Aho,Oulu,FI,Minttu Raudasoja Heinola,Jyväskylä,FI,6,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370913,Finals,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Hertta Sydanlammi,Helsinki,FI,7,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Olli Liikonen,Jyväskylä,FI,,,,8,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Mikael Molsa,Helsinki,FI,,,,9,5
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Jussi Kiiskila,Vantaa,FI,,,,9,5
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Egil Mannerheim,Stockholm,SE,,,,9,5
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Jouni Suuronen,Jyväskylä,FI,,,,9,5
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Thomas Jouanny,Turku,FI,,,,9,5
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Harri Kuittinen,Helsinki,FI,,,,14,2
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Alexandre Legrand,Chambéry,FR,,,,14,2
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,,,,16,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Mikko Peltonen,Turku,FI,,,,17,2
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,LEADER,Pasi Haapakoski,Oulu,FI,,,,17,2
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,FOLLOWER,Emilia Reitamo,Helsinki,FI,,,,8,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,FOLLOWER,Maria Väätäjä,Oulu,FI,,,,9,
+5307671,5783259,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,6370914,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6370915,Finals,True,LEADER,Tuomas Sillanpaa,Helsinki,FI,Outi Salonen,Helsinki,FI,1,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6370915,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Yevgeniya Karachentsova,Санкт-Петербург,RU,2,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6370915,Finals,True,LEADER,******* *******,*******,**,Jennina Farm,Tampere,FI,3,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6370915,Finals,True,LEADER,Markus Mast,Tampere,FI,Hanna Tuominen,Parola,FI,4,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,LEADER,Steve Reiling,"Mountain View, CA",US,,,,5,
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,FOLLOWER,Reetta Koivuniemi,Helsinki,FI,,,,5,2
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,FOLLOWER,Anne-Riina Hurskainen,Tavinsalmi,FI,,,,5,2
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,FOLLOWER,Hilma Kiuru,Helsinki,FI,,,,7,2
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,FOLLOWER,Heli Mustalahti,Turku,FI,,,,7,2
+5307671,5798410,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,6402660,Prelims,False,FOLLOWER,Terhi Vuovirta,Turku,FI,,,,9,

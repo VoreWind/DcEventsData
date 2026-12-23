@@ -1,0 +1,135 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Инга Власихина,Москва,RU,Konstantin Vorobyev,Санкт-Петербург,RU,1,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Maria Arkhandopulo,Moscow,RU,Сергей Щербаков,Санкт-Петербург,RU,2,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Марина Угальская,Москва,RU,Сергей Щербаков,Санкт-Петербург,RU,3,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Ирина Мелихова,Москва,RU,Konstantin Vorobyev,Санкт-Петербург,RU,4,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Ольга Микенина,Москва,RU,Михаил Щекотилов,Москва,RU,5,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Natallia Mironova,Mogilev,BY,Михаил Щекотилов,Москва,RU,6,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Alyona Makarova,London,GB,Олег Матренин,Нижний Новгород,RU,7,
+1768410,1768536,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212640,Finals,True,FOLLOWER,Татьяна Матренина,Нижний Новгород,RU,Олег Матренин,Нижний Новгород,RU,8,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Alexander Karasev,Москва,RU,Екатерина Емелина,Москва,RU,1,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Александр Мухин,Саратов,RU,Татьяна Степаненко,москва,RU,2,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Вячеслав Санду,Москва,RU,Anna Novinskaya,Заря,RU,3,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Роман Куклев,Иваново,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,4,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Юрий Атанов,Москва,RU,Elena Zakharenko,St. Petersburg,RU,5,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Михаил Виноградов,Москва,RU,Регина Коханчикайте,Казань,RU,6,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Сергей Смолин,Москва,RU,Диляра Джусупова,Саратов,RU,7,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Михаил Краснов,Москва,RU,Татьяна Шинкина,Москва,RU,8,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Михаил Попов,Санкт-Петербург,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,9,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Дмитрий Устинин,Yerevan,AM,Yelizaveta Romanova,Зеленоград,RU,10,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Алексей Артемьев,Москва,RU,Анна Заяц,Москва,RU,11,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Айдар Тукаев,Казань,RU,Ирина Трепалина,Ростов-на-Дону,RU,12,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Olesya Belyaeva,St. Petersburg,RU,13,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Сергей Бессонов,Нижний Новгород,RU,Софья Волкова,Москва,RU,14,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212641,Finals,True,LEADER,Евгений Руднев,Владивосток,RU,Anastasiya Andreyeva,Belgrade,RS,15,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Евгений Гудков,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Рамиль Абдуллин,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Илия Тигин,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Петр Зобков,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Айк Налчаджян,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Вячеслав Кузьмин,Москва,RU,,,,16,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Андрей Ушаков,Москва,RU,,,,23,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Константин Леонов,Москва,RU,,,,24,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Vadim Kurilkin,Москва,RU,,,,24,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Алексей Коровин,Орехово-Зуево,RU,,,,24,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Максим Зайченко,Москва,RU,,,,27,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,LEADER,Андрей Яцун,Домодедово,RU,,,,28,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Мария Лазарева,Moscow,RU,,,,16,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,17,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,******* *******,*******,**,,,,18,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,18,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Елена Никитина,Москва,RU,,,,20,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Наталья Лазарева,Москва,RU,,,,21,
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Миля Ахметзянова,Казань,RU,,,,22,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Полина Долматова,Moscow,RU,,,,22,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,24,5
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Inna Mironova,Москва,RU,,,,24,5
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Светлана Зырянова,Москва,RU,,,,24,5
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Олеся Сарсенова,Ростов-на-Дону,RU,,,,24,5
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212643,Semis,False,FOLLOWER,Tatiana Abramova,Moscow,RU,,,,24,5
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Максим Родионов,Казань,RU,,,,29,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Александр Карпов,Москва,RU,,,,29,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Максим Авдеев,Yegoryevsk,RU,,,,29,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Глеб Галкин,Moscow,RU,,,,29,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Константин Гладий,Москва,RU,,,,33,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Александр Митряков,г. Москва,RU,,,,33,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Алексей Зарубин,Москва,RU,,,,33,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,,,,36,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,LEADER,Александр Сытов,Balashikha,RU,,,,36,2
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Татьяна Качанова,Москва,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Яна Короткова,Москва,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Анастасия Саркеева,Казань,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Ольга Степанова,Тольятти,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Людмила Карпова,Нижний Новгород,RU,,,,29,7
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Ольга Авдеева,Санкт-Петербург,RU,,,,36,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Алёна Шестопалова,Киров,RU,,,,36,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Марина Щербакова,Санкт-Петербург,RU,,,,36,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,4
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Татьяна Кузьмина,Москва,RU,,,,40,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Мария Разумовская,Москва,RU,,,,40,3
+1768410,1768537,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,2212642,Prelims,False,FOLLOWER,Людмила Люкшина,Саратов,RU,,,,40,3
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Anna Zvereva,"Amstelveen, NH",NL,1,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Gulʹnaz Leonova,Видное,RU,2,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Aleksey Vorotnikov,Заря,RU,Anastasiya Kobyakova,Москва,RU,3,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Юран Скиба,Тула,RU,Влада Мостовая,Москва,RU,4,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Анастасия Телегина,Москва,RU,5,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Константин Пучков,Moscow,RU,Олеся Николенко,Москва,RU,6,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Роман Лавров,Москва,RU,Maria Podolskaia,Moscow,RU,7,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Дана Хазанова,Москва,RU,8,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Ксения Корсакова,"Moscow, Moscow",RU,9,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Михаил Коваленко,Санкт-Петербург,RU,Оксана Чуднова,Moscow,RU,10,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212644,Finals,True,LEADER,Руслан Мусякаев,Казань,RU,Мarina Shenayeva,Москва,RU,11,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,,,,12,2
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,LEADER,Алексей Абрамов,Москва,RU,,,,12,2
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,LEADER,Станислав Виноградов,Москва,RU,,,,14,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,LEADER,Юрий Сысоев,Санкт-Петербург,RU,,,,15,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Мария Кудрявцева,Москва,RU,,,,12,3
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Ekaterina Ponomarenko,Moscow,RU,,,,12,3
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Ирина Никишина,Москва,RU,,,,12,3
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Мария Нардова,Санкт-Петербург,RU,,,,15,
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Ksenia Chuykova,Москва,RU,,,,16,4
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Nadezhda Kamenskaya,"Moscow, Moscow",RU,,,,16,4
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Людмила Чернечкова,Санкт-Петербург,RU,,,,16,4
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Галина Липатова,Саратов,RU,,,,16,4
+1768410,1768538,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,2212645,Prelims,False,FOLLOWER,Anastasiia Babakhan,Moscow,RU,,,,20,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Мария Сливенко,Москва,RU,Pavel Katunin,Москва,RU,1,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Ilmira Galieva,"Moscow, Moscow",RU,Artur Radzikhovskiy,Москва,RU,2,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Irina Popovichenko,Moscow,RU,Александр Харин,Москва,RU,3,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Алла Мосякина,Москва,RU,Boris Borenko,Обнинск,RU,4,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Tatiana Kossianova,Москва,RU,Vladimir Leonov,"Видное, Moscow Oblast",RU,5,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Tatiana Kucherova,Москва,RU,Виталий Захаров,Москва,RU,6,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Марианна Гингуляк,москва,RU,Роман Андреев,Саратов,RU,7,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Инна Икрамова,Москва,RU,Александр Рожков,Санкт-Петербург,RU,8,
+1768410,1768539,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,2212646,Finals,True,FOLLOWER,Oksana Aleksandrovich,Saint Petersburg,RU,Александр Харин,Москва,RU,9,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Oksana Aleksandrovich,Saint Petersburg,RU,1,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Юран Скиба,Тула,RU,Tatiana Kossianova,Москва,RU,2,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Роман Лавров,Москва,RU,Алла Мосякина,Москва,RU,3,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Руслан Мусякаев,Казань,RU,Anastasiya Andreyeva,Belgrade,RS,4,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,5,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Оксана Чуднова,Moscow,RU,6,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Александр Харин,Москва,RU,Irina Popovichenko,Moscow,RU,7,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212647,Finals,True,LEADER,Максим Зайченко,Москва,RU,Natallia Mironova,Mogilev,BY,8,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Ksenia Chuykova,Москва,RU,9,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,Влада Мостовая,Москва,RU,10,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Вячеслав Санду,Москва,RU,Anastasiia Babakhan,Moscow,RU,11,
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Айдар Тукаев,Казань,RU,Регина Коханчикайте,Казань,RU,12,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Роман Андреев,Саратов,RU,Галина Липатова,Саратов,RU,12,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,Ирина Мелихова,Москва,RU,14,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,Мarina Shenayeva,Москва,RU,14,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Станислав Виноградов,Москва,RU,Яна Короткова,Москва,RU,16,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Рамиль Абдуллин,Москва,RU,Мария Нардова,Санкт-Петербург,RU,16,2
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,Tatiana Abramova,Moscow,RU,18,3
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,Полина Долматова,Moscow,RU,18,3
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Михаил Коваленко,Санкт-Петербург,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,18,3
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,Olesya Belyaeva,St. Petersburg,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Максим Родионов,Казань,RU,Мария Сорокина,Казань,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Alexander Karasev,Москва,RU,Yelizaveta Romanova,Зеленоград,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Евгений Гудков,Москва,RU,Maria Arkhandopulo,Moscow,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Михаил Краснов,Москва,RU,Татьяна Бойкова,Москва,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Юрий Сысоев,Санкт-Петербург,RU,Elena Zakharenko,St. Petersburg,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Илия Тигин,Москва,RU,Ксения Гладышева,Москва,RU,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,******* *******,*******,**,21,9
+1768410,1768660,Fun Strictly Swing,Fun Strictly Swing,OPEN_COUPLE,2212648,Prelims,False,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,21,9

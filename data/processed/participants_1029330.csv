@@ -1,0 +1,6 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1029330,1029362,WCS Open,WCS Open,RANDOM_PARTNER,1029382,Final,True,LEADER,Bill Wright,SLC,US,Mona Kiinu,,,1,
+1029330,1029362,WCS Open,WCS Open,RANDOM_PARTNER,1029382,Final,True,LEADER,Mazel Templeton,SLC,US,Amber Steed,SLC,US,2,
+1029330,1029362,WCS Open,WCS Open,RANDOM_PARTNER,1029382,Final,True,LEADER,Kevin Steed,Sandy,US,Rebecca Powell,Salt Lake City,US,3,
+1029330,1029362,WCS Open,WCS Open,RANDOM_PARTNER,1029382,Final,True,LEADER,Phish Holder,Orem,US,Keely Shiraki,SLC,US,4,
+1029330,1029362,WCS Open,WCS Open,RANDOM_PARTNER,1029382,Final,True,LEADER,Sean Godar,Raleigh,US,Brannon Sullivan,SLC,US,5,

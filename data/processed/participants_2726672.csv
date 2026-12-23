@@ -1,0 +1,570 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Gal Gureni,Petach Tikva,IL,Ali Muller,Goleta,US,1,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Edwin Aw,Singapore,SG,Benjamin Yang,"Seattle, WA",US,2,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Jong Char,San Francisco,US,******* *******,*******,**,3,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Tyler Woodard,Overland Park,US,Artis Lisa,Montbazin,FR,4,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Joseph Pacheco,"Santa Clara, CA",US,Michelle Dwyer,Las Vegas,US,5,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Joel Gibson,San Francisco,US,Ella Soiland,Thousand Oaks,US,6,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Songyan Chow,Singapore,SG,Andrea Myers-Russo,Temecula,US,7,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,JT Anderson,San Antonio,US,Heyley Patton,Tempe,US,8,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Rámi Rózenblium,Tel Aviv-Yafo,IL,Ashley Broussard,Costa Mesa,US,9,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Carl Galletti,Scottsdale,US,Or Marx,Rehovot,IL,10,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Johnny Robinson,Pittsburgh ,US,Margaret Moreno,SAN FRANCISCO,US,11,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179208,Finals,True,LEADER,Matthias Trunk,Berlin,DE,Anastasia Avina,San Diego,US,12,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Seong Ho Cho,Seoul,KR,,,,13,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Ling Kong,Foster City,US,,,,14,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Mickael Lam,Paris,FR,,,,15,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Hahn Christian,San Diego,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,James DeBacker,Austin,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Mark Srethabhakti,San Diego,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Kevin Hughes,Moorpark,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Charles Buffington,Santa Clara,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Henry Phan,Redmond,US,,,,16,6
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Curtis Allen,Irvine,US,,,,22,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Olivier Schmitt,Mountain View,US,,,,23,3
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Noam Epstain,Tel Aviv-Yafo,IL,,,,23,3
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,LEADER,Sajnik Mujumder,Stanford,US,,,,23,3
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Margaux Filet,"Austin, Tx",US,,,,13,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Limor Sztern,Tel Aviv,IL,,,,13,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Cami Johnstonbaugh,Phoenix,US,,,,15,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Elisa Montgomery,Irvine,US,,,,15,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Claudia Pena,Encinitas ,US,,,,15,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Wanzhen Tang,Singapore,SG,,,,15,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,nathalie gibert,Montbazin,FR,,,,15,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Tana Abeni,Tel Aviv-Yafo,IL,,,,20,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,******* *******,*******,**,,,,21,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,22,4
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Melissa Lee,Baldwin Park,US,,,,22,4
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Jocelyn Basco,"Greenfield, WI",US,,,,22,4
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179410,Semis,False,FOLLOWER,Alison Gibson,San Francisco,US,,,,22,4
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Hsueh Ming Qu,Sin,SG,,,,26,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Colton Thompson,Las Vegas,US,,,,27,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Bruno Kressmann,Punaauia,PF,,,,27,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Alain Bouleux,Saint Jean le Blanc,FR,,,,29,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Costas Akrivoulis,San Mateo,US,,,,29,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Devon Smith,Sacramento,US,,,,31,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Austin Layne,Denver,US,,,,32,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Michael Ruby,Jean,US,,,,32,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Arrow Pride,Seattle,US,,,,32,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Daniella Minetti,Herndon,US,,,,32,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Jarman Massie,Novato,US,,,,32,5
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Franklin Gwartney,Alaska,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Kevin Wilson,Riverside,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Scott Baker,Encinitas ,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Gabriel Moreno,Tucson,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Dustin Snell,Cedar Park,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Luke Bechard,Arlington,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,David Amborn,Long Beach,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Stuart Gross,Chicago,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Karl Kroening,San Diego,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Patrick Keith-Hynes,San Diego,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Julian Waldburger,Tucson,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,LEADER,Lawrence Lopez,Austin,US,,,,37,12
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Megan Bowley,Corona,US,,,,26,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Jennifer Czerniawski,Costa Mesa,US,,,,27,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Sandra Koury,Irvine,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Sara Kishner,"Laguna Hills, CA",US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Tamie Moses,"Torrance, CA",US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Rachel Matsuoka,Oakland,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,miranda byer,Chico,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Andrea Maynard,Tucson,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Rachel Jones,"Midvale, UT",US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Brooklyn Irby,North Las Vegas,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Amy Morice,Vista,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Todd Ruth,San Diego,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Karina Anna,Los Angeles,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Theo Rozan,Phoenix,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Laura Hunter,Redmond,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Joelene Trenholm,"Wailuku, HI",US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Aurelie Coze,"Paris, Île-de-France",FR,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Heather Maddigan,Longmont,US,,,,28,16
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Alyssa Gottshall,Cheltenham,GB,,,,44,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Christine Morrison,San Diego,US,,,,45,
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Sara Walters,Anaheim,US,,,,46,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,rebekah ruth,Isla Vista,US,,,,46,2
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Kallie Brueckner,Des Moines,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Jennifer Engelhard,COSTA MESA,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Jessica Morgan,Laguna Hills,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Alyssa Lewin,Cave Junction,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Palle Helenius,Sechelt,CA,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Candice Betty,Reseda,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Alane Mcqueeney,"Las Vegas, NV",US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Cyndee Hudak,"Santa Ana, Ca",US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Alexandria Bennett,Phoenix,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,isabelle lettere,Montpellier,FR,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Joanna Henry,Chandler,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Rebecca Brant,Brasilia,BR,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Mira Choi,SEOUL,KR,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Nasim Daryaee,"Discovery Bay, CA",US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Wendy Allen,Tustin,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Jennifer Lin,"Danville, CA",US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Tina Lin,"Los Angeles, CA",US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Ruth Richmond,Moorpark,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Victoria Xue,Los Angeles,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Miranda LeBrun,Los Angeles,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Danielle Asay,Highland,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Melissa Silverthorn,San Diego,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Emily Christiansen,Oceanside,US,,,,48,25
+2726672,2730498,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,4179209,Prelims,False,FOLLOWER,Nadia Volovich,Pasadena,US,,,,48,25
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Igal Korb,Netanya,IL,Kassandra Picaud,Surat,FR,1,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Clement Turpain,Berlin,DE,Jessica Miller,Houston,US,2,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Bastien Da Rocha,thuret,FR,Julia Lambert,Rohnert Park,US,3,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Christopher Yoon,Austin,US,Melissa Grellety,Petit-Mars,FR,4,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Masatoshi Okada,Tokyo,JP,Laura Diaz,Paris,FR,5,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Alonto Mangandog,San Diego,US,Mara Flores,Maryland,US,6,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Jason Zhou,San Francisco,US,Cristina Frankel,Huntington Beach,US,7,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Eric Hung,Minneapolis,US,elit shaked,Tel Aviv-Yafo,IL,8,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Alex Robles,"Minneapolis, MN",US,Jessica Crochot,Paris,FR,9,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Asher Tenn-McClellan,Salt Lake City,US,Miranda Lam,Huizen,NL,10,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Daniel Terpstra,Vancouver,CA,Marylou Starr,Garden Grove,US,11,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179200,Finals,True,LEADER,Branden Strong,Waddell,US,Shirlei Toledo,Brasilia,BR,12,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Michael Ha,Paris,FR,,,,13,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Jordan Daniel,Tempe,US,,,,14,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Tal Dim,Ramat Hasharon ,IL,,,,14,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Rodrigo Monteiro,São Paulo,BR,,,,14,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Mahala Fedor,"Spokane, WA",US,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Victor Chen,San Diego,US,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Taylor Wimberly,Seattle,US,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Stas Yasinov,Tel Aviv,IL,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,******* *******,*******,**,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Grayson Roth,Mill Valley,US,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Andrew Hsu,Alpharetta,US,,,,17,7
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Sujit Menon,Brisbane City,AU,,,,24,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Ola Lansman,Helsinki,FI,,,,24,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,LEADER,Jake Douglas,"Lancaster, CA",US,,,,24,3
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,13,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Kimberly Connolly,Denver,US,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Brittany Diaz,"Irvine, CA",US,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Liz Calloway,Houston,US,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Zy James,Seattle,US,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Caitlin Solomon,Christchurch,NZ,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Cyndie PETIT,Montpellier,FR,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Michal Avraham,Givatayim,IL,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,cassandra eberly,Indianapolis,US,,,,14,8
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Alexandra Mccarthey,"Denver, Colorado",US,,,,22,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Kira Kalliomaa,CA,US,,,,22,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Lani Kim,Pasadena,US,,,,22,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Tawnie Gadd,Davis,US,,,,22,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179202,Semis,False,FOLLOWER,Lauren Ramirez,Grants Pass,US,,,,22,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Paul Gudeman,Santa Rosa,US,,,,27,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Joris Mourre,Mons,FR,,,,28,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Steven Lee,Pomona,US,,,,29,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Jeremy Cooper,Irvine,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Gabe Sta,California,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Tyson jacobson,San Juan Capistrano,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Michael Liu,"Greenfield, WI",US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Miguel Abdala,Tucson,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Allen Zhou,West Hollywood,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Brian Larsen,"Lockhart, TX",US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Tyson Hood,Dallas,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Alex Randick,Santa Rosa,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Stefan Folkesson,Morrison,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Ben Dichter,San Francisco,US,,,,30,11
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Emil Zetterstrom,Stugun,SE,,,,41,2
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Bryan Gin,Tucson,US,,,,41,2
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,43,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Aaron Abramowitz,New York,US,,,,44,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Ran Halprin,Sunnyvale,US,,,,44,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Cliff Bell,"Scottsdale, az",US,,,,44,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Russell Bryan,Oklahoma City,US,,,,44,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,LEADER,Blake Kirby,Placentia,US,,,,44,5
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Selina Her,San Francisco,US,,,,27,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Kristine Sandt,Phoenix,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Blaze Bailey,San Diego,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Ramona Stafford,Anaheim,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Bri Jordan,Tucson,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Sara Gunnarsson,Umeå,SE,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Cindy Perella,São Paulo,BR,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Melanie Nguyen,"Vista, CA",US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Marina Mamshina,"San Francisco, CA",US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Eileen Chua,-unspecified-,SG,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Aryana Taghavi,Clearwater,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Laura Thompson,Santa Rosa,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Jerica Jimenez,Chandler,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Natalie Maxson,Tucson,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Sandrine Menoret,"Greer, SC",US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Liz Hurley,Anaheim,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Danielle Neal,Salt Lake City,US,,,,28,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Caroline Suh,Austin,US,,,,47,
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Brenda Wood,Sausalito,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Louise Weinland,Sheridan,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Connie Hu,Redwood City,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Emily Wickland,Fort Worth,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Sabine Bouleux,Saint-Jean-le-Blanc,FR,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Shawna Klein,Westminster,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Marie-Laure Rives,San Diego,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Ines Secourgeon,Paris,FR,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Briana Gibson,Boulder,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,JD Nafziger,Minneapolis,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Cierra Boots,Menifee,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,******* *******,*******,**,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Chelsea Johnston,"Ashland, OR",US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Annet Blom,Pasadena,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Wei Dong,Los Angeles,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,leah lawrence,baton rouge,US,,,,48,19
+2726672,2730492,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4179201,Prelims,False,FOLLOWER,Serene Soo,Singapore,SG,,,,48,19
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Coralie Chastel,Lezoux,FR,1,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Gabi Wasserman,Denver,US,Emily Huang,Austin,US,2,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Joseph Tong,Austin,US,Annika Valimaa,Oulu,FI,3,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Aris DeMarco,Denver,US,Fiona Lim,Singapore,SG,4,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Andre Silva,São Paulo,BR,Rayane Calixto,Ribeirão das Neves,BR,5,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Jonathan Prichard,Lakewood,US,Brittany Schiro,San Francisco,US,6,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Pavel Katunin,Москва,RU,Felicia Li,Kunming,CN,7,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,David Clavilier,Clermont-Ferrand,FR,Samantha Boice,Phoenix,US,8,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Jacques-Olivier Hache,Singapore,SG,Alexandra Pasti,Nantes,FR,9,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Timothy Kenny,San Jose,US,Татьяна Кизеева,Киев,UA,10,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Antoine Piedfert,Montivilliers,FR,Charlotte Zell,"San Diego, CA",US,11,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179205,Finals,True,LEADER,Rogerio Storani,São Paulo,BR,Elizabeth Ferreira,Sacramento,US,12,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Kevin Rafter,Austin Tx,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Chris On,Portland,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Paul Nunez,"San Francisco, CA",US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Damien Lasson,Beaugency,FR,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Michael Bomgren,Henderson,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Mickael Boissard,Nantes,FR,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Bastion Fennell,Austin,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,David Young,"Austin, TX",US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Justin Tomas,Long Beach,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Sebastian Lee,Pasadena,US,,,,13,10
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Dirk Haage,Munich,DE,,,,23,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,James Cook,Salt Lake City,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Stephen Freeman,Las Vegas,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Gregory Cox,Santa Clara,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Omar Gonzalez,"Inglewood, CA",US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,LEADER,Darryn Solomon,Christchurch,NZ,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Magali Boissard,Saint-Colomban,FR,,,,13,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Jennina Farm,Tampere,FI,,,,14,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Sanna Myllymaki,Helsinki,FI,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Kristīne Krosi,Seattle,US,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Stavit Abish,tel aviv,IL,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Santolina Savannet,Paris,FR,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Agnes Palat,Paris,FR,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Gwendoline LASSON,ORLEANS,FR,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Skylar Pritchard,Las Vegas,US,,,,15,7
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Lauren Assaf,"San Francisco, CA",US,,,,22,2
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,22,2
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Danae Cardenas,"Omaha, NE",US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Caroline Skaar,Tempe,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Sarah Marie,Dracut,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Haley Hauglum,Dallas,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179207,Semis,False,FOLLOWER,Connie Wang,Berkeley,US,,,,24,5
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,******* *******,*******,**,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,David Carrington,Silver Spring,US,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,******* *******,*******,**,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Jason Wyman,Sunnyvale,US,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Raphael Ettedgui,Paris,FR,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Randy Odish,"Tempe, AZ",US,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Daniel Shirtz,Salt Lake,US,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Jesse Brummett,Ridgefield,US,,,,29,8
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Lukas Kolbener,Zurich,CH,,,,37,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,David Mulford,Mountain View,US,,,,38,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Florian Lemoine,Paris,FR,,,,39,2
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,******* *******,*******,**,,,,39,2
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Srikar Bhagavatula,Tustin,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Christopher Bacon,Mesa,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Greg Moon,Pasadena,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Martin Malapira,Houston,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Dan Rowland,Scottsdale,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Tero Rahko,Helsinki,FI,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Jason Abner,Redlands,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Matt Webb,Salt Lake City,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Claude Fortin,Castle Rock,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Ricky Barfield,"Tucson, AZ",US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,LEADER,Arthur Lahm,Eugene ,US,,,,41,11
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Corrinne Schwartz,Tempe,US,,,,29,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Amanda Morrison,Portland,US,,,,30,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Lucie RENAUD,Léguevin,FR,,,,31,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Judith Asem,Dallas,US,,,,32,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Laurine Montel,Baillargues,FR,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Amber Hicks,Sherman Oaks,US,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,LINNEA BRIGGS,Seattle,US,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Kayla Sloan,Kansas City,US,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Eveline Lauchenauer,Lanzenneunforn,CH,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Cami Webb,Utah,US,,,,33,6
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Alexis Pero,"Raleigh, North Carolina",US,,,,39,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Ronak Panahi,SPRINGFIELD,US,,,,40,
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Julie Epplett,Toronto,CA,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Veronica Atwill,Vancouver,CA,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Mariah Herlbert,Portland,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Casey Margules,Minneapolis,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Marguerite West-Driga,Austin,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Goga Fortin,Castle Rock,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Dori Eden,Boca Raton,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Caitlin Umphreyville,Kirkland,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Michelle Grasso,Washington,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Summer Yvonne,Austin,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Yvonne Dodson,"San Diego, CA",US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Anne Lockmiller,Berkeley,US,,,,41,14
+2726672,2730520,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,4179206,Prelims,False,FOLLOWER,Teveya West,"North Hollywood, CA",US,,,,41,14
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Gary Thompson,"Aliso Viejo, CA",US,Goga Fortin,Castle Rock,US,1,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Claude Fortin,Castle Rock,US,Carrie Lucas,Chandler,US,2,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Carl Galletti,Scottsdale,US,Julie Epplett,Toronto,CA,3,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Arthur Lahm,Eugene ,US,Liz Hurley,Anaheim,US,4,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Arrow Pride,Seattle,US,******* *******,*******,**,5,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Patrick Keith-Hynes,San Diego,US,Ramona Stafford,Anaheim,US,6,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Bruno Kressmann,Punaauia,PF,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,7,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Cliff Bell,"Scottsdale, az",US,isabelle lettere,Montpellier,FR,8,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Jarman Massie,Novato,US,Laura J. Thompson,Ailso Viejo,US,9,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Lawrence Lopez,Austin,US,Dori Eden,Boca Raton,US,10,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179203,Finals,True,LEADER,Kevin Hughes,Moorpark,US,Carol Grago,Phoenix,US,11,
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Brenda Wood,Sausalito,US,,,,12,5
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Terry Miller,Tempe,US,,,,12,5
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,12,5
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Louise Weinland,Sheridan,US,,,,12,5
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Sandrine Menoret,"Greer, SC",US,,,,12,5
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Helen Tang,San Jose,US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Sara Kishner,"Laguna Hills, CA",US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Betty Whyte,"Anaheim, calif",US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Alane Mcqueeney,"Las Vegas, NV",US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Ruth Richmond,Moorpark,US,,,,17,7
+2726672,2730493,Master's Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,4179204,Prelims,False,FOLLOWER,Lyn Malto,Kihei,US,,,,17,7
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Austin Kois,Petaluma,US,Hannah Guttman,Sebastopol,US,1,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Steven Van Nguyen,"Allen, TX",US,Lia Brown,Seattle,US,2,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Stephen Weltz,Torrance,US,Ekaterina Wolff,Freiburg,DE,3,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Nataliya Kane,Kiev,UA,4,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,******* *******,*******,**,Igor Pitangui,Belo Horizonte,BR,5,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Kevin Kane,"San Carlos, CA",US,Giulia Rusch,Düsseldorf,DE,6,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Matt Richey,California,US,Larissa Thayane,Queensland,AU,7,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Piotr Lenart,Warsaw,PL,Mia Primavera,Fresno,US,8,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Forrest Hanson,California,US,Rosemary Whitson,Fountain Valley,US,9,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179411,Finals,True,LEADER,Alejandro Hernandez,Phelan,US,Brooklyn Lanham,Clearwater,US,10,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Aidan Keith-Hynes,Los Angeles,US,,,,11,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Dillon Luther,"New York, NY",US,,,,11,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Ibirocay Regueira,Stockholm,SE,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Deon Harrell,Dallas,US,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Daniel Romero,Sherman Oaks,US,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Stephane Dominguez,Montpellier,FR,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Jason Sun,Tromsø,NO,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Daniel Pavlov,St. Petersburg,RU,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Pato Lankenau,"San Francisco, CA",US,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Oliver Monroy,San Diego,US,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,******* *******,*******,**,,,,13,9
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Christopher Chung,San Diego,US,,,,22,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Gary Thompson,"Aliso Viejo, CA",US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Khayree Jones,Sydney,AU,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Andrew Mitchell,Tempe,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Joel Torgeson,Los Angeles,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Maxwell Libbrecht,Burnaby,CA,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Steven Hunt,London,GB,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Keith Penu,Murfreesboro ,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,JC Bryant,Tampa,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,CJ Caraway,Dallas,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Marc Heldt,Düsseldorf,DE,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,LEADER,Shay Patel,Tampa,US,,,,23,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Matilda Tuomela,Tyresö,SE,,,,11,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Ashley Yorek,Denver,US,,,,11,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Kelly Reis,Rio de Janeiro,BR,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Toro Eaker,Kansas City,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Bella Viramontes,Los Angeles,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Jen Malcolm,Vancouver,CA,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Jade Bryan,San Diego,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Shantala Davis,Grass Valley,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Eunice Wong,Singapore,SG,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Katie Smiley-Oyen,Los Angeles,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Barbara Oliva Lanza,Vendargues,FR,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Lisa Picard,San Diego,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Lindsay Mistretta,Dracut,US,,,,13,11
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Liz Ravdin,"Austin, TX",US,,,,24,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Karin Kakun,Tel Aviv,IL,,,,24,2
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Taylor Banfield,San Francisco,US,,,,26,
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Marine Fabre,Seattle,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Marta Nita,Warsaw,PL,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Maria Bileychik,Dallas,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Marylou Starr,Garden Grove,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Rachel Rivera,Escondido,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Rachel Shook,Austin,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Olivia Burnsed,Tempe,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Jenna Shimek,Brevard,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Rebecca Savoca,Issaquah,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Caitlin Massart,"Cincinnati, OH",US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Fae Ashley,Tempe,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Emma Cormie,Houston,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Brittany Barbarisi,Gilbert,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Abigail Vogels,"Auckland, Auckland",NZ,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Liza Hillman,HUNTINGTON BEACH,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Anna Brinckmann,Sebastopol,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Melanie Zeltner,Berlin,DE,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Brittany Lapointe,Torrance,US,,,,27,19
+2726672,2730496,All-Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,4179412,Prelims,False,FOLLOWER,Nastya Leonenko,Moscow,RU,,,,27,19
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Semion Ovsiannikov,Saratov,RU,Victoria Henk,"Las Vegas, NV",US,1,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Christopher Dumond,"Portland, OR",US,Nicole Ramirez,NA,FR,2,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Jakub Jakoubek,Brno,CZ,Cameo McHenry,Tracy CA ,US,3,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Ben Morris,Huntington Beach,US,Maria Elizarova,Саратов,RU,4,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Benjamin McHenry,"Livermore, CA",US,Emeline Rochefeuille,Paris,FR,5,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Maxime Zzaoui,Murrieta,US,Chantelle Pianetta,"San Diego, CA",US,6,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Hugo Miguez,Clearwater,US,Fabienne Easton,,,7,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Sean McKeever,San Francisco,US,Stacy Kay,Clearwater,US,8,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Brad Whelan,Gold Coast,AU,Torri Zzaoui,Murrieta,US,9,
+2726672,2730497,"Champions ""Inspirational"" Jack & Jill",Champion Inspirational Jack & Jill,RANDOM_PARTNER,4179413,Finals,True,LEADER,Tze Yi Wee,Singapore,SG,Tessa Cunningham-Munroe,Burnaby,CA,10,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Bastien Da Rocha,thuret,FR,Kassandra Picaud,Surat,FR,1,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Clement Turpain,Berlin,DE,Jessica Crochot,Paris,FR,2,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Igal Korb,Netanya,IL,Jodie Tarpo,San Francisco,US,3,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Branden Strong,Waddell,US,Andrea Maynard,Tucson,US,4,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Alex Robles,"Minneapolis, MN",US,Alexandra Mccarthey,"Denver, Colorado",US,5,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,******* *******,*******,**,6,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Daniel Terpstra,Vancouver,CA,Sok Hui Tay,Singapore,SG,7,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Rodrigo Monteiro,São Paulo,BR,Cindy Perella,São Paulo,BR,8,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Jason Zhou,San Francisco,US,Julia Lambert,Rohnert Park,US,9,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Asher Tenn-McClellan,Salt Lake City,US,Danielle Neal,Salt Lake City,US,10,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Jake Douglas,"Lancaster, CA",US,Kira Kalliomaa,CA,US,11,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4179419,Finals,True,LEADER,Jeremy Cooper,Irvine,US,******* *******,*******,**,12,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Eric Hung,Minneapolis,US,Lani Kim,Pasadena,US,13,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Justin Singer,Seattle,US,Mara Flores,Maryland,US,14,3
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Gal Gureni,Petach Tikva,IL,Tana Abeni,Tel Aviv-Yafo,IL,14,3
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Grayson Roth,Mill Valley,US,elit shaked,Tel Aviv-Yafo,IL,14,3
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Edwin Aw,Singapore,SG,Ella Soiland,Thousand Oaks,US,17,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,Shirlei Toledo,Brasilia,BR,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Gabe Sta,California,US,cassandra eberly,Indianapolis,US,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Steven Lee,Pomona,US,Annet Blom,Pasadena,US,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Victor Chen,San Diego,US,Briana Gibson,Boulder,US,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Masatoshi Okada,Tokyo,JP,Melanie Nguyen,"Vista, CA",US,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Miguel Abdala,Tucson,US,Miranda Lam,Huizen,NL,18,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,******* *******,*******,**,Laura Thompson,Santa Rosa,US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Caroline Suh,Austin,US,Benjamin Yang,"Seattle, WA",US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Joel Gibson,San Francisco,US,Selina Her,San Francisco,US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Bryson Daich,Stanton,US,Tawnie Gadd,Davis,US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Stefan Folkesson,Morrison,US,Kimberly Connolly,Denver,US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,JT Anderson,San Antonio,US,ALAMEA NAPUUNOA,TX,US,24,6
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Michael Ha,Paris,FR,Ines Secourgeon,Paris,FR,30,
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Dustin Snell,Cedar Park,US,Margaux Filet,"Austin, Tx",US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Palle Helenius,Sechelt,CA,Kristine Sandt,Phoenix,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Scott Baker,Encinitas ,US,Claudia Pena,Encinitas ,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Mark Srethabhakti,San Diego,US,Melissa Silverthorn,San Diego,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Songyan Chow,Singapore,SG,Tina Lin,"Los Angeles, CA",US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Hsueh Ming Qu,Sin,SG,Elisa Montgomery,Irvine,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Emil Zetterstrom,Stugun,SE,Shawna Klein,Westminster,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Seong Ho Cho,Seoul,KR,Mira Choi,SEOUL,KR,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Colton Thompson,Las Vegas,US,Andrea Myers-Russo,Temecula,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Blake Kirby,Placentia,US,Jessica Morgan,Laguna Hills,US,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Taylor Wimberly,Seattle,US,Laura Diaz,Paris,FR,31,12
+2726672,2730495,Strictly B - Novice & Intermediate,Strictly B Novice Intermediate,OPEN_COUPLE,4185980,Prelims,False,LEADER,Alexander Connelly,Arcadia,US,Cami Johnstonbaugh,Phoenix,US,31,12
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Austin Kois,Petaluma,US,Fae Ashley,Tempe,US,1,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Ibirocay Regueira,Stockholm,SE,Karin Kakun,Tel Aviv,IL,2,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Pavel Katunin,Москва,RU,Ekaterina Wolff,Freiburg,DE,3,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Mia Primavera,Fresno,US,4,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Joel Torgeson,Los Angeles,US,Taylor Banfield,San Francisco,US,5,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Dillon Luther,"New York, NY",US,Jen Malcolm,Vancouver,CA,6,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Kevin Kane,"San Carlos, CA",US,Nataliya Kane,Kiev,UA,7,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Samantha Buckwalter,Huntington Beach,US,Igor Pitangui,Belo Horizonte,BR,8,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,Andre Silva,São Paulo,BR,Alexandra Pasti,Nantes,FR,9,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185981,Finals,True,LEADER,******* *******,*******,**,Katie Smiley-Oyen,Los Angeles,US,10,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Piotr Lenart,Warsaw,PL,Marta Nita,Warsaw,PL,11,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Daniel Pavlov,St. Petersburg,RU,Caroline Skaar,Tempe,US,12,5
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Forrest Hanson,California,US,Lia Brown,Seattle,US,12,5
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,******* *******,*******,**,Giulia Rusch,Düsseldorf,DE,12,5
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,David Clavilier,Clermont-Ferrand,FR,Coralie Chastel,Lezoux,FR,12,5
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Lukas Kolbener,Zurich,CH,Rosemary Whitson,Fountain Valley,US,12,5
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Steven Hunt,London,GB,Hannah Guttman,Sebastopol,US,17,2
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Steven Van Nguyen,"Allen, TX",US,Matilda Tuomela,Tyresö,SE,17,2
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Gabi Wasserman,Denver,US,Elizabeth Ferreira,Sacramento,US,19,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Stephen Weltz,Torrance,US,Jade Bryan,San Diego,US,19,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Stephane Dominguez,Montpellier,FR,Shantala Davis,Grass Valley,US,19,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Aidan Keith-Hynes,Los Angeles,US,Rachel Shook,Austin,US,19,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Deon Harrell,Dallas,US,Bella Viramontes,Los Angeles,US,23,
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Paul Gudeman,Santa Rosa,US,Timothy Kenny,San Jose,US,24,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Teveya West,"North Hollywood, CA",US,Liza Hillman,HUNTINGTON BEACH,US,24,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,******* *******,*******,**,Jennina Farm,Tampere,FI,24,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Oliver Monroy,San Diego,US,Kelly Reis,Rio de Janeiro,BR,24,4
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Omar Gonzalez,"Inglewood, CA",US,Felicia Li,Kunming,CN,28,2
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,CJ Caraway,Dallas,US,Brittany Barbarisi,Gilbert,US,28,2
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Keith Penu,Murfreesboro ,US,Brooklyn Lanham,Clearwater,US,30,3
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Khayree Jones,Sydney,AU,Eunice Wong,Singapore,SG,30,3
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Pato Lankenau,"San Francisco, CA",US,Amanda Morrison,Portland,US,30,3
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Ryan Maldonado,Austin,US,Kelly Wright,Austin,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Sun Yu,Phoenix,US,Olivia Burnsed,Tempe,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Randy Odish,"Tempe, AZ",US,Alexis Pero,"Raleigh, North Carolina",US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Jason Sun,Tromsø,NO,Lisa Picard,San Diego,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Paul Nunez,"San Francisco, CA",US,Samantha Boice,Phoenix,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Alejandro Hernandez,Phelan,US,Brittany Lapointe,Torrance,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Rogerio Storani,São Paulo,BR,Marylou Starr,Garden Grove,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Darryn Solomon,Christchurch,NZ,Caitlin Solomon,Christchurch,NZ,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Florian Lemoine,Paris,FR,Annika Valimaa,Oulu,FI,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Jesse Brummett,Ridgefield,US,Fiona Lim,Singapore,SG,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Shay Patel,Tampa,US,Sarah Marie,Dracut,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Raphael Ettedgui,Paris,FR,Agnes Palat,Paris,FR,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Kevin Rafter,Austin Tx,US,Kristīne Krosi,Seattle,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Mahala Fedor,"Spokane, WA",US,Brittany Schiro,San Francisco,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Jacques-Olivier Hache,Singapore,SG,Santolina Savannet,Paris,FR,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Tero Rahko,Helsinki,FI,Outi Salonen,Helsinki,FI,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Bertrand Sorin,Tours,FR,Eveline Lauchenauer,Lanzenneunforn,CH,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,******* *******,*******,**,Melissa Stirton,Albuquerque,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Brian Sforzo,Los Angeles,US,Anna Brinckmann,Sebastopol,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Dexter Aronstam,Los Angeles,US,laurie shafer,Calgary,CA,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Bastion Fennell,Austin,US,Marguerite West-Driga,Austin,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Daniel Shirtz,Salt Lake,US,Haley Hauglum,Dallas,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,James Cook,Salt Lake City,US,Ronak Panahi,SPRINGFIELD,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Brian Larsen,"Lockhart, TX",US,Casey Margules,Minneapolis,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Damien Lasson,Beaugency,FR,Gwendoline LASSON,ORLEANS,FR,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Christopher Chung,San Diego,US,Rachel Rivera,Escondido,US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Maxwell Libbrecht,Burnaby,CA,Liz Ravdin,"Austin, TX",US,33,28
+2726672,2730499,Strictly A - Advanced & All Star,Strictly A Advanced All Star,OPEN_COUPLE,4185982,Prelims,False,LEADER,Michael Bomgren,Henderson,US,Charlotte Zell,"San Diego, CA",US,33,28
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Anne Lockmiller,Berkeley,US,Philipp Wolff,Freiburg,DE,1,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Janelle Guido,Santa Rosa,US,Stephen Weltz,Torrance,US,2,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Casey Margules,Minneapolis,US,Clement Turpain,Berlin,DE,3,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Rebecca Savoca,Issaquah,US,Joel Torgeson,Los Angeles,US,4,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Marta Nita,Warsaw,PL,Matt Richey,California,US,5,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Ekaterina Wolff,Freiburg,DE,Ryan Maldonado,Austin,US,6,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Or Marx,Rehovot,IL,Samantha Buckwalter,Huntington Beach,US,7,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Mia Primavera,Fresno,US,Tero Rahko,Helsinki,FI,8,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Serene Soo,Singapore,SG,Ryan Crutcher,Huntington beach,US,9,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Mariah Herlbert,Portland,US,Jacques-Olivier Hache,Singapore,SG,10,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Caroline Skaar,Tempe,US,Jesse Brummett,Ridgefield,US,11,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179415,Finals,True,FOLLOWER,Liz Calloway,Houston,US,******* *******,*******,**,12,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Skylar Pritchard,Las Vegas,US,Tessa Cunningham-Munroe,Burnaby,CA,13,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Caitlin Solomon,Christchurch,NZ,Omar Gonzalez,"Inglewood, CA",US,14,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Outi Salonen,Helsinki,FI,Justin Tomas,Long Beach,US,15,2
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Eunice Wong,Singapore,SG,Brian Larsen,"Lockhart, TX",US,15,2
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Olivia Burnsed,Tempe,US,Raphael Ettedgui,Paris,FR,17,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Alexandra Pasti,Nantes,FR,Shay Patel,Tampa,US,18,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Brooklyn Lanham,Clearwater,US,Alex Robles,"Minneapolis, MN",US,19,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,Aidan Keith-Hynes,Los Angeles,US,20,2
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Kara Saunders,San Luis Obispo,US,Joseph Pacheco,"Santa Clara, CA",US,20,2
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Ashley Broussard,Costa Mesa,US,Igal Korb,Netanya,IL,22,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4185983,Semis,False,FOLLOWER,Marguerite West-Driga,Austin,US,Daniel Terpstra,Vancouver,CA,23,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Jade Bryan,San Diego,US,Justin Tomas,Long Beach,US,24,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Kristine Sandt,Phoenix,US,Clement Turpain,Berlin,DE,25,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Caroline Suh,Austin,US,Jacques-Olivier Hache,Singapore,SG,26,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Katie Smiley-Oyen,Los Angeles,US,Tero Rahko,Helsinki,FI,27,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Dori Eden,Boca Raton,US,Raphael Ettedgui,Paris,FR,28,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Brittany Schiro,San Francisco,US,Joel Gibson,San Francisco,US,29,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Laura Thompson,Santa Rosa,US,Philipp Wolff,Freiburg,DE,30,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Christian Chua,"Lichtenberg, BE",DE,Piotr Lenart,Warsaw,PL,31,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Hannah Guttman,Sebastopol,US,******* *******,*******,**,32,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,JD Nafziger,Minneapolis,US,Ola Lansman,Helsinki,FI,33,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Connie Wang,Berkeley,US,Daniel Shirtz,Salt Lake,US,34,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Sok Hui Tay,Singapore,SG,Keith Penu,Murfreesboro ,US,35,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Joanna Henry,Chandler,US,Tessa Cunningham-Munroe,Burnaby,CA,36,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,leah lawrence,baton rouge,US,Austin Kois,Petaluma,US,37,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Jakub Jakoubek,Brno,CZ,Tyler Woodard,Overland Park,US,38,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Samantha Boice,Phoenix,US,Bruno Kressmann,Punaauia,PF,39,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Selina Her,San Francisco,US,Igal Korb,Netanya,IL,40,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Theo Rozan,Phoenix,US,Jesse Lopez,Kansas City,US,41,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Yvonne Dodson,"San Diego, CA",US,Darryn Solomon,Christchurch,NZ,42,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,Gabe Sta,California,US,43,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Kelly Wright,Austin,US,Masatoshi Okada,Tokyo,JP,44,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Caitlin Umphreyville,Kirkland,US,Ola Lansman,Helsinki,FI,45,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Fiona Lim,Singapore,SG,Jeremy Cooper,Irvine,US,46,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Tawnie Gadd,Davis,US,Dirk Haage,Munich,DE,47,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Veronica Atwill,Vancouver,CA,Jarman Massie,Novato,US,48,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Rosemary Whitson,Fountain Valley,US,Stuart Gross,Chicago,US,49,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Brittany Barbarisi,Gilbert,US,Charles Buffington,Santa Clara,US,50,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,******* *******,*******,**,Daniel Terpstra,Vancouver,CA,51,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,Timothy Kenny,San Jose,US,52,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Laura Hunter,Redmond,US,Piotr Lenart,Warsaw,PL,53,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Cami Johnstonbaugh,Phoenix,US,Hsueh Ming Qu,Sin,SG,54,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Andrea Maynard,Tucson,US,Taylor Wimberly,Seattle,US,55,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,Dustin Snell,Cedar Park,US,56,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Lyn Malto,Kihei,US,Maxwell Libbrecht,Burnaby,CA,57,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Karina Anna,Los Angeles,US,Maxwell Libbrecht,Burnaby,CA,58,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Ronak Panahi,SPRINGFIELD,US,Arthur Lahm,Eugene ,US,59,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Jennifer Engelhard,COSTA MESA,US,Darryn Solomon,Christchurch,NZ,60,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Sandrine Menoret,"Greer, SC",US,Johnny Robinson,Pittsburgh ,US,61,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Cyndee Hudak,"Santa Ana, Ca",US,JT Anderson,San Antonio,US,62,
+2726672,3850501,One World / One Love J&J,One World Love Jack & Jill,RANDOM_COUPLE,4179416,Prelims,False,FOLLOWER,Wendy Allen,Tustin,US,Gabi Wasserman,Denver,US,63,

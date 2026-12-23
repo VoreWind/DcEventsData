@@ -1,0 +1,538 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,******* *******,*******,**,1,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,John Su,Milpitas,US,Ekaterina Goryanaya,Moscow,RU,2,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Youngwan Kim,Yongin-si,KR,Jung Kang,Seoul,KR,3,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Sergey Sirotkin,Lyon,FR,Emmanuelle Bertrand,Lyon,FR,4,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Andrew Ng,Paris,FR,Outi Salonen,Helsinki,FI,5,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Louise Capps,Brisbane City,AU,6,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Akane Hashino,Tokyo,JP,7,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Yuki Tamura,Tokyo,JP,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,8,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Hyojin Kim,Seoul,KR,Janie Deroche,Mobile,US,9,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Татьяна Канева,"Korolyov, МО",RU,10,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Augie Leija,Fort Worth,US,Nina Yershova,Заря,RU,11,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300530350,Finals,True,LEADER,Min Kyu Kang,Seoul,KR,Kate Mcgregor,Sydney,AU,12,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,13,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Anthony Robinski,"Dallas, TX",US,,,,13,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Shimpei Muraoka,ADDISON,US,,,,15,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,DoYup Kim,"Yongin-si, Gyeonggi-do",KR,,,,15,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,******* *******,*******,**,,,,15,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Bernard Phua,Singapore,SG,,,,18,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Tero Rahko,Helsinki,FI,,,,18,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Donghee Kang,Seoul,KR,,,,18,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,21,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Markus Mast,Tampere,FI,,,,21,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Sangmin Lee,Seoul,KR,,,,23,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,******* *******,*******,**,,,,23,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,LEADER,Jihun Chang,Seoul,KR,,,,23,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,13,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,13,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Sonyeo Yun,Seoul,KR,,,,13,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,******* *******,*******,**,,,,16,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Гульназ Убасева,Казань,RU,,,,16,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Ying Yi Siow,Singapore,SG,,,,16,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,,,,19,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,20,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,21,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Fumiko Jenkins,"Oceanside, CA",US,,,,21,2
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Helen Lee,Seoul,KR,,,,23,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,24,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534623,Semis,False,FOLLOWER,******* *******,*******,**,,,,25,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Sean Hahm,Singapore,SG,,,,26,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,******* *******,*******,**,,,,27,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,27,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Alia McCutcheon,Vancouver,CA,,,,27,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,,,,27,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,******* *******,*******,**,,,,31,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Willemijn Passtoors,Brisbane,AU,,,,32,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Олег Фомин,Москва,RU,,,,33,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,David Welty,Muncie,US,,,,33,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,33,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Brock Daniels,"Fairfield, ca",US,,,,33,4
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Alexander Bernert,Ratingen,DE,,,,37,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Ahmed Hilali,Kuala Lumpur,MY,,,,38,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,,,,38,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,LEADER,******* *******,*******,**,,,,38,3
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Melissa Parrinello,Singapore,SG,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Melissa Miller,"Acton, MA",US,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Алена Иванова,Москва,RU,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Наталья Миронова,Зеленоград,RU,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Hyekyung RENA Kang,Seoul,KR,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Sol Lee,Seoul,KR,,,,27,6
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Sae-Ra Son,Seoul,KR,,,,33,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Virginie Petricola,Jakarta Selatan,ID,,,,34,
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Yoon Jeong Park,Seoul,KR,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Takako Endo,"Saitama, Saitama",JP,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Annika Ekstrom,Stockholm,SE,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,Alexandra Piepenbrink,San Francisco,US,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,******* *******,*******,**,,,,35,8
+300096840,300096938,WSDC Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,300534622,Prelims,False,FOLLOWER,******* *******,*******,**,,,,35,8
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Henry Chiang,Taipei,TW,******* *******,*******,**,1,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Gabriel Rogers,Setagaya,JP,Haruka Okada,Chiba,JP,2,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Sagara Michiro,Tokyo,JP,Joanna Lam,"Shinjuku City, Tokyo",JP,3,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Jack Huang,New Taipei City,TW,******* *******,*******,**,4,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Anthony Robinski,"Dallas, TX",US,Taehee Lim,Seoul,KR,5,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Seungwoo Yu,Pyeongtaek-si,KR,Rachael Newman,Auckland,NZ,6,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Алена Иванова,Москва,RU,Wan-Ting Hsieh,Taipei,TW,8,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,Tucker Von Holten,San Francisco,US,Laurel Wong,"Irvine, CA",US,9,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534570,Finals,True,LEADER,DONGJE LEE,Seoul,KR,******* *******,*******,**,10,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Inae Kim,Seoul,KR,Yoon Jeong Park,Seoul,KR,11,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Gukrae Jo,Pyeongtaek,KR,Miyeon Yoo,Goyang-si,KR,12,3
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Mandi Frazer,New Hampshire,US,Torin Harthcock,Merrimack,US,12,3
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Gyucheol Jeong,Suwon,KR,******* *******,*******,**,12,3
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,15,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Chinnapa Pattamada,Tokyo,JP,Kanae Kuba,Tokyo,JP,16,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Sae Nakagomi,Tokyo,JP,17,2
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Aleksei Aliapkin,Belgrade,RS,Aleksandra Smirnova,Beograd,RS,17,2
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Lennart Klein,Ingolstadt,DE,Alexandra Pinto,"Saint-Cloud, IDF",FR,19,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Tetsuya Osada,Tokyo,JP,SHINOBU OSADA,Tokyo,JP,20,
+300096840,300096990,Novice/Newcomer Strictly,Strictly Novice,OPEN_COUPLE,300534571,Prelims,False,LEADER,Ryosuke Osawa,"Saitama, Saitama",JP,Takako Endo,"Saitama, Saitama",JP,21,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,Seungsoo Lee,"Asan-si, Chungcheongnam-do",KR,******* *******,*******,**,1,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,Victoria Tso,Taipei,TW,Wan-Ting Hsieh,Taipei,TW,2,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,Aleksei Aliapkin,Belgrade,RS,Natsumi Fukaya,Tokyo,JP,3,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,4,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,Ryosuke Osawa,"Saitama, Saitama",JP,******* *******,*******,**,6,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534580,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,LEADER,******* *******,*******,**,,,,8,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,LEADER,Sean Lee,"San Francisco, CA",US,,,,9,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,LEADER,Ahmed Hilali,Kuala Lumpur,MY,,,,10,2
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,LEADER,******* *******,*******,**,,,,10,2
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Gukrae Jo,Pyeongtaek,KR,,,,8,
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,******* *******,*******,**,,,,9,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,******* *******,*******,**,,,,9,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Alexandra Pinto,"Saint-Cloud, IDF",FR,,,,9,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Mariko Hagiwara,Ibaraki,JP,,,,9,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,2
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Aleksandra Smirnova,Beograd,RS,,,,13,2
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Kayla Maynard,Fort Wayne,US,,,,15,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Takako Endo,"Saitama, Saitama",JP,,,,15,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Bery Montenegro,"Sterling, VA",US,,,,15,4
+300096840,300096994,WSDC Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300534620,Prelims,False,FOLLOWER,Chris Aviva,Shanghai,CN,,,,15,4
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Namwoo Song,Anyang,KR,Haruka Okada,Chiba,JP,1,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Gabriel Rogers,Setagaya,JP,******* *******,*******,**,2,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Anthony Robinski,"Dallas, TX",US,Melissa Parrinello,Singapore,SG,3,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Brian Moothian,"Strasbourg, Grand Est",FR,Szuyu Lin,New Taipei City,TW,4,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Jack Huang,New Taipei City,TW,******* *******,*******,**,5,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Henry Chiang,Taipei,TW,jang kyung hwa,Seoul,KR,6,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Bryan Ching,"Vancouver, BC",CA,KIM YURI,Seoul,KR,7,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Harrison Fang,California,US,Janis Klavins,Taipei,TW,8,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Gyucheol Jeong,Suwon,KR,Catherine Kiss,Hong Kong,HK,9,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Tama Mitchell,Auckland,NZ,Алена Иванова,Москва,RU,10,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Daniel Smith,Auckland,NZ,******* *******,*******,**,11,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534621,Finals,True,LEADER,Florian Ransford,Hesperange,LU,******* *******,*******,**,12,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Inae Kim,Seoul,KR,,,,13,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Татьяна Канева,"Korolyov, МО",RU,,,,13,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Daniela Alonso,"Centro, N.L.",MX,,,,15,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Ting Lu,Taipei,TW,,,,15,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,15,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Jonathan Quek,Singapore,SG,,,,18,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Seungwoo Yu,Pyeongtaek-si,KR,,,,19,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Ahmed Bahajjaj,Singapore,SG,,,,20,4
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,20,4
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Gukrae Jo,Pyeongtaek,KR,,,,20,4
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,DONGJE LEE,Seoul,KR,,,,20,4
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Татьяна Бойкова,Москва,RU,,,,24,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Hans Marasigan,Torrance,US,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Kevin Young,California,US,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,******* *******,*******,**,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Richard Chu,Monterey Park,US,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Tucker Von Holten,San Francisco,US,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Neil Yu,Taipei City,TW,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,******* *******,*******,**,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,******* *******,*******,**,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Alexander Bernert,Ratingen,DE,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Lennart Klein,Ingolstadt,DE,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,LEADER,Mandi Frazer,New Hampshire,US,,,,25,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Willemijn Passtoors,Brisbane,AU,,,,13,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,,,,14,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Виктория Сафронова,Moscow,RU,,,,14,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,,,,14,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Ning Han,Taipei,TW,,,,14,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Cassandra Chong,Singapore,SG,,,,14,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Mina Lee,Seoul,KR,,,,19,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Masumi Seki,OSAKA,JP,,,,20,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Taehee Lim,Seoul,KR,,,,21,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Joanna Lam,"Shinjuku City, Tokyo",JP,,,,21,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Annika Ekstrom,Stockholm,SE,,,,21,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Virginie Petricola,Jakarta Selatan,ID,,,,21,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Laurel Wong,"Irvine, CA",US,,,,21,5
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Любовь Бердникова,Санкт-Петербург,RU,,,,26,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Jenny Bernal,Montebello,US,,,,27,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,******* *******,*******,**,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,******* *******,*******,**,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,******* *******,*******,**,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Amy Woodcock,Sasebo,JP,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Rachael Newman,Auckland,NZ,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Яна Гребенникова,Москва,RU,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Alexandra Piepenbrink,San Francisco,US,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Ji Yeon Ku,Seoul,KR,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534581,Semis,False,FOLLOWER,Niken Niken,Jakarta Selatan,ID,,,,28,9
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Chinnapa Pattamada,Tokyo,JP,,,,37,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,******* *******,*******,**,,,,37,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Bogdan Duran,Bucharest,RO,,,,37,3
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,,,,40,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,******* *******,*******,**,,,,41,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,******* *******,*******,**,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Kjell Inge Gausland,Bergen,NO,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,******* *******,*******,**,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Masaharu Takahashi,Osaka,JP,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Christian Bes,"Gigean, Occitanie",FR,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,******* *******,*******,**,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Paul Denniss,Perth,AU,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Tetsuya Osada,Tokyo,JP,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,LEADER,David Welty,Muncie,US,,,,42,10
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Miyeon Yoo,Goyang-si,KR,,,,37,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Go-Eun Kim,Seoul,KR,,,,37,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Yoon Jeong Park,Seoul,KR,,,,39,
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Sae Nakagomi,Tokyo,JP,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Hwee Meng Yeak,Singapore,SG,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Lucy Ivanova,Moscow,RU,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Zoey Wang,Taipei,TW,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Hyekyung RENA Kang,Seoul,KR,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Kiarash Razaghiaval,Kuala Lumpur,MY,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,11
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,51,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Stefany Lolyta,Jakarta,ID,,,,51,2
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Hisako Aminaka,Osaka,JP,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Alia McCutcheon,Vancouver,CA,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Lisa Tran,Westminster,US,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Kazumi Hoshino,Tokyo,JP,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Fukuyama Ritsuko,Osaka,JP,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Mika Choi,Seoul,KR,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,Anett Soti,Budapest,HU,,,,53,12
+300096840,300096932,WSDC Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300534572,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,53,12
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534582,Finals,True,LEADER,Alexander Bernert,Ratingen,DE,Aya Sugihira,"Koto City, Tokyo",JP,1,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534582,Finals,True,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,2,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534582,Finals,True,LEADER,Tetsuya Osada,Tokyo,JP,******* *******,*******,**,3,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534582,Finals,True,LEADER,Bruno TORRIANI,"Bron, Auvergne-Rhône-Alpes",FR,Kazumi Hoshino,Tokyo,JP,4,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534582,Finals,True,LEADER,Amy Finder,Louisville,US,Masumi Seki,OSAKA,JP,5,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,LEADER,Masaharu Takahashi,Osaka,JP,,,,6,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,LEADER,Christian Bes,"Gigean, Occitanie",FR,,,,7,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,,,,6,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,,,,7,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,Amber Pauley,Sydney,AU,,,,8,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,Fukuyama Ritsuko,Osaka,JP,,,,9,
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
+300096840,300096937,WSDC Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300534573,Prelims,False,FOLLOWER,Hisako Aminaka,Osaka,JP,,,,10,2
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Donghee Kang,Seoul,KR,Ayako Oikawa,Tokyo,JP,1,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,TaeHoon Jun,Seongnam-si,KR,Mira Choi,SEOUL,KR,2,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Anna Danilova,Москва,RU,Татьяна Бойкова,Москва,RU,3,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Seungsoo Lee,"Asan-si, Chungcheongnam-do",KR,Mihyang Shin,"Seongnam-si, Gyeonggi-do",KR,4,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,DoYup Kim,"Yongin-si, Gyeonggi-do",KR,Hyunjoo Chang,Seoul,KR,5,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,******* *******,*******,**,Mindy Choong,Petaling Jaya,MY,6,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Jun Heo,Seoul,KR,Chaeyu Geun,Seoul,KR,7,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Jacob Pernell,Seoul,KR,******* *******,*******,**,8,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Samuel Yeun,Singapore,SG,Emily Anderson,"Aro Valley, Wellington",NZ,9,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534583,Finals,True,LEADER,Brian Moothian,"Strasbourg, Grand Est",FR,Mino Hisaki,"Ota City, Tokyo",JP,10,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Choi Jungjin,seoul,KR,******* *******,*******,**,11,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Victor Hong,Kuala Lumpur,MY,Jungmi Park,Seoul,KR,11,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,Pamela Yeh,Singapore,SG,11,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,******* *******,*******,**,11,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Sangmin Lee,Seoul,KR,Misun Kim,Seoul,KR,15,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Jaehyuk Jung,Seoulsi,KR,******* *******,*******,**,16,2
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Namwoo Song,Anyang,KR,******* *******,*******,**,16,2
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,******* *******,*******,**,KIM YURI,Seoul,KR,18,3
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Kwangil Kim,Seoul,KR,Fumiko Jenkins,"Oceanside, CA",US,18,3
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Rilee Long,Indiana,US,Audra Long,Indiana,US,18,3
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Sean Hahm,Singapore,SG,Yihwa Yoon,Seoul,KR,21,2
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,Янна Жданкина,Санкт-Петербург,RU,21,2
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Олег Фомин,Москва,RU,Алена Иванова,Москва,RU,23,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Joun Young Lee,Namyangju-si,KR,YEONJU CHO,Seoulteugbyeolsi,KR,23,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Alia McCutcheon,Vancouver,CA,YU TAMURA,Tokyo,JP,23,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Gabriel Rogers,Setagaya,JP,Stella Kautzman,Fort Collins,US,23,4
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Sury Salunkhe,Auckland,NZ,Helen Lee,Seoul,KR,27,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Melissa Miller,"Acton, MA",US,Mandi Frazer,New Hampshire,US,28,
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,Lauren Douglas,Christchurch,NZ,29,5
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Noelle Hoeppner,"Frisco, TX",US,Anthony Robinski,"Dallas, TX",US,29,5
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,Татьяна Канева,"Korolyov, МО",RU,29,5
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Hewson Ju,Berkeley,US,Sarah Kwok,California,US,29,5
+300096840,300096991,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,300534624,Prelims,False,LEADER,Sok Hui Tay,Singapore,SG,******* *******,*******,**,29,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Jacob Pernell,Seoul,KR,Ting Lu,Taipei,TW,1,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Anna Danilova,Москва,RU,Iuliana Marcu Dancescu,Bucharest,RO,2,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Janis Klavins,Taipei,TW,Оксана Бойко,Краснодар,RU,3,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,TaeHoon Jun,Seongnam-si,KR,Янна Жданкина,Санкт-Петербург,RU,4,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,Sol Lee,Seoul,KR,5,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Kwangil Kim,Seoul,KR,Marina Kondrateva,Moscow,RU,6,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Joun Young Lee,Namyangju-si,KR,Wan Yu Lin,Taipei,TW,7,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Michael Barreto,Saint Paul,US,Nichole Carder,"Ballwin, MO",US,8,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Jun Heo,Seoul,KR,Emily Anderson,"Aro Valley, Wellington",NZ,9,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Alexandru Marcu Dancescu,Bucharest,RO,Stella Kautzman,Fort Collins,US,10,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Sean Hahm,Singapore,SG,Kanae Kuba,Tokyo,JP,11,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534574,Finals,True,LEADER,Sagara Michiro,Tokyo,JP,Ayako Oikawa,Tokyo,JP,12,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Donghee Kang,Seoul,KR,,,,13,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Hewson Ju,Berkeley,US,,,,14,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,15,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Sangmin Lee,Seoul,KR,,,,16,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Samuel Yeun,Singapore,SG,,,,16,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Melissa Miller,"Acton, MA",US,,,,16,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,DoYup Kim,"Yongin-si, Gyeonggi-do",KR,,,,16,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,******* *******,*******,**,,,,20,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,******* *******,*******,**,,,,21,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Choi Jungjin,seoul,KR,,,,21,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,,,,21,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Jamie Lach,Seoul,KR,,,,21,4
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Victor Hong,Kuala Lumpur,MY,,,,25,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,LEADER,Евгений Талаев,Moscow,RU,,,,26,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Pamela Yeh,Singapore,SG,,,,13,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Gwen Brinsmead,"San Francisco, CA",US,,,,13,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Hyejun Park,Seoul,KR,,,,13,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Sonyeo Yun,Seoul,KR,,,,13,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Jungmi Park,Seoul,KR,,,,13,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Hyunjoo Chang,Seoul,KR,,,,18,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Akane Hashino,Tokyo,JP,,,,19,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Татьяна Канева,"Korolyov, МО",RU,,,,19,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Chaeyu Geun,Seoul,KR,,,,21,3
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,,,,21,3
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Liana Davies,Brisbane,AU,,,,21,3
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Audra Long,Indiana,US,,,,24,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Inae Kim,Seoul,KR,,,,25,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534626,Semis,False,FOLLOWER,Helen Lee,Seoul,KR,,,,25,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,,,,27,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Rilee Long,Indiana,US,,,,28,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,******* *******,*******,**,,,,28,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Sok Hui Tay,Singapore,SG,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Sury Salunkhe,Auckland,NZ,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Thomas Grefsrud,Oslo,NO,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Олег Фомин,Москва,RU,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Jihun Chang,Seoul,KR,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,,,,30,7
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,******* *******,*******,**,,,,37,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Willemijn Passtoors,Brisbane,AU,,,,37,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Alia McCutcheon,Vancouver,CA,,,,39,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,40,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Наталья Миронова,Зеленоград,RU,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Mira Choi,SEOUL,KR,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Mino Hisaki,"Ota City, Tokyo",JP,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Mandi Frazer,New Hampshire,US,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Alison Gibson,San Francisco,US,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Mihyang Shin,"Seongnam-si, Gyeonggi-do",KR,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Daniela Alonso,"Centro, N.L.",MX,,,,27,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Екатерина Чёрная,"Orlovo, МО",RU,,,,38,
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Sae-Ra Son,Seoul,KR,,,,39,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,39,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Mindy Choong,Petaling Jaya,MY,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Eunsook Kim,Seoul,KR,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,YU TAMURA,Tokyo,JP,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Jodie Foreman,"Melbourne, VIC",AU,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Amy Finder,Louisville,US,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Yihwa Yoon,Seoul,KR,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Fumiko Jenkins,"Oceanside, CA",US,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Misun Kim,Seoul,KR,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Young Mi Park,Seoul,KR,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,41,11
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Sarah Kwok,California,US,,,,52,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,LEE SUINGWOO,Seoul,KR,,,,52,2
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Lauren Douglas,Christchurch,NZ,,,,54,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Татьяна Шинкина,Москва,RU,,,,54,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Sewon Kang,Seoul,KR,,,,54,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,54,5
+300096840,300096934,WSDC Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300534625,Prelims,False,FOLLOWER,Torin Harthcock,Merrimack,US,,,,54,5
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Savannah Harris-Read,San Francisco,US,Chase Henry,San Diego,US,1,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Marina Kondrateva,Moscow,RU,Joe Wang,Reading,GB,2,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,******* *******,*******,**,Olivier Yoo,Paris,FR,3,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Carmen Hyunsook Kim,Seoul,KR,Kwangil Kim,Seoul,KR,4,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,******* *******,*******,**,Donghee Kang,Seoul,KR,5,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Sok Hui Tay,Singapore,SG,Yuki Tamura,Tokyo,JP,6,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Morgan Hearrell,Dallas,US,Bernard Phua,Singapore,SG,7,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Ting Lu,Taipei,TW,Easton England,"Frisco, TX",US,8,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Sonyeo Yun,Seoul,KR,Sury Salunkhe,Auckland,NZ,9,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Jamie Lach,Seoul,KR,Anna Danilova,Москва,RU,10,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Anna Suzuki,Tokyo,JP,John Su,Milpitas,US,11,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Krista Vizcarra,Dallas,US,Jun Heo,Seoul,KR,12,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Tally Tam,"Irvine, CA",US,Brian Moothian,"Strasbourg, Grand Est",FR,13,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,******* *******,*******,**,Artem Shapovalov,Москва,RU,14,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523840,Finals,True,FOLLOWER,Jung Kang,Seoul,KR,Kiarash Razaghiaval,Kuala Lumpur,MY,15,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Татьяна Канева,"Korolyov, МО",RU,Sean Gao,Sugar Land,US,16,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Cherise von Mulert,Wellington,NZ,Евгений Талаев,Moscow,RU,17,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Helen Lee,Seoul,KR,Tze Ming Wee,Singapore,SG,18,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,******* *******,*******,**,Peter Yin,San Francisco,US,18,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Sae-Ra Son,Seoul,KR,Sean Hahm,Singapore,SG,20,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Aleksandra Smirnova,Beograd,RS,Aleksey Vorotnikov,Заря,RU,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Emily Anderson,"Aro Valley, Wellington",NZ,Torin Harthcock,Merrimack,US,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Mina Lee,Seoul,KR,Joseph Pacheco,"Santa Clara, CA",US,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Ekaterina Goryanaya,Moscow,RU,DONGJE LEE,Seoul,KR,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Kanae Kuba,Tokyo,JP,Guido von Mulert,Wellington,NZ,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,Joun Young Lee,Namyangju-si,KR,21,6
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,YEONJU CHO,Seoulteugbyeolsi,KR,Willemijn Passtoors,Brisbane,AU,27,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,Anna Novinskaya,Заря,RU,Victor Hong,Kuala Lumpur,MY,27,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,******* *******,*******,**,Augie Leija,Fort Worth,US,27,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300534576,Semis,False,FOLLOWER,LEE SUINGWOO,Seoul,KR,Samuel Yeun,Singapore,SG,30,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Ying Yi Siow,Singapore,SG,Scott Clausen,Auckland,NZ,31,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Ayako Oikawa,Tokyo,JP,Donghee Kang,Seoul,KR,32,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Гульназ Убасева,Казань,RU,Jun Heo,Seoul,KR,33,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Yihwa Yoon,Seoul,KR,Artem Shapovalov,Москва,RU,33,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Pamela Yeh,Singapore,SG,Sury Salunkhe,Auckland,NZ,35,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Misun Kim,Seoul,KR,Kwangil Kim,Seoul,KR,35,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Nina Yershova,Заря,RU,Евгений Талаев,Moscow,RU,35,3
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,******* *******,*******,**,Augie Leija,Fort Worth,US,38,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Joanna Lam,"Shinjuku City, Tokyo",JP,Harrison Fang,California,US,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Яна Гребенникова,Москва,RU,Jaehyuk Jung,Seoulsi,KR,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Janie Deroche,Mobile,US,Sangmin Lee,Seoul,KR,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,Jacob Pernell,Seoul,KR,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Татьяна Бойкова,Москва,RU,Willemijn Passtoors,Brisbane,AU,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Rachael Newman,Auckland,NZ,Hyojin Kim,Seoul,KR,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,SHINOBU OSADA,Tokyo,JP,Peter Yin,San Francisco,US,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Hisako Aminaka,Osaka,JP,Kevin Young,California,US,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Lauren Douglas,Christchurch,NZ,******* *******,*******,**,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Go-Eun Kim,Seoul,KR,Sean Hahm,Singapore,SG,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Sol Lee,Seoul,KR,Alia McCutcheon,Vancouver,CA,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Anastasiya Yuzhakova,Москва,RU,Brian Moothian,"Strasbourg, Grand Est",FR,39,12
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Taehee Lim,Seoul,KR,Ahmed Bahajjaj,Singapore,SG,51,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Fukuyama Ritsuko,Osaka,JP,Anthony Robinski,"Dallas, TX",US,51,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Sae Nakagomi,Tokyo,JP,******* *******,*******,**,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Amber Pauley,Sydney,AU,******* *******,*******,**,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,******* *******,*******,**,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Hyejun Park,Seoul,KR,Aleksei Aliapkin,Belgrade,RS,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Alexandra Piepenbrink,San Francisco,US,Brock Daniels,"Fairfield, ca",US,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Kazumi Hoshino,Tokyo,JP,******* *******,*******,**,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,53,7
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Masumi Seki,OSAKA,JP,Victor Hong,Kuala Lumpur,MY,60,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,Alia McCutcheon,Vancouver,CA,60,2
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Алена Иванова,Москва,RU,Tama Mitchell,Auckland,NZ,62,
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,******* *******,*******,**,Scott Clausen,Auckland,NZ,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Louise Capps,Brisbane City,AU,Роман Степанов,"Kazan, Republic of Tatarstan",RU,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,******* *******,*******,**,Tze Ming Wee,Singapore,SG,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,******* *******,*******,**,Олег Фомин,Москва,RU,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Hwee Meng Yeak,Singapore,SG,Chinnapa Pattamada,Tokyo,JP,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Chaeyu Geun,Seoul,KR,Aleksei Aliapkin,Belgrade,RS,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Stefany Lolyta,Jakarta,ID,Tetsuya Osada,Tokyo,JP,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Melissa Miller,"Acton, MA",US,Hans Marasigan,Torrance,US,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Mira Choi,SEOUL,KR,Paul Denniss,Perth,AU,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Yoon Jeong Park,Seoul,KR,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,63,11
+300096840,300096992,All Korean J&J,All Korean Jack & Jill,RANDOM_COUPLE,300523841,Prelims,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,Дмитрий Устинин,Yerevan,AM,63,11
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Andrew Mullan,Auckland,NZ,Carmen Hyunsook Kim,Seoul,KR,1,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Emmanuelle Bertrand,Lyon,FR,2,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Chase Henry,San Diego,US,Judith Plattner,Berlin,DE,3,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Tze Ming Wee,Singapore,SG,Гульназ Убасева,Казань,RU,4,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Yongmin Choi,Seoulteugbyeolsi,KR,Clara Deiters,Bavaria,DE,5,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Althea Lew,Singapore,SG,6,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Sergey Sirotkin,Lyon,FR,Camille Picano,Lyon,FR,7,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Joseph Pacheco,"Santa Clara, CA",US,Jamie Lach,Seoul,KR,8,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534585,Finals,True,LEADER,Hugo Mouriame,Paris,FR,Anastasiya Yuzhakova,Москва,RU,9,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Gabriel Rogers,Setagaya,JP,Anna Suzuki,Tokyo,JP,10,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,11,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Justin Kereszturi,"Chandler, AZ",US,Mihyang Shin,"Seongnam-si, Gyeonggi-do",KR,12,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Yuki Tamura,Tokyo,JP,Janie Deroche,Mobile,US,13,2
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Guido von Mulert,Wellington,NZ,Ying Yi Siow,Singapore,SG,13,2
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,Minkyu Kang,"Wonju-si, Gangwon-do",KR,15,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Youngwan Kim,Yongin-si,KR,Soyoung Kim,Seoul,KR,16,
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Shimpei Muraoka,ADDISON,US,Hyunhee Lee,Seoul,KR,17,3
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,******* *******,*******,**,Jungeun Youn,Seoul,KR,17,3
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Bernard Phua,Singapore,SG,Louise Capps,Brisbane City,AU,17,3
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Heejun Kim,Seoul,KR,******* *******,*******,**,20,6
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Victor Hong,Kuala Lumpur,MY,ALAMEA NAPUUNOA,TX,US,20,6
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Tero Rahko,Helsinki,FI,Daria Klimovitskaya,Tel Aviv-Yafo,IL,20,6
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,******* *******,*******,**,Sok Hui Tay,Singapore,SG,20,6
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Torin Harthcock,Merrimack,US,Audra Long,Indiana,US,20,6
+300096840,300096995,Advanced Strictly,Advanced Strictly,OPEN_COUPLE,300534577,Prelims,False,LEADER,Jihun Chang,Seoul,KR,semi ahn,Seoul,KR,20,6
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Frank Jiang,San Francisco,US,******* *******,*******,**,1,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,Fernanda Dubiel,Curitiba,BR,2,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,Charline Grossard,PARIS,FR,3,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Marianne Low,Singapore,SG,4,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Ekaterina Wolff,Freiburg,DE,5,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538810,Finals,True,LEADER,Peter Yin,San Francisco,US,Sharon Her,Long Beach,US,6,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Justin Kereszturi,"Chandler, AZ",US,Noelle Hoeppner,"Frisco, TX",US,7,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Yongmin Choi,Seoulteugbyeolsi,KR,Krista Vizcarra,Dallas,US,8,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Olivier Yoo,Paris,FR,Samantha Tan,Singapore,SG,9,2
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Augie Leija,Fort Worth,US,******* *******,*******,**,9,2
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Konstantin Baranov,Москва,RU,Nina Yershova,Заря,RU,11,
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,John Su,Milpitas,US,Outi Salonen,Helsinki,FI,12,4
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,Ekaterina Goryanaya,Moscow,RU,12,4
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,Morgan Hearrell,Dallas,US,12,4
+300096840,300096933,All-star Strictly,All Star Strictly,OPEN_COUPLE,300538820,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,******* *******,*******,**,12,4
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Justin Kereszturi,"Chandler, AZ",US,Althea Lew,Singapore,SG,1,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Masatoshi Okada,Tokyo,JP,Clara Deiters,Bavaria,DE,2,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Yuki Tamura,Tokyo,JP,Charline Grossard,PARIS,FR,3,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Joseph Pacheco,"Santa Clara, CA",US,Anna Suzuki,Tokyo,JP,4,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Andrew Mullan,Auckland,NZ,Samantha Tan,Singapore,SG,5,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Yongmin Choi,Seoulteugbyeolsi,KR,Cherise von Mulert,Wellington,NZ,6,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Hugo Mouriame,Paris,FR,Гульназ Убасева,Казань,RU,7,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Tero Rahko,Helsinki,FI,Camille Picano,Lyon,FR,8,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Tally Tam,"Irvine, CA",US,9,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546240,Finals,True,LEADER,Bernard Phua,Singapore,SG,Jung Kang,Seoul,KR,10,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Sergey Sirotkin,Lyon,FR,,,,11,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Chase Henry,San Diego,US,,,,12,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Brock Daniels,"Fairfield, ca",US,,,,12,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Tze Ming Wee,Singapore,SG,,,,14,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Guido von Mulert,Wellington,NZ,,,,14,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Youngwan Kim,Yongin-si,KR,,,,16,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Ариэл Чёрный,Москва,RU,,,,17,5
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Shimpei Muraoka,ADDISON,US,,,,17,5
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Torin Harthcock,Merrimack,US,,,,17,5
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Min Kyu Kang,Seoul,KR,,,,17,5
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,,,,17,5
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,******* *******,*******,**,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Andrew Ng,Paris,FR,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Andres Cedeno,Cypress,US,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Jonah Deitz,"San Jose, California",US,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Heejun Kim,Seoul,KR,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,LEADER,Markus Mast,Tampere,FI,,,,22,6
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Carmen Hyunsook Kim,Seoul,KR,,,,11,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Daria Klimovitskaya,Tel Aviv-Yafo,IL,,,,11,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,,,,13,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Judith Plattner,Berlin,DE,,,,14,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Anastasiya Yuzhakova,Москва,RU,,,,14,2
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Jamie Lach,Seoul,KR,,,,16,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Emmanuelle Bertrand,Lyon,FR,,,,17,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,3
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,18,3
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Katherine Jin,Minneapolis,US,,,,18,3
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Louise Capps,Brisbane City,AU,,,,21,
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Nina Yershova,Заря,RU,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Janie Deroche,Mobile,US,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Soyoung Kim,Seoul,KR,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Ying Yi Siow,Singapore,SG,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Hyunhee Lee,Seoul,KR,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,******* *******,*******,**,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,Nina Johnson,St Paul,US,,,,22,10
+300096840,300096993,WSDC Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300546250,Prelims,False,FOLLOWER,semi ahn,Seoul,KR,,,,22,10
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546290,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Jula Palenga,Freiburg,DE,1,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546290,Finals,True,LEADER,Frank Jiang,San Francisco,US,Fernanda Dubiel,Curitiba,BR,2,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546290,Finals,True,LEADER,Peter Yin,San Francisco,US,Sharon Her,Long Beach,US,3,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546290,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Savannah Harris-Read,San Francisco,US,4,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546290,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,Ekaterina Wolff,Freiburg,DE,5,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Raphael Ettedgui,Paris,FR,,,,6,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Joe Wang,Reading,GB,,,,7,
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Olivier Yoo,Paris,FR,,,,8,2
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Konstantin Baranov,Москва,RU,,,,8,2
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Hieu Le,Saint Paul,US,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,John Su,Milpitas,US,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Sean Gao,Sugar Land,US,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Augie Leija,Fort Worth,US,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,LEADER,Eric Hung,Minneapolis,US,,,,10,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Danika Dahl,"West Saint Paul, MN",US,,,,6,2
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,******* *******,*******,**,,,,6,2
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Noelle Hoeppner,"Frisco, TX",US,,,,8,3
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,8,3
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Ekaterina Goryanaya,Moscow,RU,,,,8,3
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Krista Vizcarra,Dallas,US,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Kate Mcgregor,Sydney,AU,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Alaina Yee,San Francisco,US,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Morgan Hearrell,Dallas,US,,,,11,7
+300096840,300096935,WSDC All-Star/Champions J&J,All Star Champion Jack & Jill,RANDOM_PARTNER,300546251,Prelims,False,FOLLOWER,Marianne Low,Singapore,SG,,,,11,7

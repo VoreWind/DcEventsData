@@ -1,0 +1,61 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908800,Newcomer J&J Final,True,LEADER,Teodora Dale,Gold Coast,AU,Marianna Joo,Brisbane,AU,1,
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908800,Newcomer J&J Final,True,LEADER,Julia Fowler,Melbourne,AU,Lisa Kavvadias,"Melbourne, VIC",AU,2,
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908800,Newcomer J&J Final,True,LEADER,Nicole Jenner,"Napier, Hawke's Bay",NZ,Heidi Goodman,Brisbane City,AU,3,
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908800,Newcomer J&J Final,True,LEADER,******* *******,*******,**,Teleah Lindenberg,Gold Coast ,AU,4,
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908800,Newcomer J&J Final,True,LEADER,******* *******,*******,**,Sonia Brown,Newcastle,AU,5,
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909031,Newcomer J&J Prelim,False,FOLLOWER,Yoco Nelson,Queensland,AU,,,,8,2
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909031,Newcomer J&J Prelim,False,FOLLOWER,******* *******,*******,**,,,,8,2
+8048580,8044883,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909031,Newcomer J&J Prelim,False,FOLLOWER,Hock Siew Goh,Runcorn,AU,,,,10,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908801,Novice J&J Final,True,LEADER,Georgia Betts,Brisbane,AU,Anjelika Thieves,"Brisbane, QLD",AU,1,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908801,Novice J&J Final,True,LEADER,Jaffa -,"Brisbane, QLD",AU,Emma Pearce,Brisbane,AU,2,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908801,Novice J&J Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908801,Novice J&J Final,True,LEADER,Willemijn Passtoors,Brisbane,AU,Amy Samaranayake,Brisbane,AU,4,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299908801,Novice J&J Final,True,LEADER,Bianca Davis,Sydney,AU,******* *******,*******,**,5,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,LEADER,Jane Alderman,Adelaide,AU,,,,11,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,LEADER,Gabriel Bizcarra,Sydney,AU,,,,12,2
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,LEADER,Jess Mar,Sydney,AU,,,,12,2
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,LEADER,Karen Davison,"Melbourne, Victoria",AU,,,,14,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,LEADER,Hock Siew Goh,Runcorn,AU,,,,15,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,FOLLOWER,Chantelle Elson,Brisbane,AU,,,,11,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,FOLLOWER,Grethe Markussen,Perth,AU,,,,12,2
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,FOLLOWER,Nadine Lindblom,Melbourne,AU,,,,12,2
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,FOLLOWER,Lara Arden,"Brisbane City, QLD",AU,,,,14,
+8048580,8048621,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,299909032,Novice J&J Prelim,False,FOLLOWER,Teodora Dale,Gold Coast,AU,,,,15,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909000,Intermediate Jack & Jill Final,True,LEADER,Tristan Lewis,Brisbane,AU,Bianca Davis,Sydney,AU,1,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909000,Intermediate Jack & Jill Final,True,LEADER,Robert Buehrig,Brisbane,AU,Tracey Neate,"Sydney, NSW",AU,2,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909000,Intermediate Jack & Jill Final,True,LEADER,Joshua Maynard,Brisbane,AU,Georgia Betts,Brisbane,AU,3,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909000,Intermediate Jack & Jill Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Stephanie Brown,Perth,AU,4,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909000,Intermediate Jack & Jill Final,True,LEADER,******* *******,*******,**,Jess Mar,Sydney,AU,5,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,LEADER,Robert Little,Brisbane,AU,,,,10,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,LEADER,Keegan Betts,Brisbane,AU,,,,11,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,LEADER,David Walker,Sydney,AU,,,,12,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,LEADER,******* *******,*******,**,,,,13,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,10,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,FOLLOWER,Chris Pugmire,albany,NZ,,,,11,
+8048580,8045016,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,299909041,Intermediate Jack & Jill Prelim,False,FOLLOWER,Willemijn Passtoors,Brisbane,AU,,,,12,
+8048580,8048622,Advance Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,299909030,Advanced J&J Final,True,FOLLOWER,Charlotte Forster,Auckland,NZ,Mackenzie Sharp,Brisbane,AU,1,
+8048580,8048622,Advance Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,299909030,Advanced J&J Final,True,FOLLOWER,Louise Capps,Brisbane City,AU,Grant Walker,Sydney,AU,2,
+8048580,8048622,Advance Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,299909030,Advanced J&J Final,True,FOLLOWER,Reasmey Tith,Sydney,AU,Chris Schneider,Brisbane (QLD),AU,3,
+8048580,8048622,Advance Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,299909030,Advanced J&J Final,True,FOLLOWER,Dani Cosford,Sydney,AU,Chris Pugmire,albany,NZ,4,
+8048580,8048622,Advance Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,299909030,Advanced J&J Final,True,FOLLOWER,Zachary Skinner,Brisbane,AU,Juan Rando,Perth,AU,5,
+8048580,8045017,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,299909040,All Star J&J Final,True,FOLLOWER,Raushaniya Maksudova,Brisbane,AU,Zachary Skinner,Brisbane,AU,1,
+8048580,8045017,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,299909040,All Star J&J Final,True,FOLLOWER,Madeleine Skinner,Brisbane,AU,Khayree Jones,Sydney,AU,2,
+8048580,8045017,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,299909040,All Star J&J Final,True,FOLLOWER,Emma Collyer,Sydney,AU,Craig Schubert,Adelaide,AU,3,
+8048580,8045017,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,299909040,All Star J&J Final,True,FOLLOWER,Abigail Vogels,"Auckland, Auckland",NZ,Brad Whelan,Gold Coast,AU,4,
+8048580,8045017,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,299909040,All Star J&J Final,True,FOLLOWER,Ely King,"Sydney, NSW",AU,John-Paul Masson,"Artarmon, NSW",AU,5,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299908802,Sophisticated J&J Final,True,LEADER,Robert Buehrig,Brisbane,AU,Emma Collyer,Sydney,AU,1,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299908802,Sophisticated J&J Final,True,LEADER,Craig Schubert,Adelaide,AU,Willemijn Passtoors,Brisbane,AU,2,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299908802,Sophisticated J&J Final,True,LEADER,Juan Rando,Perth,AU,Louise Capps,Brisbane City,AU,3,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299908802,Sophisticated J&J Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Danielle Chojnacki,Brisbane,AU,4,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299908802,Sophisticated J&J Final,True,LEADER,Chris Pugmire,albany,NZ,Chantelle Elson,Brisbane,AU,5,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,LEADER,Anthony Schembri,Sydney,AU,,,,11,
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,LEADER,Michael Lawton,Gold Coast,AU,,,,12,4
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,LEADER,David Walker,Sydney,AU,,,,12,4
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,LEADER,Glen Mangan,"Central Coast, NSW",AU,,,,12,4
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,LEADER,Lance Jenner,Napier,NZ,,,,12,4
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,FOLLOWER,Yoco Nelson,Queensland,AU,,,,11,2
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,FOLLOWER,Lara Arden,"Brisbane City, QLD",AU,,,,11,2
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,FOLLOWER,Lisa Kavvadias,"Melbourne, VIC",AU,,,,13,2
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,FOLLOWER,Cherie Borosh,Sydney,AU,,,,13,2
+8048580,8045019,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,299909042,Sophisticated J&J Prelim,False,FOLLOWER,Sally Young,Brisbane,AU,,,,15,

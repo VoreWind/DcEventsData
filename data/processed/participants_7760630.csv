@@ -1,0 +1,63 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7760630,7761091,Switch Roles,Switch Roles,OPEN_COUPLE,7790820,Финал,True,LEADER,Artem Shapovalov,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,1,
+7760630,7761091,Switch Roles,Switch Roles,OPEN_COUPLE,7790820,Финал,True,LEADER,Игорь Ежов,Самара,RU,Mikhail Kalambet,Москва,RU,2,
+7760630,7761091,Switch Roles,Switch Roles,OPEN_COUPLE,7790820,Финал,True,LEADER,Татьяна Бойкова,Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,3,
+7760630,7761091,Switch Roles,Switch Roles,OPEN_COUPLE,7790820,Финал,True,LEADER,******* *******,*******,**,Александра Воронова,Краснодар,RU,4,
+7760630,7761091,Switch Roles,Switch Roles,OPEN_COUPLE,7790820,Финал,True,LEADER,Сергей Ефремов,Москва,RU,Кристина Якубова,Москва,RU,5,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Анастасия Адамова,Москва,RU,Алексей Артемьев,Москва,RU,1,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Ольга Ким,"Moscow, Moscow",RU,Mikhail Kalambet,Москва,RU,2,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Ксения Борискина,Москва,RU,Mikhail Kalambet,Москва,RU,3,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Vasily Zaytsev,Moscow,RU,Надежда Ехилевская,Москва,RU,4,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Григорий Кочнев,Москва,RU,Yelizaveta Romanova,Зеленоград,RU,5,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Константин Салин,Москва,RU,Aleksandra Kazakova,Moscow,RU,6,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775340,Финал,True,FOLLOWER,Василий Мороко,Москва,RU,Анна Спиридонова,Москва,RU,7,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Aleksandra Kazakova [leader],Москва,RU,Татьяна Киселева,Moscow,RU,8,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Екатерина Коровкина,Москва,RU,Илья Крамаренко,Санкт-Петербург,RU,9,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Mariia Sokolova,Moscow,RU,Pavel Lipatov,Москва,RU,10,2
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Анна Лиокумович,Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,10,2
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Elena Lebedeva,Moscow,RU,Артём Кастелин,Москва,RU,12,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Алёна Абраженина,Moscow,RU,Pavel Lipatov,Москва,RU,13,
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Tina Rybakova,Moscow,RU,Aleksandr Chushkin,Moscow,RU,14,6
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Евгений Талаев,Moscow,RU,Aleksandra Kazakova,Moscow,RU,14,6
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Арина Апетян,Санкт-Петербург,RU,Илья Крамаренко,Санкт-Петербург,RU,14,6
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Наталья Деревянко,Moscow,RU,Илья Крамаренко,Санкт-Петербург,RU,14,6
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Екатерина Охонько,Москва,RU,Артём Кастелин,Москва,RU,14,6
+7760630,7761121,Птенчики (Newcomer + Intermediate),Птенчики Novice Intermediate,PROAM_STRICTLY,7775341,Отборочный,False,FOLLOWER,Tatiana Ratkina,Moscow,RU,Алексей Артемьев,Москва,RU,14,6
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,******* *******,*******,**,Andrey Shenayev,Москва,RU,1,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Aleksandr Chushkin,Moscow,RU,Anastasiia Babakhan,Moscow,RU,2,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Pavel Lipatov,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,3,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Mikhail Kalambet,Москва,RU,Irina Popovichenko,Moscow,RU,4,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Alexander Karasev,Москва,RU,Anna Kondakova,Москва,RU,5,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Yelizaveta Romanova,Зеленоград,RU,Artem Shapovalov,Москва,RU,6,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7777524,Финал,True,FOLLOWER,Anastasiya Yuzhakova,Москва,RU,Artem Shapovalov,Москва,RU,7,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Татьяна Бойкова,Москва,RU,Andrey Shenayev,Москва,RU,8,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Александра Воронова,Краснодар,RU,Dmitrii Fionov,Саратов/Москва,RU,9,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Anna Danilova,Москва,RU,Anna Kondakova,Москва,RU,10,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Анна Спиридонова,Москва,RU,Dmitrii Fionov,Саратов/Москва,RU,11,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Татьяна Киселева,Moscow,RU,Dmitrii Fionov,Саратов/Москва,RU,12,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Илья Крамаренко,Санкт-Петербург,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,13,
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Надежда Ехилевская,Москва,RU,Artem Shapovalov,Москва,RU,14,3
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Алексей Артемьев,Москва,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,14,3
+7760630,7761122,Котятки (Intermediate + All Star),Котятки Intermediate All Star,PROAM_STRICTLY,7791260,Отборочный,False,FOLLOWER,Артём Кастелин,Москва,RU,Irina Popovichenko,Moscow,RU,14,3
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Анна Лиокумович,Москва,RU,Artem Shapovalov,Москва,RU,1,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Татьяна Лопатникова,Тула,RU,Boris Borenko,Обнинск,RU,2,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Зарина Бабаева,Москва,RU,Михаил Ермаков,Рязань,RU,3,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Анна Спиридонова,Москва,RU,Boris Borenko,Обнинск,RU,4,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Кристина Якубова,Москва,RU,Maria Arkhandopulo,Moscow,RU,5,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Валерия Захарчук,Москва,RU,Aleksandr Pchelkin,Москва,RU,6,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Юлия Прокопьева,Москва,RU,Artem Shapovalov,Москва,RU,7,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Елена Кравченко,Саратов,RU,Artem Shapovalov,Москва,RU,8,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7775346,Финал,True,FOLLOWER,Григорий Кочнев,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,9,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Vasily Zaytsev,Moscow,RU,Наталья Миронова,Москва,RU,10,3
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Ольга Ким,"Moscow, Moscow",RU,Михаил Ермаков,Рязань,RU,10,3
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Мария Казакова,"Moscow, Moscow",RU,Михаил Ермаков,Рязань,RU,10,3
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Aleksandra Kazakova,Moscow,RU,Наталья Миронова,Москва,RU,13,4
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Евгений Талаев,Moscow,RU,Maria Arkhandopulo,Moscow,RU,13,4
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Сергей Ефремов,Москва,RU,Natallia Mironova,Mogilev,BY,13,4
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Алена Максенкова,Moscow,RU,Dmitrii Fionov,Саратов/Москва,RU,13,4
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Надежда Ехилевская,Москва,RU,Pavel Kozlov,Moscow,RU,17,
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,******* *******,*******,**,Gulʹnara Arkhipova,Moscow,RU,18,5
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Елена Малоросиянцева,Moscow,RU,Boris Borenko,Обнинск,RU,18,5
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Mariia Sokolova,Moscow,RU,Dmitrii Fionov,Саратов/Москва,RU,18,5
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,******* *******,*******,**,Dmitrii Fionov,Саратов/Москва,RU,18,5
+7760630,7761141,Зайки (Novice + Advanced),Зайки Novice Advanced,PROAM_STRICTLY,7790821,Отборочный,False,FOLLOWER,Aleksandra Kazakova [leader],Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,18,5

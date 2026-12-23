@@ -1,0 +1,1 @@
+# Экраны визуализации DcContests (VIZ_SPEC.md).

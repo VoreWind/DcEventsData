@@ -1,0 +1,139 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Brendan Dunn,Wellington,NZ,Rosie O'Connor,Wellington,NZ,1,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Chuan-Zheng Lee,Auckland,NZ,Holly Gillett,Christchurch,NZ,2,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Perekorangi Herewini-Te Awa,"Hamilton, Waikato Region",NZ,******* *******,*******,**,3,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Dane Williams,Auckland,NZ,Nadiya Tyshetska,Auckland,NZ,4,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Benjamin Stiles,"Miramar, Wellington",NZ,Lily Partington,Wellington,NZ,5,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,******* *******,*******,**,Solana Carpenter,"Auckland, Auckland",NZ,6,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Lauren Douglas,Christchurch,NZ,Aimee Hamilton,Christchurch,NZ,7,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Mark Akula-Gray,Lower Hutt,NZ,Ineke Vas,Auckland,NZ,8,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Alison Gibson,San Francisco,US,Rachael Newman,Auckland,NZ,9,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434703,Finals,True,LEADER,Tim Heere,Auckland,NZ,Ren Pritchard,Wellington,NZ,10,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Lance Jenner,Napier,NZ,Antony Hamer,Auckland,NZ,11,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Corey Jenkins,"Auckland, Auckland",NZ,Tiree Macdonald,Auckland,NZ,12,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Graham Aiken,Auckland,NZ,******* *******,*******,**,13,2
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Melissa Gillespie,Christchurch,NZ,Emily Flynn,Christchurch,NZ,13,2
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Blake Bedford-Palmer,Christchurch,NZ,******* *******,*******,**,15,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Jonathan Mace,Auckland,NZ,Indianna Eirena,"Auckland, Auckland",NZ,16,3
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Tom Gillespie,Christchurch,NZ,******* *******,*******,**,16,3
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Joshua Parkinson,Auckland,NZ,Roberta Welling,Auckland,NZ,16,3
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Ivan Campbell-Collins,Wellington,NZ,******* *******,*******,**,19,
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Michael McLeod,Auckland,NZ,Erin Gatland,Auckland,NZ,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,David Stokes,Auckland,NZ,Jaqlin Van Schalkwyk,Auckland,NZ,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,******* *******,*******,**,HESADI PERERA,Wellington,NZ,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Alysha Akula-Gray,"Camborne, Wellington Region",NZ,******* *******,*******,**,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Daniel Marshall,Auckland,NZ,Caitlin Barnes,Auckland,NZ,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Chris Ward,Christchurch,NZ,Mudit Dalmia,Auckland,NZ,20,7
+300011200,300011243,Novice Strictly,Strictly Novice,OPEN_COUPLE,300434704,Prelims,False,LEADER,Jaimee Thomas,Wellington,NZ,Jamie Kegley,Wellington,NZ,20,7
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Lewis Poulsen,Christchurch,NZ,Yazhini Kandheswari,"Flat Bush, Auckland",NZ,1,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Brendan Dunn,Wellington,NZ,Lily Partington,Wellington,NZ,2,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Lance Jenner,Napier,NZ,******* *******,*******,**,3,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Benjamin Stiles,"Miramar, Wellington",NZ,Melissa Gillespie,Christchurch,NZ,4,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Dane Williams,Auckland,NZ,Nadiya Tyshetska,Auckland,NZ,5,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Perekorangi Herewini-Te Awa,"Hamilton, Waikato Region",NZ,Bryar Waghorn,Christchurch,NZ,6,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,******* *******,*******,**,Tiree Macdonald,Auckland,NZ,7,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Tim Heere,Auckland,NZ,Cara Horisk,Wellington,NZ,8,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Blake Bedford-Palmer,Christchurch,NZ,Solana Carpenter,"Auckland, Auckland",NZ,9,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Tom Gillespie,Christchurch,NZ,Aimee Hamilton,Christchurch,NZ,10,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Chuan-Zheng Lee,Auckland,NZ,Ren Pritchard,Wellington,NZ,11,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434591,Finals,True,LEADER,Mark Akula-Gray,Lower Hutt,NZ,Rachael Newman,Auckland,NZ,12,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Colin Prinn,Auckland,NZ,,,,13,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Shweta Mehta,Brisbane,AU,,,,14,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Graham Aiken,Auckland,NZ,,,,14,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Jonathan Mace,Auckland,NZ,,,,16,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Chris Ward,Christchurch,NZ,,,,16,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Corey Jenkins,"Auckland, Auckland",NZ,,,,16,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Michael McLeod,Auckland,NZ,,,,16,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Bor-Kuan (BK) Song,Auckland,NZ,,,,20,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Robert Chiu,Wellington,NZ,,,,20,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Theo Mommsen,,,,,,22,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Lisa Graydon,England,GB,,,,22,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,LEADER,Joshua Parkinson,Auckland,NZ,,,,22,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Rosie O'Connor,Wellington,NZ,,,,13,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,13,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Holly Gillett,Christchurch,NZ,,,,15,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Annuskha Dunstan,Auckland,NZ,,,,16,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Indianna Eirena,"Auckland, Auckland",NZ,,,,16,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Jayna Lee,Singapore,SG,,,,16,3
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Logan Clarricoats,Palmerston North,NZ,,,,19,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,20,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Patrick Richards,Christchurch,NZ,,,,21,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Erin Gatland,Auckland,NZ,,,,21,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,21,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300440250,Semifinals,False,FOLLOWER,Alexa Patterson,Wellington,NZ,,,,21,4
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,Tom Watson,Melbourne,AU,,,,25,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,Stephen Boswell,Wellington,NZ,,,,26,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,David Stokes,Auckland,NZ,,,,27,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,Daniel Marshall,Auckland,NZ,,,,28,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,******* *******,*******,**,,,,29,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,Jamie Kegley,Wellington,NZ,,,,30,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,LEADER,Keith Stark,Waiterimu,NZ,,,,30,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Brenda Woods,Wellington,NZ,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Jennifer Galbari,"Culver City, CA",US,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Roberta Welling,Auckland,NZ,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Ineke Vas,Auckland,NZ,,,,25,6
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,31,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Emily Flynn,Christchurch,NZ,,,,31,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Becci Shanley,Auckland,NZ,,,,33,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Nathan Finch,"Wigram, Canterbury Region",NZ,,,,34,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,34,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Caitlin Barnes,Auckland,NZ,,,,36,
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Sam Wigram,"Aro Valley, Wellington",NZ,,,,37,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Odele Marie Clark,"Rolleston, Canterbury",NZ,,,,37,2
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Sheena Sadhu,Wellington,NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Jamie Sanson,Wellington,NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Elizabeth Seagle,Christchurch,NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Anita Crawshaw,"Addington, Canterbury",NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,HESADI PERERA,Wellington,NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Jaqlin Van Schalkwyk,Auckland,NZ,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,39,8
+300011200,300011247,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,300434592,Prelims,False,FOLLOWER,Mudit Dalmia,Auckland,NZ,,,,39,8
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Philip Piersol,New Holland,US,Cara Kwan,Auckland,NZ,1,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Robert Veale,Auckland,NZ,Rachel Stuart,Auckland,NZ,2,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Sury Salunkhe,Auckland,NZ,Samantha Pugmire,Auckland,NZ,3,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Antony Hamer,Auckland,NZ,Charlotte Holmes,Auckland,NZ,4,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Michael Poh,Auckland,NZ,Katherine Jin,Minneapolis,US,5,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434707,Finals,True,LEADER,Chris Rupp,Orlando,US,Emily Anderson,"Aro Valley, Wellington",NZ,6,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Keighlee Baker,Christchurch,NZ,Caitlin Solomon,Christchurch,NZ,7,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,Emily Richardson,Auckland,NZ,8,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Mudit Dalmia,Auckland,NZ,Laura Trethewey,Auckland,NZ,9,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Chris Pugmire,albany,NZ,Renee Brown,Hamilton,NZ,10,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Ryan Phillips-Wood,Palmerston North,NZ,******* *******,*******,**,11,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Alex Woodford,Wellington,NZ,******* *******,*******,**,12,
+300011200,300011245,Open Strictly (Advanced+ with Intermediate),Open Strictly Advanced With Intermediate,OPEN_COUPLE,300434708,Prelims,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Shweta Mehta,Brisbane,AU,13,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,James Steel,Christchurch,NZ,Rachel Stuart,Auckland,NZ,1,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Sury Salunkhe,Auckland,NZ,Emily Richardson,Auckland,NZ,2,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Zoe Klomp,Christchurch,NZ,Alison Gibson,San Francisco,US,3,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Michael Poh,Auckland,NZ,Debbie Phang,Christchurch,NZ,4,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Philip Piersol,New Holland,US,Frances Ferguson,Auckland,NZ,5,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Scott Clausen,Auckland,NZ,Jaimee Thomas,Wellington,NZ,6,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Logan Clarricoats,Palmerston North,NZ,******* *******,*******,**,7,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Patrick Richards,Christchurch,NZ,Shweta Mehta,Brisbane,AU,8,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Petre Raynov,Auckland,NZ,Charlotte Holmes,Auckland,NZ,9,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434709,Finals,True,LEADER,Michelle Ye,"Sydney, NSW",AU,Lauren Douglas,Christchurch,NZ,10,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Scott Paynter,Sydney,AU,,,,11,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Ryan Phillips-Wood,Palmerston North,NZ,,,,12,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Neil Strugnell,Auckland,NZ,,,,13,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Alex Woodford,Wellington,NZ,,,,13,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,,,,15,3
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Laura Trethewey,Auckland,NZ,,,,15,3
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Keighlee Baker,Christchurch,NZ,,,,15,3
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Mudit Dalmia,Auckland,NZ,,,,18,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,LEADER,Deepak Ramesh,Auckland,NZ,,,,19,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Antony Hamer,Auckland,NZ,,,,11,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Emily Anderson,"Aro Valley, Wellington",NZ,,,,12,
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Renee Brown,Hamilton,NZ,,,,13,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Robert Veale,Auckland,NZ,,,,13,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Amy Sleeper,"San Diego, CA",US,,,,15,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Alysha Akula-Gray,"Camborne, Wellington Region",NZ,,,,15,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,Chris Pugmire,albany,NZ,,,,17,2
+300011200,300011246,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,300434593,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,2
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Laura Trethewey,Auckland,NZ,1,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Robert Veale,Auckland,NZ,Samantha Pugmire,Auckland,NZ,2,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Chris Rupp,Orlando,US,Cara Kwan,Auckland,NZ,3,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Shanon Coxall-Jones,Auckland,NZ,Keighlee Baker,Christchurch,NZ,4,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Antony Hamer,Auckland,NZ,Zoe Klomp,Christchurch,NZ,5,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Katherine Jin,Minneapolis,US,6,
+300011200,300011244,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,300440251,Finals,True,LEADER,Chris Pugmire,albany,NZ,Caitlin Solomon,Christchurch,NZ,7,

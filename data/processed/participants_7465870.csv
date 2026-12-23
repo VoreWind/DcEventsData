@@ -1,0 +1,123 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7465870,7465995,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071282,Final,True,LEADER,Jess Mar,Sydney,AU,Jaffa -,"Brisbane, QLD",AU,1,
+7465870,7465995,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071282,Final,True,LEADER,Estelle Yeak,Singapore,SG,Esther Lukins,Sydney,AU,2,
+7465870,7465995,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071282,Final,True,LEADER,Chantelle Elson,Brisbane,AU,******* *******,*******,**,3,
+7465870,7465995,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071282,Final,True,LEADER,******* *******,*******,**,Michelle Gao,Sydney,AU,4,
+7465870,7465995,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071282,Final,True,LEADER,Zachary Ng,Ashfield,AU,******* *******,*******,**,5,
+7465870,7465997,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,8071301,Final,True,FOLLOWER,Louise Capps,Brisbane City,AU,Zachary Skinner,Brisbane,AU,1,
+7465870,7465997,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,8071301,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Madeleine Skinner,Brisbane,AU,2,
+7465870,7465997,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,8071301,Final,True,FOLLOWER,Sharon Bradshaw,Brisbane,AU,Zachary Skinner,Brisbane,AU,3,
+7465870,7465997,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,8071301,Final,True,LEADER,Alister Parsons,Sydney,AU,Leanne Landels,Sydney,AU,4,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,******* *******,*******,**,Keighlee Baker,Christchurch,NZ,1,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Bianca Davis,Sydney,AU,Wen Chung,Sydney,AU,2,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Greg Chin,Adelaide,AU,Estelle Yeak,Singapore,SG,3,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Deepak Ramesh,Auckland,NZ,Rachel Stuart,Auckland,NZ,4,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Willemijn Passtoors,Brisbane,AU,Hwee Meng Yeak,Singapore,SG,5,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,John Freeman,Tauranga,NZ,Clarice Luo,Singapore,SG,6,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Quentin Lovett,"Helensvale, QLD",AU,Dan Sun,Brisbane City,AU,7,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Vivien Yeung,Sydney,AU,Jess Mar,Sydney,AU,8,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,Gregory Cowin,Sydney,AU,******* *******,*******,**,9,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071281,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Jaffa -,"Brisbane, QLD",AU,,,,11,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,******* *******,*******,**,,,,11,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Justine Maclean,Melbourne,AU,,,,13,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,David Kirby,Sydney NSW,AU,,,,13,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,******* *******,*******,**,,,,15,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Bor-Kuan (BK) Song,Auckland,NZ,,,,15,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Michael Costas,Tweed Heads South,AU,,,,17,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Clayton Baxter,Bankstown,AU,,,,17,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,LEADER,Don Fuggle,"Cronulla, NSW",AU,,,,17,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Emma Pearce,Brisbane,AU,,,,11,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Sonia Zielinski,Adelaide,AU,,,,12,
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Amy Sleeper,"San Diego, CA",US,,,,13,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,******* *******,*******,**,,,,13,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Tristan Lewis,Brisbane,AU,,,,13,3
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Ren Pritchard,Wellington,NZ,,,,16,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Annemarie Gereis,Sydney,AU,,,,16,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Thomas Reardon,Adelaide,AU,,,,18,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Janice Spike-Porter,Peakhurst,AU,,,,18,2
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Astrid Stanau,hamburg,DE,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Chantelle Elson,Brisbane,AU,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Rena Hirani,Sydney,AU,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Alexia Lennon,Brisbane,AU,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Lucinda Mayne,Gladesville,AU,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Erin Gatland,Auckland,NZ,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,Madhura Killedar,Newcastle,AU,,,,20,9
+7465870,7465998,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8071291,Heats,False,FOLLOWER,******* *******,*******,**,,,,20,9
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Andy Fernandes,Sydney,AU,Rachel Stuart,Auckland,NZ,1,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Michael Poh,Auckland,NZ,Sonia Zielinski,Adelaide,AU,2,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Anthony Schembri,Sydney,AU,Nicole Liu,Sydney,AU,3,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Fiona Raphael,Sydney,AU,4,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,******* *******,*******,**,Louise Capps,Brisbane City,AU,5,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,David Walker,Sydney,AU,Janet Eaton,"Balmain, NSW",AU,6,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Greg Chin,Adelaide,AU,Kate Mcgregor,Sydney,AU,7,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,John Freeman,Tauranga,NZ,Lidia Lucic,Sydney,AU,8,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Robert Little,Brisbane,AU,Janice Spike-Porter,Peakhurst,AU,9,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Thomas Reardon,Adelaide,AU,Justine Maclean,Melbourne,AU,10,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,11,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Michael Costas,Tweed Heads South,AU,Hwee Meng Yeak,Singapore,SG,12,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,******* *******,*******,**,Rena Hirani,Sydney,AU,13,
+7465870,7465994,Sophisticated Jack & Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,8071292,Final,True,LEADER,Clayton Baxter,Bankstown,AU,Tracey Neate,"Sydney, NSW",AU,14,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Antony Hamer,Auckland,NZ,Bianca Davis,Sydney,AU,1,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Thomas Reardon,Adelaide,AU,Jacqui Kao,Melbourne,AU,2,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Michelle Ye,"Sydney, NSW",AU,Emma Keating,Gold Coast,AU,3,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Michael Poh,Auckland,NZ,Janet Eaton,"Balmain, NSW",AU,4,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Andy Fernandes,Sydney,AU,Tracey Neate,"Sydney, NSW",AU,5,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Reasmey Tith,Sydney,AU,Jessica Armstrong,Sydney,AU,6,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Scott Paynter,Sydney,AU,Fiona Raphael,Sydney,AU,7,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Danielle Chojnacki,Brisbane,AU,8,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Chris Reeves,"Campbellfield, VIC",AU,Nicole Liu,Sydney,AU,9,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061021,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Lidia Lucic,Sydney,AU,10,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,Anthony Schembri,Sydney,AU,,,,11,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,12,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,Robert Little,Brisbane,AU,,,,13,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,David Walker,Sydney,AU,,,,14,3
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,******* *******,*******,**,,,,14,3
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,LEADER,Francis Flores,"Blackburn North, VIC",AU,,,,14,3
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,FOLLOWER,Willemijn Passtoors,Brisbane,AU,,,,11,
+7465870,7465999,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8061022,Heats,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,12,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Zachary Skinner,Brisbane,AU,William Wu,Sydney,AU,1,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Louise Capps,Brisbane City,AU,Nathan Walsh,Sydney,AU,2,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Charlotte Forster,Auckland,NZ,Anh Kiet Nguyen,Sydney,AU,3,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Reasmey Tith,Sydney,AU,William Wu,Sydney,AU,4,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Craig Schubert,Adelaide,AU,Anh Kiet Nguyen,Sydney,AU,5,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Nicole Rebic,"Sydney, NSW",AU,Nathan Walsh,Sydney,AU,6,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Dani Cosford,Sydney,AU,Grant Walker,Sydney,AU,7,
+7465870,7465993,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8061023,Final,True,FOLLOWER,Samantha Pugmire,Auckland,NZ,Ely King,"Sydney, NSW",AU,8,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Emma Collyer,Sydney,AU,Zachary Skinner,Brisbane,AU,1,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Madeleine Skinner,Brisbane,AU,John-Paul Masson,"Artarmon, NSW",AU,2,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Kylie Fisher,"Gold Coast, QLD",AU,Craig Schubert,Adelaide,AU,3,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Abigail Vogels,"Auckland, Auckland",NZ,Khayree Jones,Sydney,AU,4,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Raushaniya Maksudova,Brisbane,AU,John-Paul Masson,"Artarmon, NSW",AU,5,
+7465870,7466020,Allstar Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8071283,Final,True,FOLLOWER,Ely King,"Sydney, NSW",AU,Anthony Truong,Sydney,AU,6,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Quentin Lovett,"Helensvale, QLD",AU,Emma Pearce,Brisbane,AU,1,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Willemijn Passtoors,Brisbane,AU,Alexia Lennon,Brisbane,AU,2,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,******* *******,*******,**,Jess Mar,Sydney,AU,3,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,******* *******,*******,**,Clarice Luo,Singapore,SG,4,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Alister Parsons,Sydney,AU,******* *******,*******,**,5,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Deepak Ramesh,Auckland,NZ,Harshi Sisodia,Auckland,NZ,6,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,John Freeman,Tauranga,NZ,Wen Chung,Sydney,AU,8,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Michael Costas,Tweed Heads South,AU,Hwee Meng Yeak,Singapore,SG,9,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Jaffa -,"Brisbane, QLD",AU,Chantelle Elson,Brisbane,AU,10,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Clayton Baxter,Bankstown,AU,Sonia Zielinski,Adelaide,AU,11,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Zachary Ng,Ashfield,AU,Esther Lukins,Sydney,AU,12,
+7465870,7465990,Novice Strictly,Strictly Novice,OPEN_COUPLE,8071280,Final,True,LEADER,Vivien Yeung,Sydney,AU,Rena Hirani,Sydney,AU,13,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Andy Fernandes,Sydney,AU,Jessica Armstrong,Sydney,AU,1,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Thomas Reardon,Adelaide,AU,Bianca Davis,Sydney,AU,2,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Chris Reeves,"Campbellfield, VIC",AU,Jacqui Kao,Melbourne,AU,3,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Kim Pear,Brisbane,AU,Danielle Chojnacki,Brisbane,AU,4,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Antony Hamer,Auckland,NZ,Emma Keating,Gold Coast,AU,5,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Michael Poh,Auckland,NZ,Fiona Raphael,Sydney,AU,6,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Estelle Yeak,Singapore,SG,7,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Anthony Schembri,Sydney,AU,Tracey Neate,"Sydney, NSW",AU,8,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Lidia Lucic,Sydney,AU,9,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,David Walker,Sydney,AU,Sharon Bradshaw,Brisbane,AU,10,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Robert Little,Brisbane,AU,Dan Sun,Brisbane City,AU,11,
+7465870,7465996,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,8071290,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Ingrid van der Aa,Sydney,AU,12,
+7465870,7465991,Advanced/All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,8071300,Final,True,LEADER,Zachary Skinner,Brisbane,AU,Louise Capps,Brisbane City,AU,1,
+7465870,7465991,Advanced/All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,8071300,Final,True,LEADER,Craig Schubert,Adelaide,AU,Abigail Vogels,"Auckland, Auckland",NZ,2,
+7465870,7465991,Advanced/All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,8071300,Final,True,LEADER,Nathan Walsh,Sydney,AU,Ely King,"Sydney, NSW",AU,3,
+7465870,7465991,Advanced/All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,8071300,Final,True,LEADER,Grant Walker,Sydney,AU,Raushaniya Maksudova,Brisbane,AU,4,
+7465870,7465991,Advanced/All-Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,8071300,Final,True,LEADER,Anh Kiet Nguyen,Sydney,AU,Reasmey Tith,Sydney,AU,5,

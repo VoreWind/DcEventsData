@@ -1,0 +1,193 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Marius Unhjem Andersen,Ottestad,NO,Rasa Keleryte,Inderøy,NO,1,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Marcin Adamczyk,Kraków,PL,Tiril Sofie Rattsø Fasting,Ottestad,NO,2,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Thomas Hansen,Brønnøysund,NO,Munah Abdul-Rauf,"Romsey, Hampshire ",GB,3,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Fred Larsen,Borgenhaugen,NO,Helena Engborg,Tranås,SE,4,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Eirik Haugdal,OSLO,NO,Maria Kristine Valan,Brønnøysund,NO,5,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Nicolas Parow,Oslo,NO,Caroline Revtorp,Helsingborg,SE,6,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Vegard Grønvold,Stange,NO,Anita Lekanger,Bodø,NO,7,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243010,Final,True,LEADER,Ole Aas Skalnes,Brønnøysund,NO,Lena Olausson,Ljungskile,SE,8,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Sigurd Lund,Bodø,NO,,,,9,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Krystian Dowolski,Warsaw,PL,,,,10,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Knut Wegner Hausken Bævre,OSLO,NO,,,,11,5
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Øyvind Brekke,Songdalen,NO,,,,11,5
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Mark Mccormack,Surrey,GB,,,,11,5
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Anders Mæhlum,Nesodden,NO,,,,11,5
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,LEADER,Tomasz Ferfecki,Kraków,PL,,,,11,5
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,FOLLOWER,Hilde Setvik,Bodø,NO,,,,9,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,FOLLOWER,Karina Eriksen,Mosjøen,NO,,,,10,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,FOLLOWER,Eva Johanne Pedersen,Brønnøysund,NO,,,,11,
+5356001,5377761,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243011,Prelims,False,FOLLOWER,Monika Kaminska,Kraków,PL,,,,12,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Henrik Olund,Piteå,SE,Inga Renate Dolmen Wirkola,Trondheim ,NO,1,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Ruben Bø,Oslo,NO,Malin Kardell,Stockholm,SE,2,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Mateusz Krupa,Krakow,PL,Tonje Marie Tekle,Oslo,NO,3,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Aleksander Kristiansen,Stjørdal,NO,Anna Brattgard,Gothenburg,SE,4,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Kastytis Pucilauskas,"Hylla, Trøndelag",NO,Karolina Jaksik,Aachen,DE,5,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Sandra Alefsen,Zurich,CH,Janette Fox,Surrey,GB,6,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,******* *******,*******,**,Benedicte Moldestad Knudsen,Bergen,NO,7,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Hakon Nilsen,Bergen,NO,******* *******,*******,**,8,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,******* *******,*******,**,Raluca Florinca,Timisoara,RO,9,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Henrik Qvigstad,Oslo,NO,My Tien Diep,Oslo,NO,10,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Mark Abraham,Bromma,SE,Elisabeth Stranne,Floda,SE,11,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Oleg Ievtushok,Oslo,NO,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,12,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Patrik Lindgren,Östersund,SE,Laila Skudite,Riga,LV,13,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,Øystein Ingebrigtsen,Oslo,NO,Victoria Isaksen,Storslett,NO,14,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243012,Final,True,LEADER,******* *******,*******,**,Heli Korhonen,Vantaa,FI,15,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Frode Nordfjellmark,Brønnøysund,NO,,,,16,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Erik Molander Ott,Bergen,NO,,,,17,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Ori Ziv,Tel-Aviv,IL,,,,18,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Erlend Søhoel,Oslo,NO,,,,19,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Hong-Dang Lam,Trondheim,NO,,,,19,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Snorre Nicolaisen,Brønnøysund,NO,,,,19,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Geir Erling Hansen,Skage,NO,,,,19,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Daniel Laubscher,Zuerich,CH,,,,23,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,LEADER,Andreas Hammar,Trondheim,NO,,,,23,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Line Beate Fremstad,Oslo,NO,,,,16,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Наталья Лазарева,Москва,RU,,,,17,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Diana-Cristina Iancu,Oslo,NO,,,,18,5
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Maria Brask Sanengen,Oslo,NO,,,,18,5
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Tina Nordengen Dysthe,Sandvika,NO,,,,18,5
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Unn Haraldsvik,Sømna,NO,,,,18,5
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Karolina Gabara,Warszawa,PL,,,,18,5
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Stefana Popa,Bergen op Zoom,NO,,,,23,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6251410,Semis,False,FOLLOWER,Léa Dannenmuller,Oslo,NO,,,,23,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Antero Seppanen,Kaarina,FI,,,,25,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Jimmie Stranne,Ljung,SE,,,,26,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Tuukka Norri,Helsinki,FI,,,,27,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Gregar Bakka,Oslo,NO,,,,27,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Tony Pederson,"Chesham , buckinghamshire",GB,,,,29,3
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Kenneth Nilsson,Älvsbyn,SE,,,,29,3
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,bjørn Jacobsen,,,,,,29,3
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Christian Johansen,Oslo,NO,,,,32,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Michael Lunderbye,Jaren,NO,,,,33,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Ole Isaksen,Storslett,NO,,,,33,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Pawel Walczak,Zürich,CH,,,,33,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,LEADER,Oscar Silver,Göteborg,SE,,,,33,4
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Hilde Thoresen,Oslo,NO,,,,25,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Cathrine Egeriis Søndberg,Oslo,NO,,,,25,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Charlotte Eide,Bergen,NO,,,,27,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Alice Delamare,Toulouse,FR,,,,27,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Regine Drange Eriksen,Bergen,NO,,,,29,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Terri Connor,Chesham,GB,,,,29,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Elin Brandser Braten,Vestby,NO,,,,31,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Hilde Kristin Solum Hansen,Skage,NO,,,,31,2
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,paula arvidsson,Umeå,SE,,,,33,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Carina Plars,Bålsta,SE,,,,34,
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Sylvie RESZITNYK,Pardines,FR,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Vivian Stegen Jacobsen,Bergen,NO,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Katja Puhakka,Oulu,FI,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,******* *******,*******,**,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Inga Lisa Axman Sara,Östersund,SE,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Jannicke Frantzen,Bergen,NO,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Susanna Kivilgim,Öjebyn,SE,,,,35,8
+5356001,5377762,Novice Jack-n-Jill,Jack & Jill Novice,RANDOM_PARTNER,6243013,Prelims,False,FOLLOWER,Sofia Neata,Zurich,CH,,,,35,8
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Armand Buisson,Paris,FR,Anja Riste,Lomen,NO,1,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Rickard Knutsson,Östersund,SE,My Hanh Tu,Oslo,NO,2,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Petter Fossheim,Bergen,NO,Terhi Vuovirta,Turku,FI,3,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Roar Bakken Stovner,Oslo,NO,Manxi Ye,Gothenburg,SE,4,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,rodolphe ASSE,ISSY LES MOULINEAUX,FR,Hanna Vammeljoki,Helsinki,FI,5,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,******* *******,*******,**,Tee Karweni,Uxbridge,GB,6,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Lauri Laitinen,Espoo,FI,Emmi Viinamaki,Helsinki,FI,7,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Johan Tornqvist,Gothenburg,SE,Sigri Krogset,Trondheim,NO,8,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Andrei Purdea,Timisoara,RO,Minttu Raudasoja Heinola,Jyväskylä,FI,9,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Remy FLIPO,Annecy,FR,Евгения Третьякова,Киев,UA,10,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Ruben Fagerli,Oslo,NO,Hanne Kile Andersen,Trondheim,NO,11,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243014,Final,True,LEADER,Jonas Nicklas,Gothenburg,SE,Izabela Szewczyk,Krakow,PL,12,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Adrien Sulpice,Zürich,CH,,,,13,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Benjamin Folch,Toulouse,FR,,,,14,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Ketil Aukrust,Nordre Follo,NO,,,,15,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Chris Counts,Las Vegas,US,,,,16,2
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Thomas Grefsrud,Oslo,NO,,,,16,2
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Yuval Yaary,Vienna,AT,,,,18,2
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Paul Abbott,Surrey,GB,,,,18,2
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Tapani Hasa,Tavinsalmi,FI,,,,20,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Jon Erik Solas,Oslo,NO,,,,20,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Jakob Bjerkemo,Linköping,SE,,,,20,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,LEADER,Mattias Plars,Stockholm,SE,,,,20,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Pauline Alvarez,Paris,FR,,,,13,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Valerie Freund,Paris,FR,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Laila Aarmo,Oslo,NO,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Agnes Ylva Eraker,Oslo,NO,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Ida Israelsson,Stockholm,SE,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,CJ Marley,Exeter,GB,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Noemie Bonnin,Paris,FR,,,,14,7
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Anne Lill Lyssand,Os,NO,,,,21,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Hanna Kiminki,-,FI,,,,22,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Nina Kjellstrøm,Trondheim,NO,,,,23,
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Bente Hjellum Syvertsen,Rælingen,NO,,,,24,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Diana Snell,Bournemouth,GB,,,,24,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,******* *******,*******,**,,,,24,4
+5356001,5377763,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6243015,Prelims,False,FOLLOWER,Frøydis Rønning,Oslo,NO,,,,24,4
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6243016,Final,True,LEADER,Gyuri Dorko,Zurich,CH,Florence Déhais,Zürich,CH,1,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6243016,Final,True,LEADER,Nir David,Nahariya,IL,Louise Øyen,Oslo,NO,2,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6243016,Final,True,LEADER,Tom-Elbin Bendheim,Trondheim,NO,Celine Justis,Toulouse,FR,3,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6243016,Final,True,LEADER,Florian Lemoine,Paris,FR,Anne-Riina Hurskainen,Tavinsalmi,FI,4,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6243016,Final,True,LEADER,Jon Andre Haugen,Oslo,NO,Christelle Ouvrard,Paris,FR,5,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,LEADER,Vincent Lallemand,Toulouse,FR,,,,6,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,LEADER,Arnab Kumar Datta,Oslo,NO,,,,7,2
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,LEADER,Eric Daniel,Stokke,NO,,,,7,2
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,LEADER,Jon-Arne Pedersen,Oslo,NO,,,,9,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,LEADER,Kenneth Sætereng,Tønsberg,NO,,,,10,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,FOLLOWER,svetlana sukhushina,Kiev,UA,,,,6,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,FOLLOWER,Svetlana Chernysheva,Oslo,NO,,,,7,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,FOLLOWER,Paulina Gorka,Kraków,PL,,,,8,
+5356001,5377764,Advanced Jack-n-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6251411,Prelims,False,FOLLOWER,Anna Lewis,London,GB,,,,9,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Pavel Katunin,Moscow,RU,Karin Kakun,Tel Aviv,IL,1,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Raphael Ettedgui,Paris,FR,Phoenix Grey,Portland,US,2,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Rolf Hegrand,Oslo,NO,Cynthia Grosbois,Villenave-d'Ornon,FR,3,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Renars Sirotins,Riga,LV,Oceane Even,Toulouse,FR,4,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Antoine Duvocelle,Toulouse,FR,Benedikte Østbø Sørensen,Oslo,NO,5,
+5356001,5377765,All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,6243017,Final,True,LEADER,Dwight Clark,Houston,US,Trine Nordkvelle,Oslo,NO,6,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Armand Buisson,Paris,FR,Noemie Bonnin,Paris,FR,1,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Petter Fossheim,Bergen,NO,Anne Lill Lyssand,Os,NO,2,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Ruben Bø,Oslo,NO,My Hanh Tu,Oslo,NO,3,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Lauri Laitinen,Espoo,FI,Emmi Viinamaki,Helsinki,FI,4,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Ruben Fagerli,Oslo,NO,Léa Dannenmuller,Oslo,NO,5,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,rodolphe ASSE,ISSY LES MOULINEAUX,FR,Izabela Szewczyk,Krakow,PL,6,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Andrei Purdea,Timisoara,RO,Raluca Florinca,Timisoara,RO,8,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Aleksander Kristiansen,Stjørdal,NO,My Tien Diep,Oslo,NO,9,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243018,Final,True,LEADER,Henrik Qvigstad,Oslo,NO,******* *******,*******,**,10,
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Remy FLIPO,Annecy,FR,Malin Kardell,Stockholm,SE,11,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Roar Bakken Stovner,Oslo,NO,Agnes Ylva Eraker,Oslo,NO,11,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,James Edwards,Glos ,GB,Manxi Ye,Gothenburg,SE,13,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Ketil Aukrust,Nordre Follo,NO,Tonje Marie Tekle,Oslo,NO,13,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Yuval Yaary,Vienna,AT,Minttu Raudasoja Heinola,Jyväskylä,FI,15,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Benjamin Folch,Toulouse,FR,Alice Delamare,Toulouse,FR,15,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Jonas Nicklas,Gothenburg,SE,Therese Andersson,Borås,SE,17,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Mark Abraham,Bromma,SE,Ida Israelsson,Stockholm,SE,17,2
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Oleg Ievtushok,Oslo,NO,Diana-Cristina Iancu,Oslo,NO,19,4
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Henrik Olund,Piteå,SE,Susanna Kivilgim,Öjebyn,SE,19,4
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Thomas Hansen,Brønnøysund,NO,Karina Eriksen,Mosjøen,NO,19,4
+5356001,5377766,Novice/Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,6243022,Prelims,False,LEADER,Patrik Lindgren,Östersund,SE,Евгения Третьякова,Киев,UA,19,4
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Rolf Hegrand,Oslo,NO,Karin Kakun,Tel Aviv,IL,1,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Nir David,Nahariya,IL,Martine Fjeldstad Sætereng,Tønsberg,NO,2,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Florian Lemoine,Paris,FR,Oceane Even,Toulouse,FR,3,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Raphael Ettedgui,Paris,FR,Celine Justis,Toulouse,FR,4,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Renars Sirotins,Riga,LV,Paulina Gorka,Kraków,PL,5,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Arnab Kumar Datta,Oslo,NO,Louise Øyen,Oslo,NO,6,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Kenneth Sætereng,Tønsberg,NO,Anja Riste,Lomen,NO,7,
+5356001,5364548,Advanced/All-Star Strictly Swing,Advanced All Star Strictly Swing,OPEN_COUPLE,6243019,Final,True,LEADER,Eric Daniel,Stokke,NO,Valerie Freund,Paris,FR,8,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Nir David,Nahariya,IL,Marina Motronenko,Moscow,RU,1,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,KP Rutland,"Houston, TX",US,Hanna Vammeljoki,Helsinki,FI,2,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Chris Counts,Las Vegas,US,Anja Riste,Lomen,NO,3,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Antoine Duvocelle,Toulouse,FR,Hugo Miguez,Clearwater,US,4,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Eric Daniel,Stokke,NO,Benedikte Østbø Sørensen,Oslo,NO,5,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Hakon Nilsen,Bergen,NO,Phoenix Grey,Portland,US,6,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,rodolphe ASSE,ISSY LES MOULINEAUX,FR,Noemie Bonnin,Paris,FR,7,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Petter Fossheim,Bergen,NO,Anna Lewis,London,GB,8,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Jon Andre Haugen,Oslo,NO,Наталья Лазарева,Москва,RU,9,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243020,Final,True,LEADER,Lauri Laitinen,Espoo,FI,Nina Kjellstrøm,Trondheim,NO,10,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Pavel Katunin,Moscow,RU,Sylvie RESZITNYK,Pardines,FR,11,2
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Erik Molander Ott,Bergen,NO,Irina Puzanova,Санкт-Петербург,RU,11,2
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Ruben Bø,Oslo,NO,Anne Lill Lyssand,Os,NO,13,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Yuval Yaary,Vienna,AT,Tee Karweni,Uxbridge,GB,14,2
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,******* *******,*******,**,Christelle Ouvrard,Paris,FR,14,2
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Benjamin Folch,Toulouse,FR,Janette Fox,Surrey,GB,16,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,bjørn Jacobsen,,,Ida Israelsson,Stockholm,SE,17,
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Michael Lunderbye,Jaren,NO,Celine Justis,Toulouse,FR,18,5
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Andreas Hammar,Trondheim,NO,Tina Nordengen Dysthe,Sandvika,NO,18,5
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Gregar Bakka,Oslo,NO,Alice Delamare,Toulouse,FR,18,5
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Mark Abraham,Bromma,SE,Valerie Freund,Paris,FR,18,5
+5356001,5420183,"All European Avalanche Jack""n""jill",All European Avalanche Jack & Jill,RANDOM_COUPLE,6243021,Prelims,False,LEADER,Thomas Hansen,Brønnøysund,NO,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,18,5

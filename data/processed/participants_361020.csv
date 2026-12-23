@@ -1,0 +1,107 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Mikael Olsson,Knislinge,SE,Charlotte Sofie Stalnacke,Kungsängen,SE,1,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Guy Reiner,Haifa,IL,Lotta Trinse,Växjö,SE,2,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Johan Alteir Tuvesson,dhdgfhdf,AF,Pernilla Maatta,Kiruna,SE,3,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Magnus Johansson,Svensbyn,SE,Susanne Johansson,Gothenburg,SE,4,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Bjorn Henriksson,Kiruna,SE,Carola Kolenda,Huddinge,SE,5,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Andrei Terentyev,Valencia,ES,Lena Vikberg,Piteå,SE,6,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Martin Bjurefors,Enskededalen,SE,Ulla Hallberg,Stockholm,SE,7,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Tony Hjorth,Gävle,SE,Maria Jonsson,-,SE,8,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Fredrik Arbin,Stockholm,SE,Fransisca Eriksson,Ystad,SE,9,
+361020,361060,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390685,Finals,True,LEADER,Daniel Brinck,Solna,SE,Helena Nordegren,Nacka,SE,10,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Miquel Menendez,Perafort,ES,Hanna Demerud,Gothenburg,SE,1,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Magnus Borg,Norrköping,SE,Hilma Kiuru,Helsinki,FI,2,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Carl Boije,Västerås,SE,Maria Hentzel,Stockholm,SE,3,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Joakim Eriksson,Boda Kyrkby,SE,Hannah Norrgard,Göteborg,SE,4,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Robert Edman,Stockholm,SE,Hanne Kile Andersen,Trondheim,NO,5,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Mathias Junhammar,Gothenburg,SE,Elin Grafstrom,Hässelby,SE,6,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Benjamin Hering,Alingsås,SE,Kirsi Tolonen,Turku,FI,7,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Nicklas Fyhr,Sundsvall,SE,Ayrles Brandao,Fortaleza,BR,8,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Fredrik Wallin,Uppsala,SE,Sara Gunnarsson,Umeå,SE,9,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,390684,Finals,True,LEADER,Jakob Bjerkemo,Linköping,SE,Sara Ostlund,Stockholm,SE,10,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Par-Olov Soderman,Järfälla,SE,,,,11,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Ulf Gustafsson,Kungsängen,SE,,,,12,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Jøran Melby,Nuneaton,GB,,,,12,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Petri Kannisto,Tampere,FI,,,,12,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Andreas Launila,Stockholm,SE,,,,15,2
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Frode Sti,Molde,NO,,,,15,2
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Peter Li,Älvsjö,SE,,,,17,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Raam Mleczkovicz,Göteborg,SE,,,,18,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Kacper Skup Prochownik,Stockholm,SE,,,,18,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,LEADER,Albin Ohman,Umeå,SE,,,,18,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Jeannette Gredvall,Stockholm,SE,,,,11,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Anna Krohwinkel,Stockholm,SE,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Veronika Langmo,Oslo,NO,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Nanna Niklasson,Stenungsund,SE,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Anna Morgansdotter,Umeå,SE,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Annika Gyllenberg,Lidingö,SE,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Fredrika Tumlare,Johanneshov,SE,,,,12,6
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Sanna Andersson,Linköping,SE,,,,18,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Jennifer Ritzen,Tranås,SE,,,,19,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Anna Qvarfordt,Lidingö,SE,,,,19,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391816,Semifinals,False,FOLLOWER,Felicia Magnusson,Falun,SE,,,,19,3
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Malin Soderling,Örebro,SE,,,,22,5
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Kristina Schorling,Norrköping,SE,,,,22,5
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Anna Halldorf,Nacka,SE,,,,22,5
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Mari Christine Eriksen,Trondheim,NO,,,,22,5
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Gabriela Velasquez,Örebro,SE,,,,22,5
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Anna Torngren,Sundsbruk,SE,,,,27,2
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Anna-Karin Boman,Tierp,SE,,,,27,2
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Emma Andersson,Göteborg,SE,,,,29,
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Karin Oscander,Lindome,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Linnea Kjeldgard,Älvsjö,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Charlotte Sofie Stalnacke,Kungsängen,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Maria Lonnqvist,Skruv,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Anna Skoog,Djursholm,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Lehong Yang,Oslo,NO,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Anita Olsson,Lindome,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Carolina Pohl,Farsta,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Elona Brage,Tel Aviv Region,IL,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Carina Plars,Bålsta,SE,,,,30,11
+361020,361026,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,391815,Prelims,False,FOLLOWER,Ida Hemmingby,Trondheim,NO,,,,30,11
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Jon-Arne Pedersen,Oslo,NO,Anastasia Sidko,Bat Yam,IL,1,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Ариэл Черный,Москва,RU,Алеся Ковалева,Poznań,PL,2,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Michael Schrimshaw,Pinner,GB,Jennie Davidsson,Kalix,SE,3,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Jose Illanes,BÅLSTA,SE,Verena Guschal,Freiburg,DE,4,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Daniel Olsson,Hässelby,SE,Екатерина Чёрная,"Orlovo, МО",RU,5,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Odd Vesterli,Stockholm,SE,Felicia Bylund,Stockholm,SE,6,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Anton Persson,Umeå,SE,Erika Hernborg,Stockholm,SE,7,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Jon Andre Haugen,Oslo,NO,Jennie Spanning,Trondheim,NO,8,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Joe Wang,Reading,GB,Magdalena Thelander,Stockholm,SE,9,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Pontus Nordin,Umeå,SE,Annika Valimaa,Oulu,FI,10,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,390683,Finals,True,LEADER,Mark Drew,hampshire,GB,Ida Israelsson,Stockholm,SE,11,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Jonas Nicklas,Gothenburg,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Dennis Andersen,Enköping,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Claes Laine,Västerås,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Daniel Fredriksson,Göteborg,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,John Ekare,Stockholm,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Egil Mannerheim,Stockholm,SE,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Arnab Kumar Datta,Oslo,NO,,,,12,7
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Neil Mayes,Southampton ,GB,,,,19,
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Eric Falconer,Simi Valley,US,,,,20,4
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Andreas Sigas,Linköping,SE,,,,20,4
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Shachar Sapir,Ramat Ishay,IL,,,,20,4
+361020,361068,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,391817,Prelims,False,LEADER,Teemu Lujala,Tampere,FI,,,,20,4
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Shani Harpak,Tel Aviv,IL,Ibirocay Regueira,Stockholm,SE,1,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Hanna Ojanaho,Turku,FI,Ville Immonen,Oulu,FI,2,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Benedikte Østbø Sørensen,Oslo,NO,Jason Sun,Tromsø,NO,3,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Matilda Tuomela,Tyresö,SE,Thomas Bachmann,Munich,DE,4,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Hanna Persson,Uppsala,SE,Thomas Bachmann,Munich,DE,5,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Elva Arnadottir,Stockholm,SE,Gyuri Dorko,Zurich,CH,6,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Jenny Laine,Västerås,SE,Dirk Haage,Munich,DE,7,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Ardena Gojani,Ås,NO,Johan Umefjord,Hägersten,SE,8,
+361020,361064,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,390682,Finals,True,FOLLOWER,Julia Illanes,Stockholm,SE,Niklas Johansson,Uppsala,SE,9,
+361020,361062,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,390680,Finals,True,LEADER,Joakim Eriksson,Boda Kyrkby,SE,Felicia Magnusson,Falun,SE,1,
+361020,361062,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,390680,Finals,True,LEADER,Magnus Borg,Norrköping,SE,Kristina Schorling,Norrköping,SE,2,
+361020,361062,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,390680,Finals,True,LEADER,Mathias Junhammar,Gothenburg,SE,Hannah Norrgard,Göteborg,SE,3,
+361020,361062,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,390680,Finals,True,LEADER,Carl Boije,Västerås,SE,Jennifer Ritzen,Tranås,SE,4,
+361020,361062,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,390680,Finals,True,LEADER,Tony Hjorth,Gävle,SE,Anna-Karin Boman,Tierp,SE,5,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Ibirocay Regueira,Stockholm,SE,Elva Arnadottir,Stockholm,SE,1,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Johan Umefjord,Hägersten,SE,Matilda Tuomela,Tyresö,SE,2,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Ville Immonen,Oulu,FI,Hanna Ojanaho,Turku,FI,3,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Claes Laine,Västerås,SE,Jenny Laine,Västerås,SE,4,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Arnab Kumar Datta,Oslo,NO,Annika Valimaa,Oulu,FI,5,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Niklas Johansson,Uppsala,SE,Hanna Persson,Uppsala,SE,6,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Anton Persson,Umeå,SE,Sara Gunnarsson,Umeå,SE,7,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Jason Sun,Tromsø,NO,Ardena Gojani,Ås,NO,8,
+361020,361028,Open Strictly,Strictly Open,OPEN_COUPLE,390681,Finals,True,LEADER,Ариэл Черный,Москва,RU,Jeannette Gredvall,Stockholm,SE,9,

@@ -1,0 +1,112 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Tomasz Cieszewski,Wrocław,PL,Joanna Lisowska,Wrocław,PL,1,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Konrad Kras,Kraków,PL,Jasmina Zambrzycka,-,PL,2,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Daniel Dervaderics,Budapest,HU,Anna Ratajczak,Poznań,PL,3,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Rafał Skiba,Kraków,PL,Anna Evdokimova-Glinskaya,-,RU,4,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Jacek Chmiel,Kraków,PL,Joanna Balanda,Warszawa,PL,5,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Vladimir Glinskiy,-,RU,Julia Szymura,Kraków,PL,6,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Piotr Rusek,Poznań,PL,Natalia Masarska,Cieszyn,PL,7,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Daniel Klein,Szczecin,PL,Danuta Debska,Kraków,PL,8,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Jacek Mucha,Krakow,PL,Anna Kolczyk,Kraków,PL,9,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Andreas Kreuml,-,AT,Joanna Ptak,Kraków,PL,10,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,Adam Jaskiernik,Kraków,PL,Bogumiła Galinska,Szczecin,PL,11,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987340,Finals ,True,LEADER,guido zanchi,Gènova,IT,Agnieszka Lis,-,PL,12,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Tomasz Rega,Kraków,PL,,,,13,2
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Wojciech Sojka,Kraków,PL,,,,13,2
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Mateusz Zaborski,Kraków,PL,,,,15,5
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Paweł Kolarz,-,PL,,,,15,5
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Krzysztof Narloch,Kraków,PL,,,,15,5
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Tadeusz Raczek,Kraków,PL,,,,15,5
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Jakub Głaz,Jaworzno,PL,,,,15,5
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Grzegorz Bielecki,Kraków,PL,,,,20,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Marek Adamkiewicz,Kraków,PL,,,,20,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Dariusz Kowalik,-,PL,,,,20,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Bartłomiej Szczesniak,Wrocław,PL,,,,23,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Dariusz Kasprzycki,Kraków,PL,,,,24,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Krzysztof Milcewicz,-,PL,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Paul Sharpe,-,GB,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Radek Szymczyszyn,Kraków,PL,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Piotr Mitana,Kraków,PL,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Mateusz Lech,Kraków,PL,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,LEADER,Przemysław Nowak,-,PL,,,,25,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Nora Csoke,Budapest,HU,,,,13,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Claudia Hilbert,-,AT,,,,14,
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Justyna Ruzik,-,PL,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Andrea Diwald,Kraków,PL,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Anca Lasc,Arad,RO,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Małgorzata Nowaczyk-Cieszewska,Wrocław,PL,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Magda Wszołek,Gorlice,PL,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Aneta Dziuban,Kraków,PL,,,,15,6
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Martyna Makiela,Kraków,PL,,,,21,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Anna Buszta,Kraków,PL,,,,21,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Agnieszka Marczewska,Kraków,PL,,,,21,3
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Gabriela Młynska,Kraków,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Aleksandra Grabarczyk,Kraków,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Jaroslava Arsenjeva,Riga,LV,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Joanna Krochmal,Krakow,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Wioleta Kazmierczak,Kraków,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Joanna Hetnarowicz,Warsaw,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Agnieszka Mucha,Krakow,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Agnieszka Robak,Kraków,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Eliza Nazar,Wrocław,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Agnieszka Jaskaniec,Kraków,PL,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Renata Iskra,Génova,IT,,,,24,12
+979050,981760,Newcomers WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987341,Prelims,False,FOLLOWER,Monika Wieczorek,-,PL,,,,24,12
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Krzysztof Pietrzela,Gdansk,PL,Anna Gruszczynska,Wrocław,PL,1,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Petr Kobrle,-,CZ,Agnieszka Orzeł,Warsaw,PL,2,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Jakub Szwiec,Kraków,PL,Joanna Bujak-Pietrzela,Gdansk,PL,3,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Bohdan Szadurski,Wrocław,PL,Estelle Capelo,Fribourg,CH,4,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Sebastian Mielnicki,Warsaw,PL,Joanna Kozienska,Kraków,PL,5,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Sofiane Lasri,Rueil Malmaison,FR,Aleksandra Grylak-Mielnicka,Warsaw,PL,6,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Jacek Bosiacki,Wrocław,PL,Izabela Szewczyk,Krakow,PL,7,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Eva Karoly,Érd,HU,Paulina Gorka,Kraków,PL,8,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Mattias Plars,Stockholm,SE,Paulina Gorlewska,Kraków,PL,9,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Livia Biskupicova,Brno,CZ,10,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987342,Finals ,True,LEADER,Marcin Wiejak,Warsaw ,PL,Michał Dziedzic,Kraków,PL,11,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Dominik Kadziołka,Kraków,PL,,,,12,3
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Piotr Kosycarz,Wadowice,PL,,,,12,3
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Lukasz Mandziara,Gdynia,PL,,,,12,3
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Piotr Konsek,Rybnik,PL,,,,15,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Michał Grezel,Kraków,PL,,,,16,2
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Michał Dankiewicz,Kraków,PL,,,,16,2
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Michal Janeczek,Krakow,PL,,,,18,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Piotr Janusz,Warsaw,PL,,,,19,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Piotr Pawlicki,Paris,FR,,,,20,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Szymon Dudzinski,Kraków,PL,,,,21,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Yann Guthmann,Garches,FR,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Joel Gibson,San Francisco,US,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Paweł Halama,Krakow,PL,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Gregar Bakka,Oslo,NO,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Daniel Azomji,Vienna,AT,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,LEADER,Konrad Kuligowski,Warsaw,PL,,,,22,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Nikoletta Vitarius,Budapest,HU,,,,12,2
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Monika Rozpedzik,Krakow,PL,,,,12,2
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Weronika Penar,Kraków,PL,,,,14,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Krystyna Pajerska,Kraków,PL,,,,15,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Bogumila Niedzialek,Warsaw,PL,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Katarzyna Delezynska,Gdańsk,PL,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Carina Plars,Bålsta,SE,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Lisa Graydon,England,GB,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Katarzyna Gierasimczuk,Kraków,PL,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Jennie Stones,Leeds,GB,,,,16,6
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Agata Nitka,Gdańsk,PL,,,,22,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Anna Pacek,Kraków,PL,,,,23,
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Gabriela Truchan,Tarnów,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Julia Bystrzycka,Tarnów,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Agnieszka Koziełek,Kraków,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Urszula Kaminska,Wrocław,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Monika Makowska-Zubrycka,Warszawa,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Renata Linka,Warsaw,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Dominika Kuligowska,Warsaw,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Magdalena Witkowska,Kraków,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Jagoda Czosnowska,Poznań,PL,,,,24,11
+979050,981761,Novice WCS Jack & Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,987343,Prelims,False,FOLLOWER,Beata Tracz,Kraków,PL,,,,24,11
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Sergey Khakhlev,Москва,RU,Agnieszka Filipowicz,Krakow,PL,1,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Joe Wang,Reading,GB,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,2,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Lucas Koelbener,Zurich,CH,Annika Valimaa,Oulu,FI,3,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Renars Sirotins,Riga,LV,Kalina Kwiatkowska,Warsaw,PL,4,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Marcin Peczkowski,Wrocław,PL,Cindy McMichael,-,US,5,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Kevin Rocher,Lyon,FR,Daria Komkina,Санкт-Петербург,RU,6,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Damian Gruszczynski,Wrocław,PL,Tamara Schittli,Zürich,CH,7,
+979050,981762,Open WCS Jack & Jill,Open WCS Jack & Jill,RANDOM_PARTNER,987344,Finals ,True,LEADER,Pavel Crha,Brno,CZ,Olga Krzeczek,Cracow,PL,8,

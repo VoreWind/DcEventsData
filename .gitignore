@@ -1,0 +1,32 @@
+# --- Данные: сырые ответы API — большие (~35 МБ) и не нужны приложению ---
+data/raw/
+# лог массового скачивания
+data/run_all.log
+
+# --- Локальные заметки с живыми сессионными куками и sentry-ключами ---
+# НИКОГДА не публиковать (см. README, раздел «Приватность»)
+API_NOTES.md
+
+# --- Артефакты генерации профилей (регенерируются: python -m src.profile) ---
+profiles/
+profiles.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- Локальные настройки/ОС ---
+.streamlit/
+.DS_Store
+/AGENTS.md
+/DEPLOY.md
+/PLAN.md
+/README.md
+/VIZ_SPEC.md
+/opencode.json
+/data/needs_review.csv
+/data/needs_review_contests.csv
+/data/needs_review_events.csv

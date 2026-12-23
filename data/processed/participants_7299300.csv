@@ -1,0 +1,337 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Mélodie Paletta,Paris,FR,Pierre Popineau,Paris,FR,1,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Elodie Blessemaille,Lyon,FR,Byron Brunerie,Lyon,FR,2,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Maina Vila Cobarsi,Rouen,FR,samuel cariou-salaun,Brest,FR,3,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Marine Le Dudal,Paris,FR,Vladimir Geneste-Samissoff,Paris,FR,4,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,******* *******,*******,**,Mel Verduci,"Paris, IDF",FR,5,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Anja Riste,Lomen,NO,Davy EA,Vitry-sur-Seine,FR,6,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,******* *******,*******,**,Simon Perrat,Paris,FR,7,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Anastasiya Milyutin,Tel Aviv,IL,Bastien Lehmann,Plaisance-du-Touch,FR,8,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,******* *******,*******,**,Florent Coïc,Issy-les-Moulineaux,FR,9,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Irene Bivas,Paris,FR,******* *******,*******,**,10,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,Jordan Fox,London,GB,11,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Ирина Богатырева,Санкт-Петербург,RU,Vincent Jacquemin,Lyon,FR,12,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Isabelle Issaurat,Chapelon,FR,Olivier Yoo,Paris,FR,13,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,My Hanh Tu,Oslo,NO,Florian Hintermaier,"Aussersihl, ZH",CH,14,
+7299300,7299430,All European,All European,RANDOM_COUPLE,7531340,Finals,True,FOLLOWER,Manon Esparcieux,Lyon,FR,Arthur Versavel,Paris,FR,15,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Benjamin Dettling,Winterthur,CH,Manon Prunier,Rouen,FR,1,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,******* *******,*******,**,Julie Vancoppenolle,Brussels,BE,2,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,******* *******,*******,**,Stephanie Lemoine,Paris,FR,3,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Pierre-Marie Airiau,Paris,FR,Pia Thiele,Strasbourg,FR,4,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,******* *******,*******,**,Rébecca Radereau,Paris,FR,5,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Jordan Rebouche,Rouen,FR,******* *******,*******,**,6,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,******* *******,*******,**,Anke Holker,Karlsruhe,DE,7,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Moritz Gunz,Aachen,DE,Linda PECCHIA,Villeparisis,FR,8,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Hadrien Bainier,Paris,FR,******* *******,*******,**,9,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538940,Finals,True,LEADER,Stanislas Pocthier,Paris,FR,Franziska Becker,Berlin,DE,10,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Timothy Fox,Aachen,DE,,,,11,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Enzo Miller,Paris,FR,,,,12,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Philipp Millet,Aachen,DE,,,,13,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,To Lina Phan,Noisy-le-Grand,FR,,,,14,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Frederic Thirault,Paris,FR,,,,15,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Myriam Qrichi Aniba,Paris,FR,,,,16,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Adrien Christian,Nürnberg,DE,,,,17,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,******* *******,*******,**,,,,18,4
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Daniel HIPSZMAN,Paris,FR,,,,18,4
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,LEADER,Hugo Bonnefous,Paris,FR,,,,18,4
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Caroline Forin,Lille,FR,,,,11,2
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Marta Pedrouzo,Vilanova de Arousa,ES,,,,11,2
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,3
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,3
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Claire De Montgolfier,Paris,FR,,,,13,3
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Isabelle Sedlaczek,Aachen,DE,,,,16,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Martine MAHAUT,Fontenay-sous-Bois,FR,,,,17,2
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,Julie Lafaye,Paris,FR,,,,17,2
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,BRYYOVSKA Khrystyna,Strasbourg,FR,,,,19,
+7299300,7299433,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538950,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,9
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,John Mine,Villejuif,FR,******* *******,*******,**,1,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Pierre Popineau,Paris,FR,******* *******,*******,**,2,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Jose Miguel Belloque Vane,Oudenbosch,NL,jessie-anne azoulay,Saint-Renan,FR,3,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,******* *******,*******,**,Rebecca Bohm,Erding,DE,4,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Gabriel Couegna,Cherbourg,FR,Irene Bivas,Paris,FR,5,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Arthur Versavel,Paris,FR,Anna Muench,Stuttgart,DE,6,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,******* *******,*******,**,Annalena Peter,Landau in der Pfalz,DE,7,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Guillaume Bury,Montrouge,FR,******* *******,*******,**,8,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,******* *******,*******,**,Marie LAURENT,Épinal,FR,9,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,******* *******,*******,**,Valentine Lefrere,Paris,FR,10,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Yann Lopez,Paris,FR,Anna Gasslbauer,Augsburg,DE,11,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Hugo Beisser,Paris,FR,Louise Renoul,Paris,FR,12,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Loic Sifferlen,Bordeaux,FR,******* *******,*******,**,13,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Yair Taboch,Ganei Tikva,IL,Camille Lachant,Bordeaux,FR,14,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538941,Finals,True,LEADER,Cyril Duchon-Doris,Paris,FR,Cathy Berrier,Paris,FR,15,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Mariella Mbantopoulos,Bochum,DE,,,,16,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Nicole Heller,Erding,DE,,,,17,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Mikael Le Coadou,Le Versoud,FR,,,,18,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Hamza Andaloussi,"Paris, Île-de-France",FR,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Steven Hansen,Berlin,DE,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Lino Vierheilig,Erding,DE,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,******* *******,*******,**,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Baptiste Bieber,Paris,FR,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Quentin Berrahal,Paris,FR,,,,19,6
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Oskar Kloc,Paris,FR,,,,25,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Francois Carnino,Villeurbanne,FR,,,,26,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Michael Fleig,Freiburg im Breisgau,DE,,,,26,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Roger White,Tempe,US,,,,28,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Andreas Palenga,Freiburg,DE,,,,29,13
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,LEADER,Alexander Bernert,Ratingen,DE,,,,29,13
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,******* *******,*******,**,,,,16,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Louise Layman,Augusta,US,,,,16,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Typhanie MOINY,"Équeurdreville-Hainneville, Normandy",FR,,,,18,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,caroline pinton,Sceaux,FR,,,,18,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Ansotte Karine,Yerres,FR,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,******* *******,*******,**,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,******* *******,*******,**,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Mathilde Serre,Lyon,FR,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,******* *******,*******,**,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Pires Kristelle,Geneva,CH,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Anna Fini,Brussels,BE,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Morgane Besson,Clermont-Ferrand,FR,,,,20,8
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,******* *******,*******,**,,,,28,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Sonia Rebai,Paris,FR,,,,29,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7538951,Semis,False,FOLLOWER,Leo Planzi,Antony,FR,,,,30,12
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Pascal Behnel,Gütersloh,DE,,,,42,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Jean-Daniel Ruiz,Châtillon,FR,,,,42,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Victor Hong,Kuala Lumpur,MY,,,,44,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Raphael Barlaud,Paris,FR,,,,45,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Thibault Sejourne,Paris,FR,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Cyril Nguyen Huu,Ivry-sur-Seine,FR,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Quentin Falcand,Bruxelles,BE,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,******* *******,*******,**,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Maxime Crayssac,Clermont-Ferrand,FR,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Philippe Bonvin,Le Mont-Pèlerin,CH,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Michel BERSON,Viry-Châtillon,FR,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Flora Adorjan,London,GB,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,franck ledoux,Fontenay-sous-Bois,FR,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,******* *******,*******,**,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,LEADER,Clara Hiel,Wageningen,NL,,,,46,11
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,******* *******,*******,**,,,,42,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Audrey Bouchon,Toulouse,FR,,,,42,2
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Michelle Welter,Zurich,CH,,,,44,
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Sandrine Nelet,Ozoir-la-Ferrière,FR,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Hawa Diallo,Bamako,ML,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,******* *******,*******,**,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,******* *******,*******,**,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,carole yver,Villejuif,FR,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Bruno MICHEL,Clermont-Ferrand,FR,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,******* *******,*******,**,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,sandrine laboisse,reims,FR,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,******* *******,*******,**,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Klara Epperlein,Aachen,DE,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Celine Lombard,PARIS,FR,,,,45,25
+7299300,7299369,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,7531342,Prelims,False,FOLLOWER,Margaux Guerin,Paris,FR,,,,45,25
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,samuel cariou-salaun,Brest,FR,Chloé Martial,"Colomiers, Occitanie",FR,1,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,******* *******,*******,**,Judith Plattner,Berlin,DE,2,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Vladimir Geneste-Samissoff,Paris,FR,Gal Kashi,Rishon LeTsiyon,IL,3,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,******* *******,*******,**,Michelle Braun,Karlsruhe,DE,4,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Carsten Schoettler,Düsseldorf,DE,Camille Dumon,Châtillon-sur-Seine 92,FR,5,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,******* *******,*******,**,Caroline Holker,Freiburg im Breisgau,DE,6,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Bastien Lehmann,Plaisance-du-Touch,FR,Noemie Bonnin,Paris,FR,7,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,******* *******,*******,**,Melisandre Caure,Caen,FR,8,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Cyrille dupuis,Paris,FR,Sebastian Gerwald,Erding,DE,10,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Victor Aitman,Uppsala,SE,Jordane Capron,Rouen,FR,11,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Andrew Ng,Paris,FR,Rahel Greiner,Wien,AT,12,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Theo Cadoret,Paris,FR,******* *******,*******,**,13,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Leo Planzi,Antony,FR,Aurelie Prior,Saint-Maur-des-Fossés,FR,14,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538942,Finals,True,LEADER,Adrien Rondeaux,Paris,FR,******* *******,*******,**,15,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Simon Perrat,Paris,FR,,,,16,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Matthieu CHIPPONI,Levallois-Perret,FR,,,,17,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Danail Dekov,Sofía,BG,,,,17,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Pascal Choisnet,Thonon-les-Bains,FR,,,,19,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Florian Hintermaier,"Aussersihl, ZH",CH,,,,20,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Lucas Megevand,Annecy,FR,,,,20,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Rémi Khansa,Paris,FR,,,,20,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Robin Lysaker,Oslo,NO,,,,23,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Charles MICHEL,Paris,FR,,,,23,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Ned Gould,London,GB,,,,23,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,LEADER,Matthias Thomas,Levallois-Perret,FR,,,,26,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Gabriella Madarasz,Budapest,HU,,,,16,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Veronika Sarnitska,Kyiv,UA,,,,16,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Delphine Zein,Paris,FR,,,,16,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Anastasiya Milyutin,Tel Aviv,IL,,,,19,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Minnie Lahoti,TX,US,,,,20,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,******* *******,*******,**,,,,20,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Estelle Chardonnens,"Lutry, VD",CH,,,,22,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Mariella Mbantopoulos,Bochum,DE,,,,24,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Ирина Богатырева,Санкт-Петербург,RU,,,,24,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538944,Semis,False,FOLLOWER,Melanie Vallier,Lyon,FR,,,,24,3
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Ian Campbell,Basingstoke,GB,,,,27,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Mark Drew,hampshire,GB,,,,28,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,******* *******,*******,**,,,,28,2
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Dominik Neugebauer,Bochum,DE,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Marie Perrin,Annecy,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Thierry Lou,Paris,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Cedric Le Franc,Paudex,CH,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Miranda Lam,Huizen,NL,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Jordan Fox,London,GB,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Raphael Mora,Bordeaux,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,******* *******,*******,**,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Fabien Depraetre,Paris,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Arthur Rasolofosaon,Montigny le Bretonneux,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Davy EA,Vitry-sur-Seine,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,LEADER,Bruno MICHEL,Clermont-Ferrand,FR,,,,30,12
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,******* *******,*******,**,,,,27,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Bianca Schoettler,Duesseldorf,DE,,,,28,
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Manon Esparcieux,Lyon,FR,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Judith Buschfeld,Cologne,DE,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Dorothe Pfautz,Bryant ,US,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Iryna Sarnitska,Kyiv,UA,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Tine Palenga,Freiburg,DE,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Fiona Gardiner,London,GB,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Natasha Davies,Scotland,GB,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Nicole Heller,Erding,DE,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Nina Winkler,Wien,AT,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,Emily Crow,-unspecified-,GB,,,,29,13
+7299300,7299368,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,7538943,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,13
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Ryan Wrench-Buck,Barnstaple,GB,Anja Riste,Lomen,NO,1,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Michael Ha,Paris,FR,Marine Le Dudal,Paris,FR,2,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Mel Verduci,"Paris, IDF",FR,Jasmin Klee,Karlsruhe,DE,3,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Laetitia Iung,Reims,FR,4,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Alexandre Zaag,Paris,FR,******* *******,*******,**,5,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Raphael Krauthann,Augsburg,DE,Vanessa Bachmann,,,6,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Tobias Gerwald,Erding,DE,******* *******,*******,**,8,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Florent Coïc,Issy-les-Moulineaux,FR,Heloise Cossin,Paris,FR,9,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Arantxa Lebon,Toulon,FR,Fernanda Dubiel,Curitiba,BR,10,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Joshua Schubert,Freiburg,DE,Marine Valet,Paris,FR,11,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Vincent Jacquemin,Lyon,FR,******* *******,*******,**,12,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Marvin Koehler,Holzgerlingen,DE,Magalie Vergne,Colomiers,FR,13,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,******* *******,*******,**,Alexandra CAPUTO,Lyon,FR,14,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7538952,Finals,True,LEADER,Vincent Morand,Toulouse,FR,******* *******,*******,**,15,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Robert Toth,Budapest,HU,,,,16,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Olivier Yoo,Paris,FR,,,,17,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Florian Lemoine,Paris,FR,,,,17,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Arnaud Thomas,Olivet,FR,,,,19,3
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Alexandre Roy,Toulon,FR,,,,19,3
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Cecil Pham,Grenoble,FR,,,,19,3
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,******* *******,*******,**,,,,22,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Bernd Winkelmann,Bergisch Gladbach,DE,,,,22,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Olivier Deprez,Paris,FR,,,,24,4
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Maxime Pain,Paris,FR,,,,24,4
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,Sebastian Gerwald,Erding,DE,,,,24,4
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,LEADER,******* *******,*******,**,,,,24,4
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Elena Logashina,Saint Petersburg,RU,,,,16,2
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Cecile Terrillon,Ciboure,FR,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Virginie Escaravage,Viry-Châtillon,FR,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Evgenia Itkina,Berlin,DE,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Christelle Ouvrard,Paris,FR,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Clement Turpain,Berlin,DE,,,,18,6
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Delphine Asselineau,Paris,FR,,,,24,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Agnes Palat,Paris,FR,,,,26,13
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,13
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Charline Grossard,PARIS,FR,,,,26,13
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,Jessica Crochot,Paris,FR,,,,26,13
+7299300,7299434,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,7531343,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,13
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Byron Brunerie,Lyon,FR,Maina Vila Cobarsi,Rouen,FR,1,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,Arantxa Lebon,Toulon,FR,2,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,******* *******,*******,**,Mélodie Paletta,Paris,FR,3,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Aymeline Felmy,Lyon,FR,4,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,Felicia Li,Kunming,CN,5,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Attila Kobori,Vienna,AT,Olivia Burnsed,Tempe,US,6,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Julien Bec,Paris,FR,Laura Conforti-roussel,Montpellier,FR,7,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,James Bartlett,Birmingham,GB,Karin Kakun,Tel Aviv,IL,8,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Florian Simon,Düsseldorf,DE,Sandrine Tarea,Paris,FR,9,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7538953,Finals,True,LEADER,Stanley Seguy,Rouen,FR,Charlotte Mennetrey,Meudon,FR,10,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Leo Lorenzo,Palavas les flots,FR,,,,11,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Steve Hall,Bristol,GB,,,,12,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,David Clavilier,Clermont-Ferrand,FR,,,,13,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,John Carrez,Annecy,FR,,,,14,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Laszlo Tarkanyi,Budapest,HU,,,,15,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Jean-Nicolas Winter,"'Orovini, Windward Islands",PF,,,,15,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Clement Turpain,Berlin,DE,,,,17,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,******* *******,*******,**,,,,18,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Thomas Bachmann,Munich,DE,,,,19,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,LEADER,Mickael Boissard,Nantes,FR,,,,19,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,Kate Hall,Bristol,GB,,,,11,3
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,marie soldevila,Toulon,FR,,,,11,3
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,3
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,Evelina Lundberg,Stockholm,SE,,,,14,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,Lucie Renaud,Toulouse,FR,,,,15,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,2
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,Anastasia Lokshina,Jouxtens-Mézery,CH,,,,17,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,Gwendoline LASSON,ORLEANS,FR,,,,19,
+7299300,7299432,All Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,7531344,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Pierre Popineau,Paris,FR,Irene Bivas,Paris,FR,1,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Yair Taboch,Ganei Tikva,IL,******* *******,*******,**,2,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,******* *******,*******,**,Klara Epperlein,Aachen,DE,3,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,******* *******,*******,**,Morgane Besson,Clermont-Ferrand,FR,4,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Baptiste Bieber,Paris,FR,Louise Peyrat,Paris,FR,5,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Julien Goasdoue,Paris,FR,******* *******,*******,**,6,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Jean-Daniel Ruiz,Châtillon,FR,Louise Renoul,Paris,FR,7,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,8,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Arthur Versavel,Paris,FR,Mathilde Serre,Lyon,FR,10,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Bobby Martinez,Scottsdale,US,Mary McCready,Arizona,US,11,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,John Mine,Villejuif,FR,Mathilde Varieras,Argenteuil,FR,12,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Yann Lopez,Paris,FR,Alienor De Saint Leon,Paris,FR,13,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Guillaume Bury,Montrouge,FR,Romy Nguyen,Montrouge,FR,14,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550150,Finals,True,LEADER,Diana-Cristina Iancu,Oslo,NO,Léa Dannenmuller,Oslo,NO,15,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,To Lina Phan,Noisy-le-Grand,FR,Sandrine Nelet,Ozoir-la-Ferrière,FR,16,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Hamza Andaloussi,"Paris, Île-de-France",FR,Pires Kristelle,Geneva,CH,17,2
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Theophile Bonnet,Paris,FR,Amelie Vignon,Paris,FR,17,2
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Pires Kristelle,Geneva,CH,Hamza Andaloussi,"Paris, Île-de-France",FR,17,2
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Brice Issaurat,Chapelon,FR,Isabelle Issaurat,Chapelon,FR,19,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Emmanuel Vercruysse,Couville,FR,Typhanie MOINY,"Équeurdreville-Hainneville, Normandy",FR,20,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Hugo Beisser,Paris,FR,******* *******,*******,**,21,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Roxane Planzi,Bourg-la-Reine,FR,Louise Layman,Augusta,US,22,2
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Raphael Pile,Lille,FR,Sophie Mott,Lille,FR,22,2
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,PHILIPPE NICOLAS,Paris,FR,Bettina Bessieres,Meudon,FR,24,3
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Maxime THAUVIN,L'Île-Saint-Denis,FR,******* *******,*******,**,24,3
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Hugo Bonnefous,Paris,FR,Cecile Voituriez,Boussy-Saint-Antoine,FR,24,3
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Pierre-Marie Airiau,Paris,FR,Rébecca Radereau,Paris,FR,27,
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Frederic Thirault,Paris,FR,Marie-Jeanne Grue,Paris,FR,28,4
+7299300,7299366,Strictly Novice,Strictly Novice,OPEN_COUPLE,7550160,Prelims,False,LEADER,Thibault Sejourne,Paris,FR,Julie Lafaye,Paris,FR,28,4
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Vladimir Geneste-Samissoff,Paris,FR,Anastasiya Milyutin,Tel Aviv,IL,1,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,******* *******,*******,**,Manon Esparcieux,Lyon,FR,2,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Arthur Rasolofosaon,Montigny le Bretonneux,FR,Camille Dumon,Châtillon-sur-Seine 92,FR,3,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Davy EA,Vitry-sur-Seine,FR,Judith Plattner,Berlin,DE,4,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,samuel cariou-salaun,Brest,FR,Rahel Greiner,Wien,AT,5,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Robin Lysaker,Oslo,NO,My Hanh Tu,Oslo,NO,6,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,******* *******,*******,**,Gabriella Madarasz,Budapest,HU,7,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Adrien Rondeaux,Paris,FR,******* *******,*******,**,8,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Florian Hintermaier,"Aussersihl, ZH",CH,Nicole Heller,Erding,DE,9,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Fabien Depraetre,Paris,FR,Liron Dvir,Tel Aviv Region,IL,10,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Rémi Khansa,Paris,FR,Veronika Sarnitska,Kyiv,UA,11,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Bruno MICHEL,Clermont-Ferrand,FR,******* *******,*******,**,12,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Florian Grabe,Karlsruhe,DE,Nina Winkler,Wien,AT,13,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Danail Dekov,Sofía,BG,Iryna Sarnitska,Kyiv,UA,14,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550151,Finals,True,LEADER,Lucas Megevand,Annecy,FR,Ludivine Evreux,Choisy,FR,15,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Yuval Yaary,Vienna,AT,Yulia Fedorova,Kyiv,UA,16,2
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Bastien Lehmann,Plaisance-du-Touch,FR,Noemie Bonnin,Paris,FR,16,2
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Theo Cadoret,Paris,FR,******* *******,*******,**,18,4
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Victor Aitman,Uppsala,SE,Michelle Braun,Karlsruhe,DE,18,4
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Evelina Lundberg,Stockholm,SE,Fabian Stein,Cologne,DE,18,4
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Pascal Choisnet,Thonon-les-Bains,FR,Pires Kristelle,Geneva,CH,18,4
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,22,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Charles MICHEL,Paris,FR,Julie Meliot,Paris,FR,23,
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,******* *******,*******,**,Delphine Zein,Paris,FR,24,3
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,24,3
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Simon Perrat,Paris,FR,Elodie Gaulin,Lyon,FR,24,3
+7299300,7299431,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,7550180,Prelims,False,LEADER,Matthieu CHIPPONI,Levallois-Perret,FR,Leo Planzi,Antony,FR,27,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,******* *******,*******,**,Mélodie Paletta,Paris,FR,1,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Byron Brunerie,Lyon,FR,Karin Kakun,Tel Aviv,IL,2,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Jérôme Fernandez,Marseille,FR,Arantxa Lebon,Toulon,FR,3,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Attila Kobori,Vienna,AT,Vanessa Bachmann,,,4,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Jean-Nicolas Winter,"'Orovini, Windward Islands",PF,Maina Vila Cobarsi,Rouen,FR,5,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Mel Verduci,"Paris, IDF",FR,Charline Grossard,PARIS,FR,6,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,John Carrez,Annecy,FR,Olivia Burnsed,Tempe,US,7,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Leo Lorenzo,Palavas les flots,FR,Felicia Li,Kunming,CN,8,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,******* *******,*******,**,9,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550161,Finals,True,LEADER,David Clavilier,Clermont-Ferrand,FR,******* *******,*******,**,10,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Laszlo Tarkanyi,Budapest,HU,******* *******,*******,**,11,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Michael Ha,Paris,FR,******* *******,*******,**,12,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Thomas Bachmann,Munich,DE,******* *******,*******,**,13,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Damien Lasson,Beaugency,FR,Laetitia Iung,Reims,FR,14,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,James Bartlett,Birmingham,GB,Laura Diaz,Paris,FR,15,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Julien Bec,Paris,FR,Delphine Asselineau,Paris,FR,16,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,******* *******,*******,**,Aymeline Felmy,Lyon,FR,17,
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,******* *******,*******,**,Marie Perrin,Annecy,FR,18,2
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Raphael Krauthann,Augsburg,DE,Evgenia Itkina,Berlin,DE,18,2
+7299300,7299367,Strictly Open,Strictly Open,OPEN_COUPLE,7550181,Prelims,False,LEADER,Ryan Wrench-Buck,Barnstaple,GB,Evelina Lundberg,Stockholm,SE,20,

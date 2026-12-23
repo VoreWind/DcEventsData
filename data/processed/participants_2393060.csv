@@ -1,0 +1,130 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3661902,Final,True,LEADER,Sigurd Øyen,Oslo,NO,Hilde Thoresen,Oslo,NO,1,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3661902,Final,True,LEADER,Pal-Gunnar Jørgensen,Kvaløysletta,NO,Marte Brun,Trondheim,NO,2,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3661902,Final,True,LEADER,Glenn Hermstad,BRØNNØYSUND,NO,Anja Riste,Lomen,NO,3,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3661902,Final,True,LEADER,Rune Sandøy,Brønnøysund ,NO,Tonje Fossaskaret,Trondheim,NO,4,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3661902,Final,True,LEADER,Hanne Storheil,Brønnøysund,NO,Charlotte Eide,Bergen,NO,5,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,LEADER,Snorre Nicolaisen,Brønnøysund,NO,,,,6,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,LEADER,******* *******,-,-,,,,7,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,LEADER,Frode Nordfjellmark,Brønnøysund,NO,,,,8,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,LEADER,Paul Magnus Sørensen-Clark,Hamar,NO,,,,9,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Gøril Sundseth,Molde,NO,,,,6,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Unn Haraldsvik,Sømna,NO,,,,7,
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Anna Krogset,Skaun,NO,,,,8,2
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Rita Wiik,Brønnøysund,NO,,,,8,2
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Vivian Stegen Jacobsen,Bergen,NO,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Monica Ebbesen,Brønnøysund,NO,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,******* *******,*******,**,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Britt Helene Asletten Ovid,Brønnøysund,NO,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Elisabeth Stenhaug,Levanger Trøndelag ,NO,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Kirsti Skorge,Trondheim,NO,,,,10,7
+2393060,2393182,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,3690394,Prelim,False,FOLLOWER,Anette Ludvigsen,Bodonal de la Sierra,NO,,,,10,7
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Robin Lysaker,Oslo,NO,My Hanh Tu,Oslo,NO,1,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Dag Ove Eggum,Bergen,NO,Bente Hjellum Syvertsen,Rælingen,NO,2,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Petter Fossheim,Bergen,NO,Liudmila Dmitrieva,Moscow,RU,3,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Jon Erik Solas,Oslo,NO,Linn Merethe Haugen,Trondheim,NO,4,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Alexander Flink,Östersund,SE,Diana-Cristina Iancu,Oslo,NO,5,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Rafał Skiba,Kraków,PL,Beth Andrews,Christchurch,NZ,6,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,pontus Henriksson,Gävle,SE,Anna Buszta,Kraków,PL,7,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Anthony Garry,Stafford,GB,Julie Madeleine Flaten,Åsgreina,NO,8,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Daniel Lisø,Trondheim,NO,******* *******,*******,**,9,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Mats Henriksen,Tromsø,NO,Viktoria Burman,,,10,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Oleg Ievtushok,Oslo,NO,Anne Lill Lyssand,Os,NO,11,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Morten Mathisen,Trondheim,NO,Benedicte Moldestad Knudsen,Bergen,NO,12,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Magnus Westman,Skellefteå,SE,Julie Ringstad Larsen,Stjørdal,NO,13,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Inga Renate Dolmen Wirkola,Trondheim ,NO,14,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3661903,Final,True,LEADER,Øystein Ingebrigtsen,Oslo,NO,Janette Fox,Surrey,GB,15,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Peter Heraghty,King's Lynn,GB,,,,16,4
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Chris Counts,Las Vegas,US,,,,16,4
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Hong-Dang Lam,Trondheim,NO,,,,16,4
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Henrik Qvigstad,Oslo,NO,,,,16,4
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Robin Larsson,Ersmark,SE,,,,20,2
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Rune Syvertsen,Raelingen,NO,,,,20,2
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Hakon Nilsen,Bergen,NO,,,,22,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Arnstein Eriksmoen,Kongsvinger,NO,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Bjørn Grendahl,Levanger,NO,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Dmitry Dmitriev,Moscow,RU,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Trond Brandsgard,Tønsberg,NO,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,Daniel Ihlen Ekelund,Trondheim,NO,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,LEADER,******* *******,*******,**,,,,23,6
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Inger Helen Sørlien,7040,NO,,,,16,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Melissa Miller,"Acton, MA",US,,,,17,5
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Toni Heraghty,King's Lynn,GB,,,,17,5
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Kristin Hafnor Kolstad,Bergen,NO,,,,17,5
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Sigri Krogset,Trondheim,NO,,,,17,5
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Ida Hemmingby,Trondheim,NO,,,,17,5
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Julie Rakkestad,Kråkstad,NO,,,,22,
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Marianne Holmen,Kongsvinger,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Linda Harklau,Bergen,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Florence Bauer,Trondheim ,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Hilde Kristin Solum Hansen,Skage,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Maria Brask Sanengen,Oslo,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Cecilie Therese Berntsen,Trondheim,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Lehong Yang,Oslo,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Julia Aberg,Skellefteå,SE,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Rebecka Wolden,Årnes,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Eirill Bachmann Mehammer,Trondheim,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Anne Agata Brajkovic,"Alna, Oslo",NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Victoria Isaksen,Storslett,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Sheila Pynegar,Didcot,GB,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Anne Marit Letnes,Trondheim,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Linn Terese Øseth,Namsos,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Eirin Cecilie Skogseth,Oslo,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Eugenia Anderssen,Trondheim,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Ada-Mari Haalen,Trondheim,NO,,,,23,19
+2393060,2393183,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,3690395,Prelim,False,FOLLOWER,Jennifer Chen,Placentia,US,,,,23,19
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3661904,Final,True,LEADER,Thomas Fugledalen,Trondheim,NO,Louise Øyen,Oslo,NO,1,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3661904,Final,True,LEADER,Claes Laine,Västerås,SE,Veronika Langmo,Oslo,NO,2,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3661904,Final,True,LEADER,Ketil Aukrust,Nordre Follo,NO,Hanne Kile Andersen,Trondheim,NO,3,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3661904,Final,True,LEADER,Ola Krogset,Skaun,NO,Elodie Blessemaille,Lyon,FR,4,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3661904,Final,True,LEADER,Jonas Bjørnsvik,Trondheim,NO,Marita Monsen,Bergen,NO,5,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Johannes Forsmark,Skellefteå,SE,,,,6,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Emil Zetterstrom,Stugun,SE,,,,7,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Eric Daniel,Stokke,NO,,,,8,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Jan-Roger Røys,Bergen,NO,,,,9,2
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Kenneth Sætereng,Tønsberg,NO,,,,9,2
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Gard Stave Overøye,Trondheim,NO,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Jon-Arne Haugen,Trondheim,NO,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Egil Mannerheim,Stockholm,SE,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Mark Drew,hampshire,GB,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Antoine Cantin,Lyon,FR,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,LEADER,Rickard Knutsson,Östersund,SE,,,,11,6
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Tatiana Igumnova,Trondheim,NO,,,,6,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Agnes Ylva Eraker,Oslo,NO,,,,7,
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Renee Kusler,Pompano Beach,US,,,,8,4
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Diana Snell,Bournemouth,GB,,,,8,4
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Laila Aarmo,Oslo,NO,,,,8,4
+2393060,2393184,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3690396,Prelim,False,FOLLOWER,Peggy Polk,Baton Rouge,US,,,,8,4
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Svetlana Chernysheva,Oslo,NO,Renars Sirotins,Riga,LV,1,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Inga Kurcisa,Riga,LV,Martin Winjum,Skien,NO,2,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Jennie Davidsson,Kalix,SE,Rolf Hegrand,Oslo,NO,3,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Martine Fjeldstad Sætereng,Tønsberg,NO,Renars Sirotins,Riga,LV,4,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Trine Nordkvelle,Oslo,NO,Rolf Hegrand,Oslo,NO,5,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Caroline Skaar,Tempe,US,Tom-Elbin Bendheim,Trondheim,NO,6,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Jenny Laine,Västerås,SE,Tom-Elbin Bendheim,Trondheim,NO,7,
+2393060,2393180,Jack&Jill Advanced/All Star,Advanced Jack & Jill,RANDOM_PARTNER,3661905,Final,True,FOLLOWER,Janine Seth,Bergen,NO,Arnab Kumar Datta,Oslo,NO,8,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Petter Fossheim,Bergen,NO,Anne Lill Lyssand,Os,NO,1,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Oleg Ievtushok,Oslo,NO,My Hanh Tu,Oslo,NO,2,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Magnus Westman,Skellefteå,SE,Viktoria Burman,,,3,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Jon-Arne Haugen,Trondheim,NO,Sigri Krogset,Trondheim,NO,4,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Rafał Skiba,Kraków,PL,Anna Buszta,Kraków,PL,5,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Dag Ove Eggum,Bergen,NO,Benedicte Moldestad Knudsen,Bergen,NO,6,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Hakon Nilsen,Bergen,NO,Julie Madeleine Flaten,Åsgreina,NO,7,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Robin Lysaker,Oslo,NO,Diana-Cristina Iancu,Oslo,NO,8,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Morten Mathisen,Trondheim,NO,Victoria Isaksen,Storslett,NO,9,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Daniel Lisø,Trondheim,NO,Florence Bauer,Trondheim ,NO,10,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Beth Andrews,Christchurch,NZ,11,
+2393060,2393181,Novice Strictly,Strictly Novice,OPEN_COUPLE,3661900,Final,True,LEADER,Snorre Nicolaisen,Brønnøysund,NO,Unn Haraldsvik,Sømna,NO,12,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Rolf Hegrand,Oslo,NO,Martine Fjeldstad Sætereng,Tønsberg,NO,1,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Renars Sirotins,Riga,LV,Inga Kurcisa,Riga,LV,2,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Ola Krogset,Skaun,NO,Jennie Davidsson,Kalix,SE,3,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Jan-Roger Røys,Bergen,NO,Marita Monsen,Bergen,NO,4,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Tom-Elbin Bendheim,Trondheim,NO,Veronika Langmo,Oslo,NO,5,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3661901,Final,True,LEADER,Martin Winjum,Skien,NO,Janine Seth,Bergen,NO,6,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Emil Zetterstrom,Stugun,SE,Louise Øyen,Oslo,NO,7,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Kenneth Sætereng,Tønsberg,NO,Caroline Skaar,Tempe,US,8,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Arnab Kumar Datta,Oslo,NO,Trine Nordkvelle,Oslo,NO,9,
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Eric Daniel,Stokke,NO,Svetlana Chernysheva,Oslo,NO,10,3
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Ardena Gojani,Ås,NO,Laila Aarmo,Oslo,NO,10,3
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Antoine Cantin,Lyon,FR,Elodie Blessemaille,Lyon,FR,10,3
+2393060,2393185,Open Strictly,Strictly Open,OPEN_COUPLE,3685750,Prelim,False,LEADER,Claes Laine,Västerås,SE,Jenny Laine,Västerås,SE,13,

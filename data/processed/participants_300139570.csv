@@ -1,0 +1,192 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Алиса Петрушина,Самара,RU,Irina Tuchinskaya,"Moscow, МО",RU,1,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Альбина Гайнутдинова,Москва,RU,Яна Зачупейко,"Kozelki, Samara Oblast",RU,2,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Калимуллин Ринат,"Ufa, Republic of Bashkortostan",RU,******* *******,*******,**,3,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Вера Охапкина,Набережные Челны,RU,Екатерина Леурдо,"Moscow, Moscow",RU,4,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Дмитрий Дербенев,Самара,RU,Александра Воронова,Самара,RU,5,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719401,JnJ newcomer final,True,LEADER,Денис Леурдо,Москва,RU,Светлана Душинова,Москва,RU,6,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719402,JnJ newcomer prelims,False,FOLLOWER,Анна Гусева,"Samara, Samara Oblast",RU,,,,7,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719402,JnJ newcomer prelims,False,FOLLOWER,Анастасия Говорушко,"Samara, Samara Oblast",RU,,,,8,
+300139570,300139597,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,300719402,JnJ newcomer prelims,False,FOLLOWER,Кристина Истомина,"Saint Petersburg, Saint Petersburg",RU,,,,9,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Artem Shapovalov,Москва,RU,******* *******,*******,**,1,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Aleksey Grigoriev,Moscow,RU,Svetlana Moskaleva,Saint Petersburg,RU,2,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Илья Мелихов,Заря,RU,Екатерина Орлова,Москва,RU,3,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Максим Феоктистов,Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,4,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Nina Yershova,Заря,RU,5,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Mikhail Kalambet,Москва,RU,Гульназ Убасева,Казань,RU,6,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Игорь Городничев,Москва,RU,Elena Logashina,Saint Petersburg,RU,7,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Максим Заидов,Самара,RU,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,8,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Игорь Ежов,Самара,RU,Марина Шенаева,Moscow,RU,9,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300723510,JnJ sophisticated final,True,LEADER,Михаил Борисов,Самара,RU,Oksana Aleksandrovich,Saint Petersburg,RU,10,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,,,,11,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Александр Борисенко,Екатеринбург,RU,,,,12,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Дмитрий Канев,Санкт-Петербург,RU,,,,13,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,,,,14,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Растем Зарипов,Самара,RU,,,,15,2
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Евгений Талаев,Moscow,RU,,,,15,2
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Михаил Виноградов,Москва,RU,,,,17,5
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Денис Леурдо,Москва,RU,,,,17,5
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,,,,17,5
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,17,5
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,LEADER,Юрий Оводов,Москва,RU,,,,17,5
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,11,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Надежда Ехилевская,Москва,RU,,,,12,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Наталья Понпа,"Barnaul, Altai Krai",RU,,,,13,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Мария Борисова,Самара,RU,,,,14,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,15,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Марина Кибардина,Екатеринбург,RU,,,,16,
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Светлана Мулица,Самара,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Алена Иванова,Москва,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Гульнара Пронина,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Эллина Калинина,"Balashikha, МО",RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Лилия Епифанцева,Уфа,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,******* *******,*******,**,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Екатерина Леурдо,"Moscow, Moscow",RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Liliya Latyipova,Казань,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,******* *******,*******,**,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Алёна Добромыслова,Москва,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,17,14
+300139570,300139599,JnJ sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,300719403,JnJ sophisticated. Prelims.,False,FOLLOWER,Дария Бисовко,Moscow,RU,,,,17,14
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Клим Борисов,Москва,RU,Ольга Михеева,Санкт-Петербург,RU,1,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Татьяна Бойкова,Москва,RU,******* *******,*******,**,2,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Татьяна Канева,"Korolyov, МО",RU,Алена Иванова,Москва,RU,3,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,******* *******,*******,**,Эллина Калинина,"Balashikha, МО",RU,4,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Никита Моргось,Москва,RU,Mari Dmitrieva,"Moscow, Moscow",RU,5,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Антон Сочнев,Санкт-Петербург,RU,Liliya Latyipova,Казань,RU,6,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Александр Патутинский,Москва,RU,Тамара Батталова,Уфа,RU,7,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Алёна Абраженина,Moscow,RU,Майя Житкова,Екатеринбург,RU,8,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Юрий Оводов,Москва,RU,Надежда Тарантина,Moscow,RU,9,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,Эльвира Гафарова,"Moscow, Moscow",RU,10,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Андрей Ушаков,Москва,RU,Виктория Сафронова,Moscow,RU,11,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723511,JnJ novice final,True,LEADER,Максим Родионов,Казань,RU,Ирина Дороган,Москва,RU,12,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Дмитрий Фролов,Уфа,RU,,,,13,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Растем Зарипов,Самара,RU,,,,14,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Руслан Мукмензянов,Самара,RU,,,,14,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Артур Ахметов,поселок Мирный (Казань),RU,,,,14,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Сергей Мокрунов,Москва,RU,,,,14,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Evgeniya Akhmadeeva,Moscow,RU,,,,18,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Дмитрий Канев,Санкт-Петербург,RU,,,,19,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Евгений Голиков,Сыктывкар,RU,,,,20,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Валерий Пирогов,Самара,RU,,,,20,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Artur Gareev,Ufa,RU,,,,22,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Роман Степанов,"Kazan, Republic of Tatarstan",RU,,,,22,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Мурат Байчоров,Москва,RU,,,,24,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Константин Чайкун,г. Санкт-Петербург,RU,,,,25,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Kamil Sagidoullin,Ufa,RU,,,,26,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Александр Фотов,"Moscow, Moscow",RU,,,,26,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Сергей Епифанцев,Уфа,RU,,,,26,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Николай Неоменко,Екатеринбург,RU,,,,26,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,LEADER,Дмитрий Дамулин,Балашиха,RU,,,,26,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Светлана Мулица,Самара,RU,,,,13,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,14,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Виктория Забровская,Москва,RU,,,,14,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Дарья Фëдорова,Уфа,RU,,,,16,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,******* *******,*******,**,,,,17,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Наталья Понпа,"Barnaul, Altai Krai",RU,,,,18,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Анастасия Кокшарова,Уфа,RU,,,,19,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Алёна Добромыслова,Москва,RU,,,,19,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Людмила Люкшина,Саратов,RU,,,,19,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Гульнара Пронина,"Naberezhnye Chelny, Republic of Tatarstan",RU,,,,19,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Альфира Паладьева,Самара,RU,,,,23,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Дария Бисовко,Moscow,RU,,,,24,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Алиса Лозунова,Санкт-Петербург,RU,,,,25,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Лилия Епифанцева,Уфа,RU,,,,26,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Илона Боже,Санкт-Петербург ,RU,,,,26,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Светлана Будзинская,Москва,RU,,,,28,3
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,******* *******,*******,**,,,,28,3
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300723512,JnJ novice semifinal,False,FOLLOWER,Дарья Сорокина,Тольятти,RU,,,,28,3
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Алексей Мокров,Тольятти,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Евгений Ахтемиров,Самара,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Vladimir Protasov,"Воркута, Komi Republic",RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Мария Сорокина,Казань,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Dmitri Tagaev,Ульяновск,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Вячеслав Лозовой,Санкт-Петербург,RU,,,,36,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Даниил Иевлев,Москва,RU,,,,37,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Василий Мороко,Москва,RU,,,,38,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Юрий Любомирский,St. Petersburg,RU,,,,39,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Сергей Цибульский,Москва,RU,,,,40,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,LEADER,Олег Кокорев,Самара,RU,,,,41,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Tina Rybakova,Moscow,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Вера Охапкина,Набережные Челны,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Валерия Леуш,Moscow,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Полина Махонько,Санкт-Петербург,RU,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,******* *******,*******,**,,,,31,5
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Мария Солонкина,"Saint Petersburg, Saint Petersburg",RU,,,,36,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Алиса Петрушина,Самара,RU,,,,36,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Лариса Гатауллина,Уфа,RU,,,,38,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Екатерина Мошкина,Екатеринбург,RU,,,,38,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,******* *******,*******,**,,,,38,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Елена Костылева,Екатеринбург,RU,,,,38,4
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Анастасия Несмелова,Химки,RU,,,,42,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Елена Баяндина,"Yekaterinburg, Sverdlovsk Oblast",RU,,,,43,
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,******* *******,*******,**,,,,44,2
+300139570,300139598,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,300719404,JnJ novice prelims,False,FOLLOWER,Альбина Гайнутдинова,Москва,RU,,,,44,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,******* *******,*******,**,1,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,Анна Жукова,Санкт-Петербург,RU,2,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Айдар Тукаев,Казань,RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,3,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Татьяна Канева,"Korolyov, МО",RU,4,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,Татьяна Бойкова,Москва,RU,5,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Александр Парфененко,-,RU,******* *******,*******,**,6,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Михаил Борисов,Самара,RU,Marina Kondrateva,Moscow,RU,7,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Игорь Ежов,Самара,RU,Анастасия Андреева,Москва,RU,8,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Илья Устинов,Yerevan,AM,Алёна Никольская,"Samara, Samara Oblast",RU,9,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300719405,JnJ intermediate final,True,LEADER,Александр Борисенко,Екатеринбург,RU,Julia Kapustina,Saint Petersburg,RU,10,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,******* *******,*******,**,,,,11,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Максим Заидов,Самара,RU,,,,12,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,,,,12,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,14,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Евгений Талаев,Moscow,RU,,,,15,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Игорь Городничев,Москва,RU,,,,16,3
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,******* *******,*******,**,,,,16,3
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Георгий Голев,Набережные Челны,RU,,,,16,3
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,Михаил Виноградов,Москва,RU,,,,19,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,LEADER,******* *******,*******,**,,,,19,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Tim Ejov,Самара,RU,,,,11,4
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Lilia Anchutina,Екатеринбург,RU,,,,11,4
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Ксения Моренова,Самара,RU,,,,11,4
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Анастасия Саркеева,Казань,RU,,,,11,4
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,15,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,16,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,,,,17,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Елизавета Дмитриева,Самара,RU,,,,18,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Мария Борисова,Самара,RU,,,,19,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Марина Шенаева,Moscow,RU,,,,19,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,******* *******,*******,**,,,,21,
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Лариса Мастерова,Самара,RU,,,,22,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,22,2
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Марина Кибардина,Екатеринбург,RU,,,,24,5
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,24,5
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Екатерина Ежова,Самара,RU,,,,24,5
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Надежда Ехилевская,Москва,RU,,,,24,5
+300139570,300139656,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300723513,JnJ intermediate prelims,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,24,5
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Vasiliy Skurydin,Москва,RU,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,1,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Максим Феоктистов,Москва,RU,Ekaterina Grigorieva,Санкт-Петербург,RU,2,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Tim Ejov,Самара,RU,Nina Yershova,Заря,RU,3,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Ilyas Galiev,Москва,RU,Anastasiya Yuzhakova,Москва,RU,4,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Pavel Lipatov,Москва,RU,Natalya Bykova,Москва,RU,5,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Mikhail Kalambet,Москва,RU,Екатерина Орлова,Москва,RU,6,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,******* *******,*******,**,Юлия Устинова,"Samara, Samara Oblast",RU,7,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300719406,JnJ advanced final,True,LEADER,Anna Danilova,Москва,RU,Elena Logashina,Saint Petersburg,RU,8,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,LEADER,Taras Petrenko,Самара,RU,,,,9,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,LEADER,Daria Komkina,Санкт-Петербург,RU,,,,10,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,LEADER,Илья Мелихов,Заря,RU,,,,11,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,LEADER,Роман Андреев,Саратов,RU,,,,12,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Svetlana Moskaleva,Saint Petersburg,RU,,,,9,2
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Andrey Shenayev,Москва,RU,,,,9,2
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Aleksandra Telenkova,Москва,RU,,,,11,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,,,,12,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Гульназ Убасева,Казань,RU,,,,14,
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Марина Павлова,"Saratov, Saratov Oblast",RU,,,,15,3
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Нина Гусева,Москва,RU,,,,15,3
+300139570,300134945,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,300723515,JnJ advanced prelims,False,FOLLOWER,Ксения Оськина,Тольятти,RU,,,,15,3
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Ekaterina Goryanaya,Moscow,RU,Pavel Katunin,Москва,RU,1,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Gulʹnara Arkhipova,Moscow,RU,Daric Lion,Jouxtens-Mézery,CH,2,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Daria Komkina,Санкт-Петербург,RU,Aleksey Vorotnikov,Заря,RU,3,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Anastasia Lokshina,Jouxtens-Mézery,CH,Vladimir Leonov,"Видное, Moscow Oblast",RU,4,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Anastasiia Babakhan,Moscow,RU,Andrey Shenayev,Москва,RU,5,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Irina Popovichenko,Moscow,RU,Konstantin Baranov,Москва,RU,6,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Maria Arkhandopulo,Moscow,RU,Artem Shapovalov,Москва,RU,7,
+300139570,300134946,JnJ All Stars,All Star Jack & Jill,RANDOM_PARTNER,300723570,JnJ All Stars final,True,FOLLOWER,Ilmira Galieva,"Moscow, Moscow",RU,Daric Lion,Jouxtens-Mézery,CH,8,

@@ -1,0 +1,69 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Emil Lau,Singapore,SG,Claire Aung,Perth,AU,1,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Lauro Flores,NSW,AU,Anjelika Thieves,"Brisbane, QLD",AU,2,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Brett Wilkins,Brisbane ,AU,Danielle Chojnacki,Brisbane,AU,3,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Paul Denniss,Perth,AU,Desley Brimblecombe,Brisbane,AU,4,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Jack Mullin,Perth,AU,Alessandra Oliva,Melbourne,AU,5,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,_ Witanto,Perth,AU,Melissa Sands,Brisbane,AU,6,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Alan Moody,,,Sharon Bradshaw,Brisbane,AU,7,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Andrea Rindone,Perth,AU,Rachel Van Der Zee,Perth,AU,8,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Willemijn Passtoors,Brisbane,AU,Sarah Russell,Perth,AU,9,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Tony Stanton,Adelaide,AU,Marsha Tsang,Perth,AU,10,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Sheena Melrose,Perth,AU,Charlotte Marbus,Riverwood,AU,11,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376901,Novice Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Mira Bereuther,Karlsruhe,DE,12,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Dave Hames,Forrestfield,AU,,,,13,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Nasser Malekloo,Perth,AU,,,,14,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Ben Banerjee,Perth,AU,,,,15,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Nicholas Hairs,Pymble,AU,,,,16,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,James Knight,Perth,AU,,,,17,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Karlos Sarris,Perth,AU,,,,18,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,David Lenzo,Sydney,AU,,,,19,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Barry Watkins,Perth,AU,,,,20,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Steve Loneragan,Perth,AU,,,,21,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Will Archer,perth,AU,,,,22,3
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Curran Chai,"Fremantle, WA",AU,,,,22,3
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,LEADER,Julian Metcalf,Perth,AU,,,,22,3
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Gretchen Lindemann,Daglish,AU,,,,13,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,14,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,15,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Wendy Green,Perth,AU,,,,16,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Chye In Curtis,Newcastle,AU,,,,17,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Camille Fitoussi,Paris,FR,,,,18,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Lyndal Johnston,Sylvania Waters Sydney ,AU,,,,19,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Dorothy Hatch,"Swanbourne, WA",AU,,,,20,2
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,20,2
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Bronwen Evans,Adelaide,AU,,,,22,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Mia Cronje,Canning Vale,AU,,,,23,
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Elena Marns,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Justine Maclean,Melbourne,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Vicki Harney,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Trish Wells,"Perth, Western Australia",AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Kim Morton,Victoria,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Lilian Flockenhaus,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Inoka Edirisinghe,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Tina Levien,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Malinda Shoosmith,Perth,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Cathy MacDonald,High Wycombe,AU,,,,24,11
+5323131,5335118,WSDC Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,6376902,Novice Prelim,False,FOLLOWER,Tamar Akbashev,Perth,AU,,,,24,11
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376903,Intermediate Final,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Kaja Wierucka,Göttingen,DE,1,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376903,Intermediate Final,True,LEADER,David Phan,Perth,AU,Liron Dvir,Tel Aviv Region,IL,2,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376903,Intermediate Final,True,LEADER,Damon Manning,Wellington,NZ,Karina Acosta,Perth,AU,3,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376903,Intermediate Final,True,LEADER,Jiten Bhatt,Perth,AU,Amanda Nullmeyers,Perth,AU,4,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376903,Intermediate Final,True,LEADER,Kevin Lawrence,Adelaide,AU,Georgina Craft,Brisbane,AU,5,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,LEADER,Moe Aung,Perth,AU,,,,6,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,LEADER,Guy Bentley,Perth,AU,,,,7,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,LEADER,Tristan Lewis,Brisbane,AU,,,,8,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,LEADER,John Squibb,Perth,AU,,,,9,
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Lai Yee Yeow,Singapore,SG,,,,6,2
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Stephanie Brown,Perth,AU,,,,6,2
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Emma Caddy,Perth,AU,,,,8,2
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Krystal Murphy,Sydney,AU,,,,8,2
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Katie Cooling,Brisbane,AU,,,,10,3
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Kylie Roots,Brisbane,AU,,,,10,3
+5323131,5335119,WSDC Intermediate Jack and Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6376904,Intermediate Prelim,False,FOLLOWER,Cindy Baldwin,Perth,AU,,,,10,3
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Ely King,"Sydney, NSW",AU,John-Paul Masson,"Artarmon, NSW",AU,1,
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Emma Collyer,Sydney,AU,William Wu,Sydney,AU,2,
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Reasmey Tith,Sydney,AU,Chris Schneider,Brisbane (QLD),AU,3,
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Tarlia Gee,Brisbane,AU,Mackenzie Sharp,Brisbane,AU,4,
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Lucilla Ronai,"Melbourne, VIC",AU,William Wu,Sydney,AU,5,
+5323131,5335170,WSDC Advanced/All-Star Jack and Jill,Advanced Jack & Jill,RANDOM_PARTNER,6376905,Adv/AS Final,True,FOLLOWER,Dani Cosford,Sydney,AU,Nathan Walsh,Sydney,AU,6,

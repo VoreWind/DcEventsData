@@ -1,0 +1,101 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Steve Fitz,Perth,AU,Melika Shams,Perth,AU,1,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Bianca Davis,Sydney,AU,Charlotte Marbus,Riverwood,AU,2,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Martin Bautista,"Sydney, NSW",AU,David Phan,Perth,AU,3,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Moe Aung,Perth,AU,Cindy Sims,"Kensington, NSW",AU,4,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Jack Mullin,Perth,AU,Claire Aung,Perth,AU,5,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Lauro Flores,NSW,AU,Cindy Sims,"Kensington, NSW",AU,6,
+301368170,301368235,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,30236790,Finals,True,LEADER,Luke Lebrasse,Perth,AU,David Phan,Perth,AU,7,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236783,Finals,True,LEADER,Meenah Eskander,"Scarborough, WA",AU,Domenico Malavisi,"Gosnells, WA",AU,1,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236783,Finals,True,LEADER,Sue Kramer,Rockingham,AU,Nikita Niven,"Perth, WA",AU,2,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236783,Finals,True,LEADER,Belle Picchio,Perth,AU,Bianca Ameri,"Treeby, WA",AU,3,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236783,Finals,True,LEADER,Louisa Twigg,Perth,AU,******* *******,*******,**,4,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236783,Finals,True,LEADER,Nima Farrell,"Clarkson, WA",AU,******* *******,*******,**,5,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,LEADER,Amber-Louise Masters,"Belmont, WA",AU,,,,6,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,LEADER,Jessica Ellery,"Wilson, WA",AU,,,,7,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,LEADER,David Harte,"Iluka, WA",AU,,,,8,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,LEADER,Garry Alden,"Piara Waters, WA",AU,,,,9,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Matilda Fletcher,"Mount Lawley, WA",AU,,,,6,2
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Karen Alden,"Perth, WA",AU,,,,6,2
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Joshua Collis,"Perth, WA",AU,,,,8,2
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Brinda Asarpota,"Lathlain, WA",AU,,,,8,2
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Calvin Eiber,"East Cannington, WA",AU,,,,10,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Alvaro Arones Salas,"South Perth, WA",AU,,,,12,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Eve-Anne O’Regan,"Subiaco, WA",AU,,,,13,
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,Luiz Felipe Netto,"Rivervale, WA",AU,,,,14,2
+301368170,301368236,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,30236784,Prelims,False,FOLLOWER,******* *******,*******,**,,,,14,2
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Steve Fitz,Perth,AU,Sue Kramer,Rockingham,AU,1,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,******* *******,*******,**,Bianca Davis,Sydney,AU,2,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Moe Aung,Perth,AU,Louisa Twigg,Perth,AU,3,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Martin Bautista,"Sydney, NSW",AU,Claire Aung,Perth,AU,4,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Stephan Beaulac,"Hamlyn Heights, VIC",AU,******* *******,*******,**,5,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,******* *******,*******,**,Charlotte Marbus,Riverwood,AU,6,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Calvin Eiber,"East Cannington, WA",AU,Cindy Sims,"Kensington, NSW",AU,7,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Steve Loneragan,Perth,AU,Victoria Richardson,Perth,AU,8,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Noel Morey,Hazelmere,AU,Belle Picchio,Perth,AU,9,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236780,Finals,True,LEADER,Luiz Felipe Netto,"Rivervale, WA",AU,Mita Hill,"Fremantle, WA",AU,10,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,Mandy Tenly,Perth,AU,,,,11,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,Monique Thepkaisone,Perth,AU,,,,12,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,******* *******,*******,**,,,,14,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,Penny Wilson,Perth,AU,,,,16,5
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,5
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,5
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,Dorothy Hatch,"Swanbourne, WA",AU,,,,16,5
+301368170,301368238,Sophisticated J&J,Sophisticated Jack & Jill,RANDOM_PARTNER,30236781,Prelims,False,FOLLOWER,Swee McDonagh,"Seville Grove, WA",AU,,,,16,5
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,James Mount,Perth,AU,Mandy Tenly,Perth,AU,1,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Domenico Malavisi,"Gosnells, WA",AU,Jessica Ellery,"Wilson, WA",AU,2,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,******* *******,*******,**,Belle Picchio,Perth,AU,3,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Mita Hill,"Fremantle, WA",AU,Monique Thepkaisone,Perth,AU,4,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Nima Farrell,"Clarkson, WA",AU,******* *******,*******,**,6,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Stephan Beaulac,"Hamlyn Heights, VIC",AU,******* *******,*******,**,7,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Lanhowe Chen,"Perth, WA",AU,Joshua Collis,"Perth, WA",AU,8,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Steve Loneragan,Perth,AU,Sue Kramer,Rockingham,AU,9,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Scott Davies,Perth,AU,Ainslie Davies,"Woodlands, WA",AU,10,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Luiz Felipe Netto,"Rivervale, WA",AU,Matilda Fletcher,"Mount Lawley, WA",AU,11,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,Timothy Green,"Como, WA",AU,******* *******,*******,**,12,
+301368170,301368239,Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,30236782,Finals,True,LEADER,******* *******,*******,**,Alvaro Arones Salas,"South Perth, WA",AU,13,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Domenico Malavisi,"Gosnells, WA",AU,Belle Picchio,Perth,AU,1,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Claire Aung,Perth,AU,Rebecca Fox,"Melbourne, VIC",AU,2,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,James Mount,Perth,AU,Mita Hill,"Fremantle, WA",AU,3,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Joshua Collis,"Perth, WA",AU,Sue Kramer,Rockingham,AU,4,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Charlotte Marbus,Riverwood,AU,Jessica Ellery,"Wilson, WA",AU,5,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,******* *******,*******,**,Teniele Gabriel,"Huntingdale, WA",AU,6,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Lanhowe Chen,"Perth, WA",AU,Victoria Richardson,Perth,AU,7,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Melika Shams,Perth,AU,Mandy Tenly,Perth,AU,8,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Edwin Parsons,Embleton,AU,Ali Graziotti,Perth,AU,9,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236788,Finals,True,LEADER,Alvaro Arones Salas,"South Perth, WA",AU,Monique Thepkaisone,Perth,AU,10,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Stephan Beaulac,"Hamlyn Heights, VIC",AU,,,,11,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Calvin Eiber,"East Cannington, WA",AU,,,,12,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Bryce James,Perth,AU,,,,13,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Scott Davies,Perth,AU,,,,14,2
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Luiz Felipe Netto,"Rivervale, WA",AU,,,,14,2
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Reza Akbari,"Belmont, WA",AU,,,,16,3
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,******* *******,*******,**,,,,16,3
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,******* *******,*******,**,,,,16,3
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Timothy Green,"Como, WA",AU,,,,19,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,******* *******,*******,**,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Robert Kochmanski,"Perth, WA",AU,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Steve Loneragan,Perth,AU,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Jordan Melville,Perth,AU,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,******* *******,*******,**,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,Noel Morey,Hazelmere,AU,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,LEADER,******* *******,*******,**,,,,20,7
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Louisa Twigg,Perth,AU,,,,11,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,12,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,14,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Moe Aung,Perth,AU,,,,15,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Penny Wilson,Perth,AU,,,,16,
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Anga Graham,Perth,AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Swee McDonagh,"Seville Grove, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Kee Elford,"Victoria Park, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Giulia Petrocchi,"Scarborough, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Ainslie Davies,"Woodlands, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Amber-Louise Masters,"Belmont, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Suzanne Taylor,"Perth, WA",AU,,,,17,9
+301368170,301368270,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,30236789,Prelims,False,FOLLOWER,Dorothy Hatch,"Swanbourne, WA",AU,,,,17,9

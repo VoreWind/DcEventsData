@@ -1,0 +1,143 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Carrie Flux,Brisbane,AU,1,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Liz Maleevsky,Brisbane,AU,2,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Krystal Murphy,Sydney,AU,Karen Starr,Perth,AU,3,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Shea Irwin,Gold Coast,AU,Diana Jenkins,Brisbane,AU,4,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Nathan Griffin,"Gold Coast, Queensland",AU,******* *******,*******,**,5,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Alan Smith,Brisbane,AU,Beth Andrews,Christchurch,NZ,6,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Rhys Fallavollita,Newcastle,AU,Desley Brimblecombe,Brisbane,AU,7,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Tim Goddard,Wellington,NZ,Laura Trethewey,Auckland,NZ,8,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Farhad Mahmoudi,QLD,AU,Yoshie Kaga,Gold Coast,AU,9,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Tristan Lewis,Brisbane,AU,Alice Finch,Christchurch,NZ,10,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Peter Fuller,Auckland,NZ,Natasha Johnstone,Brisbane,AU,11,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897690,Final,True,LEADER,Timothy Nall,Pensacola,US,Marika Osmotherly,Newcastle,AU,12,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Brett Wilkins,Brisbane ,AU,,,,13,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Alysander Stanley,Victoria,AU,,,,14,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Alan Moody,,,,,,15,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Thibaut Gery,Sydney,AU,,,,16,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Adam Kneller,Brisbane,AU,,,,17,2
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Trevor Hobbs,Canberra,AU,,,,17,2
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Craig Packer,"Aberfoyle Park, SA",AU,,,,19,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,20,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Mudit Dalmia,Auckland,NZ,,,,21,2
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Trevor Raines,Adelaide,AU,,,,21,2
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Gerard Aligheri,Gold Coast,AU,,,,23,4
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Teng Chek Lim,Singapore,SG,,,,23,4
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Gordon Lu,Singapore,SG,,,,23,4
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,LEADER,Tony Cheng,,,,,,23,4
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Melissa Sands,Brisbane,AU,,,,13,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Amy Samaranayake,Brisbane,AU,,,,14,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Eva Mclaren,Berlin,DE,,,,15,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,16,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,17,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Josephine Browne,Brisbane,AU,,,,18,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Rebecca Hammett,Newcastle,AU,,,,19,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Karin Nilsson Helander,Sydney,AU,,,,20,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Kate Ilsley,Wellington,NZ,,,,21,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Nicole Liu,Sydney,AU,,,,22,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Carinna Alighieri,Gold Coast,AU,,,,23,
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Catherine McDowall,Brisbane,AU,,,,24,6
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Alexia Lennon,Brisbane,AU,,,,24,6
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Kim Morton,Victoria,AU,,,,24,6
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Madge Martin,Paris,FR,,,,24,6
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Chye In Curtis,Newcastle,AU,,,,24,6
+1849590,1849701,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,3897691,Prelim,False,FOLLOWER,Kay Barney,Canberra,AU,,,,24,6
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Bernard Phua,Singapore,SG,Emmanuelle Bertrand,Lyon,FR,1,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Joshua Maynard,Brisbane,AU,Samantha Pugmire,Auckland,NZ,2,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Anh Kiet Nguyen,Sydney,AU,Kimberley Patrick,Perth,AU,3,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,James Patrick,Perth,AU,Titaua RICHECOEUR,Papeete,PF,4,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Scott Clausen,Auckland,NZ,Tina Pan,Melbourne,AU,5,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Georgina Craft,Brisbane,AU,6,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Robert Veale,Auckland,NZ,Kylie Roots,Brisbane,AU,7,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Ayla Hotich,Adelaide,AU,8,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Tracey Neate,"Sydney, NSW",AU,9,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897692,Final,True,LEADER,Simon Pius,Brisbane,AU,Polina Radchenko,Brisbane,AU,10,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Robert Want,"Upper Coomera, QLD",AU,,,,11,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Ty Randle,Brisbane,AU,,,,11,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Damon Manning,Wellington,NZ,,,,11,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,******* *******,*******,**,,,,14,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Jonathan Brownlee,England,GB,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Tom Swarbrick,Christchurch,NZ,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Thomas Sturman,Christchurch,NZ,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Anthony Schembri,Sydney,AU,,,,18,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,John Squibb,Perth,AU,,,,18,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,LEADER,Sujit Menon,Brisbane City,AU,,,,18,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Brianna Want,Gold Coast,AU,,,,11,2
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Nikkela Jorritsma,Elermore Vale,AU,,,,11,2
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Katie Cooling,Brisbane,AU,,,,13,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Delphine Cornet-Vernet,Punaauia,PF,,,,14,
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Asta Ojala,Hämeenlinna,FI,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Paula Squibb,Perth,AU,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Tanya Turner,Brisbane,AU,,,,15,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Alana Johnston,"Tarneit, VIC",AU,,,,18,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Cindy Baldwin,Perth,AU,,,,18,3
+1849590,1849700,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,3897693,Prelim,False,FOLLOWER,Courtney Roper,Brisbane,AU,,,,18,3
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,William Wu,Sydney,AU,Reasmey Tith,Sydney,AU,1,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,Oliver Monroy,San Diego,US,Kylie Fisher,"Gold Coast, QLD",AU,2,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,Lachlan Mcinnes,Sydney,AU,Emma Collyer,Sydney,AU,3,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,Craig Schubert,Adelaide,AU,Raushaniya Maksudova,Brisbane,AU,4,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,Anthony Truong,Sydney,AU,Lucilla Ronai,"Melbourne, VIC",AU,5,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897694,Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Jess Sweeny,-unspecified-,AU,6,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,LEADER,Casey Fowler,Brisbane,AU,,,,7,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,LEADER,Nathan Walsh,Sydney,AU,,,,8,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,LEADER,Darryn Solomon,Christchurch,NZ,,,,9,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,LEADER,Chris Pugmire,albany,NZ,,,,10,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,LEADER,Mervin Almeida,Gold Coast,AU,,,,11,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,FOLLOWER,Dani Cosford,Sydney,AU,,,,7,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,FOLLOWER,Amanda Truong,Sydney,AU,,,,8,
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,FOLLOWER,Nicole Rebic,"Sydney, NSW",AU,,,,9,2
+1849590,1849649,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,3897695,Prelim,False,FOLLOWER,Tarlia Gee,Brisbane,AU,,,,9,2
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Zachary Skinner,Brisbane,AU,Rachel Cureton,Gold Coast,AU,1,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Samantha Pugmire,Auckland,NZ,2,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Brad Whelan,Gold Coast,AU,Amanda Truong,Sydney,AU,3,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Raushaniya Maksudova,Brisbane,AU,4,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Anthony Truong,Sydney,AU,Delphine Cornet-Vernet,Punaauia,PF,5,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Thomas Sturman,Christchurch,NZ,Lucilla Ronai,"Melbourne, VIC",AU,6,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Oliver Monroy,San Diego,US,Tanya Turner,Brisbane,AU,7,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Chris Pugmire,albany,NZ,Katrina Ostrenski,"Hobart, TAS",AU,8,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Mervin Almeida,Gold Coast,AU,Beth Andrews,Christchurch,NZ,9,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Bernard Phua,Singapore,SG,Kylie Roots,Brisbane,AU,10,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,David Bonnet,"Lyon, Auvergne-Rhône-Alpes",FR,Reasmey Tith,Sydney,AU,11,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Damon Manning,Wellington,NZ,Natasha Johnstone,Brisbane,AU,12,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Asta Ojala,Hämeenlinna,FI,13,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Lachlan Mcinnes,Sydney,AU,Paula Squibb,Perth,AU,14,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897696,Final,True,LEADER,Rhys Fallavollita,Newcastle,AU,Karen Starr,Perth,AU,15,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Anh Kiet Nguyen,Sydney,AU,Emmanuelle Bertrand,Lyon,FR,16,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Joshua Maynard,Brisbane,AU,Carrie Flux,Brisbane,AU,17,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,******* *******,*******,**,Nikkela Jorritsma,Elermore Vale,AU,18,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Shea Irwin,Gold Coast,AU,Brianna Want,Gold Coast,AU,19,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Teng Chek Lim,Singapore,SG,Nicole Rebic,"Sydney, NSW",AU,20,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Jonathan Brownlee,England,GB,Phoebe Goh,Singapore,SG,21,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,John Squibb,Perth,AU,Kylie Fisher,"Gold Coast, QLD",AU,22,5
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Alysander Stanley,Victoria,AU,Diana Jenkins,Brisbane,AU,22,5
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Charles Pizzato,Brisbane,AU,Karin Nilsson Helander,Sydney,AU,22,5
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Dan Andrews,Christchurch ,NZ,Madge Martin,Paris,FR,22,5
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Tom Swarbrick,Christchurch,NZ,Amy Samaranayake,Brisbane,AU,22,5
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Robert Want,"Upper Coomera, QLD",AU,Desley Brimblecombe,Brisbane,AU,27,
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Simon Pius,Brisbane,AU,Josephine Browne,Brisbane,AU,28,2
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,James Patrick,Perth,AU,Cindy Baldwin,Perth,AU,28,2
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Farhad Mahmoudi,QLD,AU,Liz Maleevsky,Brisbane,AU,30,2
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Tristan Lewis,Brisbane,AU,Catherine McDowall,Brisbane,AU,30,2
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Jon Melloy,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Gerard Aligheri,Gold Coast,AU,Tarlia Gee,Brisbane,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Gordon Lu,Singapore,SG,Chye In Curtis,Newcastle,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Mudit Dalmia,Auckland,NZ,Carinna Alighieri,Gold Coast,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Timothy Nall,Pensacola,US,******* *******,*******,**,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Alan Moody,,,Nicole Liu,Sydney,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Georgina Craft,Brisbane,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Tony Cheng,,,Kimberley Patrick,Perth,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Peter Fuller,Auckland,NZ,Melissa Sands,Brisbane,AU,32,10
+1849590,1849648,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,3897697,Prelim,False,LEADER,Trevor Raines,Adelaide,AU,Tina Pan,Melbourne,AU,32,10
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Charles Pizzato,Brisbane,AU,Kylie Roots,Brisbane,AU,1,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Craig Schubert,Adelaide,AU,Natasha Johnstone,Brisbane,AU,2,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Ty Randle,Brisbane,AU,Desley Brimblecombe,Brisbane,AU,3,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Adrian Doczy,TORONTO,AU,Nikkela Jorritsma,Elermore Vale,AU,4,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Alan Smith,Brisbane,AU,Rebecca Hammett,Newcastle,AU,5,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Chris Pugmire,albany,NZ,Melissa Sands,Brisbane,AU,6,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Alan Moody,,,Karen Starr,Perth,AU,7,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,John Squibb,Perth,AU,Paula Squibb,Perth,AU,8,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,******* *******,*******,**,Cindy Baldwin,Perth,AU,9,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,10,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Trevor Raines,Adelaide,AU,Leilani Sharp,"Acacia Ridge, QLD",AU,11,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Trevor Hobbs,Canberra,AU,Kay Barney,Canberra,AU,12,
+1849590,1849647,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,3897698,Final,True,LEADER,Gerard Aligheri,Gold Coast,AU,Carinna Alighieri,Gold Coast,AU,13,

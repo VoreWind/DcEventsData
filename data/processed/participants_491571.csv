@@ -1,0 +1,256 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Maria Ryabtsov,Petah Tiqwa,IL,1,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Vittorio Anelli,Gassino torinese,IT,Giulia Testaferrata,Gassino torinese,IT,2,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,David Fichet,Lyon,FR,Santolina Savannet,Paris,FR,3,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Lucio Ughi,Rome,IT,Monica Campelli,Roma,IT,4,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Simon CHARBIT,Charenton-le-Pont,FR,Noemie MALET,PARIS,FR,5,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Andrei Kasabutski,Kraków,PL,Olʹga Zenʹko,Saint Petersburg,RU,6,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Lucien Blaise,Fabregues,FR,Isabelle Dumaine,Lyon,FR,8,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Coralie BUSSEUIL,Le Rouret,FR,9,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Andrea Rindone,Perth,AU,Maria Niedzialek,Warsaw,PL,10,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Alessandro Grossi,Biella,IT,Maria Osti,Biella,IT,11,
+491571,492099,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,754900,Finals,True,LEADER,Frederic Lavaud,AIx en provence,FR,Ludivine Wolff,Gardanne,FR,12,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Gwendoline LASSON,ORLEANS,FR,1,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Gerald Imbratta,Paris,FR,Elodie Chapon,Villeurbanne,FR,2,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Lauriane Fromonot,Toulouse,FR,3,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Byron Brunnerie,Lyon,FR,clemence ramirez,Lyon,FR,4,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Fabienne Querol,Aix-en-Provence,FR,5,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Melanie Vallier,Lyon,FR,6,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,754901,Finals,True,LEADER,PHILIPPE AMAR,avignon,FR,Laurine Montel,Baillargues,FR,7,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Vincent Morand,Toulouse,FR,coralie morand,Toulouse,FR,8,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Stephane Gazzotti,Venelles,FR,Lucilla Ronai,"Melbourne, VIC",AU,9,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Julien MANOUKIAN,Saint-Symphorien-d'Ozon,FR,Aleksandra Lukomska,Warsaw,PL,10,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,******* *******,-,-,11,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Eric Fama,Geneva,CH,celine fournier,Montbrison,FR,12,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Salvino Kevin,Geneva,CH,Aymeline Felmy,Lyon,FR,13,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,******* *******,*******,**,Julie Salanon,Charny-Orée-de-Puisaye,FR,14,
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Wanja Chresta,Basel,CH,Eveline Lauchenauer,Lanzenneunforn,CH,15,2
+491571,586140,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,756093,Prelims,False,LEADER,Сергей Александров,Moscow,RU,Yulia Fedorova,Kyiv,UA,15,2
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Coleen Man,Orpington,GB,1,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Damien Favier,Clermont-Ferrand,FR,Emeline Rochefeuille,Paris,FR,2,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Andrew Shellard,Belfast,GB,Amandine Favier,Arrondissement de Clermont-Ferrand,FR,3,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Julien Vallier,Lyon,FR,Matilda Tuomela,Tyresö,SE,4,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Angelique Pernotte,Pusignan,FR,5,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Alexandre Peducasse,Geneva,CH,Christelle Antenucci,Carouge,CH,6,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,754902,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Elsa DRAI,Villeurbanne,FR,7,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,******* *******,*******,**,Marina Motronenko,Moscow,RU,8,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Piotr Lenart,Warsaw,PL,Marta Nita,Warsaw,PL,9,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Xi Duennhoff,Cologne,DE,Karin Kakun,Tel Aviv,IL,10,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Marc Heldt,Düsseldorf,DE,Mejrem Halidovic,Duesseldorf,DE,11,2
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Stephane Dominguez,Montpellier,FR,******* *******,*******,**,11,2
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Steven Hunt,London,GB,Wenche Malene Bjerke,Oslo,NO,13,
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Andrea Rindone,Perth,AU,sonia terribile,Gènova,IT,14,2
+491571,492096,Strictly Open,Strictly Open,OPEN_COUPLE,756092,Prelims,False,LEADER,Claudio De Caprio,Gland,CH,Estelle Bonnaire,"Berkeley, CA",US,14,2
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Marc Heldt,Düsseldorf,DE,Pamela Battanta,Bern,CH,1,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Stephane Houis,Maurecourt,FR,celine fournier,Montbrison,FR,2,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Nino DiGiulio,"Chicago, IL",US,Frederique Tabarant,Toulouse,FR,3,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Gerald Imbratta,Paris,FR,Elodie Blessemaille,Lyon,FR,4,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Александр Харин,Москва,RU,Sharon Matchett,Belfast,GB,5,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Lucio Ughi,Rome,IT,Meike Robinson,Kreuzlingen,CH,6,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756090,Finals,True,LEADER,Philippe SALANON,CHAMPS SUR MARNE,FR,Muriel Houis,Maurecourt,FR,7,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,LEADER,Andrea Rindone,Perth,AU,,,,8,2
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,LEADER,Ronald Menge-einmal,Sankt Augustin,DE,,,,8,2
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,LEADER,Alessandro Grossi,Biella,IT,,,,10,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,LEADER,Lucien Blaise,Fabregues,FR,,,,11,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Tee Karweni,Uxbridge,GB,,,,8,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Katharine Ledger,"New Milton, Hampshire",GB,,,,9,3
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,9,3
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Delorme Valerie,Lyon,FR,,,,9,3
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Paco MAS,Toulouse,FR,,,,12,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Bogumila Niedzialek,Warsaw,PL,,,,13,
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Coretta Tak,Fijnaart,NL,,,,14,2
+491571,492092,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,756091,Prelims,False,FOLLOWER,Maria Osti,Biella,IT,,,,14,2
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Pascal Choisnet,Thonon-les-Bains,FR,Мария Расторопнова,Moscow,RU,1,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Jean-Nicolas Winter,"'Orovini, Windward Islands",PF,******* *******,*******,**,2,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Daniele Vaccari,Montale,IT,Ludivine Wolff,Gardanne,FR,3,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Gandolfo Miserendino,Genova,IT,Cristina Sinn,Bolzano,IT,4,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Alessandro Rossi,Reggiolo (RE),IT,Anna Maria Mori,Roma,IT,5,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Mihai Corovei,Cluj-Napoca,RO,Oceane Roynel,Villeurbanne,FR,6,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Cristiano Cova,Rovigo,IT,GRAZIA POZZETTI,BIELLA,IT,7,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Mourad Akabbal,Ambilly,FR,Tina Hugentobler,Basel,CH,8,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Massimo Pappalardo,Catania,IT,Bogumila Niedzialek,Warsaw,PL,9,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756094,Finals,True,LEADER,Nicolas Montel,Castelnau le lez,FR,Debora Pellegrini,Bologna,IT,10,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Gianni Dalla Torre,Ferrara,IT,,,,11,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,,,,12,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Nicolas Dero,Bruxelles,FR,,,,13,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Donet Baptiste,Marseille,FR,,,,14,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Steve TAylor,London,GB,,,,15,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,LEADER,Matt Tilsley,"Bristol, S.Glos",GB,,,,16,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Giovanna Contino,Catania,IT,,,,11,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,PELOFFY MATHILDE,CAVAILLON,FR,,,,12,2
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Julie Valentin,Brussels,BE,,,,12,2
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Giuliana Marangoni,giussano,IT,,,,14,2
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Paula Silaghi,Cluj-Napoca,RO,,,,14,2
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Eleni Felinska,Freiburg,DE,,,,16,3
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Maria Niedzialek,Warsaw,PL,,,,16,3
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Sandra Servais,Bruxelles,FR,,,,16,3
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Shanis Barnard,Belfast,GB,,,,19,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Lisa Boardman,Adelaide,AU,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Barbara Mazzucati,Rovigo,IT,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,LUANA GILIBERTI,Cassina de' Pecchi,IT,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Valentina Cipolla,Genoa,IT,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Coretta Tak,Fijnaart,NL,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Alessandra Tisi,Arco di Trento,IT,,,,20,6
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Denise Curten,Freiburg im Breisgau,DE,,,,26,
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Maria Feier,"Cluj-Napoca, Cluj",RO,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Ileana Feier,Cluj-Napoca,RO,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Irina Ivanova,Geneva,CH,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Rosaria Lamborghini,Alberone di cento,IT,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Perasso Melody,Franklin Lakes,FR,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Arrisina Drost,Barneveld,NL,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,elodie delrieu,Aurillac,FR,,,,27,8
+491571,492094,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,756095,Prelims,False,FOLLOWER,Leilani Legaspi,Selva Valgardena,IT,,,,27,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Alexandre Tijeras,Geneva,CH,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,1,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Lucio Ughi,Rome,IT,MARIE GABRIELLE CYLLA,Champmotteux,FR,2,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Noemie MALET,PARIS,FR,3,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Francesco Ciavolino,Genova,IT,Elodie Blessemaille,Lyon,FR,4,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Marine Di Placido,La Seyne-sur-Mer,FR,5,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Chopard Sylvestre,Lyon,FR,Marine Monin,Lyon,FR,6,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,******* *******,*******,**,Santolina Savannet,Paris,FR,7,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Raphael Vernaz,Geneve,CH,Sharon Matchett,Belfast,GB,8,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,David Fichet,Lyon,FR,Sara Russo,Genoa,IT,9,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Nicolas Ruault,Orléans,FR,Laurine Montel,Baillargues,FR,10,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Guillaume Brun,Caluire-et-Cuire,FR,Pamela Battanta,Bern,CH,11,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Vittorio Anelli,Gassino torinese,IT,Dina Pop,Cluj-Napoca,RO,12,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Vincent Tixier,Clermont Ferrand,FR,Giulia Testaferrata,Gassino torinese,IT,13,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,******* *******,*******,**,Coralie BUSSEUIL,Le Rouret,FR,14,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Nir David,Nahariya,IL,Elodie Mugnier,Annecy,FR,15,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,754903,Finals,True,LEADER,Philippe SALANON,CHAMPS SUR MARNE,FR,Maelys Plas,Toulon,FR,16,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Andrei Kasabutski,Kraków,PL,,,,17,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Kevin Rocher,Lyon,FR,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Andrea Rindone,Perth,AU,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Marco Pelati,Quistello,IT,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Alexandre Roy,Toulon,FR,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,******* *******,*******,**,,,,22,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Massimo Diamanti,Roma,IT,,,,23,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Alexandre Panazol,La Roche-sur-Foron,FR,,,,24,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Simon CHARBIT,Charenton-le-Pont,FR,,,,24,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Roberto Mirabella,Milano,IT,,,,26,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Ronald Menge-einmal,Sankt Augustin,DE,,,,27,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Lucien Blaise,Fabregues,FR,,,,28,3
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,Alan Smith,Brisbane,AU,,,,28,3
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,LEADER,******* *******,*******,**,,,,28,3
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Yulia Fedorova,Kyiv,UA,,,,17,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Delorme Valerie,Lyon,FR,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Emma Muller,Toulouse,FR,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Olʹga Zenʹko,Saint Petersburg,RU,,,,18,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Alix TERNAMIAN,lyon,FR,,,,22,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Maria Osti,Biella,IT,,,,23,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Isabelle Dumaine,Lyon,FR,,,,24,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Dorina Bell,Frankfurt am Main,DE,,,,24,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,LAURA REINA,catania,IT,,,,26,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Charlene Tournier,Villeurbanne,FR,,,,26,2
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Kathleen Salmi,vienne,AT,,,,28,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,28,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Pen Dy,Frankfurt,DE,,,,28,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756097,Semifinals,False,FOLLOWER,Celine Roy,Tours,FR,,,,28,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,LEADER,gianluca salerno,catania,IT,,,,31,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,LEADER,Jayant Gupta,Zurich,CH,,,,32,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,LEADER,Alessandro Grossi,Biella,IT,,,,33,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,LEADER,Piotr Pawlicki,Paris,FR,,,,34,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,LEADER,Michał Szymanowski,Kraków,PL,,,,35,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Annick Bonefoy,Annecy,FR,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Tanja Vojnovic,Ljubljana,SI,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Marzia Pellecchia,roma,IT,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Danielle Hoult,Wellington,NZ,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Heidi Grillmeier,Horgen,CH,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Laura Diaz,Paris,FR,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Valerie Freund,Paris,FR,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Estelle Capelo,Fribourg,CH,,,,32,8
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Erica Nicoletti,Trissino vi,IT,,,,40,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Monica Campelli,Roma,IT,,,,41,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Anna Rita Benazzi,Reggiolo (RE),IT,,,,42,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Olena Goncharenko,Kiev,UA,,,,42,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Marine Valet,Paris,FR,,,,42,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Blandine Leveque,Thonon-les-Bains,FR,,,,42,4
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Sophie Mirabel,Vedene ,FR,,,,46,
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Ilaria Ferrari,Bristol,GB,,,,47,5
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Marie-Brigitte CYLLA,ESSONNE -PARIS,FR,,,,47,5
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Paola Lovati,ITALIA,IT,,,,47,5
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Eszter Rangyak,Cluj-Napoca,RO,,,,47,5
+491571,492098,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,756096,Prelims,False,FOLLOWER,Oksana Kravets,Kiev,UA,,,,47,5
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Mejrem Halidovic,Duesseldorf,DE,1,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Elodie Chapon,Villeurbanne,FR,2,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Gwendoline LASSON,ORLEANS,FR,3,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Eric Fama,Geneva,CH,Татьяна Кизеева,Киев,UA,4,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Julien MANOUKIAN,Saint-Symphorien-d'Ozon,FR,Lauriane Fromonot,Toulouse,FR,5,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Salvino Kevin,Geneva,CH,clemence ramirez,Lyon,FR,6,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Byron Brunnerie,Lyon,FR,Eveline Lauchenauer,Lanzenneunforn,CH,7,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,PHILIPPE AMAR,avignon,FR,Muriel Houis,Maurecourt,FR,8,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Мирослава Кириллова,Краснодар,RU,9,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,Irina Popovichenko,Moscow,RU,10,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754904,Finals,True,LEADER,Wanja Chresta,Basel,CH,Fabienne Querol,Aix-en-Provence,FR,11,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Guy Benron,Tel Aviv,IL,,,,12,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,John Carrez,Annecy,FR,,,,13,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Сергей Александров,Moscow,RU,,,,13,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,,,,13,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Benjamin Folch,Toulouse,FR,,,,16,
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Gerald Imbratta,Paris,FR,,,,17,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Vincent Morand,Toulouse,FR,,,,17,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,MAXIME FEBREY,Marseille,FR,,,,17,3
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,******* *******,*******,**,,,,20,2
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,LEADER,Gareth Siret,London,GB,,,,20,2
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Gaelle Boissat,Annecy,FR,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Gina Rolike,Düsseldorf ,DE,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Nelly QUERUEL,Genas,FR,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,coralie morand,Toulouse,FR,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Melanie Vallier,Lyon,FR,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Meike Robinson,Kreuzlingen,CH,,,,12,6
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Lucilla Ronai,"Melbourne, VIC",AU,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Aymeline Felmy,Lyon,FR,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Manon MORAND,Toulouse,FR,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Aleksandra Lukomska,Warsaw,PL,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Frederique Tabarant,Toulouse,FR,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,celine fournier,Montbrison,FR,,,,18,7
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Rachel Ernst,Mill Valley,US,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Lida Antoniadis,Bern,CH,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,******* *******,-,-,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Irina Popova,Dallas,US,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Swan Wang,Alpharetta,US,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Paco MAS,Toulouse,FR,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Emily Richardson,Auckland,NZ,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Julie Salanon,Charny-Orée-de-Puisaye,FR,,,,25,10
+491571,492097,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,756098,Prelims,False,FOLLOWER,Maria Ryabtsov,Petah Tiqwa,IL,,,,25,10
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Vivien Meublat,Annecy,FR,Angelique Pernotte,Pusignan,FR,1,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Joe Wang,Reading,GB,Anastasia Lokshina,Jouxtens-Mézery,CH,2,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Daria Komkina,Санкт-Петербург,RU,3,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Marc Heldt,Düsseldorf,DE,Karin Kakun,Tel Aviv,IL,4,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Kevin Town,England,GB,Nataliia Gorodnia,Kiev,UA,5,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,yoann Blache,Lyon,FR,******* *******,*******,**,6,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Laura Conforti-roussel,Montpellier,FR,7,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,******* *******,*******,**,Dominika Kowalczyk,Warsaw,PL,8,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Artem Dmitriyev,Сестрорецк,RU,Oksana Aleksandrovich,Saint Petersburg,RU,9,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,754905,Finals,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Camille Fumanal,Lyon,FR,10,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Stephane Houis,Maurecourt,FR,,,,11,2
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Gyuri Dorko,Zurich,CH,,,,11,2
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Claudio De Caprio,Gland,CH,,,,13,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Александр Харин,Москва,RU,,,,14,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,,,,15,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,LEADER,Amit Kazmirsky,San Francisco,US,,,,16,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Wenche Malene Bjerke,Oslo,NO,,,,11,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Marta Nita,Warsaw,PL,,,,12,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Aggie Town,London,GB,,,,13,2
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,,,,13,2
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Annika Valimaa,Oulu,FI,,,,15,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Keerstin Whitefield,Indianapolis,US,,,,16,
+491571,492091,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,756099,Prelims,False,FOLLOWER,Dawn Lara,"Lincolnwood, IL",US,,,,17,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Damien Favier,Clermont-Ferrand,FR,Amandine Favier,Arrondissement de Clermont-Ferrand,FR,1,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Emeline Rochefeuille,Paris,FR,2,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Matilda Tuomela,Tyresö,SE,3,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Alexandre Peducasse,Geneva,CH,Estelle Bonnaire,"Berkeley, CA",US,4,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Marina Motronenko,Moscow,RU,5,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,754906,Finals,True,LEADER,Andrew Shellard,Belfast,GB,Coleen Man,Orpington,GB,6,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Jérôme Fernandez,Marseille,FR,,,,7,2
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Nino DiGiulio,"Chicago, IL",US,,,,7,2
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Piotr Lenart,Warsaw,PL,,,,9,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Steven Hunt,London,GB,,,,10,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,******* *******,*******,**,,,,11,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Aleksey Grigoriev,Moscow,RU,,,,12,2
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,LEADER,Stephane Dominguez,Montpellier,FR,,,,12,2
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,FOLLOWER,Christelle Antenucci,Carouge,CH,,,,7,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,FOLLOWER,Ольга Хван,Colorado,US,,,,8,
+491571,492095,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,759470,Prelims,False,FOLLOWER,Elsa DRAI,Villeurbanne,FR,,,,9,

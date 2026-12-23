@@ -1,0 +1,90 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Timothy Goddard,Wellington,AF,Yvette Farmer,Canterbury,NZ,1,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Deepak Ramesh,Auckland,NZ,Renee Brown,Hamilton,NZ,2,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Lewis Poulsen,Christchurch,NZ,Patrick Richards,Christchurch,NZ,3,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Brendan Dunn,Wellington,NZ,Kathleen Cole,Wellington,NZ,4,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Grace Clarricoats,Palmerston North,NZ,Antony Hamer,Auckland,NZ,5,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Tom Gillespie,Christchurch,NZ,Alysha Akula-Gray,"Camborne, Wellington Region",NZ,6,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Emily Anderson,"Aro Valley, Wellington",NZ,Jaimee Thomas,Wellington,NZ,7,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Daniel Smith,Auckland,NZ,Aimee Hamilton,Christchurch,NZ,8,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Jesse Cooke,Auckland,NZ,Rachel Phang,"Aidanfield, Canterbury Region",NZ,9,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000313,Final,True,LEADER,Alex Woodford,Wellington,NZ,******* *******,*******,**,10,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Lauren Douglas,Christchurch,NZ,,,,11,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Thomas Goodwin,Wellington,NZ,,,,12,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Graham Aiken,Auckland,NZ,,,,13,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Blake Bedford-Palmer,Christchurch,NZ,,,,13,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Matt Ward,Christchurch,NZ,,,,15,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Dane Williams,Auckland,NZ,,,,16,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Bor-Kuan (BK) Song,Auckland,NZ,,,,17,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Todd Marles,Christchurch,NZ,,,,18,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Brodie Thompson,Christchurch,NZ,,,,18,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,LEADER,Chris Ward,Christchurch,NZ,,,,18,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Kate Markman,"Christchurch Central City, Canterbury Region",NZ,,,,11,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Chrissy Muyshondt,Christchurch,NZ,,,,11,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Bryar Waghorn,Christchurch,NZ,,,,11,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Lorraine Johns,Christchurch,NZ,,,,14,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Rachael Newman,Auckland,NZ,,,,15,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,15,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,******* *******,*******,**,,,,17,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Annuskha Dunstan,Auckland,NZ,,,,18,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Suzanne Edwards,Wellington,NZ,,,,19,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000315,Semis ,False,FOLLOWER,Odele Clark,Christchurch,NZ,,,,19,2
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Lance Jenner,Napier,NZ,,,,21,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Patrick Curran,Christchurch,NZ,,,,22,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Mark Akula-Gray,Lower Hutt,NZ,,,,23,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,John Freeman,Tauranga,NZ,,,,24,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Euan McKee,Auckland,NZ,,,,25,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Stephen Boswell,Wellington,NZ,,,,26,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,LEADER,Mike Ifield,Christchurch,NZ,,,,27,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Arthur Wang,Auckland,NZ,,,,21,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Larissa Lee,Auckland,NZ,,,,21,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Melissa Gillespie,Christchurch,NZ,,,,21,3
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,******* *******,*******,**,,,,24,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Sury Salunkhe,Auckland,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Cara Horisk,Wellington,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Alexa Patterson,Wellington,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Emily Flynn,Christchurch,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Nathan Finch,"Wigram, Canterbury Region",NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,James Steel,Christchurch,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Scott Clausen,Auckland,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Erin Gatland,Auckland,NZ,,,,25,8
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Kasia Bryla,Christchurch,NZ,,,,33,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,******* *******,*******,**,,,,34,
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,******* *******,*******,**,,,,35,6
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Jasmine Wilde,Christchurch,NZ,,,,35,6
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Aimee Harper,Christchurch,NZ,,,,35,6
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Elizabeth Seagle,Christchurch,NZ,,,,35,6
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Mudit Dalmia,Auckland,NZ,,,,35,6
+8424950,8424633,Novice Jack and Jill,Jack & Jill Novice,RANDOM_PARTNER,300000314,Preliminaries,False,FOLLOWER,Jessica Eaton,Christchurch,NZ,,,,35,6
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Sury Salunkhe,Auckland,NZ,Keighlee Baker,Christchurch,NZ,1,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Thomas Sturman,Christchurch,NZ,Cara Kwan,Auckland,NZ,2,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Scott Clausen,Auckland,NZ,Rachel Stuart,Auckland,NZ,3,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Antony Hamer,Auckland,NZ,Beth Andrews,Christchurch,NZ,4,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Zoe Klomp,Christchurch,NZ,5,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Michael Poh,Auckland,NZ,Emily Richardson,Auckland,NZ,6,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Wen Chung,Sydney,AU,7,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001802,Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Frances Ferguson,Auckland,NZ,8,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Patrick Richards,Christchurch,NZ,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Michael Li,Auckland,NZ,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Scott Paynter,Sydney,AU,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Kim Pear,Brisbane,AU,,,,12,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Michelle Ye,"Sydney, NSW",AU,,,,12,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Mudit Dalmia,Auckland,NZ,,,,14,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,James Steel,Christchurch,NZ,,,,14,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Arthur Wang,Auckland,NZ,,,,16,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,LEADER,Petre Raynov,Auckland,NZ,,,,17,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Danielle Chojnacki,Brisbane,AU,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Annie Freeman,Auckland,NZ,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Grace Clarricoats,Palmerston North,NZ,,,,9,3
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Emily Anderson,"Aro Valley, Wellington",NZ,,,,12,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Amy Sleeper,"San Diego, CA",US,,,,13,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Charlotte Holmes,Auckland,NZ,,,,14,
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Robert Veale,Auckland,NZ,,,,15,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Lauren Douglas,Christchurch,NZ,,,,15,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,******* *******,*******,**,,,,17,2
+8424950,8422006,Intermediate Jack and Jill ,Intermediate Jack & Jill,RANDOM_PARTNER,300001803,Prelim,False,FOLLOWER,Guido von Mulert,Wellington,NZ,,,,17,2
+8424950,8424634,Advanced/All Star Jack and Jill ,Advanced Jack & Jill,RANDOM_PARTNER,300001801,Final,True,LEADER,Khayree Jones,Sydney,AU,Cherise von Mulert,Wellington,NZ,1,
+8424950,8424634,Advanced/All Star Jack and Jill ,Advanced Jack & Jill,RANDOM_PARTNER,300001801,Final,True,LEADER,Robert Veale,Auckland,NZ,Charlotte Forster,Auckland,NZ,2,
+8424950,8424634,Advanced/All Star Jack and Jill ,Advanced Jack & Jill,RANDOM_PARTNER,300001801,Final,True,LEADER,Guido von Mulert,Wellington,NZ,Laura Trethewey,Auckland,NZ,3,
+8424950,8424634,Advanced/All Star Jack and Jill ,Advanced Jack & Jill,RANDOM_PARTNER,300001801,Final,True,LEADER,Chris Pugmire,albany,NZ,Samantha Pugmire,Auckland,NZ,4,
+8424950,8424634,Advanced/All Star Jack and Jill ,Advanced Jack & Jill,RANDOM_PARTNER,300001801,Final,True,LEADER,Andrew Mullan,Auckland,NZ,Lucilla Ronai,"Melbourne, VIC",AU,5,

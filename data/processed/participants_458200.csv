@@ -1,0 +1,175 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Aleksey Grigoriev,Moscow,RU,Oksana Aleksandrovich,Saint Petersburg,RU,1,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Karin Kakun,Tel Aviv,IL,2,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Laszlo Tarkanyi,Budapest,HU,Марина Корзун,Минск,BY,3,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Daria Komkina,Санкт-Петербург,RU,4,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Zsolt Vajda,Pomáz,HU,Timea Gombos,Pomáz,HU,5,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Shay Patel,Tampa,US,Nataliia Gorodnia,Kiev,UA,6,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574900,Finals,True,LEADER,Dirk Haage,Munich,DE,Olʹga Usmanova,Санкт-Петербург,RU,7,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Robert Toth,Budapest,HU,Magalie Vergne,Colomiers,FR,8,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Владислав Кравчук,Минск,BY,Olga Kassimova,Saint Petersburg,RU,9,2
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Denis Dobriakov,Kiev,UA,Natasha Dobryakova,Киев,UA,9,2
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,11,3
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,******* *******,*******,**,Eszter Koltai,Budapest,HU,11,3
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Eric Fama,Geneva,CH,Екатерина Шафеева,Tallinn,EE,11,3
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Laurent Terracol,Blois,FR,Maria Bileychik,Dallas,US,14,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,******* *******,*******,**,Алеся Ковалева,Poznań,PL,15,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Zoltan Szkuban,Budapest,HU,Krisztina Jokai,Budapest,HU,16,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,David Perez,Cugnaux,FR,Svetlana Sukhushina,Kiev,UA,17,
+458200,458282,Strictly Open,Strictly Open,OPEN_COUPLE,574902,Prelims,False,LEADER,Ryan Doyle,Burlington,US,Lacey Powell,Pensacola,US,18,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Dean Allouche,Ramat Gan,IL,elit shaked,Tel Aviv-Yafo,IL,1,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,Ольга Рубан,Киев,UA,2,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Alexey Kardash,Минск,BY,Irina Artiuschik,Минск,BY,3,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Кирилл Смыковский,Киев,UA,Анна Гузь,Киев,UA,4,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Arad Traub,Rishon LeTsiyon,IL,Irina Popovichenko,Moscow,RU,5,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Andrey Kopylov,Киев,UA,Nika Kravchenko,Kiev,UA,6,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Vincent Azalbert,Toulouse,FR,Виктория Гракова,Киев,UA,7,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Тарас Булига,Киев,UA,Анна Гуляева,Киев,UA,8,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574901,Finals,True,LEADER,Юрий Баранов,Минск,BY,Анна Баранова,Минск,BY,9,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Stas Yasinov,Tel Aviv,IL,Dora Csetreki,Budapest,HU,10,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Valentin Dhote,Paris,FR,Lydia Giannesini,Villejuif,FR,11,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Aymery SAINT-LOUP,Toulouse,FR,Delphine Cornet-Vernet,Punaauia,PF,12,2
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Balazs Szakacs,Budapest,HU,Dora Szkuban,Budapest,HU,12,2
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,David Havez,Toulouse,FR,Oksana Kravets,Kiev,UA,14,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Santino Bonanno,Lyon,FR,Ольга Собурь,Москва,RU,15,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Pierre-Adrien Bonhomme,Paris,FR,Celine Lagache,Taverny,FR,16,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Thien-An NGUYEN,Paris,FR,Amelie Combier,Paris,FR,17,
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Herve Baumann,Paris,FR,Veronique Heyberger,Nanterre,FR,18,2
+458200,458283,Strictly Novice,Strictly Novice,OPEN_COUPLE,574903,Prelims,False,LEADER,Chris Leopoldo,Paris,FR,Pamela CHANTEUX,Paris,FR,18,2
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Szabolcs Szivak,Budapest,HU,Ольга Крылова,Минск,BY,1,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Lukasz Mandziara,Gdynia,PL,Лариса Пересунько,Киев,UA,2,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Herve Baumann,Paris,FR,Veronique Heyberger,Nanterre,FR,3,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Matan Ziv,Tel Aviv,IL,Olena Goncharenko,Kiev,UA,4,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Артур Бабакулиев,Киев,UA,Tatʹyana Vanchuk,Минск,BY,5,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Olexiy Dmytrash,Kiev,UA,Nataly Klimochkina,Kiev,UA,6,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Dmytro Veselov,Kiev,UA,Анна Гирнык,Киев,UA,7,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574904,Finals,True,LEADER,Chris Leopoldo,Paris,FR,Kate Makedonskaya,Киев,UA,8,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,LEADER,Alexis Mevellec,Paris,FR,,,,9,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,LEADER,Сергей Чернин,Киев,UA,,,,10,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,LEADER,Denis Pavlenko,Kiev,UA,,,,11,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Pamela CHANTEUX,Paris,FR,,,,9,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Валерия Лещенко,Киев,UA,,,,10,3
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Anna Tereshchenko,Kiev,UA,,,,10,3
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Audrey Tallard,Paris,FR,,,,10,3
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Sophie Grousset,Paris,FR,,,,13,
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Катя Яншина,Киев,UA,,,,14,2
+458200,458285,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,574905,Prelims,False,FOLLOWER,Viktoria Lukyanets,Kiev,UA,,,,14,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Кирилл Смыковский,Киев,UA,Ольга Рубан,Киев,UA,1,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Vincent Azalbert,Toulouse,FR,******* *******,*******,**,2,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,Виктория Гракова,Киев,UA,3,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Pavel Katunin,Москва,RU,Margarita Perepelkina,Минск,BY,4,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Vadym Khondar,Kyiv,UA,Наталія Гонтарик,Киев,UA,5,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Dean Allouche,Ramat Gan,IL,Irina Popovichenko,Moscow,RU,6,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Andrey Kopylov,Киев,UA,Ольга Собурь,Москва,RU,7,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Adam Zeira,Tel Aviv,IL,Klaudia Varga,Maidenhead,GB,8,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Purdea Andrei,Timișoara,RO,Natasha Dobryakova,Киев,UA,9,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Łukasz Łukaszewicz,Gdańsk,PL,Delphine Cornet-Vernet,Punaauia,PF,10,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Alex Ivanov,Kiev,UA,elit shaked,Tel Aviv-Yafo,IL,11,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Valentin Dhote,Paris,FR,Dora Szkuban,Budapest,HU,12,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Simon Henry,Ottawa,CA,Евгения Нижнева,Москва,RU,13,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,******* *******,*******,**,Анна Гуляева,Киев,UA,14,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574906,Finals,True,LEADER,Gennadii Babak,Kiev,UA,Julia Mildenberger,London,GB,15,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Alexey Kardash,Минск,BY,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,******* *******,*******,**,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Stas Yasinov,Tel Aviv,IL,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Istvan Albert,Budapest,HU,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Антон Михайленко,Киев,UA,,,,20,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Andrei Kasabutski,Kraków,PL,,,,20,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Mark Miller,Aberdeen,GB,,,,22,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Jakub Jagodzinski,Warsaw,PL,,,,22,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Aymery SAINT-LOUP,Toulouse,FR,,,,22,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,LEADER,Andrei Terentyev,Valencia,ES,,,,22,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Татьяна Яцук,Минск,BY,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Lana Hannah,"Attleborough, Norfolk ",GB,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Евгения Третьякова,Киев,UA,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Krisztina Jokai,Budapest,HU,,,,16,4
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Елена Сычева,Москва,RU,,,,20,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Emilie Simonnet,Paris,FR,,,,20,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Mariya Kopylova,Kiev,UA,,,,22,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Nataliya Khymych,Kiev,UA,,,,22,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Oksana Kravets,Kiev,UA,,,,24,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574908,Semis,False,FOLLOWER,Dora Csetreki,Budapest,HU,,,,25,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Тарас Булига,Киев,UA,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Arad Traub,Rishon LeTsiyon,IL,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Юрий Баранов,Минск,BY,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Balazs Szakacs,Budapest,HU,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Pierre-Adrien Bonhomme,Paris,FR,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Андрей Недельчев,Киев,UA,,,,26,6
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Alex Skoryk,Kyiv,UA,,,,32,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Nicolas Ruault,Orléans,FR,,,,33,
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Roberto Mirabella,Milano,IT,,,,34,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Алексей Васик,Saint Petersburg,RU,,,,34,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Игорь Небесный,Киев,UA,,,,34,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Данил Маслов,Киев,UA,,,,34,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,David Havez,Toulouse,FR,,,,34,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Jean-Paul Tran,Paris,FR,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Donald Peters,Kiev,UA,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Noam Epstain,Tel Aviv-Yafo,IL,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Антон Хоменко,Киев,UA,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Олександр Календар,Київ,UA,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Santino Bonanno,Lyon,FR,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,LEADER,Thien-An NGUYEN,Paris,FR,,,,39,8
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Екатерина Фальман,Тула,RU,,,,26,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Irina Artiuschik,Минск,BY,,,,26,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Natalia Savkova,Kiev,UA,,,,26,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Tetiana Provizion,Kyiv,UA,,,,26,5
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Ольга Клыкова,Киев,UA,,,,31,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Анна Баранова,Минск,BY,,,,31,2
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Camille Bontems,Ottawa,CA,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Татьяна Калныш,Киев,UA,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Kateryna Frolova,Киев,UA,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Amelie Combier,Paris,FR,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Agata Nitka,Gdańsk,PL,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Екатерина Афанасьева,Киев,UA,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Lydia Giannesini,Villejuif,FR,,,,33,7
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Celine Lagache,Taverny,FR,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Елена Корбут,Киев,UA,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Юлия Гресь,Киев,UA,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Katarzyna Delezynska,Gdańsk,PL,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Марина Календарь,Киев,UA,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Paola Lovati,ITALIA,IT,,,,40,14
+458200,458284,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,574907,Prelims,False,FOLLOWER,Наталия Терещенко,Киев,UA,,,,40,14
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Nataliia Gorodnia,Kiev,UA,1,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Владислав Кравчук,Минск,BY,Magalie Vergne,Colomiers,FR,2,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Michael Milgrom,NY,US,Iryna Polikovska,Киев,UA,3,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Zoltan Szkuban,Budapest,HU,******* *******,*******,**,4,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Татьяна Кизеева,Киев,UA,5,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,******* *******,*******,**,Eszter Koltai,Budapest,HU,6,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Vincent Morand,Toulouse,FR,Анна Коткина,Санкт-Петербург,RU,7,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Robert Toth,Budapest,HU,Miri Zohar,Tel Aviv,IL,8,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Sergii Kharlanov,Kiev,UA,Agnieszka Filipowicz,Krakow,PL,9,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,574909,Finals,True,LEADER,Denis Dobriakov,Kiev,UA,Annalisa Scarale,Milan,IT,10,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,Laurent Terracol,Blois,FR,,,,11,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,******* *******,*******,**,,,,12,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,Eric Fama,Geneva,CH,,,,13,2
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,David Perez,Cugnaux,FR,,,,13,2
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,Olivier Raynal,Toulouse,FR,,,,15,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,LEADER,Ryan Doyle,Burlington,US,,,,16,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Nastya Leonenko,Moscow,RU,,,,11,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Timea Gombos,Pomáz,HU,,,,11,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Oksana Aleksandrovich,Saint Petersburg,RU,,,,11,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Svetlana Sukhushina,Kiev,UA,,,,14,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,coralie morand,Toulouse,FR,,,,15,2
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Olga Kassimova,Saint Petersburg,RU,,,,15,2
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Nadiia Hrzhymovska,Киев,UA,,,,17,
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Полина Ботаногова,Минск,BY,,,,18,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Алеся Ковалева,Poznań,PL,,,,18,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Екатерина Шафеева,Tallinn,EE,,,,18,3
+458200,458280,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,577660,Prelims,False,FOLLOWER,Lacey Powell,Pensacola,US,,,,21,3
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Laszlo Tarkanyi,Budapest,HU,Марина Корзун,Минск,BY,1,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,******* *******,*******,**,Maria Bileychik,Dallas,US,2,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Steven Van Nguyen,"Allen, TX",US,Альбина Кравченко,Киев,UA,3,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Greg Moon,Pasadena,US,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,4,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Matilda Tuomela,Tyresö,SE,5,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Karin Kakun,Tel Aviv,IL,6,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Zsolt Vajda,Pomáz,HU,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,7,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,******* *******,*******,**,Daria Komkina,Санкт-Петербург,RU,8,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Dirk Haage,Munich,DE,******* *******,*******,**,9,
+458200,458281,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,577661,Finals,True,LEADER,Tommaso Piemontese,Milan,IT,******* *******,*******,**,10,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Kevin Kane,"San Carlos, CA",US,Shantala Davis,Grass Valley,US,1,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Nicolas Bourgeais,Toulouse,FR,Anna Kondakova,Москва,RU,2,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Ludovic Franc,Paris,FR,Izabella Kowalska,Warsaw,PL,3,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Aleksey Grigoriev,Moscow,RU,Olʹga Usmanova,Санкт-Петербург,RU,4,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Jerome Louis,Paris,FR,Marina Motronenko,Moscow,RU,5,
+458200,541440,Jack&Jill All stars,All Star Jack & Jill,RANDOM_PARTNER,577662,Finals,True,LEADER,Shay Patel,Tampa,US,Sandrine Tarea,Paris,FR,6,

@@ -1,0 +1,620 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Sebastian Quinones,Austin,US,Emma Ialeggio,"Raleigh, NC",US,1,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,FOLLOWER,Noelle Hoeppner,"Frisco, TX",US,Elise Holland,Oak Point,US,2,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,FOLLOWER,Kristen Wallace,"Austin, TX",US,Laura Clark,Houston,US,3,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,FOLLOWER,Kat Dachniwsky,Katy,US,Krista Young,Phoenix,US,4,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,FOLLOWER,Britt Kitson,Fort Collins,US,Gwen Smith,Boston,US,5,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Tommy Schwegmann,Austin,US,******* *******,*******,**,6,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,FOLLOWER,Madison Morris (they/them),"Minneapolis, MN",US,Nicoli Liedtke,San Diego,US,7,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Julio Alvarez,San Antonio,US,Sara Wells,Austin,US,8,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Trenten Jackson,Elgin,US,Brandon Li,Austin,US,9,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Dustin Snell,Cedar Park,US,Andres Cedeno,Cypress,US,10,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300968060,Finals,True,LEADER,Dylan Dang,"Plano, TX",US,Jess Wild,"Denver, CO",US,11,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Emma Ialeggio,"Raleigh, NC",US,,,,12,3
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Elise Holland,Oak Point,US,,,,12,3
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Krista Young,Phoenix,US,,,,12,3
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Gwen Smith,Boston,US,,,,15,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Laura Clark,Houston,US,,,,16,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Jess Wild,"Denver, CO",US,,,,17,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Nicoli Liedtke,San Diego,US,,,,19,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Andres Cedeno,Cypress,US,,,,20,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,FOLLOWER,Sara Wells,Austin,US,,,,21,2
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Brandon Li,Austin,US,,,,21,2
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Salomon Alcantar,Abilene,US,,,,23,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Jake Haugen,"Boulder, CO",US,,,,24,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,James Wilder,Aurora,US,,,,25,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,C Chang,Austin,US,,,,26,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Danny Nguyen,Austin,US,,,,27,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Peter Clauter,Austin,US,,,,28,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,Kenneth Morgan,"Albuquerque, NM",US,,,,29,
+300599470,300599575,Switch J&J 'Open Level',Switch Jack & Jill Open Level,SWITCH_JNJ,300967395,Prelims,False,LEADER,David DeShurley,Houston,US,,,,30,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967397,Finals,True,LEADER,Phillip Nicholson,Houston,US,Diane Wrightson,Houston,US,1,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967397,Finals,True,LEADER,JAMES GOEPEL,Florissant,US,Brandi Caro,Nashville,US,2,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967397,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967397,Finals,True,LEADER,Keith Barnard,Missouri City,US,Diana Burkholder,St Peters,US,4,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967397,Finals,True,LEADER,Scott Lambie,Kyle,US,******* *******,*******,**,5,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Glenda Fletcher,Yukon,US,,,,6,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Manuela Powell,"Austin, TX",US,,,,7,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Kamela Carter,Garland,US,,,,8,
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Jocelyn McDowell,Friendswood,US,,,,9,5
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Kathy Wang,"Spring, TX",US,,,,9,5
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Marie Walker,"Austin, TX",US,,,,9,5
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Luda Kamenetsky,Houston,US,,,,9,5
+300599470,300599578,Masters J&J,Masters Jack & Jill,RANDOM_PARTNER,300967398,Prelims,False,FOLLOWER,Donna Hoblack,"Mandeville, LA",US,,,,9,5
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Gabe O,"Dallas, TX",US,Skylar Pritchard,Las Vegas,US,1,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Josh Pelegrin,"Park City, UT",US,Nicole Ramirez,NA,FR,2,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Matthew Auclair,Saint Louis,US,******* *******,*******,**,3,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Celisse Idleman,"New Braunfels, TX",US,4,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Jesse Lopez,Kansas City,US,Eva Kahn,Tel Aviv,IL,5,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Ethan Jasso,Dallas,US,Ariel Peck,Kansas City,US,6,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Jerome Subey,Atlanta,US,Nicole Catbagan,"Dallas, TX",US,7,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Deon Harrell,Dallas,US,Emily Andrews,"Denton, TX",US,8,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Ryan Boz,Franklinton,US,Sydni Hearn,Dallas,US,9,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Glenn Ball,Middlesex,GB,Rachel Madrigal,Houston,US,10,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Rachel Shook,Austin,US,11,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Himanshu Paul,Austin,US,Sharon Her,Long Beach,US,12,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Thomas Devereux,Austin,US,Maria Bileychik,Dallas,US,13,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Sebastian Quinones,Austin,US,Sydney Koshnick,"Hudson Oaks, TX",US,14,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Sheven Kekoolani,Austin,US,Gwen Smith,Boston,US,15,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Eric Byers,Indianapolis,US,Amanda Vasquez,San Antonio Texas,US,16,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Keerigan Rudd,Dallas,US,Alexia Cummings,"Dallas, TX",US,17,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Jess Wild,"Denver, CO",US,Shayla Bouise,scottsdale ,US,18,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Vlad Vermesan,"Dallas, TX",US,Samantha Buckwalter,Huntington Beach,US,19,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Bryan Bowling,"Austin, TX",US,Mia Primavera,Fresno,US,20,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Alex Robles,"Minneapolis, MN",US,Judith Asem,Dallas,US,21,
+300599470,300924170,The All YOU-Nicorn Hi-Lo Finals (PROS),The All You Nicorn Hi Lo Pros,OPEN_COUPLE,300967390,Finals,True,LEADER,Hans Marasigan,Torrance,US,Laureen Baldovi,Texas,US,22,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Emily Doubt,Austin,US,Camille Renfroe,"Grand Prairie, TX",US,1,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Jacque Parker,"Frisco, TX",US,Tera Colwell,"Austin, TX",US,2,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,David Sylvester,"The Woodlands, TX",US,Sameera Vedantam,"Houston, TX",US,3,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Lucas Vargas,"Houston, TX",US,Luda Kamenetsky,Houston,US,4,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Robert Stackhouse,"College Station, TX",US,Deanna Nelson,"Magnolia, TX",US,5,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Chris Huff,"Houston, TX",US,Lina Daoudi,"The Woodlands, TX",US,6,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,EJ Olszanowski,"Corinth, TX",US,******* *******,*******,**,7,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,Jose Dominic,College Station,US,******* *******,*******,**,8,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,******* *******,*******,**,Lehansa Gurugamage,"Conroe, TX",US,9,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968063,Final,True,LEADER,PRAJAK KHRUASUWAN,"Pflugerville, TX",US,Manuela Powell,"Austin, TX",US,10,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Micah Schwegmann,"Austin, TX",US,,,,11,2
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Ryan Morgan,"Austin, TX",US,,,,11,2
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Andrew Hoanzl,"Houston, TX",US,,,,13,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Nathanael McGlothlin,"College Station, TX",US,,,,14,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Randon Fullmer,"Dallas, TX",US,,,,15,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Chris Calvert,"Fort Worth, TX",US,,,,16,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Joshua Paulson,"Austin, TX",US,,,,17,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Michael Streeter,"The Woodlands, TX",US,,,,18,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Austin Hanis,"Merriam, KS",US,,,,19,2
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,LEADER,Paul Keahey,"Arlington, TX",US,,,,19,2
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Halle Kocian,"Austin, TX",US,,,,11,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Shari Heino,Austin,US,,,,12,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Warren Kao,San Antonio,US,,,,13,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Jessica Lai,"Rosenberg, Texas",US,,,,14,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Peter Clauter,Austin,US,,,,15,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Audrey Rupley,Katy,US,,,,16,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Elani Duzich,"Corpus Christi, TX",US,,,,18,6
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Kathy Wang,"Spring, TX",US,,,,18,6
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Erica Reece,"Dallas, TX",US,,,,18,6
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,6
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Daisy Zhang,Corpus Christi,US,,,,18,6
+300599470,300599574,Newcomer J&J,Jack & Jill Novice,RANDOM_PARTNER,300968064,Prelims,False,FOLLOWER,Indy Fortunato,"Houston, TX",US,,,,18,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Calvin Cleveland,"Chandler, AZ",US,Isabella Espinosa,"Dallas, TX",US,1,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Corbin Petersheim,Coppell,US,Callie Mashburn,"Addison, TX",US,2,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,ALAMEA NAPUUNOA,TX,US,Ryenn Will,Texas,US,3,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Brandon Hall,"Klein, TX",US,******* *******,*******,**,4,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Quentin Higley,Salt Lake City,US,******* *******,*******,**,5,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Joshua Hillis,"Austin, TX",US,Jane Lu,Ithaca,US,6,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Warren Kao,San Antonio,US,Brittney McGetrick,"Nashville, TN",US,7,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Stephanie Dierks,"Dallas, TX",US,Lydia Gibson,Kansas City,US,8,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Gaby Sandoval,New Braunfels,US,Hsu Serena,Taipei,TW,9,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Salomon Alcantar,Abilene,US,Sara Ashun,"McKinney, TX",US,10,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Britt Kitson,Fort Collins,US,Meridith Fulton,"Austin, TX",US,11,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Coby Giese,Dallas,US,Celisse Idleman,"New Braunfels, TX",US,12,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,Christa Farmer,San Diego,US,Alison Coffey,Austin,US,13,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,******* *******,*******,**,Natalie Bell,"Dallas, TX",US,14,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968474,Final,True,LEADER,C Chang,Austin,US,Alexia Cummings,"Dallas, TX",US,15,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,James Wilder,Aurora,US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Tina Lin,"Los Angeles, CA",US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Elise Holland,Oak Point,US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Kaemon Heureux,"San Diego, CA",US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Amber Morgan,Murphy,US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Hans Marasigan,Torrance,US,,,,16,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Madison Broussard,Loveland,US,,,,22,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Mason Smith,Dallas,US,,,,23,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Daniel Semac,"Houston, TX",US,,,,24,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Peter Mancuso,Dallas,US,,,,24,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Brandon Li,Austin,US,,,,26,3
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Thomas Garland,"Canyon, TX",US,,,,26,3
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Becca Yasskin,"Austin, TX",US,,,,26,3
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Stefan Foster,"Adner, LA",US,,,,29,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,******* *******,*******,**,,,,29,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Austin Cashion,The Colony,US,,,,29,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Robert Axley,Houston,US,,,,29,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Elisabeth Larson,Herriman,US,,,,33,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Alberto De La Cruz,"Dallas, TX",US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Ivan Davidson,"Lenexa, KS",US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Richie Sweeney,"Austin, TX",US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Shelby Evans,Dallas,US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Brandon Haas,"Nashville, TN",US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,LEADER,Chaz Boudreaux,Prairieville,US,,,,34,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,"Johanna ""Jojo"" Orellana","Houston, TX",US,,,,16,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Grace Torgerson,"Dallas, TX",US,,,,17,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Jacque Parker,"Frisco, TX",US,,,,17,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Emily Andrews,"Denton, TX",US,,,,17,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Micail Samiere,"Franklin, TN",US,,,,17,4
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,******* *******,*******,**,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Vivian Pfister,"Lubbock, TX",US,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Jennifer Hildreth,"Park City, UT",US,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Jenni Rogers,Houston,US,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Tiffany Good,Chattanooga,US,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Trinity Sciannella,"Hebron, TX",US,,,,21,6
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Diane Wrightson,Houston,US,,,,27,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Hanna Mancuso,"Dallas, TX",US,,,,28,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Rachel Madrigal,Houston,US,,,,29,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Caroliina Ying,College Station,US,,,,29,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Jazlyn Burgess,"Richardson, TX",US,,,,31,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Kira Schubot,San Diego,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Natalie Pape,"Austin, TX",US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Favour Umoru,Bryan,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Millicent Jiang,"Provo, UT",US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Haley Sullivan,Helotes,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Kamela Carter,Garland,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Emily Doubt,Austin,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300967396,Semis,False,FOLLOWER,Anne Chow,Los Angeles,US,,,,32,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,******* *******,*******,**,,,,40,5
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Bryan Bowling,"Austin, TX",US,,,,40,5
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Levon Saiyan,"Kansas City, MO",US,,,,40,5
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Jess Wild,"Denver, CO",US,,,,40,5
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Vlad Vermesan,"Dallas, TX",US,,,,40,5
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Christian Torres-Lopez,Houston,US,,,,45,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,McKenna Vroom,"Grapevine, TX",US,,,,45,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,RICHARD LEFEBVRE,Calgary,CA,,,,47,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Gabriel Hernandez,San Antonio,US,,,,48,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Damian Weger,"Magnolia, TX",US,,,,48,2
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,******* *******,*******,**,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Michael Mullins,Manor,US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Emmanuel Matthews,Fort Worth,US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Leo Minamoto,"St. Petersburg, FL",US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Ryan Alvarez,"Overland Park, KS",US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Phillip Nicholson,Houston,US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,******* *******,*******,**,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Tyler De Lane,Katy,US,,,,50,8
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Johnny boren,"Wichita Falls, TX",US,,,,58,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Drew Wells,"Austin, TX",US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Alan Garduno,San Antonio,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,******* *******,*******,**,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Peter Clauter,Austin,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,JAMES GOEPEL,Florissant,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,John Glowczwski,Georgetown,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Keith Barnard,Missouri City,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Scott Lambie,Kyle,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Jake Haugen,"Boulder, CO",US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Jayden Stuver,"Provo, UT",US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,LEADER,Tung Nguyen,McKinney,US,,,,59,11
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Sydni Hearn,Dallas,US,,,,40,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kylee Hodack,"McKinney, TX",US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Caroline Cisneros,Austin,US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Jocelyn McDowell,Friendswood,US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kelly Szteinbaum,"San Diego, CA",US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Justine Bailey,Austin,US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Jenelle Wrightson,"Houston, TX",US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Makena Loveland,Flower Mound,US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,******* *******,*******,**,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Abby Weaver,Kansas City,US,,,,41,9
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Miranda Zindorf,"San Antonio, TX",US,,,,50,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Dylan Dang,"Plano, TX",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Thomas Crockett,"Payson, UT",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Mark Srethabhakti,San Diego,US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kelsey Gonzales,"Tulsa, OK",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Taylor Lurie,Salt Lake City,US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Grace Landry,"Houston, TX",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Helen Ajufo,"Shenandoah, TX",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Lauren Bloomfield,Elmhurst,US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kathryn Jackson,"Oktaha, OK",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Caryn May,"Houston, TX",US,,,,51,10
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Jenny Rookey,Austin,US,,,,61,
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Agos Sandobal,"Peachtree City, GA",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Donna Hoblack,"Mandeville, LA",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Marie Walker,"Austin, TX",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Peter Holly,Austin,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Nadine Latief,Austin,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Marie Tamliani,Austin,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kelsey Corro,"Las Cruces, NM",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Dustin Snell,Cedar Park,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Natasha Nichols,"Catoosa, OK",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,******* *******,*******,**,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,******* *******,*******,**,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Rosey Murphy,"Kerrville, TX",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kimberly Rapp,Leander,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,EJ Olszanowski,"Corinth, TX",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Kathryn Chilson,"Owasso, OK",US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Elana Granston,Sugar Land,US,,,,62,17
+300599470,300599576,Novice J&J,Jack & Jill Novice,RANDOM_PARTNER,300968475,Prelims,False,FOLLOWER,Brian Keyes,"Austin, TX",US,,,,62,17
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Taylor Jarrels,Texas,US,Britta Albertson,Dallas,US,1,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Josh Pelegrin,"Park City, UT",US,Britt Kitson,Fort Collins,US,2,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Luke Applin,"Providence Village, TX",US,Eva Kahn,Tel Aviv,IL,3,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Ethan Jasso,Dallas,US,******* *******,*******,**,4,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Red Elghazi,Lyon,FR,Mackenzie Singer,Texas,US,5,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Anthony Robinski,"Dallas, TX",US,Willow Vander Kooi,"Dallas, TX",US,6,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Krista Young,Phoenix,US,Meg Terrio,Dallas,US,7,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Philip Piersol,New Holland,US,Jasmine Mendiola,"San Antonio, TX",US,8,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Noah Frome,Texas,US,Danielle Blohm,Flower Mound,US,9,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Mark Srethabhakti,San Diego,US,Jessica Jakobeit,Austin,US,10,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,Matthew Dotson,Richardson,US,Andrea Gomez,Fort Lauderdale,US,11,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968472,Final,True,LEADER,John Brezinski,,,******* *******,*******,**,12,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Katie Montgomery,Brisbane,AU,,,,13,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Robert Burtt,"Walnut Creek, CA",US,,,,14,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Adam NICE,Haifa,IL,,,,14,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Denny Pham,Lewisville,US,,,,16,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Kat Dachniwsky,Katy,US,,,,17,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Thomas Crockett,"Payson, UT",US,,,,17,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Dustin Snell,Cedar Park,US,,,,19,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Noelle Hoeppner,"Frisco, TX",US,,,,19,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Annie Kapitan,"Godley, TX",US,,,,21,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,,,,21,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Himanshu Paul,Austin,US,,,,21,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,******* *******,*******,**,,,,24,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,LEADER,Devon Holcombe,Austin,US,,,,25,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Cindy Bai,Dallas,US,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Miki OK,"Carrollton, TX",US,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Taylor Gifford,Wichita Falls,US,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Sofi Ortiz Neidhart,Austin,US,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Evie Song,"Plano, TX",US,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,******* *******,*******,**,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,******* *******,*******,**,,,,13,7
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Savannah Davis,"Houston, TX",US,,,,20,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Ivy Hotz,"Dallas, TX",US,,,,21,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Sam Pollard,Houston,US,,,,22,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Julio Alvarez,San Antonio,US,,,,23,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Rachel Lai,Austin,US,,,,23,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Malin Nyberg,Austin,US,,,,23,3
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968066,Semis,False,FOLLOWER,Vanessa OKelly,Houston,US,,,,26,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Nicholas Johnson,Austin,US,,,,26,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Benjamin Artz,"Hutto, TX",US,,,,27,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Brian Keyes,"Austin, TX",US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,harish kommineni,Omaha,US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Gabriel Hotchkiss,Texas,US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Dylan Dang,"Plano, TX",US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Lacey Powell,Pensacola,US,,,,32,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Kenny Taliaferro,Austin,US,,,,32,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Matt Murphy,"Tulsa, OK",US,,,,34,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,******* *******,*******,**,,,,35,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Miguel Gonzales,Tulsa,US,,,,35,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Danny Nguyen,Austin,US,,,,37,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,Robert Simmons,Austin,US,,,,38,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,LEADER,******* *******,*******,**,,,,38,2
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Amanda Vasquez,San Antonio Texas,US,,,,27,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Becca Yasskin,"Austin, TX",US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Megan Landau,Texas,US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,******* *******,*******,**,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Glenda Fletcher,Yukon,US,,,,28,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Diana Burkholder,St Peters,US,,,,32,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Betty Cashion,"Carrollton, TX",US,,,,33,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Amber Morgan,Murphy,US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Alison Klein,Austin,US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Kelley Broderick,Los Angeles,US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Kira Stein,Denver,US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Stacey Rizk,"Houston, TX",US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Elisabeth Larson,Herriman,US,,,,34,6
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Melissa Silverthorn,San Diego,US,,,,40,
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Marissa Woffinden,"Gilbert, AZ",US,,,,41,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Lauren Hoff,Cedar Creek,US,,,,41,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,41,4
+300599470,300599570,Intermediate J&J,Intermediate Jack & Jill,RANDOM_PARTNER,300968473,Prelim,False,FOLLOWER,Tina Lin,"Los Angeles, CA",US,,,,41,4
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Julio Alvarez,San Antonio,US,Shelby Evans,Dallas,US,1,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Ryan Maldonado,Austin,US,Emma Ialeggio,"Raleigh, NC",US,2,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Michael Hassey,"Aurora, CO",US,Una Kacavenda,Novi Sad,RS,3,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,William McGregor,Houston,US,Katelyn Bouise,Phoenix,US,4,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Alexander Nguyen,Denver,US,Jillian Carroll,Kansas City,US,5,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Steven Zarate,Houston,US,Monica Huang,Austin,US,6,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Anthony Chen,Salt Lake City,US,Christa Farmer,San Diego,US,7,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Leonardo Vidal,Denton,US,Kelly Wright,Austin,US,8,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Joseph Pacheco,"Santa Clara, CA",US,Jackie Van Ooteghem,Dallas,US,9,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Kristen Wallace,"Austin, TX",US,******* *******,*******,**,10,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Kyle Eckman,San Diego,US,Nicole Catbagan,"Dallas, TX",US,11,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300967393,Finals,True,LEADER,Jon Good,Tempe,US,Gaby Sandoval,New Braunfels,US,12,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Stuart Hiarker,Houston,US,,,,13,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Ariel Peck,Kansas City,US,,,,13,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Keaton Rudd,Garland,US,,,,15,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Nathan Wong,Austin,US,,,,15,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Gabe O,"Dallas, TX",US,,,,17,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Joseph Maldonado,San Antonio Texas,US,,,,18,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Nolan Wayne,"Austin, TX",US,,,,19,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Kunal Garde,St Paul,US,,,,20,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Ben Dobson,Kansas City,US,,,,20,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Patrick Charbonneau,Houston,US,,,,20,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Chaz Frankenberry,Austin,US,,,,23,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Nicoli Liedtke,San Diego,US,,,,24,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Ken Thongpiou,Fort Worth,US,,,,25,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,LEADER,Richard Sheldon,Baton Rouge,US,,,,25,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,******* *******,*******,**,,,,13,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Stacy Wheeler,Austin,US,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,******* *******,*******,**,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Kayla Coghlan,Morrisville,US,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Jasmine Morrison,Orlando,US,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Kristina Casazza,Texas,US,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Elise Holland,Oak Point,US,,,,14,6
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Sara Wells,Austin,US,,,,20,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Alexandria Marotta,San Antonio Texas,US,,,,21,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Madison Broussard,Loveland,US,,,,22,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Brianna Garcia,Arlington,US,,,,22,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Angeline Sullivan,Austin,US,,,,24,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Ursula Krishtal,"Chapel Hill, NC",US,,,,25,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968061,Semis,False,FOLLOWER,Ella Bell,Kansas City,US,,,,25,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Jonathan Morgan,Lewisville,US,,,,27,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Easton England,"Frisco, TX",US,,,,28,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Benton Hoskison,Grapevine,US,,,,28,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Glenn Mccallum,Albuquerque,US,,,,30,4
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Thomas Devereux,Austin,US,,,,30,4
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Michael Lambert,Saint Paul,US,,,,30,4
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Jadin Lewis,The Colony,US,,,,30,4
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Alex Robles,"Minneapolis, MN",US,,,,34,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Everest E,"Los Angeles, CA",US,,,,35,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,David Shon,Austin,US,,,,36,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Jack Fisher,Houston,US,,,,36,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,David Carter,Cedar Park,US,,,,36,3
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Michael Caro,Nashville,US,,,,39,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Rajarshi Chatterjee,Dallas,US,,,,40,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,LEADER,Andres Cedeno,Cypress,US,,,,41,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Tally Tam,"Irvine, CA",US,,,,27,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Janie Deroche,Mobile,US,,,,27,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Courtney Mejias,Orlando,US,,,,29,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Payten Rudd,Houston,US,,,,30,5
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Anna Niedzialek,Warsaw,PL,,,,30,5
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,McKenna Vroom,"Grapevine, TX",US,,,,30,5
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Lynn Telzer,"Austin, TX",US,,,,30,5
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Taylor Schoen,Baton Rouge,US,,,,30,5
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Brandi Caro,Nashville,US,,,,35,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Keerigan Rudd,Dallas,US,,,,35,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,******* *******,*******,**,,,,37,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Laura Clark,Houston,US,,,,38,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Stephanie Dierks,"Dallas, TX",US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Gwen Smith,Boston,US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Emma Walsh,"Clarendon Hills, IL",US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Lacey Powell,Pensacola,US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Irina Amzashvili,Salt Lake City,US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Jessica Miller,Houston,US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Brittani Risk,Dallas,US,,,,39,7
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,,,,46,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Brooke MacInnes,Saint Paul,US,,,,47,
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,******* *******,*******,**,,,,48,2
+300599470,300599538,Advanced J&J,Advanced Jack & Jill,RANDOM_PARTNER,300968470,Prelims,False,FOLLOWER,Swan Wang,Alpharetta,US,,,,48,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Jeff Wingo,San Diego,US,Rachel Shook,Austin,US,1,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Sebastian Quinones,Austin,US,Hannah Guttman,Sebastopol,US,2,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Joseph Tong,Austin,US,Shayla Bouise,scottsdale ,US,3,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Trenten Jackson,Elgin,US,Noelle Hoeppner,"Frisco, TX",US,4,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Branden Strong,Waddell,US,Sharon Her,Long Beach,US,5,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Trevon Chaney,Dallas,US,Kristen Wallace,"Austin, TX",US,6,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Sheven Kekoolani,Austin,US,Margaret Tuttle,Chattanooga,US,7,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Paiton Hebert,Los Angeles,US,Jade Bryan,San Diego,US,8,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Mathias Mendillo,"Phoenix, AZ",US,Haley Hauglum,Dallas,US,9,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300968471,Finals,True,LEADER,Samantha Buckwalter,Huntington Beach,US,Maria Bileychik,Dallas,US,10,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Isaiah Tingus,Kansas City,US,,,,11,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Garrett Thompson,Houston,US,,,,12,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Joe Mendence,Austin,US,,,,13,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Tommy Schwegmann,Austin,US,,,,14,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Daniel Romero,Sherman Oaks,US,,,,14,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Benjamin Clemons,Austin,US,,,,16,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Jasson Phillips,"Raleigh, NC",US,,,,17,5
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Matthew Mueller,Carrollton,US,,,,17,5
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Brad Gallow,Kansas City,US,,,,17,5
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Jeramy Govert,The Colony,US,,,,17,5
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,LEADER,Philip Wang,Albuquerque,US,,,,17,5
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Caroline Paige,Dallas,US,,,,11,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Morgan Hearrell,Dallas,US,,,,11,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Krista Young,Phoenix,US,,,,13,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Sharell Weeams,Dallas,US,,,,14,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Katie Montgomery,Brisbane,AU,,,,15,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Judith Asem,Dallas,US,,,,16,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Allysa Rees,"Chicago, IL",US,,,,16,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Liz Ravdin,"Austin, TX",US,,,,18,
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Julie Winspear,Dallas,US,,,,19,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Kaley Thompson,Houston,US,,,,19,2
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Anni Hellwagen,Hamburg,DE,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Alex Raposo,Raleigh,US,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Caroline Skaar,moss,NO,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Jerome Subey,Atlanta,US,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Stacia Wilson,"Monrovia, California/Tokyo, Japan",US,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Rachel Holdren,Los Angeles,US,,,,21,7
+300599470,300599539,Allstar J&J,All Star Jack & Jill,RANDOM_PARTNER,300967394,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,,,,21,7
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Skylar Pritchard,Las Vegas,US,1,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Deon Harrell,Dallas,US,Nicole Ramirez,NA,FR,2,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Keerigan Rudd,Dallas,US,Ariel Peck,Kansas City,US,3,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Ryan Boz,Franklinton,US,Nicole Ramirez,NA,FR,4,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Matthew Auclair,Saint Louis,US,Mia Primavera,Fresno,US,5,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Glenn Ball,Middlesex,GB,Samantha Buckwalter,Huntington Beach,US,6,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Eric Byers,Indianapolis,US,Anyssa Olivares,Texas,US,7,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Jesse Lopez,Kansas City,US,Laureen Baldovi,Texas,US,8,
+300599470,300961870,Champions J&J,Champion Jack & Jill,RANDOM_PARTNER,300968062,Finals,True,LEADER,Jerome Subey,Atlanta,US,Tara Trafzer,Yucaipa,US,9,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Philip Piersol,New Holland,US,Isabella Espinosa,"Dallas, TX",US,1,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Julio Alvarez,San Antonio,US,2,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Luke Applin,"Providence Village, TX",US,Miki OK,"Carrollton, TX",US,3,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Elise Holland,Oak Point,US,Willow Vander Kooi,"Dallas, TX",US,4,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Josh Pelegrin,"Park City, UT",US,Lauren Hoff,Cedar Creek,US,5,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Ethan Jasso,Dallas,US,Mackenzie Singer,Texas,US,6,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,John Brezinski,,,Callie Mashburn,"Addison, TX",US,7,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Red Elghazi,Lyon,FR,******* *******,*******,**,8,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Christa Farmer,San Diego,US,Trenten Jackson,Elgin,US,9,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Stephanie Dierks,"Dallas, TX",US,Lauren Bloomfield,Elmhurst,US,10,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Madison Broussard,Loveland,US,Britt Kitson,Fort Collins,US,11,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Anthony Robinski,"Dallas, TX",US,Hanna Mancuso,"Dallas, TX",US,12,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Warren Kao,San Antonio,US,Celisse Idleman,"New Braunfels, TX",US,13,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Robert Simmons,Austin,US,******* *******,*******,**,14,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Robert Burtt,"Walnut Creek, CA",US,Kira Schubot,San Diego,US,15,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300968477,Finals,True,LEADER,Austin Cashion,The Colony,US,Tiffany Good,Chattanooga,US,16,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,******* *******,*******,**,Jasmine Mendiola,"San Antonio, TX",US,17,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Ivan Davidson,"Lenexa, KS",US,Lydia Gibson,Kansas City,US,18,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Robert Axley,Houston,US,Cindy Bai,Dallas,US,18,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Krista Young,Phoenix,US,Taylor Lurie,Salt Lake City,US,20,3
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Daniel Semac,"Houston, TX",US,Rachel Madrigal,Houston,US,20,3
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Corbin Petersheim,Coppell,US,Jacque Parker,"Frisco, TX",US,20,3
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Nicholas Johnson,Austin,US,Malin Nyberg,Austin,US,23,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Denny Pham,Lewisville,US,Megan Landau,Texas,US,23,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Vlad Vermesan,"Dallas, TX",US,Sydney Koshnick,"Hudson Oaks, TX",US,25,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Brandon Haas,"Nashville, TN",US,Brittney McGetrick,"Nashville, TN",US,25,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,RICHARD LEFEBVRE,Calgary,CA,******* *******,*******,**,27,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Thomas Crockett,"Payson, UT",US,Meridith Fulton,"Austin, TX",US,27,2
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Drew Wells,"Austin, TX",US,Manuela Powell,"Austin, TX",US,29,5
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Joshua Hillis,"Austin, TX",US,Becca Yasskin,"Austin, TX",US,29,5
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Peter Mancuso,Dallas,US,Grace Torgerson,"Dallas, TX",US,29,5
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,harish kommineni,Omaha,US,Ryenn Will,Texas,US,29,5
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Thomas Garland,"Canyon, TX",US,******* *******,*******,**,29,5
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Mason Smith,Dallas,US,Evie Song,"Plano, TX",US,34,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Dustin Snell,Cedar Park,US,Tina Lin,"Los Angeles, CA",US,35,
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Kaemon Heureux,"San Diego, CA",US,Kelly Szteinbaum,"San Diego, CA",US,36,6
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Damian Weger,"Magnolia, TX",US,Elana Granston,Sugar Land,US,36,6
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Scott Lambie,Kyle,US,Emily Doubt,Austin,US,36,6
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Tyler De Lane,Katy,US,Grace Landry,"Houston, TX",US,36,6
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,******* *******,*******,**,Shari Heino,Austin,US,36,6
+300599470,300599571,Strictly Swing 'B' ,Strictly Swing B,OPEN_COUPLE,300977054,Prelims,False,LEADER,Gabriel Hotchkiss,Texas,US,Jocelyn McDowell,Friendswood,US,36,6
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Steven Zarate,Houston,US,Anna Niedzialek,Warsaw,PL,1,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Kristen Wallace,"Austin, TX",US,Christa Farmer,San Diego,US,2,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Anthony Chen,Salt Lake City,US,Irina Amzashvili,Salt Lake City,US,3,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Julio Alvarez,San Antonio,US,Gaby Sandoval,New Braunfels,US,4,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Alexander Nguyen,Denver,US,******* *******,*******,**,5,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Ryan Maldonado,Austin,US,Shelby Evans,Dallas,US,6,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Patrick Charbonneau,Houston,US,Kristina Casazza,Texas,US,7,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Michael Hassey,"Aurora, CO",US,Monica Huang,Austin,US,8,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Gabe O,"Dallas, TX",US,Elise Holland,Oak Point,US,9,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Kunal Garde,St Paul,US,Gwen Smith,Boston,US,10,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Keaton Rudd,Garland,US,Brittani Risk,Dallas,US,11,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Benton Hoskison,Grapevine,US,Emma Ialeggio,"Raleigh, NC",US,12,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Noelle Hoeppner,"Frisco, TX",US,Jasmine Morrison,Orlando,US,13,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300977132,Finals,True,LEADER,Easton England,"Frisco, TX",US,Britta Albertson,Dallas,US,14,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Taylor Jarrels,Texas,US,McKenna Vroom,"Grapevine, TX",US,15,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Joseph Maldonado,San Antonio Texas,US,Alexandria Marotta,San Antonio Texas,US,16,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Nathan Wong,Austin,US,Jessica Miller,Houston,US,16,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Brian Larsen,"Lockhart, TX",US,Janie Deroche,Mobile,US,16,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Kyle Eckman,San Diego,US,******* *******,*******,**,19,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Ken Thongpiou,Fort Worth,US,Rachel Bond,Austin,US,20,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Chaz Frankenberry,Austin,US,Jessica Jakobeit,Austin,US,21,2
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Jon Good,Tempe,US,Tally Tam,"Irvine, CA",US,21,2
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Nicoli Liedtke,San Diego,US,Jackie Van Ooteghem,Dallas,US,23,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Leonardo Vidal,Denton,US,Stephanie Dierks,"Dallas, TX",US,24,
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Joseph Pacheco,"Santa Clara, CA",US,Ella Bell,Kansas City,US,25,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Stuart Hiarker,Houston,US,Laura Clark,Houston,US,25,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Himanshu Paul,Austin,US,Stacy Wheeler,Austin,US,25,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Thomas Devereux,Austin,US,Kayla Coghlan,Morrisville,US,28,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Matthew Dotson,Richardson,US,Ivy Hotz,"Dallas, TX",US,28,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Michael Caro,Nashville,US,Lynn Telzer,"Austin, TX",US,28,3
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Jack Fisher,Houston,US,Vanessa OKelly,Houston,US,31,5
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Alex Robles,"Minneapolis, MN",US,Brooke MacInnes,Saint Paul,US,31,5
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Michael Wei,"Houston, TX",US,Savannah Davis,"Houston, TX",US,31,5
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Timothy Nall,Pensacola,US,Nicole Catbagan,"Dallas, TX",US,31,5
+300599470,300599605,Strictly Swing 'A',Strictly Swing A,OPEN_COUPLE,300968478,Prelims,False,LEADER,Michael Lambert,Saint Paul,US,Madison Broussard,Loveland,US,31,5
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Thibault Ramirez,Toulon,FR,Victoria Henk,"Las Vegas, NV",US,1,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Ryan Boz,Franklinton,US,Rachel Shook,Austin,US,2,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Matthew Auclair,Saint Louis,US,Tara Trafzer,Yucaipa,US,3,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Branden Strong,Waddell,US,Shayla Bouise,scottsdale ,US,4,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Glenn Ball,Middlesex,GB,Nicole Ramirez,NA,FR,5,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Jeff Wingo,San Diego,US,Ariel Peck,Kansas City,US,6,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Sebastian Quinones,Austin,US,Mia Primavera,Fresno,US,7,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Deon Harrell,Dallas,US,Kristen Wallace,"Austin, TX",US,8,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Eric Byers,Indianapolis,US,Maria Bileychik,Dallas,US,9,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300967399,Final,True,LEADER,Jesse Lopez,Kansas City,US,Katie Montgomery,Brisbane,AU,10,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Trenten Jackson,Elgin,US,Skylar Pritchard,Las Vegas,US,11,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Samantha Buckwalter,Huntington Beach,US,Debbie Figueroa,Cedar Park,US,12,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Sheven Kekoolani,Austin,US,Anni Hellwagen,Hamburg,DE,13,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Trevon Chaney,Dallas,US,Liz Ravdin,"Austin, TX",US,14,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Garrett Thompson,Houston,US,Margaret Tuttle,Chattanooga,US,15,
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Paiton Hebert,Los Angeles,US,Krista Young,Phoenix,US,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Philip Wang,Albuquerque,US,Alex Raposo,Raleigh,US,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Jerome Subey,Atlanta,US,Allysa Rees,"Chicago, IL",US,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Joseph Tong,Austin,US,Noelle Hoeppner,"Frisco, TX",US,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Joe Mendence,Austin,US,Caroline Skaar,moss,NO,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Isaiah Tingus,Kansas City,US,Kaley Thompson,Houston,US,16,7
+300599470,300599573,Strictly Swing 'Champ/All-Star',Strictly Swing Champion All Star,OPEN_COUPLE,300977053,Prelims,False,LEADER,Brad Gallow,Kansas City,US,Julie Winspear,Dallas,US,16,7
+300599470,300960420,Pro-Am Routines - Mixed (New/Nov),Pro Am Routines Mixed New Nov,PROAM_MIXED,300968476,Finals,True,FOLLOWER,Robin Knudsen,Austin,US,Glenn Ball,Middlesex,GB,1,
+300599470,300960420,Pro-Am Routines - Mixed (New/Nov),Pro Am Routines Mixed New Nov,PROAM_MIXED,300968476,Finals,True,FOLLOWER,Tiffany Good,Chattanooga,US,Matthew Auclair,Saint Louis,US,2,
+300599470,300960420,Pro-Am Routines - Mixed (New/Nov),Pro Am Routines Mixed New Nov,PROAM_MIXED,300968476,Finals,True,FOLLOWER,******* *******,*******,**,Matthew Auclair,Saint Louis,US,3,
+300599470,300960420,Pro-Am Routines - Mixed (New/Nov),Pro Am Routines Mixed New Nov,PROAM_MIXED,300968476,Finals,True,FOLLOWER,Abby Weaver,Kansas City,US,Jesse Lopez,Kansas City,US,4,
+300599470,300960420,Pro-Am Routines - Mixed (New/Nov),Pro Am Routines Mixed New Nov,PROAM_MIXED,300968476,Finals,True,FOLLOWER,Makena Loveland,Flower Mound,US,Noelle Hoeppner,"Frisco, TX",US,5,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,LEADER,Easton England,"Frisco, TX",US,Noelle Hoeppner,"Frisco, TX",US,1,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,FOLLOWER,Ella Bell,Kansas City,US,Jesse Lopez,Kansas City,US,2,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,FOLLOWER,Nicole Catbagan,"Dallas, TX",US,Keerigan Rudd,Dallas,US,3,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,FOLLOWER,Malin Nyberg,Austin,US,Tommy Schwegmann,Austin,US,4,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,FOLLOWER,Brianna Garcia,Arlington,US,Deon Harrell,Dallas,US,5,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,LEADER,harish kommineni,Omaha,US,Ariel Peck,Kansas City,US,6,
+300599470,300960421,Pro-Am Routines - Mixed (Int/Adv),Pro Am Routines Mixed Intermediate Advanced,PROAM_MIXED,300977052,Finals,True,FOLLOWER,Diana Burkholder,St Peters,US,Matthew Auclair,Saint Louis,US,7,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Callie Mashburn,"Addison, TX",US,Deon Harrell,Dallas,US,1,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,******* *******,*******,**,Glenn Ball,Middlesex,GB,2,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Sara Ashun,"McKinney, TX",US,Deon Harrell,Dallas,US,3,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Celisse Idleman,"New Braunfels, TX",US,Michael Hassey,"Aurora, CO",US,4,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Rachel Madrigal,Houston,US,Glenn Ball,Middlesex,GB,5,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Alison Coffey,Austin,US,Sebastian Quinones,Austin,US,6,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Hsu Serena,Taipei,TW,Keerigan Rudd,Dallas,US,7,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,******* *******,*******,**,Joe Mendence,Austin,US,8,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Jacque Parker,"Frisco, TX",US,Eric Byers,Indianapolis,US,9,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Kelsey Gonzales,"Tulsa, OK",US,Eric Byers,Indianapolis,US,10,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Isabella Espinosa,"Dallas, TX",US,Paiton Hebert,Los Angeles,US,11,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Tiffany Good,Chattanooga,US,Matthew Auclair,Saint Louis,US,12,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Taylor Lurie,Salt Lake City,US,Jesse Lopez,Kansas City,US,13,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Haley Sullivan,Helotes,US,Michael Hassey,"Aurora, CO",US,14,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Abby Weaver,Kansas City,US,Ariel Peck,Kansas City,US,15,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Hanna Mancuso,"Dallas, TX",US,Keerigan Rudd,Dallas,US,16,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Marie Tamliani,Austin,US,Sebastian Quinones,Austin,US,17,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Makena Loveland,Flower Mound,US,Noelle Hoeppner,"Frisco, TX",US,18,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Micail Samiere,"Franklin, TN",US,Michael Caro,Nashville,US,19,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Tera Colwell,"Austin, TX",US,Tommy Schwegmann,Austin,US,20,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,EJ Olszanowski,"Corinth, TX",US,Jadin Lewis,The Colony,US,21,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Rosey Murphy,"Kerrville, TX",US,Tommy Schwegmann,Austin,US,22,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Kamela Carter,Garland,US,Matthew Auclair,Saint Louis,US,23,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Nadine Latief,Austin,US,Sebastian Quinones,Austin,US,24,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Jenny Rookey,Austin,US,Sebastian Quinones,Austin,US,25,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Diane Wrightson,Houston,US,Keerigan Rudd,Dallas,US,26,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Jocelyn McDowell,Friendswood,US,Benjamin Clemons,Austin,US,27,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Camille Renfroe,"Grand Prairie, TX",US,Benton Hoskison,Grapevine,US,28,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Helen Ajufo,"Shenandoah, TX",US,Matthew Auclair,Saint Louis,US,29,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,******* *******,*******,**,Matthew Auclair,Saint Louis,US,30,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Indy Fortunato,"Houston, TX",US,Anyssa Olivares,Texas,US,31,
+300599470,300599572,Pro-Am Strictly Newcomer & Novice | FOLLOWS,Pro Am Strictly Novice Follows,PROAM_MIXED,300977050,Finals,True,FOLLOWER,Elizabeth Wong,Austin,US,Tommy Schwegmann,Austin,US,32,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Corbin Petersheim,Coppell,US,Maria Bileychik,Dallas,US,1,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Peter Mancuso,Dallas,US,Maria Bileychik,Dallas,US,2,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Brandon Hall,"Klein, TX",US,Maria Bileychik,Dallas,US,3,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Quentin Higley,Salt Lake City,US,Mia Primavera,Fresno,US,4,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,C Chang,Austin,US,Debbie Figueroa,Cedar Park,US,5,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Ivan Davidson,"Lenexa, KS",US,Ariel Peck,Kansas City,US,6,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Phillip Nicholson,Houston,US,Skylar Pritchard,Las Vegas,US,7,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Daniel Semac,"Houston, TX",US,Noelle Hoeppner,"Frisco, TX",US,8,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,EJ Olszanowski,"Corinth, TX",US,Noelle Hoeppner,"Frisco, TX",US,9,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Levon Saiyan,"Kansas City, MO",US,Ariel Peck,Kansas City,US,10,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,******* *******,*******,**,Tommy Schwegmann,Austin,US,11,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Austin Hanis,"Merriam, KS",US,Ariel Peck,Kansas City,US,12,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Micah Schwegmann,"Austin, TX",US,Angeline Sullivan,Austin,US,13,
+300599470,300599608,Pro-Am Strictly Newcomer & Novice | LEADS,Pro Am Strictly Novice Leads,PROAM_MIXED,300977130,Finals,True,LEADER,Scott Lambie,Kyle,US,Angeline Sullivan,Austin,US,14,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Danielle Blohm,Flower Mound,US,Deon Harrell,Dallas,US,1,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Britta Albertson,Dallas,US,Deon Harrell,Dallas,US,2,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Willow Vander Kooi,"Dallas, TX",US,Glenn Ball,Middlesex,GB,3,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Amanda Vasquez,San Antonio Texas,US,Sheven Kekoolani,Austin,US,4,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Mackenzie Singer,Texas,US,Sebastian Quinones,Austin,US,5,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,******* *******,*******,**,Tommy Schwegmann,Austin,US,6,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Cindy Bai,Dallas,US,Deon Harrell,Dallas,US,7,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Malin Nyberg,Austin,US,Tommy Schwegmann,Austin,US,8,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Ivy Hotz,"Dallas, TX",US,Keerigan Rudd,Dallas,US,9,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Sam Pollard,Houston,US,Sheven Kekoolani,Austin,US,10,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,******* *******,*******,**,Jesse Lopez,Kansas City,US,11,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Diana Burkholder,St Peters,US,Matthew Auclair,Saint Louis,US,12,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Glenda Fletcher,Yukon,US,Deon Harrell,Dallas,US,13,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Jasmine Mendiola,"San Antonio, TX",US,Matthew Auclair,Saint Louis,US,14,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Megan Landau,Texas,US,Trevon Chaney,Dallas,US,15,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Jessica Jakobeit,Austin,US,Jesse Lopez,Kansas City,US,16,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Andrea Gomez,Fort Lauderdale,US,Skylar Pritchard,Las Vegas,US,17,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Amber Morgan,Murphy,US,Deon Harrell,Dallas,US,18,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Savannah Davis,"Houston, TX",US,Matthew Auclair,Saint Louis,US,19,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Betty Cashion,"Carrollton, TX",US,Debbie Figueroa,Cedar Park,US,20,
+300599470,300599577,Pro-Am Strictly Intermediate | FOLLOWS,Pro Am Strictly Intermediate Follows,PROAM_MIXED,300977051,Final,True,FOLLOWER,Stacey Rizk,"Houston, TX",US,Debbie Figueroa,Cedar Park,US,21,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Ethan Jasso,Dallas,US,Noelle Hoeppner,"Frisco, TX",US,1,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Anthony Robinski,"Dallas, TX",US,Ariel Peck,Kansas City,US,2,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Himanshu Paul,Austin,US,Mia Primavera,Fresno,US,3,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Timothy Nall,Pensacola,US,Ariel Peck,Kansas City,US,4,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,John Brezinski,,,Rachel Holdren,Los Angeles,US,5,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,******* *******,*******,**,Skylar Pritchard,Las Vegas,US,6,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Noah Frome,Texas,US,Noelle Hoeppner,"Frisco, TX",US,7,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Luke Applin,"Providence Village, TX",US,Noelle Hoeppner,"Frisco, TX",US,8,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,harish kommineni,Omaha,US,Ariel Peck,Kansas City,US,9,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,******* *******,*******,**,Laureen Baldovi,Texas,US,10,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Miguel Gonzales,Tulsa,US,Noelle Hoeppner,"Frisco, TX",US,11,
+300599470,300599602,Pro-Am Strictly Intermediate | LEADS,Pro Am Strictly Intermediate Leads,PROAM_MIXED,300977131,Finals,True,LEADER,Devon Holcombe,Austin,US,Laureen Baldovi,Texas,US,12,
+300599470,300599537,Rising Star Routine Division,Rising Star Routine,PERM_COUPLE,300968065,Finals,True,LEADER,Joseph Tong,Austin,US,Kristen Wallace,"Austin, TX",US,1,
+300599470,300599537,Rising Star Routine Division,Rising Star Routine,PERM_COUPLE,300968065,Finals,True,LEADER,Ben Dobson,Kansas City,US,Jillian Carroll,Kansas City,US,2,
+300599470,300599537,Rising Star Routine Division,Rising Star Routine,PERM_COUPLE,300968065,Finals,True,LEADER,David Carter,Cedar Park,US,Wendy Carter,Georgetown,US,3,
+300599470,300599537,Rising Star Routine Division,Rising Star Routine,PERM_COUPLE,300968065,Finals,True,LEADER,Daniel Semac,"Houston, TX",US,Rachel Madrigal,Houston,US,4,

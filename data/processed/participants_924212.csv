@@ -1,0 +1,103 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Renars Sirotins,Riga,LV,Inga Kurcisa,Riga,LV,1,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Andrew Shellard,Belfast,GB,******* *******,*******,**,2,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Austin Scharnhorst,Arlington,US,Kali Casas,Hurst,US,3,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Jon-Arne Pedersen,Oslo,NO,Svetlana Chernysheva,Oslo,NO,4,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Martin Winjum,Skien,NO,******* *******,*******,**,5,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Johannes Berholt,Lysekil,SE,Thea Alfredsson,Stockholm,SE,6,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Ola Krogset,Skaun,NO,Jennie Davidsson,Kalix,SE,7,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,******* *******,*******,**,Trine Nordkvelle,Oslo,NO,8,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Pierre Kern,Toulouse,FR,Elodie Blessemaille,Lyon,FR,9,
+924212,926193,Open Strictly,Strictly Open,OPEN_COUPLE,1519363,Final,True,LEADER,Arnab Kumar Datta,Oslo,NO,Инна Икрамова,Москва,RU,10,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Bjørn Grendahl,Levanger,NO,Linn Terese Øseth,Namsos,NO,1,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Anders Holms,Sundsvall,SE,Benedicte Moldestad Knudsen,Bergen,NO,2,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Erik Molander Ott,Bergen,NO,Hilde Kristin Solum Hansen,Skage,NO,3,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Geir Erling Hansen,Skage,NO,Lene Johansen,Molde,NO,4,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Anne Marit Letnes,Trondheim,NO,Anne Lill Lyssand,Os,NO,5,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Ottar Solve Sletvold,Gjølme,NO,Emilie Reitan,Trondheim,NO,6,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1519365,Final,True,LEADER,Per Storstad,Molde,NO,Kristin Ekmann,Tønsberg,NO,7,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Gøril Sundseth,Molde,NO,,,,8,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Ingvild Solberg,Bergen,NO,,,,9,
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Inga Lisa Axman Sara,Östersund,SE,,,,10,5
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Heidi Skarvøy,Molde,NO,,,,10,5
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Else Sophie Nordahl Skeidsvoll,Bergen,NO,,,,10,5
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,May Anita Dønheim,Molde,NO,,,,10,5
+924212,926197,Jack&Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1523141,Prelim,False,FOLLOWER,Anna Krogset,Skaun,NO,,,,10,5
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Anthony Garry,Stafford,GB,Louise Øyen,Oslo,NO,1,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Jon-Arne Haugen,Trondheim,NO,******* *******,*******,**,2,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Thomas Grefsrud,Oslo,NO,Agnes Ylva Eraker,Oslo,NO,3,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,******* *******,*******,**,My Hanh Tu,Oslo,NO,4,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,******* *******,*******,**,Laila Aarmo,Oslo,NO,5,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Morten Mathisen,Trondheim,NO,Estelle Capelo,Fribourg,CH,6,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Daniel Lisø,Trondheim,NO,Sigri Krogset,Trondheim,NO,7,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Magnus Westman,Skellefteå,SE,Julie Madeleine Flaten,Åsgreina,NO,8,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Karl Kristian Valen,Oslo,NO,Cecilie Therese Berntsen,Trondheim,NO,9,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1519366,Final,True,LEADER,Øystein Ingebrigtsen,Oslo,NO,Janette Fox,Surrey,GB,10,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Robin Lysaker,Oslo,NO,,,,11,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Ruben Bø,Oslo,NO,,,,12,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Ankit Aggarwal,Trondheim,NO,,,,13,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Hong-Dang Lam,Trondheim,NO,,,,14,2
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Hakon Nilsen,Bergen,NO,,,,14,2
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Petter Fossheim,Bergen,NO,,,,16,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,LEADER,Daniel Ihlen Ekelund,Trondheim,NO,,,,17,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Bente Hjellum Syvertsen,Rælingen,NO,,,,11,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Viktoria Burman,,,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Linn Merethe Haugen,Trondheim,NO,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Inger Helen Sørlien,7040,NO,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Inga Renate Dolmen Wirkola,Trondheim ,NO,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Julie Ringstad Larsen,Stjørdal,NO,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Elin Nilsson,Umeå,SE,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Julie Rakkestad,Kråkstad,NO,,,,12,7
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Kari-Anne Frikstad,Oslo,NO,,,,19,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Gørill Hagen,Tromsø,NO,,,,20,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Anette Østbø Sørensen,Trondheim,NO,,,,21,
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Evgeniia Mineeva,Oslo,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Eirill Bachmann Mehammer,Trondheim,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Ida Hemmingby,Trondheim,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Diana-Cristina Iancu,Oslo,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Ase Wahl Gunderson,Oslo,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Victoria Isaksen,Storslett,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Kristin Hafnor Kolstad,Bergen,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Kristin Elisabeth Haugstad,Trondheim,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Maria Brask Sanengen,Oslo,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Rebecka Wolden,Årnes,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,******* *******,*******,**,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Anne Kolstad,Verdalsora,NO,,,,22,13
+924212,926195,Jack&Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1523142,Prelim,False,FOLLOWER,Niraja Upadhyaya,Oslo,NO,,,,22,13
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,******* *******,*******,**,Trine Nordkvelle,Oslo,NO,1,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Johannes Berholt,Lysekil,SE,Janine Seth,Bergen,NO,2,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Mark Drew,hampshire,GB,Marita Monsen,Bergen,NO,3,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Ola Krogset,Skaun,NO,Svetlana Chernysheva,Oslo,NO,4,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Ruben Fagerli,Oslo,NO,Екатерина Шафеева,Tallinn,EE,5,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,******* *******,*******,**,Thea Alfredsson,Stockholm,SE,6,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Thomas Fugledalen,Trondheim,NO,Hanne Kile Andersen,Trondheim,NO,7,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,******* *******,*******,**,Инна Икрамова,Москва,RU,8,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Gard Stave Overøye,Trondheim,NO,Ekaterina Ponomarenko,Moscow,RU,9,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1519367,Final,True,LEADER,Tom-Elbin Bendheim,Trondheim,NO,Diane Hemon,Geneva,CH,10,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Raphael Ettedgui,Paris,FR,,,,11,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Jonas Nicklas,Gothenburg,SE,,,,12,2
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Paul Abbott,Surrey,GB,,,,12,2
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Pierre Kern,Toulouse,FR,,,,14,3
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Захар Пешехонов,Москва,RU,,,,14,3
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Neil Mayes,Southampton ,GB,,,,14,3
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,LEADER,Roar Bakken Stovner,Oslo,NO,,,,17,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,******* *******,*******,**,,,,11,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,12,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,******* *******,*******,**,,,,13,2
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,Elodie Blessemaille,Lyon,FR,,,,13,2
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,15,
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,Veronika Langmo,Oslo,NO,,,,16,2
+924212,926192,Jack&Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1523143,Prelim,False,FOLLOWER,Elin Beimo,Skellefteå,SE,,,,16,2
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Jon-Arne Pedersen,Oslo,NO,Мария Сливенко,Москва,RU,1,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,******* *******,*******,**,Inga Kurcisa,Riga,LV,2,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Martin Winjum,Skien,NO,******* *******,*******,**,3,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Austin Scharnhorst,Arlington,US,Inga Kurcisa,Riga,LV,4,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Eric Jacobson,Saint Paul,US,******* *******,*******,**,5,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Arnab Kumar Datta,Oslo,NO,Kali Casas,Hurst,US,6,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Renars Sirotins,Riga,LV,Jennie Davidsson,Kalix,SE,7,
+924212,926198,Jack&Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1519368,Final,True,LEADER,Richard James,London,GB,******* *******,*******,**,8,
+924212,926196,Novice Strictly,Strictly Novice,OPEN_COUPLE,1519364,Final,True,LEADER,Gard Stave Overøye,Trondheim,NO,Inger Helen Sørlien,7040,NO,1,
+924212,926196,Novice Strictly,Strictly Novice,OPEN_COUPLE,1519364,Final,True,LEADER,Thomas Fugledalen,Trondheim,NO,Julie Madeleine Flaten,Åsgreina,NO,2,
+924212,926196,Novice Strictly,Strictly Novice,OPEN_COUPLE,1519364,Final,True,LEADER,******* *******,*******,**,My Hanh Tu,Oslo,NO,3,
+924212,926196,Novice Strictly,Strictly Novice,OPEN_COUPLE,1519364,Final,True,LEADER,Erik Molander Ott,Bergen,NO,Louise Øyen,Oslo,NO,4,
+924212,926196,Novice Strictly,Strictly Novice,OPEN_COUPLE,1519364,Final,True,LEADER,Hakon Nilsen,Bergen,NO,Karen Juni Haarstad,Bergen,NO,5,

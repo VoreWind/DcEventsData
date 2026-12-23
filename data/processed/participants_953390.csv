@@ -1,0 +1,290 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Илья Мелихов,Заря,RU,Nina Yershova,Заря,RU,1,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Francesco Ciavolino,Genova,IT,Valentina Cipolla,Genoa,IT,2,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Joshua Schubert,Freiburg,DE,Jana Frey,Karlsruhe,DE,3,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Sylvain TARDIEU,CAVAILLON,FR,marie soldevila,Toulon,FR,4,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Tymur Porkuian,Zürich,CH,Elena Tretyak,Zurich,CH,5,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Vitor Veil,Dubai,AE,Helen Meyer,Freiburg im Breisgau,DE,6,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Dupuis Cyrille,77680,FR,Marie-Aline TOUBON,Paris,FR,7,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Lucien Blaise,Fabregues,FR,Delphine Cornet-Vernet,Punaauia,PF,8,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Armand Buisson,Paris,FR,Kelly Tiercelet,Conflans Sainte Honorine,FR,9,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652200,Finals,True,LEADER,Eric Cao,Paris,FR,******* *******,*******,**,10,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Janik Zeppenfeld,Wenden,DE,******* *******,*******,**,11,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Jochen Buckle,Freiburg,DE,Eleni Felinska,Freiburg,DE,12,2
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Massimo Pappalardo,Catania,IT,Giovanna Contino,Catania,IT,12,2
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Matthias Thomas,Levallois-Perret,FR,Valerie Huet,Rueil-Malmaison,FR,14,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Jean-Francois CARLOTTI,Marseille,FR,Johanna Lecomte,Paris,FR,15,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,Sophie Mirabel,Vedene ,FR,16,3
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Michael Ha,Paris,FR,Ines Secourgeon,Paris,FR,16,3
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Alessandro Grossi,Biella,IT,Maria Osti,Biella,IT,16,3
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Maxwell Muehlebach,Wigoltingen,CH,Norina Meier,8226 Schleitheim,CH,19,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,Viktor Dymbu,Freiburg im Breisgau,DE,Laura Cinelli,Freiburg im Breisgau,DE,20,
+953390,953620,Strictly Newcom/Novice,Strictly Newcom Novice,OPEN_COUPLE,1652208,Prelims,False,LEADER,ludovic robert,Niort,FR,Catherine Robert,Échiré,FR,21,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Markus Scherer,Cologne,DE,Laura Wenger,Düsseldorf,DE,1,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Salvino Kevin,Geneva,CH,Celine Justis,Toulouse,FR,2,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Christopher Piffel,Vienna,AT,Stella Maria Schletterer,Vienna,AT,3,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,******* *******,*******,**,Stephanie Bruwier,Blegny,BE,4,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Lucio Ughi,Rome,IT,Noemie MALET,PARIS,FR,5,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Antoine Duvocelle,Toulouse,FR,Oceane Even,Toulouse,FR,6,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Pierre Kern,Toulouse,FR,Clemence Peybernes,Toulouse,FR,7,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Vincent Lallemand,Toulouse,FR,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,8,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Alexandre Tijeras,Geneva,CH,Aymeline Felmy,Lyon,FR,9,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652201,Finals,True,LEADER,Vittorio Anelli,Gassino torinese,IT,Giulia Testaferrata,Gassino torinese,IT,10,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Emma Mandin,AIX EN PROVENCE,FR,11,2
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Luca Scalabrino,Le Rouret,FR,Coralie BUSSEUIL,Le Rouret,FR,11,2
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Chopard Sylvestre,Lyon,FR,Marine Monin,Lyon,FR,13,3
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Alejandro Rivas,Madrid,ES,EIlis Giles,Madrid,ES,13,3
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,david millet,Annecy,FR,Gaelle Boissat,Annecy,FR,13,3
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Kevin Rocher,Lyon,FR,Marina Karaseva,Moscow,RU,16,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Alexandre Roy,Toulon,FR,Tiane Vongphasouk,Aix-en-Provence,FR,17,
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,******* *******,*******,**,Kylie Roots,Brisbane,AU,18,3
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,Wanja Chresta,Basel,CH,Eveline Lauchenauer,Lanzenneunforn,CH,18,3
+953390,953621,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,1652209,Prelims,False,LEADER,******* *******,*******,**,******* *******,*******,**,18,3
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Chris Pugmire,Auckland,NZ,1,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Alexandre Peducasse,Geneva,CH,Christelle Antenucci,Carouge,CH,2,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Anastasia Lokshina,Jouxtens-Mézery,CH,3,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Vivien Meublat,Annecy,FR,******* *******,*******,**,4,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Oliver Monroy,San Diego,US,Ardena Gojani,Ås,NO,5,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,******* *******,*******,**,Sandrine Tarea,Montgeron,FR,6,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652202,Finals,True,LEADER,Byron Brunerie,Lyon,FR,Aymeline Felmy,Lyon,FR,7,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Bertrand Sorin,Tours,FR,Fabienne Querol,Aix-en-Provence,FR,8,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Mickael Boissard,Nantes,FR,Magali Boissard,Saint-Colomban,FR,9,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Sean Sommer,Oakland,US,Barbara Oliva Lanza,Vendargues,FR,10,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Stephane Houis,Maurecourt,FR,Muriel Houis,Maurecourt,FR,11,
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Vincent Morand,Toulouse,FR,Magalie Vergne,Colomiers,FR,12,2
+953390,953624,Strictly Open,Strictly Open,OPEN_COUPLE,1652470,Prelims,False,LEADER,Julien Oliver,Mérignac,FR,Charlotte Mennetrey,Meudon,FR,12,2
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Stephane Houis,Maurecourt,FR,Claire Casucci,Adelaide,AU,1,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Lucio Ughi,Rome,IT,Muriel Houis,Maurecourt,FR,2,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Claudio De Caprio,Gland,CH,Stephanie Bruwier,Blegny,BE,3,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Kylie Roots,Brisbane,AU,4,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,ludovic robert,Niort,FR,Elodie Blessemaille,Lyon,FR,5,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Paco MAS,Toulouse,FR,6,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,Guillaume Brun,Caluire-et-Cuire,FR,Sonia Terribile,Genoa,IT,7,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652203,Finals,True,LEADER,david millet,Annecy,FR,Nadezhda Kamenskaya,"Moscow, Moscow",RU,8,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Dupuis Cyrille,77680,FR,,,,9,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Fabien Nottebaert,Liège,BE,,,,10,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,David Perez,Cugnaux,FR,,,,11,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Lucien Blaise,Fabregues,FR,,,,12,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Dick McCarthy,Raynham Center,US,,,,13,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,******* *******,*******,**,,,,13,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,13,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,LEADER,Massimo Pappalardo,Catania,IT,,,,13,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Marie-Aline TOUBON,Paris,FR,,,,9,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Lisa Boardman,Adelaide,AU,,,,10,
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Giovanna Contino,Catania,IT,,,,11,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Twinkle Shah,East Preston,GB,,,,11,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Cynthia Shanahan,Bedford,US,,,,11,4
+953390,953628,Jack & Jill Sophisticated,Sophisticated Jack & Jill,RANDOM_PARTNER,1652204,Prelims,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,11,4
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Eduardo Andres Pino Quirola,Genova,IT,Norina Meier,8226 Schleitheim,CH,1,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Daniele Vaccari,Montale,IT,Solene Martin,Chevrier,FR,2,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Valter Tavella,Cavallermaggiore,IT,Marion Storck,Aix-en-Provence,FR,3,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Maxwell Muehlebach,Wigoltingen,CH,Jessica Bezza,Marseille,FR,4,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Leo Planzi,Antony,FR,Arianna Prister,Genoa City,IT,5,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Cristiano Cova,Rovigo,IT,Giusi Ressia,Carmagnola,IT,6,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Fabio Baldacchino,Casella (GE),IT,Simona Linossi,Roma,IT,7,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Lukas Waslowski,Teningen,DE,Barbara Mazzucati,Rovigo,IT,8,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Tambriz Deambrosi,Lugano,CH,Laura Cinelli,Freiburg im Breisgau,DE,9,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652205,Finals,True,LEADER,Adriane Hines,Naples,IT,Laura Traverso,Genoa,IT,10,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,guido zanchi,Gènova,IT,,,,11,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,Alexey Petrov,Dublin,IE,,,,12,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,******* *******,*******,**,,,,13,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,Bent Petersen,Aarhus,DK,,,,14,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,Franco Morando,Genova,IT,,,,15,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,Giacinto Fassio,Torino,IT,,,,16,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,LEADER,Beat Zobrist,Zürich,CH,,,,17,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Rossana Oggero,Piossasco,IT,,,,11,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Giovanna Contino,Catania,IT,,,,12,2
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Sarah Miulescu,Timișoara,RO,,,,12,2
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,LUANA GILIBERTI,Cassina de' Pecchi,IT,,,,14,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Nicol Prister,Genova,IT,,,,15,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Serena Prudenzano,Roma,IT,,,,16,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Marianne MAILLET,Paris,FR,,,,17,3
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,ALESSANDRA CORONAS,Roma,IT,,,,17,3
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,******* *******,*******,**,,,,17,3
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Nadia Nemesini,Maranello,IT,,,,20,
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,ROBERTA URCIUOLI,Roma,IT,,,,21,6
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Natalie Gund,Friburgo,DE,,,,21,6
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Paola Iacona,Carnate,IT,,,,21,6
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,MONICA MELIA,GENOVA,IT,,,,21,6
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Renata Iskra,Génova,IT,,,,21,6
+953390,953626,Jack & Jill Newcomers,Jack & Jill Novice,RANDOM_PARTNER,1652206,Semis,False,FOLLOWER,Nicoletta Barigazzi,Carpi,IT,,,,21,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Pascal Choisnet,Thonon-les-Bains,FR,marie soldevila,Toulon,FR,1,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Joshua Schubert,Freiburg,DE,Monica Campelli,Roma,IT,2,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Vittorio Anelli,Gassino torinese,IT,Delphine Cornet-Vernet,Punaauia,PF,3,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Francesco Ciavolino,Genova,IT,******* *******,*******,**,4,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Jean-Nicolas Winter,"'Orovini, Windward Islands",PF,Ann Samoilenko,Hamburg,DE,5,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,******* *******,*******,**,Sara Russo,Genoa,IT,6,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Vitor Veil,Dubai,AE,Sophie Tijeras,Geneva,CH,7,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,BRAHIM HOUHOU,Vertou,FR,Elodie ROBLES,Aix-en-Provence,FR,8,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Eric Cao,Paris,FR,Celine Justis,Toulouse,FR,9,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,******* *******,*******,**,Nina Yershova,Заря,RU,10,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Armand Buisson,Paris,FR,Jana Frey,Karlsruhe,DE,11,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Dupuis Cyrille,77680,FR,******* *******,*******,**,12,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,ludovic robert,Niort,FR,******* *******,*******,**,13,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,Cecil Pham,Grenoble,FR,Jula Palenga,Freiburg,DE,14,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638382,Finals,True,LEADER,david millet,Annecy,FR,Luminita Munteanu,Timișoara,RO,15,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Илья Мелихов,Заря,RU,,,,16,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,******* *******,*******,**,,,,16,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Jochen Buckle,Freiburg,DE,,,,16,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Matthias Thomas,Levallois-Perret,FR,,,,16,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Andrei Bereczki,Timisoara,RO,,,,20,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Enzo Zeylstra,Grenoble,FR,,,,21,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Antoine Cantin,Lyon,FR,,,,21,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Theo Laurent,Rousson,FR,,,,23,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Ludovic Zannier,Antibes,FR,,,,24,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Sylvain TARDIEU,CAVAILLON,FR,,,,24,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Tal Dim,Ramat Hasharon ,IL,,,,26,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Massimo Pappalardo,Catania,IT,,,,27,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Massimo Diamanti,Roma,IT,,,,28,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Benedikt Gstadtner,Freiburg,DE,,,,28,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Gandolfo Miserendino,Genova,IT,,,,28,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,LEADER,Lucien Blaise,Fabregues,FR,,,,28,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Clemence Peybernes,Toulouse,FR,,,,16,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Elisabeth Gleirscher,Stubaital,AT,,,,17,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Cornelia Schlemmer,Vienna,AT,,,,17,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,EIlis Giles,Madrid,ES,,,,19,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Alexandra Novak,Barcelona,ES,,,,20,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Tiane Vongphasouk,Aix-en-Provence,FR,,,,21,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Elena Dinges,Freiburg,DE,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Andreia Ghimis,Brussels,BE,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Marzia Pellecchia,roma,IT,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Valentina Cipolla,Genoa,IT,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Erica Nicoletti,Trissino vi,IT,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Anastasiia Babakhan,Moscow,RU,,,,22,6
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,******* *******,*******,**,,,,28,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Celine Mathieu,Paris,FR,,,,29,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Anna Maria Mori,Roma,IT,,,,29,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Cristina Sinn,Bolzano,IT,,,,29,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638384,Semis,False,FOLLOWER,Denise Curten,Freiburg im Breisgau,DE,,,,29,4
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Marco Pelati,Quistello,IT,,,,32,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Robert Schmidt,Cologne,DE,,,,32,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Roberto Mirabella,Milano,IT,,,,34,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Yann Guthmann,Garches,FR,,,,35,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,******* *******,*******,**,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Viktor Dymbu,Freiburg im Breisgau,DE,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Samuel Flannery,Royal Oak,US,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Michael Ha,Paris,FR,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Михаил Краснов,Москва,RU,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Fabien Nottebaert,Liège,BE,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,******* *******,*******,**,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Andrew Kasabutski,Minsk,BY,,,,36,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,******* *******,*******,**,,,,45,
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Remi Carneiro,Prévessin Moens,FR,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Piotr Pawlicki,Paris,FR,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Florent Dhalluin,Zurich,CH,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,******* *******,*******,**,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Alessandro Grossi,Biella,IT,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Janik Zeppenfeld,Wenden,DE,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Dick McCarthy,Raynham Center,US,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Andreas Palenga,Freiburg,DE,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,LEADER,Jean-Francois CARLOTTI,Marseille,FR,,,,46,9
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Tess Miller,Asheville,US,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Theresa Plattner,Vienna,AT,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Gabriele Gorlich,Vienna,AT,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Ines Secourgeon,Paris,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Emilie Weisser,Paris,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Kelly Tiercelet,Conflans Sainte Honorine,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,sandie nicollet,Barcelone,ES,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Tine Palenga,Freiburg,DE,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Maria HOUHOU,Vertou,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Lisa Boardman,Adelaide,AU,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Maria Osti,Biella,IT,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Eleni Felinska,Freiburg,DE,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Aurelie Bleuse,Lyon,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Claudia Mollard,Lyon,FR,,,,33,16
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Katell Proyart,Saint-Herblain,FR,,,,49,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Elizaveta Makovey,Rostov-on-Don,RU,,,,49,2
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Sophie Mirabel,Vedene ,FR,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Marie-Aline TOUBON,Paris,FR,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Helen Meyer,Freiburg im Breisgau,DE,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Johanna Lecomte,Paris,FR,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Twinkle Shah,East Preston,GB,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Ксения Баранникова,Москва,RU,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Kristara Neiss,Freiburg,DE,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Alice Soccodato,Modena,IT,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,Marie-Brigitte CYLLA,ESSONNE -PARIS,FR,,,,51,10
+953390,953622,Jack & Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,1638383,Prelims,False,FOLLOWER,******* *******,*******,**,,,,51,10
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Chopard Sylvestre,Lyon,FR,MARIE GABRIELLE CYLLA,Champmotteux,FR,1,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,******* *******,*******,**,Elodie Blessemaille,Lyon,FR,2,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Alejandro Rivas,Madrid,ES,Oceane Even,Toulouse,FR,3,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Christopher Piffel,Vienna,AT,Katja Roess,Freiburg im Breisgau,DE,4,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Vincent Azalbert,Toulouse,FR,Giulia Testaferrata,Gassino torinese,IT,5,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Salvino Kevin,Geneva,CH,Marina Karaseva,Moscow,RU,6,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Rodrigo Campos,"São Paulo, State of São Paulo",BR,Aymeline Felmy,Lyon,FR,7,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Antoine Duvocelle,Toulouse,FR,Emeline Gorce,Aix-en-Provence,FR,8,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Alexandre Tijeras,Geneva,CH,Marine Monin,Lyon,FR,9,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638385,Finals,True,LEADER,Lucio Ughi,Rome,IT,Emma Mandin,AIX EN PROVENCE,FR,10,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Attila Kobori,Vienna,AT,,,,11,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Vincent Lallemand,Toulouse,FR,,,,12,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Alexandre Roy,Toulon,FR,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Pierre Kern,Toulouse,FR,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Allan Thivoz,Lyon,FR,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Markus Scherer,Cologne,DE,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Wanja Chresta,Basel,CH,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Adrian Keller,Cluj-Napoca,RO,,,,13,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Kevin Rocher,Lyon,FR,,,,19,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,thomas beranger,Cholet,FR,,,,20,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Luca Scalabrino,Le Rouret,FR,,,,21,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Simone Macis,Genoa,IT,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Thierry Boitelle,Couëron,FR,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,David Perez,Cugnaux,FR,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,******* *******,*******,**,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,Purdea Andrei,Timișoara,RO,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,LEADER,******* *******,*******,**,,,,22,8
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Stephanie Bruwier,Blegny,BE,,,,11,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Laura Wenger,Düsseldorf,DE,,,,12,2
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Stella Maria Schletterer,Vienna,AT,,,,12,2
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Noemie MALET,PARIS,FR,,,,14,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,,,,15,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Eveline Lauchenauer,Lanzenneunforn,CH,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Gaelle Boissat,Annecy,FR,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Sonia Terribile,Genoa,IT,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Nadezhda Kamenskaya,"Moscow, Moscow",RU,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Pamela Battanta,Bern,CH,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Оксана Чуднова,Moscow,RU,,,,16,6
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Pauline Alvarez,Paris,FR,,,,22,
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Michal Ardentsy,Tel Aviv,IL,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Coralie BUSSEUIL,Le Rouret,FR,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Sabine Bouleux,Saint-Jean-le-Blanc,FR,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Kylie Roots,Brisbane,AU,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Melanie fradet,Cholet,FR,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Lida Antoniadis,Bern,CH,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Romaric Vancon,Paris,FR,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Elodie Mugnier,Annecy,FR,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,14
+953390,953623,Jack & Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1638386,Semis,False,FOLLOWER,Claire Casucci,Adelaide,AU,,,,23,14
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Jerome Chanchom,Toulouse,FR,Laurena Houhou,Vertou,FR,1,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Pavel Katunin,Москва,RU,Magalie Vergne,Colomiers,FR,2,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Sylvain Pele,Paris,FR,Laura Conforti-roussel,Montpellier,FR,3,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Vivien Meublat,Annecy,FR,Charlotte Mennetrey,Meudon,FR,4,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Oliver Monroy,San Diego,US,Gina Rolike,Düsseldorf ,DE,5,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638387,Finals,True,LEADER,Julien Oliver,Mérignac,FR,Magali Boissard,Saint-Colomban,FR,6,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Mickael Boissard,Nantes,FR,,,,7,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Sean Sommer,Oakland,US,,,,8,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Daric Lion,Jouxtens-Mézery,CH,,,,9,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Vincent Morand,Toulouse,FR,,,,10,5
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,******* *******,*******,**,,,,10,5
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Bertrand Sorin,Tours,FR,,,,10,5
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Byron Brunerie,Lyon,FR,,,,10,5
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Pierre Katz,Puteaux,FR,,,,10,5
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,LEADER,Claudio De Caprio,Gland,CH,,,,15,
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,FOLLOWER,Tamara Schittli,Zürich,CH,,,,7,3
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,FOLLOWER,Fabienne Querol,Aix-en-Provence,FR,,,,7,3
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,FOLLOWER,Keerstin Whitefield,Indianapolis,US,,,,7,3
+953390,953629,Jack & Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1638388,Semis,False,FOLLOWER,Tracy Staten,Columbia,US,,,,10,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Sandrine Tarea,Montgeron,FR,Alexandre Peducasse,Geneva,CH,1,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Ardena Gojani,Ås,NO,Andrey Navolotskiy,Санкт-Петербург,RU,2,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Chris Pugmire,Auckland,NZ,******* *******,*******,**,3,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Iryna Polikovska,Киев,UA,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,4,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Marina Motronenko,Moscow,RU,******* *******,*******,**,5,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Barbara Oliva Lanza,Vendargues,FR,Joe Wang,Reading,GB,6,
+953390,953625,Jack & Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,1638389,Finals,True,FOLLOWER,Christelle Antenucci,Carouge,CH,Joe Wang,Reading,GB,7,

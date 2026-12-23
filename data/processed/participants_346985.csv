@@ -1,0 +1,120 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Alexander Tarnavsky,Tel Aviv,IL,Michal Rosenzwaig,Ramat Hasharon,IL,1,
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Tom Kotler,Tel Aviv-Yafo,IL,Dorit Fuchs,Bat Yam,IL,2,
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Nir David,Nahariya,IL,Talya Stern,Tel Aviv,IL,3,
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Matan Ziv,Tel Aviv,IL,Michal Margulis,Jerusalem,IL,4,
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Nir Karkovsky,Tel Aviv,IL,Shani Blihe,Tel Aviv-Yafo,IL,5,2
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,Ba Dang,Bois-le-Roi,FR,Anna Tereshchenko,Kiev,UA,5,2
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,sinai yoktan,tel aviv,IL,Nina Dang,Bois-le-Roi,FR,7,
+346985,347271,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491786,Finals,True,LEADER,******* *******,*******,**,Maayan Schindler,Rishon LeTsiyon,IL,8,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Michael Milgrom,NY,US,Maria Ryabtsov,Petah Tiqwa,IL,1,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Adrian Keller,Cluj-Napoca,RO,ayelet kalderon,Yehud,IL,2,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,******* *******,*******,**,Michal Ardentsy,Tel Aviv,IL,3,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,Anni Hellwagen,Hamburg,DE,4,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,sahar perets,Tel Aviv,IL,5,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Lihi Milgrom,Even Yehuda,IL,6,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Nur Lee Harel,Tel Aviv-Yafo,IL,Limor Mekaiten,Tel Aviv-Yafo,IL,7,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Patrick Jung,Düsseldorf,DE,Sara Ostlund,Stockholm,SE,8,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,Miri Zohar,Tel Aviv,IL,9,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Arad Traub,Rishon LeTsiyon,IL,Sigal Van Krefeld,Givaataim,IL,10,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491782,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,Evgeniya Razumova,"Moscow, МО",RU,11,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Dean Allouche,Ramat Gan,IL,,,,12,2
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Gennadii Babak,Kiev,UA,,,,12,2
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,ortal elior,Tel Aviv-Yafo,IL,,,,14,2
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Avi Etzioni,Tel Aviv Region,IL,,,,14,2
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Rune Totland,Fyllingsdalen,NO,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Barak Itkin,Givatayim,IL,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Richard Balkany,Houston,US,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Avishay Lavie,Tel Aviv,IL,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Mikael Molsa,Helsinki,FI,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,LEADER,Noam Epstain,Tel Aviv-Yafo,IL,,,,16,8
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Elisa Magnanelli,Trondheim,NO,,,,12,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Ольга Рубан,Киев,UA,,,,13,
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Sandra Friedrich,Köln,DE,,,,14,5
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Tali Kelati,Herzlia,IL,,,,14,5
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Or Marx,Rehovot,IL,,,,14,5
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,ELLA KOGAN,HAIFA,IL,,,,14,5
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Анна Рева,Санкт-Петербург,RU,,,,14,5
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Roni Ben Jacov,herzeliya,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,hadas nahum,elishema,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Hila Wiesel,Hashmona'im,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Tana Abeni,Tel Aviv-Yafo,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Hila Kojokaro,Tel Aviv-Yafo,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Jessica Lowe,Flower Mound,US,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Valeria Szabo,Budapest,HU,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Limor Sztern,Tel Aviv,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,yael elgarat,Ramat Gan,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,******* *******,*******,**,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Dina Smaeva,Санкт-Петербург,RU,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Naama Ben-Arie,Herzliya,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Dana Vereanu,Ramat Gan,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Elona Brage,Tel Aviv Region,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,carmel marie-louise herold,eilat,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Michal Shamly,Rishon LeTsiyon,IL,,,,19,18
+346985,347277,Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,491788,Prelims,False,FOLLOWER,Galit Bitterfeld,Nahariya,IL,,,,19,18
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Svetlana Sukhushina,Kiev,UA,2,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,Iryna Polikovska,Киев,UA,3,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,Herve Cabuzel,Bois Le Roi,FR,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,4,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Nastya Leonenko,Moscow,RU,5,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491783,Finals,True,LEADER,Patrick Hering,Berlin,DE,Orhiane Dang,BOIS LE ROI,FR,6,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,LEADER,Guy Livneh,Tel Aviv,IL,,,,7,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,LEADER,Roar Hugudal,Trondheim,NO,,,,8,2
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,LEADER,Guy Benron,Tel Aviv,IL,,,,8,2
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,LEADER,Roman Cherednik,Kiev,UA,,,,10,2
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,LEADER,Shachar Sapir,Ramat Ishay,IL,,,,10,2
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,******* *******,*******,**,,,,7,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,Алла Мосякина,Москва,RU,,,,8,3
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,Инна Икрамова,Москва,RU,,,,8,3
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,Hadas Rozanka,hod hasharon,IL,,,,8,3
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,Gillian Kespohl,Bonn,DE,,,,11,
+346985,347291,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,491789,Prelims,False,FOLLOWER,Rhonda Diamond,Torrance,US,,,,12,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Ольга Хван,Colorado,US,Andrey Navolotskiy,Санкт-Петербург,RU,1,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Karin Kakun,Tel Aviv,IL,Dirk Haage,Munich,DE,2,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Lee Hoory,Tel Aviv,IL,Andrey Navolotskiy,Санкт-Петербург,RU,3,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Lena Rummel,Courbevoie,FR,Григорий Лебедев,Москва,RU,4,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Ekaterina Avlasevich,Москва,RU,Julian Lange,Hamburg,DE,5,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Daria Komkina,Санкт-Петербург,RU,Olivier Deprez,Paris,FR,6,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Matilda Tuomela,Tyresö,SE,Olivier Deprez,Paris,FR,7,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Giulia Rusch,Düsseldorf,DE,Julian Lange,Hamburg,DE,8,
+346985,347273,Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,493320,Finals,True,FOLLOWER,Christelle Ouvrard,Paris,FR,Marc Heldt,Düsseldorf,DE,9,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,Lihi Milgrom,Even Yehuda,IL,1,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Nur Lee Harel,Tel Aviv-Yafo,IL,sahar perets,Tel Aviv,IL,2,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Maria Ryabtsov,Petah Tiqwa,IL,3,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Adrian Keller,Cluj-Napoca,RO,Michal Ardentsy,Tel Aviv,IL,4,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Patrick Jung,Düsseldorf,DE,Anni Hellwagen,Hamburg,DE,5,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Dean Allouche,Ramat Gan,IL,Or Marx,Rehovot,IL,6,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Arad Traub,Rishon LeTsiyon,IL,Sigal Van Krefeld,Givaataim,IL,7,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Michal Avraham,Givatayim,IL,8,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Adam Zeira,Tel Aviv,IL,Limor Mekaiten,Tel Aviv-Yafo,IL,9,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Nir David,Nahariya,IL,Maayan Schindler,Rishon LeTsiyon,IL,10,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491780,Finals,True,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,Limor Sztern,Tel Aviv,IL,11,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Michael Milgrom,NY,US,Galit Bitterfeld,Nahariya,IL,12,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Avishay Lavie,Tel Aviv,IL,Hila Kojokaro,Tel Aviv-Yafo,IL,13,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Alon Samuel,Tel Aviv,IL,Hila Wiesel,Hashmona'im,IL,14,2
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,ortal elior,Tel Aviv-Yafo,IL,Tana Abeni,Tel Aviv-Yafo,IL,14,2
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Ba Dang,Bois-le-Roi,FR,Nina Dang,Bois-le-Roi,FR,16,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Barak Itkin,Givatayim,IL,Liron Dvir,Tel Aviv Region,IL,17,
+346985,347275,Newcomer/Novice Strictly Swing,Novice Strictly Swing,OPEN_COUPLE,491785,Prelims,False,LEADER,Adam Milligan,Belfast,GB,Dana Vereanu,Ramat Gan,IL,18,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,******* *******,*******,**,2,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Olivier Deprez,Paris,FR,Karin Kakun,Tel Aviv,IL,3,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Григорий Лебедев,Москва,RU,Ekaterina Avlasevich,Москва,RU,4,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Julian Lange,Hamburg,DE,Nur Lee Harel,Tel Aviv-Yafo,IL,5,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Iryna Polikovska,Киев,UA,6,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Herve Cabuzel,Bois Le Roi,FR,Orhiane Dang,BOIS LE ROI,FR,7,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Dirk Haage,Munich,DE,Ольга Хван,Colorado,US,8,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491781,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Алла Мосякина,Москва,RU,9,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Lena Rummel,Courbevoie,FR,Christelle Ouvrard,Paris,FR,10,2
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Roman Cherednik,Kiev,UA,Nastya Leonenko,Moscow,RU,10,2
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Svetlana Sukhushina,Kiev,UA,12,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Shachar Sapir,Ramat Ishay,IL,sahar perets,Tel Aviv,IL,12,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Dean Allouche,Ramat Gan,IL,Lee Hoory,Tel Aviv,IL,12,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Marc Heldt,Düsseldorf,DE,Giulia Rusch,Düsseldorf,DE,15,
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Michael Milgrom,NY,US,Gillian Kespohl,Bonn,DE,16,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Guy Livneh,Tel Aviv,IL,Инна Икрамова,Москва,RU,16,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Guy Benron,Tel Aviv,IL,Matilda Tuomela,Tyresö,SE,16,3
+346985,347293,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,491784,Prelims,False,LEADER,Patrick Hering,Berlin,DE,Daria Komkina,Санкт-Петербург,RU,19,

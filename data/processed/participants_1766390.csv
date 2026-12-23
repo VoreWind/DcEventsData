@@ -1,0 +1,54 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Guido von Mulert,Wellington,NZ,Cherise von Mulert,Wellington,NZ,1,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Andrew Boldero,Hamilton,NZ,Crystal Bayliss,Auckland,NZ,2,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Timothy Goddard,Wellington,AF,Jaz Stewart,Brisbane,AU,3,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Steven Carr,Auckland,NZ,Gloria Wong,Auckland,NZ,4,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Tristan Lewis,Brisbane,AU,Chantelle Elson,Brisbane,AU,5,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,John Freeman,Tauranga,NZ,Anisa Samrethnimol,Tauranga,NZ,6,
+1766390,2547410,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,3174099,Newcomer/Novice Strictly Final,True,LEADER,Joseph Borda,Auckland,NZ,Georgia Meichtry,"Hikuai, Waikato Region",NZ,7,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Anthony Truong,Sydney,AU,Caitlin Solomon,Christchurch,NZ,1,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Tarlia Gee,Brisbane,AU,2,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Chris Pugmire,albany,NZ,Lucilla Ronai,"Melbourne, VIC",AU,3,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Amanda Truong,Sydney,AU,4,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Scott Clausen,Auckland,NZ,Melissa Sutjipto,Auckland,NZ,5,
+1766390,2547411,Open Strictly,Strictly Open,OPEN_COUPLE,3181190,Open Strictly Final,True,LEADER,Damon Manning,Wellington,NZ,Mandi Stanton,Christchurch,NZ,6,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Guido von Mulert,Wellington,NZ,Alissa Thompson,"North Lakes, QLD",AU,1,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Andrew Boldero,Hamilton,NZ,Aneta Miskova,Tauranga,NZ,2,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Tina Heynen,Auckland,NZ,Laura Trethewey,Auckland,NZ,3,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Petre Raynov,Auckland,NZ,Crystal Bayliss,Auckland,NZ,4,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Timothy Goddard,Wellington,AF,Jaz Stewart,Brisbane,AU,5,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Josh Ward,Dunedin,NZ,Cherise von Mulert,Wellington,NZ,6,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,******* *******,*******,**,Lorraine Johns,Christchurch,NZ,7,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Michelle Ye,"Sydney, NSW",AU,Georgia Meichtry,"Hikuai, Waikato Region",NZ,8,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152102,Novice J&J,True,LEADER,Peter Fuller,Auckland,NZ,Eva Mclaren,Berlin,DE,9,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Steven Carr,Auckland,NZ,,,,10,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Tristan Lewis,Brisbane,AU,,,,11,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Nicholas Freeman,Tauranga,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Richard Frogley,Auckland,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Joseph Borda,Auckland,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,John Freeman,Tauranga,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Olaf Eskildsen,Auckland,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,LEADER,Mudit Dalmia,Auckland,NZ,,,,12,6
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Anisa Samrethnimol,Tauranga,NZ,,,,10,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Sally Van Der Hulst,Christchurch,NZ,,,,11,
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Payal Ramritu,Wellington,NZ,,,,12,2
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Doreen Lee,Auckland,NZ,,,,12,2
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Chantelle Elson,Brisbane,AU,,,,14,4
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Sana Chen,Auckland,NZ,,,,14,4
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Gloria Wong,Auckland,NZ,,,,14,4
+1766390,1761909,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,3152103,Novice J&J Heats,False,FOLLOWER,Abbey Wheeler,Auckland,NZ,,,,14,4
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Robert Veale,Auckland,NZ,Caitlin Solomon,Christchurch,NZ,1,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Patrick Richards,Christchurch,NZ,Samantha Pugmire,Auckland,NZ,2,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,******* *******,*******,**,Ayla Hotich,Adelaide,AU,3,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Scott Clausen,Auckland,NZ,Victoria Young,Dubai,AE,4,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Damon Manning,Wellington,NZ,Anita Fenton,Christchurch,NZ,5,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Kevin Lawrence,Adelaide,AU,Zoe Klomp,Christchurch,NZ,6,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Mandi Stanton,Christchurch,NZ,7,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Cindy Baldwin,Perth,AU,8,
+1766390,1761908,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,3152101,Intermediate J&J Final,True,LEADER,James Steel,Christchurch,NZ,Melissa Sutjipto,Auckland,NZ,9,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,Zachary Skinner,Brisbane,AU,Emma Collyer,Sydney,AU,1,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,Anthony Truong,Sydney,AU,Amanda Truong,Sydney,AU,2,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Tarlia Gee,Brisbane,AU,3,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,William Wu,Sydney,AU,Dani Cosford,Sydney,AU,4,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Lucilla Ronai,"Melbourne, VIC",AU,5,
+1766390,1766462,Jack & Jill - Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,3152100,Advanced All-Star J&J Final,True,LEADER,Chris Pugmire,albany,NZ,Maddy Platts,Brisbane,AU,6,

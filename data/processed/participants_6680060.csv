@@ -1,0 +1,547 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Allison Birdsong,Dallas,US,1,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Abi Young,New Orleans,US,Mary E Dowden,Baton Rouge,US,2,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Michael Dudley,Denton,US,Myra Rozmiarek,Fort Worth,US,3,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,David James,Houston,US,Vanessa Zighelboim,Miami,US,4,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Laura Hunter,Redmond,US,Nicolas Rael,Providence,US,5,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,******* *******,*******,**,Kathryn Kraus,League City,US,6,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Joel Francia,Dallas,US,Hana Snyder,Albuquerque,US,7,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Staron Fo-Shay,Dallas,US,Mikaela Manzano,Long Beach,US,8,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Stephen Cronin,Hopkinton,US,Shanee Lu,Dallas,US,9,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Bram Weisman,"Katy, TX",US,Jennifer Hunter,Riverton,US,10,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Kalinda Pride,"San Francisco, CA",US,Melissa Walker-Luckett,Dallas,US,11,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Kenneth Diedrich,Virginia Beach,US,******* *******,*******,**,12,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,Rebecca Murdock,Norfolk,US,Molly Emery,Silver Spring,US,13,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768541,Finals,True,LEADER,******* *******,*******,**,Abby Gail Trino,Humble,US,14,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Christiana Garcia,Christiansburg,US,,,,15,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Chase Yandell,Grapevine,US,,,,15,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Matthew Rayford,Minneapolis,US,,,,17,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Jack Carlson,Minnetonka,US,,,,18,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Ricardo Torres,Chicago,US,,,,19,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,Reagan Ashley,College Station,US,,,,20,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,LEADER,James Luckett,Dallas,US,,,,21,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Jason Nguyen,Saigon,VN,,,,15,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Gloria Dattolo,Oklahoma City,US,,,,16,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Katherine Durrer,Coppell,US,,,,16,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Robbie Williamson,Houston,US,,,,18,2
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Morgan Kavanagh,Pleasanton,US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Darren Kubica,Virginia Beach,US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Debra Price,"Canton, GA",US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Leslie Appleby,Needham,US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Corinne Barajas,San Angelo,US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Chelsea Peeples,San Diego,US,,,,22,6
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Crystal Orr,Dallas,US,,,,28,
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Erica Lingrell,Grass Valley,US,,,,29,3
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Agnes Jiang,San Francisco,US,,,,29,3
+6680060,6680128,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768590,Prelims,False,FOLLOWER,Lauren Wallace,Houston,US,,,,29,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,James Irving,San Diego,US,Emily Schubert,Dallas,US,1,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Jessica Davidson,San Jose,US,******* *******,*******,**,2,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Roxanne Bankhead,"Madison, WI",US,Fumiko Jenkins,"Oceanside, CA",US,3,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Jesse Sanchez,San antonio,US,Britney Porter,Overland Park,US,4,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,James Wyke,Bend,US,Mirabella Gibson,Kansas City,US,5,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,******* *******,*******,**,LaNasha Houze,Dallas,US,6,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Jazmine Curie,New York City,US,Krista Vizcarra,Dallas,US,7,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Brad Wendt,Illinois,US,Brittani Powers,Dallas,US,8,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Danny Vo,"Philadelphia, PA",US,Julianna Suarez,"Culver City, CA",US,9,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Jason Nguyen,Saigon,VN,Brittany Poley,Washington D.C.,US,10,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Britni Weaver,TX,US,Melissa Liao,San Francisco,US,11,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Nicolas Rael,Providence,US,Amy Leung,Metuchen,US,12,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Kyle Eckman,San Diego,US,Felicia Hoeppner,Dallas,US,13,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Leonardo Sa,Kansas City,US,Caroline Paige,Dallas,US,14,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Quentin Higley,Salt Lake City,US,Larisa Crippen Chavez,Albuquerque,US,15,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768591,Finals,True,LEADER,Stephanie Honderich,Goshen,US,Madison Morris (they/them),"Minneapolis, MN",US,16,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,David Waugh,Richton Park,US,,,,17,5
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,******* *******,*******,**,,,,17,5
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Mark Srethabhakti,San Diego,US,,,,17,5
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Hewson Ju,Berkeley,US,,,,17,5
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Matthew Wilson,Plano,US,,,,17,5
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Melinda Scully,Dallas,US,,,,22,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Morgan Orsolini,Escondido,US,,,,22,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Neil Fitzgerald,San Francisco,US,,,,24,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Chris Nicol,San Francisco,US,,,,24,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,******* *******,*******,**,,,,26,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Christian Torres-Lopez,Houston,US,,,,26,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Ingo Wolf,Murnau am Staffelsee,DE,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Jack Cline,"Henderson, NV",US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Stephen Baldwin,Salt Lake City,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Renee Kusler,Pompano Beach,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Madeleine Konzelman,Athens,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Alfonso Nunez,Salt Lake City,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Austin Wenger,Goshen,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Joey Gurrentz,Austin,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Kat Dachniwsky,Katy,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Doug Kim,"Atlanta, Georgia",US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Nicholas Johnson,Austin,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,******* *******,*******,**,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Michael Wheeler,Houston,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Matthew Mueller,Carrollton,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Chaz Frankenberry,Austin,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Edgar Martinez,Lubbock,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,James Bankhead,Garland,US,,,,28,17
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Rachel Stomiany,Chicago,US,,,,45,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Bryan Eyers,Washington D.C.,US,,,,45,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Becca Yasskin,"Austin, TX",US,,,,47,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Johnny Robinson,Pittsburgh ,US,,,,47,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Garrett McGill,Austin,US,,,,49,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Paul Mckinney,Houston,US,,,,49,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,Christopher Bernard,Minneapolis,US,,,,49,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,LEADER,cynthia ballantine,Albuquerque,US,,,,49,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Nickie Smith,Dallas,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Laura Blackburn,Houston,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Valerie Weeks,Orlando,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Laura Hunter,Redmond,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Julia Kraines,Chicago,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Jasper LaFortune,Denver,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Hannah Powell,Euless,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Lucy Walsh,Forest Park,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Dorothe Pfautz,Bryant ,US,,,,17,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Katelyn Brady,San Diego,US,,,,27,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Kelsey Tasker,Ohio,US,,,,28,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Erika Dane,San Diego,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Elizabeth Wyke,"Bend, OR",US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Carlene Gaskin,Austin,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,MacKenzie Hickox,"Austin, Texas",US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Chelsea Adams,Layton,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Sarah Fox,"San Antonio, TX",US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Kamela Carter,Garland,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Lindsay Nielson,Murray,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Lucy Serrano,Orlando,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Lisa LaCroix,San Francisco,US,,,,29,10
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Sierra Kimbrough,Atlanta,US,,,,39,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Kalinda Pride,"San Francisco, CA",US,,,,40,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Louise Layman,Augusta,US,,,,40,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Lana Adams,Irving,US,,,,40,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,43,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Jeanette Lipton,Norman,US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Sean Rice,"Seattle, WA",US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Sydney Brown,Glenview,US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Yolanda Parrish,Wake Forest,US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Valerie Valdez,Napa,US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768542,Semifinals,False,FOLLOWER,Abby Weaver,Kansas City,US,,,,44,8
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Allee Chance,Emeryville,US,,,,53,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Griffin Roy,"Tucson, AZ",US,,,,53,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Jacob Sacco,"Bellefonte, PA",US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Rish Rastogi,Boston,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Gabriel Moreno,Tucson,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Keith Harden,"Smyrna, TN",US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Eugene Pun,Reston,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Wayne Ohmer,Portland,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Stuart Gross,Chicago,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Jean Barnett,Boston,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,******* *******,*******,**,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Craig Christensen,"Omaha, NE",US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Roberto Cabero,Kansas City,US,,,,55,11
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Hannah Alyea,Dallas,US,,,,66,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Rohit John Varghese,Austin,US,,,,67,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Eric Sharp,Nevada City,US,,,,68,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Steven Campbell,Denver,US,,,,68,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Ryan Mckinley,Park City,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Bruce Leonard,Salt Lake City,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Collin Watts,Atlanta,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Robert Weibel,Georgetown,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Richard Balkany,Houston,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Shmuel Bialy,Tel Aviv,IL,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,James F Williams,Oklahoma,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Warner Cruce,Little Rock,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Danny Holstein,Denver,US,,,,70,9
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Beth Greenwald,Skokie,US,,,,79,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Nate Herbert,Austin,US,,,,79,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Ron Miller,Apollo Beach,US,,,,79,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,LEADER,Ty Landercasper,Bountiful,US,,,,79,4
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Tina Lin,"Los Angeles, CA",US,,,,52,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Kathy Grothe,Lakewood,US,,,,52,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Melissa Silverthorn,San Diego,US,,,,52,3
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Debbie Maheras,Ocala,US,,,,55,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Mary O'reilly,Gainesville,US,,,,56,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Anastasia Mysina,"San Diego, CA",US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Rebecca Murdock,Norfolk,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Alane Mcqueeney,"Las Vegas, NV",US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Tama Bankhead,Garland,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Glenda Fletcher,Yukon,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Julie Lynn,Austin,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Jeffrey Huynh,San Jose,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Cyndee Hudak,"Santa Ana, Ca",US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Abi Young,New Orleans,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Linda Cruce,Little Rock,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Chrissy Dongell,Gilbert,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Amanda LaVigne,Navarre,US,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,57,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Meg Terrio,Dallas,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Trentan Lancaster,Austin,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Brent Arthur,South Jordan,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Dalia Martinez-Marin,Lubbock,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Helena Shi,Austin,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Becky Rutherford,Wake Forest,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Jody Graham,Oklahoma City,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Beverly Hollis,Littleton,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Emma Riley,St. Louis,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Cali Corkran,Bend,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Dustin Snell,Cedar Park,US,,,,71,12
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Alison Derrick,Oklahoma City,US,,,,83,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Annie Brown,Austin,US,,,,84,
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Christiana Garcia,Christiansburg,US,,,,85,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Laurel Golyzniak,Chicago,US,,,,85,2
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Sayra Flores,Garland,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Jasmina Ferizovic,New Milford,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Roberta Pearlstein,Clearwater,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Diane Hughes,Conroe,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Alonto Mangandog,San Diego,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Velva Hampson,Visalia,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Joyce Carnes,Glendale,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Savannah Gibson,Plano,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,******* *******,*******,**,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Bethy Roberts,San Marcos,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Kaitlyn Redmond,Houston,US,,,,87,14
+6680060,6680180,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,6768592,Prelims,False,FOLLOWER,Laura Kalsow,Burnsville,US,,,,87,14
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Isaiah Tingus,Kansas City,US,Britni Weaver,TX,US,1,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Christopher Yoon,Austin,US,Helen Zhou,Rancho Cordova,US,2,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Jeffrey Huynh,San Jose,US,Isabella Armour,Saint Paul,US,3,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,roberto mendezkestler,Mission Viejo,US,Sumana Datta,"Bryan, Texas",US,4,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,******* *******,*******,**,Kendra Brooks,Salt Lake City,US,5,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Austin Layne,Denver,US,Jessica Davidson,San Jose,US,6,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Andrew Banas,Syracuse,US,Alexandria Freeman,Dallas,US,7,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,******* *******,*******,**,Morgan Orsolini,Escondido,US,8,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Sagnik Majumder,London,GB,******* *******,*******,**,9,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Geoff Newell,Athens,US,******* *******,*******,**,10,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Trentan Lancaster,Austin,US,Kristen Ott,"Salt Lake City, UT",US,11,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Tyson Hood,Dallas,US,Roxanne Bankhead,"Madison, WI",US,12,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Jeffrey Durkin,Raleigh,US,Sheila Rothrock,Atlanta,US,13,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Daniella Minetti,Herndon,US,******* *******,*******,**,14,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768543,Finals,True,LEADER,Jasper LaFortune,Denver,US,Benjamin Yang,"Seattle, WA",US,15,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Dustin Snell,Cedar Park,US,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Sean Rice,"Seattle, WA",US,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Jaden Pfeiffer,"Gilbert, Arizona",US,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Jerald Barbe,Colorado Springs,US,,,,19,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Paul Charintranond,Palatine,US,,,,20,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Johnny Lee,Rancho Cordova,US,,,,21,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,******* *******,*******,**,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Sayeed Ahmed,Madison,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Miguel Abdala,Tucson,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Danny Nguyen,Austin,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Alonto Mangandog,San Diego,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,anthony riojas,houston,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Shawn Morrison,Pensacola,US,,,,22,7
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,George Hughes,Conroe,US,,,,29,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Christopher Ha,Austin,US,,,,29,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Abel Barrientes,"San Antonio, TX",US,,,,31,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,******* *******,*******,**,,,,31,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,Loui Moreno,Arlington,US,,,,31,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,LEADER,******* *******,*******,**,,,,31,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Jazmine Curie,New York City,US,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Amanda Rose,Austin,US,,,,16,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Simona Gizdarska,Durham,US,,,,19,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Emily Wenger,"Goshen, Indiana",US,,,,20,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Jodie Tarpo,San Francisco,US,,,,20,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Sara Wells,Austin,US,,,,20,3
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Becca Yasskin,"Austin, TX",US,,,,23,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Leilani Long,San Antonio,US,,,,24,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Joanna Szymonik,"Atlanta, GA",US,,,,25,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Kaiano Levine,"Saint Paul, MN",US,,,,26,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Stacy Wheeler,Austin,US,,,,26,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Kevynne Wilkerson,Las Vegas,US,,,,26,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Jennifer Shaw,Scottsdale,US,,,,26,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,26,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Mindy Yoon,66 w brentwood,US,,,,31,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Michele Dodaro,Saint Petersburg,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Paige Sandness,Saint Paul,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Abby Hare,"Dallas, TX",US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Janie Deroche,Mobile,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Madeleine Konzelman,Athens,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Minnie Lahoti,TX,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6768544,Semifinals,False,FOLLOWER,Amy Hein,Columbus,US,,,,32,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Kyle Hebert,Orlando,US,,,,35,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Peter Ung,San Mateo,US,,,,36,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Michael Mclaughlin,Bolton,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Kenny Taliaferro,Austin,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Benjamin Smith,Westminster,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Elijah Chaney,,,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Scott Dawson,"Bryan, Texas",US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,John Erickson,"Flint, MI",US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Arrow Pride,Seattle,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Andrew Powell,College Station,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Brent Arthur,South Jordan,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Joy Stachura,Dublin,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,David Deng,Los Angeles,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Andres Cedeno,Cypress,US,,,,37,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Kristopher Haney,Olathe,US,,,,49,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Dean Maheras,OCALA,US,,,,49,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Randell Livelo,Saint Cloud,US,,,,49,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Alfie Coy,Dallas,US,,,,49,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Ray Thompson,St Petersburg,US,,,,53,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Glenn Mccallum,Albuquerque,US,,,,54,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Sam Rothrock,"Atlanta, GA",US,,,,55,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Rick Brunson,Friendswood,US,,,,56,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Bruce Perrotta,Wellington,US,,,,57,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Marvin Koehler,Holzgerlingen,DE,,,,58,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,LEADER,Ric Shube,Albuquerque,US,,,,58,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Jean Barnett,Boston,US,,,,41,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,JD Nafziger,Minneapolis,US,,,,41,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Becci Govert,The Colony,US,,,,41,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Laura Clark,Houston,US,,,,41,4
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,June Paris,"Greeley, Colorado",US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Mary Murphy,Lanham,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Hannah Alyea,Dallas,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Nasim Daryaee,"Discovery Bay, CA",US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Kayla Smith,,,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Melinda Scully,Dallas,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Meagan Walker,Arkansas,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Jessika Tweedy,Gilbert,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Kat Dachniwsky,Katy,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Sarah McDonald,Denton,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Brianna Garcia,Arlington,US,,,,45,12
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Renee Kusler,Pompano Beach,US,,,,57,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Kelly Robinson,MONUMENT,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Jennifer Blackmon,Sugar Land,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,David Killinger,Simpsonville,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Mark Medley II,Orlando,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Shantel Dellarose,Dallas,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Allison Bennett,Charlottesville,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Diana Burkholder,St Peters,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Niko Salgado,Minneapolis,US,,,,58,9
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Karen Gee,Campbell,US,,,,67,
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Jesse Brummett,Ridgefield,US,,,,68,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Justin Tomas,Long Beach,US,,,,68,2
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,70,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Chris Rupp,Orlando,US,,,,70,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,70,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Peggy Polk,Baton Rouge,US,,,,70,5
+6680060,6680129,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6764001,Prelims,False,FOLLOWER,Beth Perrotta,Wellington,US,,,,70,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Kaiano Levine,"Saint Paul, MN",US,Mara Flores,Maryland,US,1,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Eric Hung,Minneapolis,US,Kira Kalliomaa,CA,US,2,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Patrick Foley,Port Orchard,US,Stevie Dawn Carter,Mansfield,US,3,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,4,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Frank Jiang,San Francisco,US,Alyx Van Doren,Denver,US,5,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Chris Brown,"Austin, TX",US,Haley Hauglum,Dallas,US,6,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Leonardo Vidal,Denton,US,Alaina Rogozhin,Raleigh,US,7,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Stuart Hiarker,Houston,US,Judith Asem,Dallas,US,8,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Philip Wang,Albuquerque,US,Savannah Harris-Read,San Francisco,US,9,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,******* *******,*******,**,Vanessa Slaski,Augsburg,DE,10,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,******* *******,*******,**,Rebecca Powell,Salt Lake City,US,11,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Neil Joshi,"Ahmedabad, Gujarat",IN,******* *******,*******,**,12,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Connor Rutledge,Walnut Creek,US,Moriah Edwards,"Syracuse, NY",US,13,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768593,Finals,True,LEADER,Samuel Anspach,San Francisco,US,Aubrey Rosso,"San Francisco, CA",US,14,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Michael Bomgren,Henderson,US,,,,15,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Mango U,"Syracuse, NY",US,,,,16,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Mahala Fedor,"Spokane, WA",US,,,,16,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Niko Salgado,Minneapolis,US,,,,18,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Daniel Shirtz,Salt Lake,US,,,,19,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Alex Robles,"Minneapolis, MN",US,,,,19,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Martin Malapira,Houston,US,,,,19,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Vincent Van Mierlo,Boston,US,,,,22,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Kevin Steele,Seattle,US,,,,23,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Joel Gorman,Allen,US,,,,23,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Ryan Pflumm,Raleigh,US,,,,25,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,******* *******,*******,**,,,,26,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,******* *******,*******,**,,,,27,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Tip West,North Hollywood,US,,,,27,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Dennis Taupo,Cypress,US,,,,27,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Ryan Maldonado,Austin,US,,,,27,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Tim Acosta,Little Rock,US,,,,27,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Randy Odish,"Tempe, AZ",US,,,,32,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,LEADER,Justin Tomas,Long Beach,US,,,,33,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Erica Robinson,Saint Louis,US,,,,15,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Kelly Wright,Austin,US,,,,15,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Leigh Vanlerberg,Kansas City,US,,,,17,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Casey Margules,Minneapolis,US,,,,18,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Maria Ivanova,UT,US,,,,18,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Selina Her,San Francisco,US,,,,18,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Alexis Anderson,Palatine,US,,,,21,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Taylor Schoen,Baton Rouge,US,,,,22,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Rassamy Smith,Washington,US,,,,23,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Alex Crenshaw,Seattle,US,,,,23,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,23,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Elli Warner,Silver Spring,US,,,,23,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Anna Zabek,Las Vegas,US,,,,27,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Nicole Moes,Bristol,GB,,,,27,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Tracy Staten,Columbia,US,,,,29,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,29,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Lecie Langille,Orlando,US,,,,29,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Jalene Haramia,Denver,US,,,,29,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768545,Semifinals,False,FOLLOWER,Michelle Vo,Austin,US,,,,29,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Gregory Freeman,Dallas,US,,,,34,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Jesse Brummett,Ridgefield,US,,,,35,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Richard Sheldon,Baton Rouge,US,,,,35,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,David Carrington,Silver Spring,US,,,,37,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Jason Zhou,San Francisco,US,,,,37,2
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Bruce Park,Richardson,US,,,,39,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Chris Rupp,Orlando,US,,,,39,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,David Killinger,Simpsonville,US,,,,39,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Claude Fortin,Castle Rock,US,,,,39,4
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Kai Bernstein,Petaluma,US,,,,43,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,JD Nafziger,Minneapolis,US,,,,44,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Brian Wong,Chicago,US,,,,44,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,LEADER,Greg Filzen,Tigard,US,,,,44,3
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Ruth Cnaany,San Mateo,US,,,,34,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Alison Hoffman,St Paul,US,,,,35,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Anastasia Sidko,Bat Yam,IL,,,,36,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Azucena Perez,Austin,US,,,,37,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Elizabeth Watkins,Overland Park,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Laura Deshano,San Antonio,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Katherine Stover,Houston,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Deon Harrell,Dallas,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Amanda Gorman,Allen,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Felipa Mendez,"Austin, Texas",US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Joy Stachura,Dublin,US,,,,38,7
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Rose Soiland,California,US,,,,45,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Annmarie Denis,Largo,US,,,,46,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Cheri Burk,Littleton,US,,,,47,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Teveya West,"North Hollywood, CA",US,,,,47,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Megan Speers,Pflugerville,US,,,,47,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Katie Vannetti,Santa Rosa,US,,,,47,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Alexis Pero,"Raleigh, North Carolina",US,,,,47,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Goga Fortin,Castle Rock,US,,,,52,
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Summer Yvonne,Austin,US,,,,53,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Khayree Jones,Sydney,AU,,,,53,5
+6680060,6680183,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,6768594,Prelims,False,FOLLOWER,Za Thomaier,Seattle,US,,,,53,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Sheven Kekoolani,Austin,US,Olivia Burnsed,Tempe,US,1,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Jesse Lopez,Kansas City,US,Kristen Shaw,CT,US,2,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Khayree Jones,Sydney,AU,Christine Medin,Dallas,US,3,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Austin Scharnhorst,Arlington,US,Lisa Picard,San Diego,US,4,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Za Thomaier,Seattle,US,******* *******,*******,**,5,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Christopher Chung,San Diego,US,Jade Bryan,San Diego,US,6,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Gabi Wasserman,Denver,US,Ariel Peck,Kansas City,US,7,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Aidan Keith-Hynes,Los Angeles,US,Alyssa Lundgren,Charlotteville,US,8,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,******* *******,*******,**,Mia Primavera,Fresno,US,9,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Deon Harrell,Dallas,US,Maria Bileychik,Dallas,US,10,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Joshu Creel,"Chicago, IL",US,Anna Wallace,Seattle,US,11,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6768595,Finals,True,LEADER,Conor McClure,San Jose,US,Kelly Ponce de Leon,Germantown,US,12,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Alec Grant,East Brunswick,US,,,,13,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,14,3
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Tuan Nguyen,Phoenix,US,,,,14,3
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,14,3
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Alejandro Hernandez,Phelan,US,,,,17,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Ian O'Gorman,Clayton,US,,,,18,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Stephen Weltz,Torrance,US,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Alexander Stavola,Sandy Hook ,US,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Jung Choe,Gaithersburg,US,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Jeff Moscaritolo,Bloomington,US,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Sebastian Quinones,Austin,US,,,,19,7
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,James Cook,Salt Lake City,US,,,,26,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,27,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Daniel Romero,Sherman Oaks,US,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,******* *******,*******,**,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Stephen Freeman,Las Vegas,US,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Reginald Beason,Atlanta,US,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Paul Nunez,"San Francisco, CA",US,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Benjamin Clemons,Austin,US,,,,28,6
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Steven Van Nguyen,"Allen, TX",US,,,,34,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Samuel Vaden,"Santa Monica, CA",US,,,,35,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Jeramy Govert,The Colony,US,,,,35,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Lamarr Williford,Grand Rapids,US,,,,35,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Jonathan Prichard,Lakewood,US,,,,35,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,LEADER,Omar Gonzalez,"Inglewood, CA",US,,,,35,5
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Taylor Banfield,San Francisco,US,,,,13,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Hannah Guttman,Sebastopol,US,,,,13,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Nicole Zwerlein,Charlotte,US,,,,15,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Joanna Meinl,Richmond ,US,,,,16,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Emily Huang,Austin,US,,,,17,
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Liz Ravdin,"Austin, TX",US,,,,18,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Bella Viramontes,Los Angeles,US,,,,18,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Malena Eckenrod,Houston,US,,,,18,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,,,,18,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Michelle Josey,San Antonio,US,,,,22,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Kali Casas,Hurst,US,,,,22,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Heather Powers,Walnut Creek,US,,,,24,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Felicia Li,Kunming,CN,,,,24,2
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Exenia Rocco,Los Angeles,US,,,,26,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Caroline Skaar,Tempe,US,,,,26,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Jennifer Perfect,Jacksonville,US,,,,26,4
+6680060,6680181,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,6764002,Prelims,False,FOLLOWER,Allysa Rees,"Chicago, IL",US,,,,30,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Robert Nelson,Dallas,US,******* *******,*******,**,1,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Claude Fortin,Castle Rock,US,Ruth Cnaany,San Mateo,US,2,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Tip West,North Hollywood,US,Carol Grago,Phoenix,US,3,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Martin Brown,Fort Worth,US,Judy Megaffin,Allen,US,4,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,******* *******,*******,**,Dorothe Pfautz,Bryant ,US,5,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Scott Dawson,"Bryan, Texas",US,Goga Fortin,Castle Rock,US,6,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,George Hughes,Conroe,US,Joy Stachura,Dublin,US,7,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,David Waugh,Richton Park,US,Katherine Scholl,Little Rock,US,8,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Arrow Pride,Seattle,US,******* *******,*******,**,9,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,Johnny Robinson,Pittsburgh ,US,Annmarie Denis,Largo,US,10,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,David Crawford,Houston,US,Sumana Datta,"Bryan, Texas",US,11,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768596,Finals,True,LEADER,******* *******,*******,**,Sarah McDonald,Denton,US,12,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Michael Wheeler,Houston,US,,,,13,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,James Bankhead,Garland,US,,,,13,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Ric Shube,Albuquerque,US,,,,13,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Paul Mckinney,Houston,US,,,,16,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Robert Tunison,Spring Hill,US,,,,17,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Bruce Park,Richardson,US,,,,18,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Warner Cruce,Little Rock,US,,,,19,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,******* *******,*******,**,,,,20,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,James F Williams,Oklahoma,US,,,,21,2
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Jack Cline,"Henderson, NV",US,,,,21,2
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Danny Holstein,Denver,US,,,,23,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Wayne Ohmer,Portland,US,,,,23,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Steven Campbell,Denver,US,,,,23,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Allee Chance,Emeryville,US,,,,23,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Bram Weisman,"Katy, TX",US,,,,27,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,LEADER,Rick Brunson,Friendswood,US,,,,28,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Michele Dodaro,Saint Petersburg,US,,,,13,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Diana Burkholder,St Peters,US,,,,14,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Beth Perrotta,Wellington,US,,,,15,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,16,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Lucy Serrano,Orlando,US,,,,17,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Sheila Rothrock,Atlanta,US,,,,18,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Sydney Brown,Glenview,US,,,,19,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Kelly Robinson,MONUMENT,US,,,,20,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Helen Tang,San Jose,US,,,,21,5
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Laurel Golyzniak,Chicago,US,,,,21,5
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Linda Cruce,Little Rock,US,,,,21,5
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Jody Graham,Oklahoma City,US,,,,21,5
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Valerie Valdez,Napa,US,,,,21,5
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Tama Bankhead,Garland,US,,,,26,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Kathy Grothe,Lakewood,US,,,,26,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,26,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768599,Semifinals,False,FOLLOWER,Kathryn Kraus,League City,US,,,,26,4
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,LEADER,Sam Rothrock,"Atlanta, GA",US,,,,29,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,LEADER,Bruce Perrotta,Wellington,US,,,,30,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,LEADER,Richard Balkany,Houston,US,,,,31,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,LEADER,Ron Miller,Apollo Beach,US,,,,32,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Joyce Carnes,Glendale,US,,,,30,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Mary O'reilly,Gainesville,US,,,,31,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Melissa Walker-Luckett,Dallas,US,,,,32,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Cheri Burk,Littleton,US,,,,33,2
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Debbie Maheras,Ocala,US,,,,33,2
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Beth Greenwald,Skokie,US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Alison Derrick,Oklahoma City,US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Lana Adams,Irving,US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Roberta Pearlstein,Clearwater,US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Alane Mcqueeney,"Las Vegas, NV",US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Lisa LaCroix,San Francisco,US,,,,35,6
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Cordelia Brunson,Friendswood,US,,,,41,
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Peggy Polk,Baton Rouge,US,,,,42,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Diane Hughes,Conroe,US,,,,42,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,******* *******,*******,**,,,,42,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Beverly Hollis,Littleton,US,,,,45,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Velva Hampson,Visalia,US,,,,45,3
+6680060,6680184,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,6768546,Prelims,False,FOLLOWER,Leslie Appleby,Needham,US,,,,45,3
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Victoria Henk,"Las Vegas, NV",US,Sean McKeever,San Francisco,US,1,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Brandi Guild,San Diego,US,Ben Morris,Huntington Beach,US,2,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Alyssa Glanville,San Francisco,US,Glenn Ball,Middlesex,GB,3,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Susan Kirklin,Austin,US,Ben McHenry,Tracy,US,4,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Larisa Tingle,San Diego,US,Stephen White,"Seattle, WA",US,5,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Bryn Anderson,Houston,US,Kristopher Swearingen,Kansas City,US,6,
+6680060,6708545,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,6768597,Finals,True,FOLLOWER,Malia Jameson,Bluffton,US,KP Rutland,"Houston, TX",US,7,
+6680060,6728425,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6768540,Finals,True,FOLLOWER,Leslie Frid,Austin,US,Glenn Ball,Middlesex,GB,1,
+6680060,6728425,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6768540,Finals,True,FOLLOWER,Felicia Hoeppner,Dallas,US,Glenn Ball,Middlesex,GB,2,
+6680060,6728425,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6768540,Finals,True,FOLLOWER,Amy Hardison,Austin,US,Glenn Ball,Middlesex,GB,3,
+6680060,6728425,Pro-Am Routine,Pro Am Routine,PROAM_STRICTLY,6768540,Finals,True,FOLLOWER,******* *******,*******,**,Ryan Pflumm,Raleigh,US,4,

@@ -1,0 +1,561 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Emma Lohse,"Salt Lake City, UT",US,Brittney Bush,"Chicago, IL",US,1,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Daniela Alonso,"Centro, N.L.",MX,Jazmin Suarez,San Antonio,US,2,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Alison Derrick,Oklahoma City,US,Kasha Smith,Dallas,US,3,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Ben Porter,Dallas,US,Breana Powell,McKinney,US,4,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,******* *******,*******,**,Keerigan Rudd,Dallas,US,5,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,******* *******,*******,**,Stephanie Jacobs,Denver,US,6,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Christiana Garcia,Christiansburg,US,Garrett McGill,Austin,US,7,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,******* *******,*******,**,Kelsey Gonzales,"Tulsa, OK",US,8,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Travis Burdess,Las Cruces,US,Addison Gomez,Houston,US,9,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091990,Finals,True,LEADER,Paolo Schirru,Italy,IT,Shannon Switzer,Austin,US,10,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,LEADER,Lance Hames,Arlington,US,,,,11,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,LEADER,Alex Smith,Austin,US,,,,12,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Wendy Carter,Georgetown,US,,,,11,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Meredith Webb,Grapevine,US,,,,12,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Sheenah Porter,Dallas,US,,,,13,3
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Alicia Whitworth,San Antonio,US,,,,13,3
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Sofia Zavala,Dallas,US,,,,13,3
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Megan Landau,Texas,US,,,,16,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Shmuel Bialy,Tel Aviv,IL,,,,17,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Elgin Santos,Sacramento,US,,,,19,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Julie Thompson,Las Cruces,US,,,,19,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Trevor Jaskot,Dallas,US,,,,21,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Ashley Polsen,Fort Worth,US,,,,21,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Madeline Echols,College Station,US,,,,23,
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Natalie Malin,Texas,US,,,,24,2
+7011370,7011466,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091991,Prelims,False,FOLLOWER,Gloria Dattolo,Oklahoma City,US,,,,24,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Nolan Wayne,"Austin, TX",US,Erina Szeto,Redwood City,US,1,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,2,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Emily Schubert,Dallas,US,Hannah Alyea,Dallas,US,3,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Garrett McGill,Austin,US,Melissa Liao,San Francisco,US,4,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Shmuel Bialy,Tel Aviv,IL,Larisa Crippen Chavez,Albuquerque,US,5,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Keerigan Rudd,Dallas,US,Lauren Mcclelland,Austin,US,6,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Amanda Rose,Austin,US,******* *******,*******,**,7,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Julio Alvarez,San Antonio,US,Daniela Alonso,"Centro, N.L.",MX,8,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Damon Cooper,Arkansas,US,Shelby Evans,Dallas,US,9,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Jessica Davidson,San Jose,US,Anastasia Mysina,"San Diego, CA",US,10,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,David James,Houston,US,******* *******,*******,**,11,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,******* *******,*******,**,Bethy Roberts,San Marcos,US,12,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,James DeBacker,Austin,US,Emma Lohse,"Salt Lake City, UT",US,13,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Ken Padron,Mountain View ,US,Nicole Augustus,Dallas,US,14,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092000,Finals,True,LEADER,Jacob Sacco,"Bellefonte, PA",US,Sarah Abramowitz,New York,US,15,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,******* *******,*******,**,,,,16,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,******* *******,*******,**,,,,16,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Diego Rivera,"Dallas, TX",US,,,,18,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Devin Wilson,Austin,US,,,,19,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Wilsen Hadiwikarsa,Seattle,US,,,,20,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Sarah Rempel,"San Mateo, CA",US,,,,20,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Doug Kim,"Atlanta, Georgia",US,,,,22,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Nicholas Johnson,Austin,US,,,,23,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Kanit Dararutana,Colorado Springs,US,,,,23,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,******* *******,*******,**,,,,25,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Matthew Ward,Austin,US,,,,25,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Julien Edery,Paris,FR,,,,25,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,Jeffrey Stone,"Garland, TX",US,,,,25,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,LEADER,ALAMEA NAPUUNOA,TX,US,,,,25,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Lisa LaCroix,San Francisco,US,,,,16,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Heather Loghry,Murrieta,US,,,,18,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Ella Bell,Kansas City,US,,,,19,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Chase Warner,San Diego,US,,,,20,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Karen Khuc,California,US,,,,20,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,20,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,23,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Bailey Ricketts,Kansas City,US,,,,24,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,24,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Lyla Ruth,Clearwater,US,,,,26,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Dorothe Pfautz,Bryant ,US,,,,27,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Marina Hoffman,Paris,FR,,,,27,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7124740,Semifinals,False,FOLLOWER,Elisabeth Landgren,Minneapolis,US,,,,27,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Brett Rhyne,Charlotte,US,,,,30,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Alicia Viera,Canyon Country,US,,,,31,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Gerald Broussard,Hattiesburg,US,,,,32,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Chase Yandell,Grapevine,US,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,******* *******,*******,**,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Melinda Scully,Dallas,US,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Nickie Smith,Dallas,US,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Connor Stubbs,Idaho,US,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,,,,33,6
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Julian Waldburger,Tucson,US,,,,39,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Becca Yasskin,"Austin, TX",US,,,,40,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Michael Hess,Salt Lake City,US,,,,40,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Brynna Hayes,San Jose,US,,,,40,3
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Yushi Wang,Belmont,US,,,,43,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Miguel Gonzales,Tulsa,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Eric Sharp,Nevada City,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Megan Bowley,Corona,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,******* *******,*******,**,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Ivan Nuno,California,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Osvaldo Rodriguez Olvera,Dallas,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Steven Sutton,Texas,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Milo Daub,Kansas City,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Trevor Jaskot,Dallas,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Nicolas Rael,Providence,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Caleb Waters,Albuquerque,US,,,,44,11
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,John Burroughs,Austin,US,,,,55,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Warner Cruce,Little Rock,US,,,,56,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Richard Balkany,Houston,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Collin Watts,Atlanta,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Matthew Eskolin,Minneapolis,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Bruce Leonard,Salt Lake City,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Diana Burkholder,St Peters,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,******* *******,*******,**,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Michael Lawson,Hanover,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,Gabriel Moreno,Tucson,US,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,LEADER,******* *******,*******,**,,,,57,9
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Kamela Carter,Garland,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Amy Hardison,Austin,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Joel Gibson,San Francisco,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Katelyn Brady,San Diego,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Cindy Moreno,Albuquerque,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Taylor Linahan,"Fort Worth, TX",US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Brooke MacInnes,Saint Paul,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Melissa Silverthorn,San Diego,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Molly Emery,Silver Spring,US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Annie Kapitan,"Godley, TX",US,,,,30,15
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Brita MacInnes,"Saint Paul, MN",US,,,,45,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Gwyneth Meyer,Columbia,US,,,,46,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Stephanie Dierks,"Dallas, TX",US,,,,47,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,47,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Shawn McGettigan,St. Petersburg,US,,,,49,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Meg Terrio,Dallas,US,,,,50,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Jes Conner,Phoenix,US,,,,50,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Carlene Gaskin,Austin,US,,,,50,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Addison Rasberry,Lake Charles,US,,,,50,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Jenna Schueler,Baltimore,US,,,,50,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Agnes Jiang,San Francisco,US,,,,55,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Sarah Broussard,Hattiesburg,US,,,,55,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Glenda Fletcher,Yukon,US,,,,57,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Lydia Gibson,Kansas City,US,,,,57,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,******* *******,*******,**,,,,57,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Sandra Goldenberg,Austin,US,,,,57,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7091992,Quarterfinals,False,FOLLOWER,Jennifer Chen,California,US,,,,57,5
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,C Chang,Austin,US,,,,66,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Abel Rebolloso,Fort Worth,US,,,,66,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Matt Garrison,Madison,US,,,,68,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Staron Fo-Shay,Dallas,US,,,,69,4
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Elgin Santos,Sacramento,US,,,,69,4
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Charles Letcher,Tulsa,US,,,,69,4
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,JAMES GOEPEL,Florissant,US,,,,69,4
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,William Dryer,Albuquerque,US,,,,73,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Dylan Dang,"Plano, TX",US,,,,74,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,LEADER,Jack Carlson,Minnetonka,US,,,,74,2
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Gwendolyn Wright,Washington,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Kiah Corrin,Minneapolis,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Rebecca Everett,Plano,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Mary Kelley Floyd,Golden,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Jennifer Schanaberger,Glendale Heights,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Toni Williams,Austin,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Erin Rolan,Albuquerque,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Amy Cooper,Arkansas,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Cassidy Wiedman,Fort Worth,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Nicholas Payton,Alburquerque,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Stanislav Nedzelskyi,Keller,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Taylor Kinney,Houston,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Caroline Cisneros,Austin,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Jasmine Schumacher,Tulsa,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Cherice Montgomery,Salt Lake City,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Jackie Van Ooteghem,Dallas,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Rebecca Murdock,Norfolk,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Shaelynn Steed,Salt Lake City,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Jody Graham,Oklahoma City,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Stacie Allen,Sunnyvale,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Lynsey Hancock,Little Rock,US,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,62,23
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Bek Vance,Greenville,US,,,,85,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Lana Adams,Irving,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Betty Cashion,"Carrollton, TX",US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Brannon Sullivan,SLC,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Christiana Garcia,Christiansburg,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Sarah Kight,San Antonio,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Sophia Loux,Kansas City,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Sierra Kimbrough,Atlanta,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Abby Gail Trino,Humble,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,******* *******,*******,**,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Stephanie Meyer,Minnesota,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Lauren Featherston,Dallas,US,,,,86,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Brent Arthur,South Jordan,US,,,,99,
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Christine Jisa,Overland Park,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Kamal Kherchouch,Paris,FR,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Linda Cruce,Little Rock,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Michael Lambert,Saint Paul,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Chelsea Peeples,San Diego,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Chad W. Garrett,Lynchburg,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Betty Mao,Fairview,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Erich Kramer,Seattle,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Seneca Bryson,Austin,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Savannah Gibson,Plano,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Jessica Nicholes,Dallas,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Dustin Snell,Cedar Park,US,,,,100,13
+7011370,7011463,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7092001,Prelims,False,FOLLOWER,Peter Holly,Austin,US,,,,100,13
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Joel Gibson,San Francisco,US,Jessica Davidson,San Jose,US,1,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Henry Phan,Redmond,US,Tori Teng,New York,US,2,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Trentan Lancaster,Austin,US,Alexandria Marotta,San Antonio Texas,US,3,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Victor Chen,San Diego,US,Kaley Thompson,Houston,US,4,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,David Shon,Austin,US,Sara Wells,Austin,US,5,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Hien Nguyen,Austin,US,Emily Schubert,Dallas,US,6,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Shawn McGettigan,St. Petersburg,US,Annie Brown,Austin,US,7,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,******* *******,*******,**,Kesh Rhodes,Texas,US,8,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Emily Wenger,"Goshen, Indiana",US,Jazmine Curie,New York City,US,9,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Shane Russell,San Francisco,US,Nina Johnson,St Paul,US,10,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,******* *******,*******,**,Benjamin Yang,"Seattle, WA",US,11,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Chad W. Garrett,Lynchburg,US,Julianna Suarez,"Culver City, CA",US,12,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,******* *******,*******,**,Paige Sandness,Saint Paul,US,13,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Chaz Frankenberry,Austin,US,Brianna Garcia,Arlington,US,14,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091993,Finals,True,LEADER,Joseph Maldonado,San Antonio Texas,US,Mich Haskell,Austin,US,15,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Joe Mendence,Austin,US,,,,16,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,******* *******,*******,**,,,,17,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Stanislav Nedzelskyi,Keller,US,,,,18,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Andrew Ng,Paris,FR,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Andrew Powell,College Station,US,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Chase Warner,San Diego,US,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Paul Charintranond,Palatine,US,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Erich Kramer,Seattle,US,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Miguel Elizondo,Fort Worth,US,,,,19,6
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Matthew Mueller,Carrollton,US,,,,25,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,James Irving,San Diego,US,,,,25,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Geoff Newell,Athens,US,,,,27,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Nikita Kavokine,Paris,FR,,,,27,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Jesse Sanchez,San antonio,US,,,,29,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Cameron Schaeffer,Mountain View,US,,,,29,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Griffin Roy,"Tucson, AZ",US,,,,31,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Alexander Nguyen,Denver,US,,,,32,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Andres Cedeno,Cypress,US,,,,32,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Sayeed Ahmed,Madison,US,,,,32,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Brent Arthur,South Jordan,US,,,,32,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Ryan Benkert,Aachen,DE,,,,32,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Aaron Abramowitz,New York,US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Michael Lambert,Saint Paul,US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Benjamin Artz,"Hutto, TX",US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Andrew Maynard,San Bernardino,US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,******* *******,*******,**,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,******* *******,*******,**,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,Jerald Barbe,Colorado Springs,US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,LEADER,David Waugh,Richton Park,US,,,,37,8
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Madeleine Konzelman,Athens,US,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Brittani Powers,Dallas,US,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Alexandria Freeman,Dallas,US,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Caroline Paige,Dallas,US,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Christine Kearney,"Seattle, WA",US,,,,16,7
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Rebekah Abbey,Roselle Park,US,,,,23,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Kristen Ott,"Salt Lake City, UT",US,,,,23,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Maverick Cove,Winnipeg,CA,,,,23,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Young Mi Park,Seoul,KR,,,,26,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Lucy Walsh,Forest Park,US,,,,27,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Amanda Rose,Austin,US,,,,28,4
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Valerie Weeks,Orlando,US,,,,28,4
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Nickie Smith,Dallas,US,,,,28,4
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Kristie Llera,San Antonio,US,,,,28,4
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Alison Gibson,San Francisco,US,,,,32,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Danielle Johnson,Boston,US,,,,33,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Dee Barron,Raleigh,US,,,,34,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,JD Nafziger,Minneapolis,US,,,,34,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,leah lawrence,baton rouge,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Stacy Wheeler,Austin,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Melissa Rasberry,Lake Charles,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Kristina Casazza,Texas,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Sheila Rothrock,Atlanta,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Morgan Hearrell,Dallas,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Becca Yasskin,"Austin, TX",US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091995,Semifinals,False,FOLLOWER,Megan Bowley,Corona,US,,,,36,9
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Ryan Williams,Rogers,US,,,,45,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Jack Ishida,Austin,US,,,,45,2
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Mark Srethabhakti,San Diego,US,,,,47,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Rick Manderscheid,Dallas,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Nicholas Payton,Alburquerque,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Sanmit Narvekar,Sunnyvale,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Isabella Armour,Saint Paul,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Brad Austin,Nevada,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Alfie Coy,Dallas,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Dustin Snell,Cedar Park,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kamal Kherchouch,Paris,FR,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,******* *******,*******,**,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kyle Hebert,Orlando,US,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,******* *******,*******,**,,,,48,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Stephen Baldwin,Salt Lake City,US,,,,59,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kyle Monahan,"Warsaw, Masovian Voivodeship",PL,,,,60,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Glenn Mccallum,Albuquerque,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kunal Garde,St Paul,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Britni Weaver,TX,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Scott Dawson,"Bryan, Texas",US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Jeremy Brown,Bedford,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Phoenix Macaiodh,Baton Rouge,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kristopher Haney,Olathe,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kyle Condiff,Minnesota,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Jayson Lockwood,St. Louis,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Jen Ang,New York,US,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,,,,61,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Sam Rothrock,"Atlanta, GA",US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,anthony riojas,houston,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,******* *******,*******,**,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Robert Tunison,Spring Hill,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Don Schanaberger,Glendale Heights,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Danny Nguyen,Austin,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Kenny Taliaferro,Austin,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,******* *******,*******,**,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Sam Arteaga,Euless,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,LEADER,Dan Sweet,West Falls Church,US,,,,72,10
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Andrea Myers-Russo,Temecula,US,,,,45,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Ellen Dudley,"Denver, CO",US,,,,46,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Hannah Young,Little Rock,US,,,,46,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Keri Wendt,South Elgin,US,,,,46,3
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,LaNasha Houze,Dallas,US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,ALAMEA NAPUUNOA,TX,US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Laura Blackburn,Houston,US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Ashley Broussard,Costa Mesa,US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,June Paris,"Greeley, Colorado",US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Margaux Filet,"Austin, Tx",US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Kristen Wunderlich,St Paul,US,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,49,11
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,60,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,61,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Meagan Walker,Arkansas,US,,,,62,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Sarah Rempel,"San Mateo, CA",US,,,,63,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Tina Lin,"Los Angeles, CA",US,,,,63,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Noelle Hoeppner,"Frisco, TX",US,,,,63,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,63,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Madison Morris (they/them),"Minneapolis, MN",US,,,,63,5
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Diana Burkholder,St Peters,US,,,,68,
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Malin Nyberg,Austin,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Samuel Anspach,San Francisco,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Melanie Nguyen,"Vista, CA",US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Jennifer Piwonski,Sacramento,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Melissa Sands,Brisbane,AU,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Melinda Scully,Dallas,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Melissa Dammiller,St Petersburg,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Evelyn Williams,Rogers,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Ken Padron,Mountain View ,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Sarah McDonald,Denton,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Sean Rice,"Seattle, WA",US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Alicia Viera,Canyon Country,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,Katherine Meadows,Columbia,US,,,,69,16
+7011370,7011465,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7091994,Prelims,False,FOLLOWER,******* *******,*******,**,,,,69,16
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Isaiah Tingus,Kansas City,US,Selina Her,San Francisco,US,1,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Brad Gallow,Kansas City,US,Sarah Berens,Austin,US,2,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Samuel Anspach,San Francisco,US,Lauren Hubbard,Fort Worth,US,3,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,******* *******,*******,**,Kelly Wright,Austin,US,4,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Michael Milgrom,NY,US,Alexandra Mccarthey,"Denver, Colorado",US,5,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Philip Wang,Albuquerque,US,Nakedra Rodgers Rodgers,Fort Worth,US,6,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,******* *******,*******,**,Judith Asem,Dallas,US,7,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Daniel Shirtz,Salt Lake,US,Shayla Bouise,scottsdale ,US,8,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Jacob Reding,"Tampa, FL",US,******* *******,*******,**,10,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Garrett Thompson,Houston,US,Cami Johnstonbaugh,Phoenix,US,11,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Ryan Maldonado,Austin,US,Auntonya Rogers,Las Vegas,US,12,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,John Su,Milpitas,US,Katrina Repka,Austin,US,13,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Connor Rutledge,Walnut Creek,US,Elizabeth Lloyd,Waltham,US,14,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105120,Finals,True,LEADER,Jeff Wingo,San Diego,US,Rassamy (rahd-sah-mee) Mone (mawn),Seattle,US,15,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Orian Breaux,New York,US,,,,16,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Srikar Bhagavatula,Tustin,US,,,,17,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Jack Fisher,Houston,US,,,,17,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Brad Wendt,Illinois,US,,,,19,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Stefan Folkesson,Morrison,US,,,,20,5
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,JD Nafziger,Minneapolis,US,,,,20,5
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,******* *******,*******,**,,,,20,5
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Michael Ha,Paris,FR,,,,20,5
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Sean Rice,"Seattle, WA",US,,,,20,5
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Ken Thongpiou,Fort Worth,US,,,,25,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Martin Malapira,Houston,US,,,,26,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Alex Robles,"Minneapolis, MN",US,,,,26,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Jeffrey Huynh,San Jose,US,,,,26,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Gregory Freeman,Dallas,US,,,,29,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Christopher Yoon,Austin,US,,,,30,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Bastion Fennell,Austin,US,,,,31,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,LEADER,Johnny Lee,Rancho Cordova,US,,,,32,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Alexis Anderson,Palatine,US,,,,16,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Felipa Mendez,"Austin, Texas",US,,,,16,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,16,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,19,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Hayley Patton,"Tempe, Arizona",US,,,,19,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Deon Harrell,Dallas,US,,,,21,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Alyx Van Doren,Denver,US,,,,22,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Elli Warner,Silver Spring,US,,,,22,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Jodie Tarpo,San Francisco,US,,,,22,3
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Margaret Moreno,SAN FRANCISCO,US,,,,25,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Simona Gizdarska,Durham,US,,,,26,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,27,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Jessica Miller,Houston,US,,,,28,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Joanna Szymonik,"Atlanta, GA",US,,,,29,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,30,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105121,Semifinals,False,FOLLOWER,Sam Lingane,Seattle,US,,,,30,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Joseph Pacheco,"Santa Clara, CA",US,,,,33,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,James Dooley,Fort Walton Beach,US,,,,34,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,******* *******,*******,**,,,,34,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Leonardo Vidal,Denton,US,,,,36,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Tim Acosta,Little Rock,US,,,,36,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,******* *******,*******,**,,,,38,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,David Carter,Cedar Park,US,,,,39,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Jacob Gansert,Overland Park,US,,,,39,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,******* *******,*******,**,,,,39,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Andrew Hsu,Alpharetta,US,,,,39,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Tip West,North Hollywood,US,,,,43,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Kevin Steed,Sandy,US,,,,44,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,LEADER,Casey Margules,Minneapolis,US,,,,44,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,******* *******,*******,**,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Danielle Neal,Salt Lake City,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Jordan Cline,Austin,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Erin Frazier,Austin,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Dara Cline,Austin,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,******* *******,*******,**,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Sarah Hickman,Baton Rouge,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Emily Wenger,"Goshen, Indiana",US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Alicia Marshall,Vancouver,US,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,******* *******,*******,**,,,,32,10
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Michelle Vo,Austin,US,,,,42,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Britni Weaver,TX,US,,,,43,
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Allison Carr,Raleigh,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Katelyn Bouise,Phoenix,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Mark Medley II,Orlando,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Angelle Villarrubia,New Orleans,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Nigelle Ferrer,"Los Angeles, CA",US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Dannica Brennan,las vegas,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Laurène Ah-Sing,Paris,FR,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Sumana Datta,"Bryan, Texas",US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Isabella Armour,Saint Paul,US,,,,44,9
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Christy Parker,Manchester,US,,,,53,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Za Thomaier,Seattle,US,,,,53,4
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Teveya West,"North Hollywood, CA",US,,,,57,2
+7011370,7011464,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7105130,Prelims,False,FOLLOWER,Kimberly Connolly,Denver,US,,,,57,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Danika Dahl,"West Saint Paul, MN",US,Kyle FitzGerald,Toronto,CA,1,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,******* *******,*******,**,Gabi Wasserman,Denver,US,2,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Kristen Wallace,"Austin, TX",US,Deon Harrell,Dallas,US,3,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Phoenix Grey,Portland,US,Steven Van Nguyen,"Allen, TX",US,4,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Maria Bileychik,Dallas,US,Sheven Kekoolani,Austin,US,5,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Erica Smith,Beltsville,US,Aidan Keith-Hynes,Los Angeles,US,6,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Mara Flores,Maryland,US,Mélodie Paletta,Paris,FR,7,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Dimitri Hector,New York,US,Khayree Jones,Sydney,AU,8,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Christine Medin,Dallas,US,******* *******,*******,**,9,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Estelle Bonnaire,"Berkeley, CA",US,Neil Joshi,"Ahmedabad, Gujarat",IN,10,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Anna Wallace,Seattle,US,Tuan Nguyen,Phoenix,US,11,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105122,Finals,True,FOLLOWER,Sayaka Suzaki,Boston,US,Conor McClure,San Jose,US,12,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Allan Thivoz,Lyon,FR,,,,13,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Za Thomaier,Seattle,US,,,,13,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Tien Khieu,,,,,,15,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Kaiano Levine,"Saint Paul, MN",US,,,,16,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Tim Morrow,Wheaton,US,,,,17,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Omar Gonzalez,"Inglewood, CA",US,,,,18,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Daniel Romero,Sherman Oaks,US,,,,19,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Vincent Van Mierlo,Boston,US,,,,20,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Chris Low,San Francisco,US,,,,21,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Austin Scharnhorst,Arlington,US,,,,22,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Joshu Creel,"Chicago, IL",US,,,,22,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,******* *******,*******,**,,,,22,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Paul Nunez,"San Francisco, CA",US,,,,25,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,LEADER,Frank Jiang,San Francisco,US,,,,26,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Shanna Porcari,Morgan Hill,US,,,,13,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Nicole Zwerlein,Charlotte,US,,,,13,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Casey Margules,Minneapolis,US,,,,13,3
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Kali Casas,Hurst,US,,,,16,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Shantala Davis,Grass Valley,US,,,,17,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Alexandra Branco,Lyon,FR,,,,18,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Michelle Josey,San Antonio,US,,,,19,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Hannah Guttman,Sebastopol,US,,,,19,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,******* *******,*******,**,,,,21,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Exenia Rocco,Los Angeles,US,,,,21,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Lindsay Brown,Boston MA,US,,,,23,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Maria Ivanova,UT,US,,,,24,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Taylor Banfield,San Francisco,US,,,,25,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7124741,Semifinals,False,FOLLOWER,Felicia Li,Kunming,CN,,,,25,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Samuel Vaden,"Santa Monica, CA",US,,,,27,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,David Mulford,Mountain View,US,,,,27,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Hieu Le,Saint Paul,US,,,,29,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Alan Annicella,Atlanta,US,,,,29,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Jesse Brummett,Ridgefield,US,,,,31,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Eric Hung,Minneapolis,US,,,,32,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Augie Leija,Fort Worth,US,,,,33,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Benjamin Clemons,Austin,US,,,,34,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Tommy Schwegmann,Austin,US,,,,34,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,Alec Grant,East Brunswick,US,,,,36,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,LEADER,******* *******,*******,**,,,,37,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Haley Hauglum,Dallas,US,,,,27,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Leah Doxakis,Pearland,US,,,,29,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Lara Deni,Falls Church,US,,,,30,
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Jennifer Perfect,Jacksonville,US,,,,31,5
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Molly King,Salt Lake City,US,,,,31,5
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,31,5
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Liz Ravdin,"Austin, TX",US,,,,31,5
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,31,5
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,,,,36,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,36,2
+7011370,7011462,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,7105140,Prelims,False,FOLLOWER,Susan Brown,Fort Worth,US,,,,38,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Robert Nelson,Dallas,US,Judy Megaffin,Allen,US,1,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Sam Rothrock,"Atlanta, GA",US,Leah Doxakis,Pearland,US,2,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,David Waugh,Richton Park,US,******* *******,*******,**,3,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Tip West,North Hollywood,US,Linda Cruce,Little Rock,US,4,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Martin Brown,Fort Worth,US,******* *******,*******,**,5,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Byeong Cheol Lee,Seoul,KR,Lisa LaCroix,San Francisco,US,6,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,******* *******,*******,**,Dee Barron,Raleigh,US,7,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,******* *******,*******,**,Alicia Viera,Canyon Country,US,8,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Don Schanaberger,Glendale Heights,US,Susan Brown,Fort Worth,US,9,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,******* *******,*******,**,Christy Parker,Manchester,US,10,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Warner Cruce,Little Rock,US,Sumana Datta,"Bryan, Texas",US,11,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105141,Finals,True,LEADER,Pepper Ellison,Texas,US,Lisa Maynes,Albuquerque,US,12,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,******* *******,*******,**,,,,13,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,David Carter,Cedar Park,US,,,,14,2
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,Scott Dawson,"Bryan, Texas",US,,,,14,2
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,JAMES GOEPEL,Florissant,US,,,,16,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,Cliff Bell,"Scottsdale, az",US,,,,17,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,******* *******,*******,**,,,,18,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,Richard Balkany,Houston,US,,,,19,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,Charles Letcher,Tulsa,US,,,,20,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,LEADER,Robert Tunison,Spring Hill,US,,,,21,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Dorothe Pfautz,Bryant ,US,,,,13,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Diana Burkholder,St Peters,US,,,,14,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Sheila Rothrock,Atlanta,US,,,,15,2
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Ting Ting Wu,Las Vegas,US,,,,15,2
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Glenda Fletcher,Yukon,US,,,,17,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Sarah McDonald,Denton,US,,,,18,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Stacie Allen,Sunnyvale,US,,,,19,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Lana Adams,Irving,US,,,,20,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,******* *******,*******,**,,,,21,3
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Jody Graham,Oklahoma City,US,,,,21,3
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Alison Derrick,Oklahoma City,US,,,,21,3
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Jennifer Chen,California,US,,,,24,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Angela Tunison,Spring Hill,US,,,,26,4
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Jennifer Schanaberger,Glendale Heights,US,,,,26,4
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,Betty Mao,Fairview,US,,,,26,4
+7011370,7011468,Masters Jack & Jill,Masters Jack & Jill,RANDOM_PARTNER,7105123,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,4
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Markus Smith,D.C.,US,Tren Veal,D.C.,US,1,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Glenn Ball,Middlesex,GB,Cameo McHenry,Tracy CA ,US,2,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Ben Morris,Huntington Beach,US,Larisa Tingle,San Diego,US,3,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,KP Rutland,"Houston, TX",US,Brandi Guild,San Diego,US,4,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Jerome Subey,Atlanta,US,Victoria Henk,"Las Vegas, NV",US,5,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Stephen White,"Seattle, WA",US,Susan Kirklin,Austin,US,6,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Arjay Centeno,Los Angeles,US,Alyssa Glanville,San Francisco,US,7,
+7011370,7011467,Champions Jack & Jill,Champion Jack & Jill,RANDOM_PARTNER,7105131,Finals,True,LEADER,Ben McHenry,Tracy,US,Tara Trafzer,Yucaipa,US,8,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,FOLLOWER,Noelle Hoeppner,"Frisco, TX",US,Glenn Ball,Middlesex,GB,1,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,FOLLOWER,Leslie Frid,Austin,US,Glenn Ball,Middlesex,GB,2,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,FOLLOWER,Kristina Casazza,Texas,US,Glenn Ball,Middlesex,GB,3,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,LEADER,Joe Mendence,Austin,US,Susan Kirklin,Austin,US,4,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,FOLLOWER,******* *******,*******,**,Byron Bellew,New Orleans,US,5,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,LEADER,******* *******,*******,**,Kali Casas,Hurst,US,6,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,FOLLOWER,Daniela Alonso,"Centro, N.L.",MX,Augie Leija,Fort Worth,US,7,
+7011370,7011469,Pro-Am Routine,Pro Am Routine,PROAM_MIXED,7105142,Finals,True,LEADER,Pepper Ellison,Texas,US,Maria Bileychik,Dallas,US,8,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Alexandra Branco,Lyon,FR,1,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,Gabi Wasserman,Denver,US,Maria Bileychik,Dallas,US,2,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,******* *******,*******,**,Felicia Li,Kunming,CN,3,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,******* *******,*******,**,Felipa Mendez,"Austin, Texas",US,4,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,John Su,Milpitas,US,******* *******,*******,**,5,
+7011370,7045460,Rising Star,Rising Star,PERM_COUPLE,7105132,Finals,True,LEADER,Jayson Lockwood,St. Louis,US,Christy Parker,Manchester,US,6,

@@ -1,0 +1,376 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,******* *******,*******,**,Tatiana Leonteva,Saint Petersburg,RU,1,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,Дмитрий Дамулин,Балашиха,RU,Надежда Тарантина,Moscow,RU,2,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,Лена Кёнигсберг,Москва,RU,******* *******,*******,**,3,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,Ester Kharita,Хайфа,IL,Полина Даньшина,Москва,RU,4,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,Анастасия Несмелова,Химки,RU,******* *******,*******,**,5,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,******* *******,*******,**,Ольга Комарова,Москва,RU,6,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,Mari Dmitrieva,"Moscow, Moscow",RU,Юлия Высоцкая,Москва,RU,7,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716220,Finals,True,LEADER,******* *******,*******,**,Светлана Белобородова,Санкт-Петербург,RU,8,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,LEADER,Vladimir Protasov,"Воркута, Komi Republic",RU,,,,9,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,LEADER,Иван Бухтияров,Санкт-Петербург,RU,,,,10,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,LEADER,Mikhail Kuznetsov,Москва,RU,,,,11,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,LEADER,Сергей Полуянов,Москва,RU,,,,12,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Dzhamilia Muksinova,"Akademgorodok, Novosibirsk Oblast",RU,,,,9,2
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Мария Тюхова,Москва,RU,,,,9,2
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Елена Диденко,Москва,RU,,,,11,
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Дарья Крутелева,Moscow,RU,,,,12,4
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Валерия Леуш,Moscow,RU,,,,12,4
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,12,4
+8410280,8410431,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,8716230,Semis (1/2),False,FOLLOWER,Юлия Татунева,Москва,RU,,,,12,4
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Федор Майборода,Москва,RU,Полина Герасименко,Санкт-Петербург,RU,1,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Владимир Шиков,Санкт-Петербург,RU,Янна Жданкина,Санкт-Петербург,RU,2,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Vaysheslav Volkov,Москва,RU,Anna Elfimova,Moscow,RU,3,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Александр Парфененко,-,RU,Julia Kapustina,Saint Petersburg,RU,4,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Maxim Yatskovskiy,Москва,RU,Анастасия Баркова,Москва,RU,5,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Алексей Суслов,Москва,RU,Evgeniya Kilkis,"Moscow, Moscow",RU,6,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Александра Воронова,Краснодар,RU,Анастасия Андреева,Москва,RU,7,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,******* *******,*******,**,Екатерина Ярыгина,Санкт-Петербург,RU,8,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Григорий Кочнев,Москва,RU,Марина Вахненко,Moscow,RU,9,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Anton Matveev,Ярославль,RU,Мария Казакова,"Moscow, Moscow",RU,10,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,******* *******,*******,**,11,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Игорь Городничев,Москва,RU,Анна Лиокумович,Москва,RU,12,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Клим Борисов,Москва,RU,Marina Kondrateva,Moscow,RU,13,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Андрей Ушаков,Москва,RU,Ольга Ким,"Moscow, Moscow",RU,14,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Сергей Заболотный,Уфа,RU,Yana Litinskaya,Saint Petersburg,RU,15,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716240,Finals ,True,LEADER,Алексей Рудович,Минск,BY,Елена Малоросиянцева,Moscow,RU,16,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,******* *******,*******,**,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Кристина Якубова,Москва,RU,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Евгений Ржевский,Санкт-Петербург,RU,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Сергей Гизатуллин,Москва,RU,,,,20,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Татьяна Бойкова,Москва,RU,,,,21,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,,,,22,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Алёна Абраженина,Moscow,RU,,,,23,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Denis Sotikov,Санкт-Петербург,RU,,,,23,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,******* *******,*******,**,,,,23,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Александр Патутинский,Москва,RU,,,,26,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Никита Моргось,Москва,RU,,,,26,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Максим Зайченко,Москва,RU,,,,28,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Константин Леонов,Москва,RU,,,,28,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,LEADER,Алексей Чумак,Санкт-Петербург,RU,,,,30,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Алёна Никольская,"Samara, Samara Oblast",RU,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Anna Vladi,Москва,RU,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,17,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Ольга Юшканцева,Санкт-Петербург,RU,,,,20,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Любовь Бердникова,Санкт-Петербург,RU,,,,20,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,22,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,22,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Надежда Жирикова,Санкт-Петербург,RU,,,,22,3
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Анастасия Шведчикова,Миасс,RU,,,,25,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Лидия Исмаилова,Санкт-Петербург,RU,,,,26,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Мария Грушник,Минск,BY,,,,26,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Светлана Александрова,Москва,RU,,,,28,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Алена Иванова,Москва,RU,,,,29,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716241,Semis (1/2),False,FOLLOWER,Инга Усольцева,Москва,RU,,,,29,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,******* *******,*******,**,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Полина Ботаногова,Минск,BY,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Дмитрий Канев,Санкт-Петербург,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Павел Чечко,Калининград,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Евгений Талаев,Moscow,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Максим Гурьянов,Самара,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,******* *******,*******,**,,,,37,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Юрий Оводов,Москва,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Алексей Зарубин,Москва,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Александр Федотов,Санкт-Петербург,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Александр Дмитриев,Самара,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Dmitriy Aleksandrov,Москва,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Renat Makhiuddin,Moscow,RU,,,,38,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Евгений Голиков,Сыктывкар,RU,,,,44,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,******* *******,*******,**,,,,44,2
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Андрей Шолопин,Санкт-Петербург,RU,,,,46,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Юрий Любомирский,St. Petersburg,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Данис Гумеров,Уфа,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Эмиль Маннанов,Санкт-Петербург,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Kamil Sagidoullin,Ufa,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Андрей Бустеряков,Санкт-Петербург,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Сергей Цибульский,Москва,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Марат Мурзагалиев,Уфа,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Никита Паричук,Москва,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Арсений Фурсов,Санкт-Петербург,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,LEADER,Sergei Bugaev,Moscow,RU,,,,47,10
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Anastasia Okhapkina,Москва,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Полина Хапаева,Санкт-Петербург,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Ester Kharita,Хайфа,IL,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Виктория Сафронова,Moscow,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Анастасия Карлицкая,Москва,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Камилла Уварова,Санкт-Петербург,RU,,,,31,6
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Ольга Заболотная,Уфа,RU,,,,37,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Lucy Ivanova,Moscow,RU,,,,38,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,39,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Ксения Борискина,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Елена Вязова,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Алена Максенкова,Moscow,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Тамара Батталова,Уфа,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Марина Суслова,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Екатерина Кузьмина,Санкт-Петербург,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Марина Дуплина,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Дарья Крамаренко,Санкт-Петербург,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Светлана Просина,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Наталья Понпа,"Barnaul, Altai Krai",RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Анна Сичинская,Москва,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Ксения Чичай,Санкт-Петербург,RU,,,,40,13
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Екатерина Шувалова,Москва,RU,,,,53,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Maria Zagoskina,Санкт-Петербург,RU,,,,54,
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,******* *******,*******,**,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Mari Dmitrieva,"Moscow, Moscow",RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Анастасия Несмелова,Химки,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Tatiana Ratkina,Moscow,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Галина Смирнова,Санкт-Петербург,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Елена Баяндина,"Yekaterinburg, Sverdlovsk Oblast",RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Лариса Звягинцева,"Moscow, Moscow",RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Anna Volodina,Санкт-Петербург,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Ася Богдарина,Набережные Челны,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Александра Метелькова,Санкт-Петербург,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Лариса Кондрусева,"Saint Petersburg, Saint Petersburg",RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Лариса Юрлова,Минск,BY,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Елена Заитова,Санкт-Петербург,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Руфина Шайхиева,Казань,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,Валерия Ефанова,Ярославль,RU,,,,55,16
+8410280,8410358,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,8716221,Prelims,False,FOLLOWER,******* *******,*******,**,,,,55,16
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Вячеслав Санду,Москва,RU,Юлия Устинова,"Samara, Samara Oblast",RU,2,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Vasiliy Skurydin,Москва,RU,Инна Нечаева,Москва,RU,3,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Anna Danilova,Москва,RU,Анна Тарасенко,Санкт-Петербург,RU,4,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Евгений Скориков,Moscow,RU,Нина Гусева,Москва,RU,5,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Игорь Ежов,Самара,RU,Анна Жукова,Санкт-Петербург,RU,6,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Илья Устинов,Yerevan,AM,Гульназ Убасева,Казань,RU,7,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,******* *******,*******,**,Анна Цапурина,Москва,RU,8,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,******* *******,*******,**,Марина Шенаева,Moscow,RU,9,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Alisa Kuznetsova,"Eastern Administrative Okrug, Moscow",RU,10,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,Александра Воронова,Краснодар,RU,11,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Борис Сизов,Москва,RU,Светлана Зырянова,Москва,RU,12,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,13,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Alexander Karasev,Москва,RU,Олеся Ярош,Санкт-Петербург,RU,14,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716242,Finals ,True,LEADER,Sergei Chekulaev,Москва,RU,Anna Novinskaya,Заря,RU,15,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Михаил Борисов,Самара,RU,,,,16,4
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,,,,16,4
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Александр Борисенко,Екатеринбург,RU,,,,16,4
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Михаил Шуфер,Moscow,RU,,,,16,4
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Константин Пучков,Moscow,RU,,,,20,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Сергей Бородкин,Санкт-Петербург,RU,,,,21,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,,,,21,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,,,,21,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,,,,24,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Артур Мурзаянов,Уфа,RU,,,,25,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,LEADER,Николай Зайцев,Санкт-Петербург,RU,,,,26,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,16,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Татьяна Канева,"Korolyov, МО",RU,,,,17,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Anastasiya Lishtovnaya,Санкт-Петербург,RU,,,,18,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Svetlana Egorshina,Москва,RU,,,,19,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Нина Бондарь,Москва,RU,,,,20,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Юлия Прокопьева,Москва,RU,,,,20,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,20,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Yelizaveta Romanova,Зеленоград,RU,,,,23,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Валерия Захарчук,Москва,RU,,,,24,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,25,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716244,Semis (1/2),False,FOLLOWER,Софья Волкова,Москва,RU,,,,26,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Алексей Артемьев,Москва,RU,,,,27,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Георгий Голев,Набережные Челны,RU,,,,28,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Алексей Пушкарёв,Москва,RU,,,,28,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Сергей Тарнопольский,Тула,RU,,,,28,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,31,5
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,******* *******,*******,**,,,,31,5
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Илья Дуплин,Moscow,RU,,,,31,5
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Олег Фомин,Москва,RU,,,,31,5
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Айк Налчаджян,Москва,RU,,,,31,5
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Сергей Смолин,Москва,RU,,,,36,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Сергей Ефремов,Москва,RU,,,,36,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,LEADER,Михаил Виноградов,Москва,RU,,,,36,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Lilia Anchutina,Екатеринбург,RU,,,,27,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Екатерина Ежова,Самара,RU,,,,28,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Anastasiya Kobyakova,Москва,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Надежда Ехилевская,Москва,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Ксения Моренова,Самара,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Дарья Ганина,Санкт-Петербург,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Tim Ejov,Самара,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Елизавета Дмитриева,Самара,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Olesya Belyaeva,St. Petersburg,RU,,,,29,8
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Лариса Мастерова,Самара,RU,,,,37,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Дениза Онищенко,Санкт-Петербург,RU,,,,38,
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Мария Борисова,Самара,RU,,,,39,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Полина Ботаногова,Минск,BY,,,,39,3
+8410280,8410355,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8716243,Prelims ,False,FOLLOWER,Елена Цветова,Санкт-Петербург,RU,,,,39,3
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Olʹga Aziattseva,Москва,RU,1,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Natalya Bykova,Москва,RU,2,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,******* *******,*******,**,Анастасия Телегина,Москва,RU,3,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Михаил Ермаков,Рязань,RU,Мария Нардова,Санкт-Петербург,RU,4,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Tim Ejov,Самара,RU,Татьяна Шмидт,Тула,RU,5,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Илья Мелихов,Заря,RU,Екатерина Орлова,Москва,RU,6,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,******* *******,*******,**,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,7,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,******* *******,*******,**,Anastasiya Ivanova,Санкт-Петербург,RU,8,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Artem Lebsak,Moscow,RU,Elena Logashina,Saint Petersburg,RU,9,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716222,Finals ,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Anastasiya Yuzhakova,Москва,RU,10,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Сергей Бычков,Москва,RU,,,,11,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Pavel Lipatov,Москва,RU,,,,12,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Pavel Kozlov,Moscow,RU,,,,13,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Mikhalina Malinovskaya,Санкт-Петербург,RU,,,,14,2
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Ilyas Galiev,Москва,RU,,,,14,2
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Marina Motronenko,Moscow,RU,,,,16,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Михаил Жуков,Санкт-петербург,RU,,,,17,5
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Nikita Kavokine,Paris,FR,,,,17,5
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Александр Микитин,Санкт-Петербург,RU,,,,17,5
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Arsen Enikeev,Ufa,RU,,,,17,5
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,LEADER,Daria Komkina,Санкт-Петербург,RU,,,,17,5
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Nina Yershova,Заря,RU,,,,11,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Alena Kozlova,Москва,RU,,,,12,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Svetlana Moskaleva,Saint Petersburg,RU,,,,13,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Галина Щербакова,Москва,RU,,,,14,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Анастасия Найденова,Москва,RU,,,,15,2
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,******* *******,*******,**,,,,15,2
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Ekaterina Grigorieva,Санкт-Петербург,RU,,,,17,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Aleksandra Telenkova,Москва,RU,,,,18,
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Мария Кудрявцева,Москва,RU,,,,19,3
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Artur Radzikhovskiy,Москва,RU,,,,19,3
+8410280,8410357,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,8716231,Semis (1/2),False,FOLLOWER,Инна Икрамова,Москва,RU,,,,19,3
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Artur Radzikhovskiy,Москва,RU,Marina Motronenko,Moscow,RU,1,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,2,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,******* *******,*******,**,Daria Komkina,Санкт-Петербург,RU,3,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Andrey Shenayev,Москва,RU,Ekaterina Goryanaya,Moscow,RU,4,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Artem Shapovalov,Москва,RU,Anna Kondakova,Москва,RU,5,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Aleksey Vorotnikov,Заря,RU,Ilmira Galieva,"Moscow, Moscow",RU,6,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Irina Popovichenko,Moscow,RU,7,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716245,Finals ,True,LEADER,Sergey Khakhlev,Москва,RU,Mikhalina Malinovskaya,Санкт-Петербург,RU,8,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716223,Semis ,False,FOLLOWER,Anastasia Lokshina,Jouxtens-Mézery,CH,,,,9,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716223,Semis ,False,FOLLOWER,Maria Arkhandopulo,Moscow,RU,,,,10,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716223,Semis ,False,FOLLOWER,Olʹga Usmanova,Санкт-Петербург,RU,,,,11,
+8410280,8410430,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,8716223,Semis ,False,FOLLOWER,Gulʹnara Arkhipova,Moscow,RU,,,,12,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,Янна Жданкина,Санкт-Петербург,RU,1,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Игорь Городничев,Москва,RU,Marina Kondrateva,Moscow,RU,2,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,Алёна Никольская,"Samara, Samara Oblast",RU,3,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Александр Парфененко,-,RU,Julia Kapustina,Saint Petersburg,RU,4,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Григорий Кочнев,Москва,RU,Anna Elfimova,Moscow,RU,5,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Евгений Талаев,Moscow,RU,Виктория Сафронова,Moscow,RU,6,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716232,Finals ,True,LEADER,Федор Майборода,Москва,RU,Марина Вахненко,Moscow,RU,7,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Кристина Якубова,Москва,RU,Анна Лиокумович,Москва,RU,8,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Владимир Шиков,Санкт-Петербург,RU,Любовь Бердникова,Санкт-Петербург,RU,9,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Evgeniya Akhmadeeva,Moscow,RU,******* *******,*******,**,10,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Алена Иванова,Москва,RU,Светлана Просина,Москва,RU,11,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Maxim Yatskovskiy,Москва,RU,Алена Максенкова,Moscow,RU,12,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Данис Гумеров,Уфа,RU,Анастасия Шведчикова,Миасс,RU,13,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Сергей Гизатуллин,Москва,RU,Evgeniya Kilkis,"Moscow, Moscow",RU,14,
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Renat Makhiuddin,Moscow,RU,Ксения Борискина,Москва,RU,15,3
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Kamil Sagidoullin,Ufa,RU,Dzhamilia Muksinova,"Akademgorodok, Novosibirsk Oblast",RU,15,3
+8410280,8412736,Blind Strictly Novice,Blind Strictly Novice,OPEN_COUPLE,8716233,Prelims ,False,LEADER,Юрий Оводов,Москва,RU,Mari Dmitrieva,"Moscow, Moscow",RU,15,3
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Anna Danilova,Москва,RU,Татьяна Бойкова,Москва,RU,1,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Vasiliy Skurydin,Москва,RU,Анна Цапурина,Москва,RU,2,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,******* *******,*******,**,Инна Нечаева,Москва,RU,3,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Julia Kapustina,Saint Petersburg,RU,4,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Вячеслав Санду,Москва,RU,Анастасия Баркова,Москва,RU,5,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Александр Парфененко,-,RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,6,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Илья Крамаренко,Санкт-Петербург,RU,Дениза Онищенко,Санкт-Петербург,RU,7,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716234,Finals ,True,LEADER,Александр Борисенко,Екатеринбург,RU,Lilia Anchutina,Екатеринбург,RU,8,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Alexander Karasev,Москва,RU,Софья Волкова,Москва,RU,9,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Борис Сизов,Москва,RU,Нина Гусева,Москва,RU,10,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Илья Устинов,Yerevan,AM,Елизавета Дмитриева,Самара,RU,11,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Михаил Борисов,Самара,RU,Мария Борисова,Самара,RU,12,2
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Анна Жукова,Санкт-Петербург,RU,12,2
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Алексей Артемьев,Москва,RU,Валерия Захарчук,Москва,RU,14,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Олег Фомин,Москва,RU,Evgeniya Akhmadeeva,Moscow,RU,15,
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Дмитрий Устинин,Yerevan,AM,Yelizaveta Romanova,Зеленоград,RU,16,3
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Михаил Шуфер,Moscow,RU,Svetlana Egorshina,Москва,RU,16,3
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,******* *******,*******,**,16,3
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Сергей Тарнопольский,Тула,RU,Юлия Прокопьева,Москва,RU,19,2
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,******* *******,*******,**,Надежда Ехилевская,Москва,RU,19,2
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Дарья Ганина,Санкт-Петербург,RU,21,4
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Игорь Ежов,Самара,RU,Ксения Моренова,Самара,RU,21,4
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Сергей Смолин,Москва,RU,Елена Малоросиянцева,Moscow,RU,21,4
+8410280,8410354,Blind Strictly Inter,Blind Strictly Inter,OPEN_COUPLE,8716246,Prelims ,False,LEADER,Михаил Виноградов,Москва,RU,Алена Иванова,Москва,RU,21,4
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,******* *******,*******,**,Olga Malafeevskaya,"Moscow, Moscow",RU,1,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,Tim Ejov,Самара,RU,Maria Arkhandopulo,Moscow,RU,2,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,Artem Lebsak,Moscow,RU,Anastasiya Yuzhakova,Москва,RU,3,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,Artem Shapovalov,Москва,RU,Ekaterina Goryanaya,Moscow,RU,4,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,Михаил Ермаков,Рязань,RU,Татьяна Шмидт,Тула,RU,5,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,8716235,Finals ,True,LEADER,Vasiliy Skurydin,Москва,RU,Юлия Устинова,"Samara, Samara Oblast",RU,6,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Anastasiya Ivanova,Санкт-Петербург,RU,7,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,******* *******,*******,**,Elena Logashina,Saint Petersburg,RU,8,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Александр Микитин,Санкт-Петербург,RU,Ekaterina Grigorieva,Санкт-Петербург,RU,9,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Ilyas Galiev,Москва,RU,Evgeniya Akhmadeeva,Moscow,RU,10,
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Игорь Ежов,Самара,RU,Lilia Anchutina,Екатеринбург,RU,11,3
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Сергей Смолин,Москва,RU,Алена Иванова,Москва,RU,11,3
+8410280,8410432,Blind Strictly Open,Blind Strictly Open,OPEN_COUPLE,299926410,Prelims,False,LEADER,Maxim Yatskovskiy,Москва,RU,Анастасия Карлицкая,Москва,RU,11,3
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Artem Lebsak,Moscow,RU,Ekaterina Goryanaya,Moscow,RU,1,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Svetlana Moskaleva,Saint Petersburg,RU,2,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Aleksey Vorotnikov,Заря,RU,******* *******,*******,**,3,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,******* *******,*******,**,Галина Щербакова,Москва,RU,4,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Сергей Бычков,Москва,RU,Анна Жукова,Санкт-Петербург,RU,5,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Alexander Karasev,Москва,RU,Nina Yershova,Заря,RU,6,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Игорь Ежов,Самара,RU,Екатерина Орлова,Москва,RU,7,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Сергей Тарнопольский,Тула,RU,Daria Komkina,Санкт-Петербург,RU,8,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,******* *******,*******,**,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,9,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Мария Нардова,Санкт-Петербург,RU,10,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Pavel Kozlov,Moscow,RU,Гульназ Убасева,Казань,RU,11,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716236,Finals ,True,LEADER,Олег Фомин,Москва,RU,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,12,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Алексей Суслов,Москва,RU,,,,13,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Александр Борисенко,Екатеринбург,RU,,,,14,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,,,,15,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Алексей Артемьев,Москва,RU,,,,16,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Владимир Шиков,Санкт-Петербург,RU,,,,17,3
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Константин Пучков,Moscow,RU,,,,17,3
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,17,3
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Андрей Ушаков,Москва,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Алена Иванова,Москва,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Maxim Yatskovskiy,Москва,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Дмитрий Канев,Санкт-Петербург,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Максим Зайченко,Москва,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Юрий Оводов,Москва,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,LEADER,Арсений Фурсов,Санкт-Петербург,RU,,,,20,7
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Софья Волкова,Москва,RU,,,,13,5
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Олеся Ярош,Санкт-Петербург,RU,,,,13,5
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Юлия Прокопьева,Москва,RU,,,,13,5
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,13,5
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Yelizaveta Romanova,Зеленоград,RU,,,,13,5
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Мария Кудрявцева,Москва,RU,,,,18,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Екатерина Ярыгина,Санкт-Петербург,RU,,,,19,
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Anastasiya Kobyakova,Москва,RU,,,,20,2
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,******* *******,*******,**,,,,20,2
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Anna Volodina,Санкт-Петербург,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Полина Ботаногова,Минск,BY,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Лариса Юрлова,Минск,BY,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Мария Борисова,Самара,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Марина Суслова,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Светлана Белобородова,Санкт-Петербург,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Наталья Понпа,"Barnaul, Altai Krai",RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Мария Грушник,Минск,BY,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Анастасия Карлицкая,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Julia Kapustina,Saint Petersburg,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Надежда Тарантина,Moscow,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Лариса Кондрусева,"Saint Petersburg, Saint Petersburg",RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Светлана Просина,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Екатерина Шувалова,Москва,RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Evgeniya Kilkis,"Moscow, Moscow",RU,,,,22,18
+8410280,8460750,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,8716237,Prelims ,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,22,18
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,FOLLOWER,Yevgeniya Karachentsova,Санкт-Петербург,RU,Daria Komkina,Санкт-Петербург,RU,1,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,LEADER,Artem Shapovalov,Москва,RU,Tim Ejov,Самара,RU,2,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,FOLLOWER,Mikhalina Malinovskaya,Санкт-Петербург,RU,Александра Воронова,Краснодар,RU,3,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,LEADER,Кристина Якубова,Москва,RU,Aleksandra Telenkova,Москва,RU,4,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,FOLLOWER,Alena Kozlova,Москва,RU,Evgeniya Akhmadeeva,Moscow,RU,5,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716224,Finals ,True,LEADER,Игорь Ежов,Самара,RU,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,6,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,7,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Aleksandra Telenkova,Москва,RU,,,,8,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Александра Воронова,Краснодар,RU,,,,9,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,10,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Tim Ejov,Самара,RU,,,,11,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Daria Komkina,Санкт-Петербург,RU,,,,12,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Anna Danilova,Москва,RU,,,,13,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Полина Герасименко,Санкт-Петербург,RU,,,,14,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Ilyas Galiev,Москва,RU,,,,15,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Татьяна Бойкова,Москва,RU,,,,16,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,******* *******,*******,**,,,,17,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,******* *******,*******,**,,,,17,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Алексей Рудович,Минск,BY,,,,17,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Владимир Шиков,Санкт-Петербург,RU,,,,20,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Ольга Юшканцева,Санкт-Петербург,RU,,,,20,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Андрей Ушаков,Москва,RU,,,,20,3
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Лена Кёнигсберг,Москва,RU,,,,23,
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Anastasiya Kobyakova,Москва,RU,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Ester Kharita,Хайфа,IL,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,LEADER,******* *******,*******,**,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Алена Иванова,Москва,RU,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,Галина Смирнова,Санкт-Петербург,RU,,,,24,8
+8410280,8410359,Switch Roles Jack'n'Jill,Switch Roles Jack & Jill,SWITCH_JNJ,8716225,Prelims ,False,FOLLOWER,******* *******,*******,**,,,,24,8

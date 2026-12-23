@@ -1,0 +1,77 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,647500,Finals,True,LEADER,Asaf Uriel,Lod,IL,Tamar Pelkinson,Tel Aviv-Yafo,IL,1,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,647500,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,Meitar Lederman,Lehavim,IL,2,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,647500,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Henna Tuominen,Helsinki,FI,3,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,647500,Finals,True,LEADER,Yuri Katz,Jerusalem,IL,Anna Korniienko,Kiev,UA,4,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,647500,Finals,True,LEADER,Daniel Barkan,Tel Aviv,US,Naomi Malka Kriger,Tel Aviv,IL,5,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,648403,Prelims,False,LEADER,Shachar Dascalu,Ra'anana,IL,,,,6,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,648403,Prelims,False,LEADER,Shahar Bar,Tel Aviv-Yafo,IL,,,,7,2
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,648403,Prelims,False,LEADER,Ariel Harøy Jonasoff,Elnesvågen,NO,,,,7,2
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,648403,Prelims,False,FOLLOWER,Revital Glaubach,Jerusalem,IL,,,,6,
+470410,470504,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,648403,Prelims,False,FOLLOWER,Ifat Nahshon,Tel Aviv,IL,,,,7,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Dean Allouche,Ramat Gan,IL,Michal Avraham,Givatayim,IL,1,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Adrian Keller,Cluj-Napoca,RO,Maria Ryabtsov,Petah Tiqwa,IL,2,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,elit shaked,Tel Aviv-Yafo,IL,3,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Nir David,Nahariya,IL,carmel marie-louise herold,eilat,IL,4,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Manuela Hiesch,Munich,DE,Tiane Vongphasouk,Aix-en-Provence,FR,5,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Shaked Amar,Ramat Gan,IL,6,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Arad Traub,Rishon LeTsiyon,IL,Tana Abeni,Tel Aviv-Yafo,IL,7,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,Or Marx,Rehovot,IL,8,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Jakub Szwiec,Kraków,PL,Ирина Богатырева,Санкт-Петербург,RU,9,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,647501,Finals,True,LEADER,Juhapekka Helo,Helsinki,FI,yael elgarat,Ramat Gan,IL,10,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,11,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,ortal elior,Tel Aviv-Yafo,IL,,,,12,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Avishay Lavie,Tel Aviv,IL,,,,13,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Barak Itkin,Givatayim,IL,,,,14,2
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Tom Kotler,Tel Aviv-Yafo,IL,,,,14,2
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Igal Korb,Netanya,IL,,,,16,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,,,,17,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Adi Kugler,Tel Aviv-Yafo,IL,,,,11,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Limor Mekaiten,Tel Aviv-Yafo,IL,,,,12,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Hila Kojokaro,Tel Aviv-Yafo,IL,,,,13,
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Dana Asnin,Tel Aviv-Yafo,IL,,,,14,2
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Michal Rosenzwaig,Ramat Hasharon,IL,,,,14,2
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Olena Goncharenko,Kiev,UA,,,,16,2
+470410,470503,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,648404,Prelims,False,FOLLOWER,Limor Sztern,Tel Aviv,IL,,,,16,2
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,647502,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Fabienne Querol,Aix-en-Provence,FR,1,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,647502,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,Gillian Kespohl,Bonn,DE,2,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,647502,Finals,True,LEADER,Guy Benron,Tel Aviv,IL,Nastya Leonenko,Moscow,RU,3,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,647502,Finals,True,LEADER,Shachar Sapir,Ramat Ishay,IL,Ольга Рубан,Киев,UA,4,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,647502,Finals,True,LEADER,Guy Livneh,Tel Aviv,IL,Алеся Ковалева,Poznań,PL,5,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Stavit Abish,tel aviv,IL,,,,6,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Miri Zohar,Tel Aviv,IL,,,,7,
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Svetlana Sukhushina,Kiev,UA,,,,8,3
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Lihi Milgrom,Even Yehuda,IL,,,,8,3
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Екатерина Шафеева,Tallinn,EE,,,,8,3
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Michal Ardentsy,Tel Aviv,IL,,,,11,3
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,Ayelet Kalderon,Yahud,IL,,,,11,3
+470410,470505,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,648407,Prelims,False,FOLLOWER,sahar perets,Tel Aviv,IL,,,,11,3
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Matilda Tuomela,Tyresö,SE,Andrey Navolotskiy,Санкт-Петербург,RU,1,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Camille Fumanal,Lyon,FR,Dirk Haage,Munich,DE,2,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Karin Kakun,Tel Aviv,IL,Jordan George,bourn,GB,3,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Lee Hoory,Tel Aviv,IL,Pierre Katz,Puteaux,FR,4,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Paloma Ponce,Budapest,HU,Artem Dmitriyev,Сестрорецк,RU,5,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Ekaterina Wolff,Freiburg,DE,Pierre Katz,Puteaux,FR,6,
+470410,497110,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,647503,Finals,True,FOLLOWER,Elva Arnadottir,Stockholm,SE,Artem Dmitriyev,Сестрорецк,RU,7,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Dean Allouche,Ramat Gan,IL,elit shaked,Tel Aviv-Yafo,IL,1,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,George Sherwood,Tel Aviv-Yafo,IL,Maria Ryabtsov,Petah Tiqwa,IL,2,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Adrian Keller,Cluj-Napoca,RO,Shaked Amar,Ramat Gan,IL,3,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Manuela Hiesch,Munich,DE,Nicole Lahmann,Hamburg,DE,4,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Tom Kotler,Tel Aviv-Yafo,IL,Adi Kugler,Tel Aviv-Yafo,IL,5,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Arad Traub,Rishon LeTsiyon,IL,Limor Sztern,Tel Aviv,IL,6,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Adam Zeira,Tel Aviv,IL,Michal Avraham,Givatayim,IL,7,
+470410,470500,Strictly Novice,Strictly Novice,OPEN_COUPLE,647504,Finals,True,LEADER,Nir David,Nahariya,IL,Meitar Lederman,Lehavim,IL,8,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Matilda Tuomela,Tyresö,SE,1,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Karin Kakun,Tel Aviv,IL,2,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Jordan George,bourn,GB,Camille Fumanal,Lyon,FR,3,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Artem Dmitriyev,Сестрорецк,RU,Lee Hoory,Tel Aviv,IL,4,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Guy Livneh,Tel Aviv,IL,Ольга Рубан,Киев,UA,5,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Guy Benron,Tel Aviv,IL,Ekaterina Wolff,Freiburg,DE,6,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Pierre Katz,Puteaux,FR,Stavit Abish,tel aviv,IL,7,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Dirk Haage,Munich,DE,Gillian Kespohl,Bonn,DE,8,
+470410,470502,Strictly Open,Strictly Open,OPEN_COUPLE,647505,Finals,True,LEADER,Shachar Sapir,Ramat Ishay,IL,Lihi Milgrom,Even Yehuda,IL,9,
+470410,470501,Big Swinger,Big Swinger,OPEN_COUPLE,647506,Finals,True,LEADER,Nir David,Nahariya,IL,Karin Kakun,Tel Aviv,IL,1,
+470410,470501,Big Swinger,Big Swinger,OPEN_COUPLE,647506,Finals,True,LEADER,Tom Kotler,Tel Aviv-Yafo,IL,Lihi Milgrom,Even Yehuda,IL,2,
+470410,470501,Big Swinger,Big Swinger,OPEN_COUPLE,647506,Finals,True,LEADER,Asaf Uriel,Lod,IL,Adi Kugler,Tel Aviv-Yafo,IL,3,
+470410,470501,Big Swinger,Big Swinger,OPEN_COUPLE,647506,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Nastya Leonenko,Moscow,RU,4,
+470410,470501,Big Swinger,Big Swinger,OPEN_COUPLE,647506,Finals,True,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,Naomi Malka Kriger,Tel Aviv,IL,5,

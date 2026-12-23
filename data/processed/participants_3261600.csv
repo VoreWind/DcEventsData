@@ -1,0 +1,359 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Amandine Royer,Billère ,FR,Nikita Kavokine,Paris,FR,1,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Emmanuelle Hamon,Brest,FR,Cyril Duchon-Doris,Paris,FR,2,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Llorca Emilie,Sucy-en-Brie,FR,Philippe Lam,Ivry-sur-Seine,FR,3,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Laurence Madamet,Montrouge,FR,matthieu fontaine,dugny,FR,4,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Margaux Guerin,Paris,FR,Sebastien Guerrieri,Aix-en-Provence,FR,5,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Madeline Larson,St Paul,US,Philippe Lam,Ivry-sur-Seine,FR,6,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,Emilienne Lanne,PAU,FR,Daniil Sinev,Hannover,DE,7,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577723,Finals,True,FOLLOWER,jessie-anne azoulay,Saint-Renan,FR,Christian Bes,"Gigean, Occitanie",FR,8,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,LEADER,Philippe Bonvin,Le Mont-Pèlerin,CH,,,,9,
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Sophie Bernard,Paris,FR,,,,9,2
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,******* *******,*******,**,,,,9,2
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Magali Martineau,Herblay,FR,,,,11,2
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Lydie Pollart,rosporden,FR,,,,11,2
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Alize Ginestet,Villejuif ,FR,,,,13,3
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Maylie Feyfant,Paris,FR,,,,13,3
+3261600,3261805,Newcomer Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4582228,Prelim,False,FOLLOWER,Neele Duna,Mainz,DE,,,,13,3
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Daniel Braun,SCHILTIGHEIM,FR,Marine Le Dudal,Paris,FR,1,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,******* *******,*******,**,Arantxa Lebon,Toulon,FR,2,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Bruno Michit,Grenoble,FR,Anna MASGRAU,Grenoble,FR,3,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Leo Planzi,Antony,FR,Sigri Krogset,Trondheim,NO,4,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,******* *******,*******,**,Laetitia Iung,Reims,FR,5,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Fabien Nottebaert,Liège,BE,******* *******,*******,**,6,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Matthias Thomas,Levallois-Perret,FR,******* *******,*******,**,7,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,******* *******,*******,**,Audrey Gazzotti,venelles,FR,8,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Francois WONG,Écuelles,FR,Camille Masson,Grenoble,FR,9,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Remi Carneiro,Prévessin Moens,FR,Helene JOSEPH,Schiltigheim,FR,10,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Patrick-Julian Fonell,Kalmar,SE,Chloe MARTIAL,Toulouse,FR,11,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,******* *******,*******,**,Elisabeth Gleirscher,Stubaital,AT,12,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,Cyrille dupuis,Paris,FR,Dorothee Fau,Paris,FR,13,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577724,Finals,True,LEADER,jeremy levasseur,Toulouse,FR,Lea Cimelli,Paris,FR,14,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Pierre-Adrien Bonhomme,Paris,FR,,,,15,2
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,David Astafieff,Rouen,FR,,,,15,2
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Remy FLIPO,Annecy,FR,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Charles Loevenbruck,Joinville-le-Pont,FR,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Aymery Saint-Loup,Saint-Loup,FR,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,******* *******,*******,**,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Matthieu CHIPPONI,Levallois-Perret,FR,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Petter Fossheim,Bergen,NO,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Pierre Frachette,Paris ,FR,,,,17,7
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Lucas Megevand,Annecy,FR,,,,24,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Chris Rupp,Orlando,US,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,David Kirby,Sydney NSW,AU,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,alan norkham,Atlanta,US,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Jean-Daniel Ruiz,Châtillon,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,GABRIEL RONDEAU,Paris,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Alexandre Zaag,Paris,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Quentin Berrahal,Paris,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Thomas Ragel,Paris,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Andreas Kues,Cologne,DE,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Nicolas Duport,Besancon,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Paul Burkner,Münster,DE,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Alexandre Legrand,Chambéry,FR,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,LEADER,Claymens Lee,Taipei,TW,,,,25,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Jennifer Chevalier,meythet,FR,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Sian Kirkham,Wirral,GB,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Sandra CONSTANT,Lyons,FR,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Melissa Buja,London,GB,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,******* *******,*******,**,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,******* *******,*******,**,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Jennifer Delplace,La salvetat st gilles,FR,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Charline Grossard,PARIS,FR,,,,15,8
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Marion Storck,Aix-en-Provence,FR,,,,23,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Fanny Jacquemin,Lyon,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Celine Mathieu,Paris,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Frederique Klein-deiana,Pontavert,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Anne Lill Lyssand,Os,NO,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,******* *******,*******,**,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Marie-Aline TOUBON,Paris,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Karine Verhaeghe,Paris,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,******* *******,*******,**,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Celine Lombard,PARIS,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,RAKOTOELISON Andy,Nice,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Nathalie Herin,Bruxelles,BE,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,******* *******,*******,**,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Heloise Cossin,Paris,FR,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577726,Semi,False,FOLLOWER,Mariska Visser,Hagestein,NL,,,,24,14
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Fabien Depraetre,Paris,FR,,,,38,2
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Adrien Daniel,Montreuil,FR,,,,38,2
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Adrien Rondeaux,Paris,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Ingo Wolf,Murnau am Staffelsee,DE,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Kelly Tiercelet,Conflans Sainte Honorine,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Ludovic Monier,Paris,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Yann-Gael Debroise,Mennecy,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Vincent Bost,Lyon,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Paul Pronk,Heerhugowaard,NL,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Fabrice Archer,Avrillé,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,******* *******,*******,**,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Albin Kauffmann,Paris,FR,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Snorre Nicolaisen,Brønnøysund,NO,,,,40,11
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,ERWAN LE MELLEC,PESSAC,FR,,,,51,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,benoit goas,Arcueil,FR,,,,52,3
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Gilles VOLOCH,Montigny-le-Bretonneux,FR,,,,52,3
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,LEADER,Marc Majerowicz,paris,FR,,,,52,3
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Diana-Cristina Iancu,Oslo,NO,,,,38,
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Isadora BOURDEAUX,Vincennes,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,VERONIQUE SCULIER,Épinay-sur-Orge,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,catherine berrier,Épinay-sur-Orge,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Sybil Merriman,Middletown,US,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Sandra Alefsen,Zurich,CH,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Celine Lagache,Taverny,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Manon Chamouton,Moret-Loing-et-Orvanne,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Ida Hemmingby,Trondheim,NO,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Helene Pantalacci,Paris,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Coretta Tak,Fijnaart,NL,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,******* *******,*******,**,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Sandrine Nelet,Ozoir-la-Ferrière,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Jeannette Van Nunen,Oudenbosch,NL,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Lydia Giannesini,Villejuif,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Laurence Benichou,Paris,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Charlene Tournier,Villeurbanne,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Marion Muller,Strasbourg,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Chloe Ourties,Toulouse,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Heloisa Vallerio,Boulogne-Billancourt,FR,,,,39,19
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Meike Ernest,OUDENBOSCH,NL,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Sophie Mott,Lille,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Madge Martin,Paris,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Alexandra Novak,Barcelona,ES,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Anne Paris-Gazerian,Lyon,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Unn Haraldsvik,Sømna,NO,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Lisa Boardman,Adelaide,AU,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Elizabeth Appleton,Ithaca,US,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Coralie Noirot Belouet,Besançon,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Martine Leclerc,Contes,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Aude Courbis,PARIS,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Marie-Charlotte Burtin,Paris,FR,,,,58,13
+3261600,3261806,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,4577725,Prelim,False,FOLLOWER,Marie Lamontagne,Samoreau,FR,,,,58,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Joris Mourre,Mons,FR,Louise Øyen,Oslo,NO,1,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Matt Mickle,Amsterdam,NL,Anastasiia Babakhan,Moscow,RU,2,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Valentin Dhote,Paris,FR,Annalisa Scarale,Milan,IT,3,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Michael Ha,Paris,FR,Evelina Lundberg,Stockholm,SE,4,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,Valerie Freund,Paris,FR,5,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Armand Buisson,Paris,FR,******* *******,*******,**,6,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Joshua Schubert,Freiburg,DE,Alexandra Branco,Lyon,FR,7,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Marjorie Bertrand,-unspecified-,FR,8,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,******* *******,-,-,9,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Alexandre Roy,Toulon,FR,Alex Crenshaw,Seattle,US,10,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Joris Baraillon,Grenoble,FR,Andreia Ghimis,Brussels,BE,11,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577727,Finals,True,LEADER,Bastien Lehmann,Plaisance-du-Touch,FR,celine fournier,Montbrison,FR,12,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,13,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Antoine Cantin,Lyon,FR,,,,14,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Steven Smith,Sydney,AU,,,,15,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Simon Perrat,Paris,FR,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Frederic Raffin-Caboisse,Lyon,FR,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Eric Cao,Paris,FR,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Suliman Lescot,Paris,FR,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,16,6
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,22,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,22,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Thomas Jouanny,Turku,FI,,,,24,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Sing-Joe Shek,Paris,FR,,,,24,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Simon CHARBIT,Charenton-le-Pont,FR,,,,26,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Lucio Ughi,Rome,IT,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Simon Henry,Ottawa,CA,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Johan Tornqvist,Gothenburg,SE,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Ruben Fagerli,Oslo,NO,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Lee Bartholomew,Hastings,GB,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Sebastien PALETTA,Vaux-le-Pénil,FR,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Denis Detraux,Mazangé,BE,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Olivier Raynal,Toulouse,FR,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,******* *******,*******,**,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,LEADER,Graham Nimmo,Motherwell,GB,,,,27,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Kathrin Schallenberg,Muenster,DE,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Laura Diaz,Paris,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,laetitia seneca,Le Plessis-Bouchard,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Elodie Blessemaille,Lyon,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,My Hanh Tu,Oslo,NO,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Noemie Bonnin,Paris,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Coralie BUSSEUIL,Le Rouret,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Nelly Frankenberg,Paris,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,******* *******,*******,**,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Katja Jama,Biberach an der Riss,DE,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Marie Lephay,Arpajon,FR,,,,13,12
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Emma Muller,Toulouse,FR,,,,25,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,nina galiana,Athis-Mons,FR,,,,26,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Cyndie PETIT,Montpellier,FR,,,,26,2
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Jessica Crochot,Paris,FR,,,,28,
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Laura Joulot,Palavas-les-Flots,FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Sonia Terribile,Genoa,IT,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,******* *******,*******,**,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Leane Sourdeau,Saint-Maur-des-Fossés,FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Camille Bontems,Ottawa,CA,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Anna Lewis,London,GB,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,******* *******,*******,**,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Julie Meliot,Paris,FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Aurelie Prior,Saint-Maur-des-Fossés,FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Helene Bury,Rennes,FR,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Emily Wickland,Fort Worth,US,,,,29,13
+3261600,3261800,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,4577728,Prelim,False,FOLLOWER,Clemence Peybernes,Toulouse,FR,,,,29,13
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582222,Finals,True,LEADER,Allan Thivoz,Lyon,FR,Christelle Ouvrard,Paris,FR,1,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582222,Finals,True,LEADER,Mickael Boissard,Nantes,FR,******* *******,*******,**,2,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582222,Finals,True,LEADER,John Carrez,Annecy,FR,Delphine Asselineau,Paris,FR,3,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582222,Finals,True,LEADER,Vincent Jacquemin,Lyon,FR,Agnes Palat,Paris,FR,4,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582222,Finals,True,LEADER,Stephane Houis,Maurecourt,FR,Gwendoline LASSON,ORLEANS,FR,5,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Nir David,Nahariya,IL,,,,6,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Jerome Chanchom,Toulouse,FR,,,,7,4
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Bertrand Sorin,Tours,FR,,,,7,4
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Gerald Imbratta,Paris,FR,,,,7,4
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Raphael Ettedgui,Paris,FR,,,,7,4
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Damien Lasson,Beaugency,FR,,,,11,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,,,,12,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Florian Lemoine,Paris,FR,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,******* *******,*******,**,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Herve Cabuzel,Bois Le Roi,FR,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,David Perez,Cugnaux,FR,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Steve Reiling,"Mountain View, CA",US,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,13,6
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,FOLLOWER,******* *******,*******,**,,,,6,2
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,,,,6,2
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,FOLLOWER,Aymeline Felmy,Lyon,FR,,,,8,
+3261600,3261801,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,4582223,Prelim,False,FOLLOWER,******* *******,*******,**,,,,9,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Sylvain Pele,Paris,FR,Coralie Chastel,PONT DU CHATEAU,FR,1,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,Ardena Gojani,Ås,NO,2,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Byron Brunerie,Lyon,FR,Charlotte Mennetrey,Meudon,FR,3,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Attila Partos,Pusztazámor,HU,Blandine Iche,Montpellier,FR,4,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Zhenya Dudukina,Москва,RU,5,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Julien Bec,Paris,FR,Sara Mouchon,Calatayud,ES,6,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Stephane Dominguez,Montpellier,FR,Ardena Gojani,Ås,NO,7,
+3261600,3261804,All Star Jack'n'Jill,All Star Jack & Jill,RANDOM_PARTNER,4582224,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,8,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Gerald Imbratta,Paris,FR,Elodie Blessemaille,Lyon,FR,1,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Lucio Ughi,Rome,IT,celine fournier,Montbrison,FR,2,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Stephane Houis,Maurecourt,FR,Annalisa Scarale,Milan,IT,3,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Mickael Boissard,Nantes,FR,******* *******,-,-,4,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Luca Scalabrino,Le Rouret,FR,Helene Bury,Rennes,FR,5,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,Anna Lewis,London,GB,6,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Julie Meliot,Paris,FR,7,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Miranda Lam,Huizen,NL,8,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582220,Finals,True,LEADER,Herve Cabuzel,Bois Le Roi,FR,Sandrine Nelet,Ozoir-la-Ferrière,FR,9,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,,,,10,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,******* *******,*******,**,,,,11,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Olivier Raynal,Toulouse,FR,,,,12,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,David Perez,Cugnaux,FR,,,,13,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Lee Bartholomew,Hastings,GB,,,,14,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Jean-Daniel Ruiz,Châtillon,FR,,,,15,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Fabien Nottebaert,Liège,BE,,,,16,2
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Remy FLIPO,Annecy,FR,,,,16,2
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,David Kirby,Sydney NSW,AU,,,,18,5
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Stephane Ramin,Aix-en-Provence,FR,,,,18,5
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,jeremy levasseur,Toulouse,FR,,,,18,5
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Steve Reiling,"Mountain View, CA",US,,,,18,5
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,LEADER,Sebastien PALETTA,Vaux-le-Pénil,FR,,,,18,5
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Vanessa Aubin,Le Plessis-Robinson,FR,,,,10,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Nathalie Herin,Bruxelles,BE,,,,11,2
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Aurelie Prior,Saint-Maur-des-Fossés,FR,,,,11,2
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Frederique Klein-deiana,Pontavert,FR,,,,13,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,,,,14,
+3261600,3261802,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,4582221,Prelim,False,FOLLOWER,Llorca Emilie,Sucy-en-Brie,FR,,,,15,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Lucas Megevand,Annecy,FR,Arantxa Lebon,Toulon,FR,1,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Daniel Braun,SCHILTIGHEIM,FR,Helene JOSEPH,Schiltigheim,FR,2,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Petter Fossheim,Bergen,NO,Anne Lill Lyssand,Os,NO,3,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Francois WONG,Écuelles,FR,Manon Chamouton,Moret-Loing-et-Orvanne,FR,4,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Aymery Saint-Loup,Saint-Loup,FR,Chloe MARTIAL,Toulouse,FR,5,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Cyrille dupuis,Paris,FR,Marie-Aline TOUBON,Paris,FR,6,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,******* *******,*******,**,Laetitia Iung,Reims,FR,7,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,******* *******,*******,**,Marine Le Dudal,Paris,FR,8,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Matthias Thomas,Levallois-Perret,FR,******* *******,*******,**,9,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582226,Finals,True,LEADER,Pierre Frachette,Paris ,FR,Karine Verhaeghe,Paris,FR,10,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Fabien Depraetre,Paris,FR,Lea Cimelli,Paris,FR,11,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Michel Gleizes,Bruxelles,BE,Nathalie Herin,Bruxelles,BE,12,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Ludovic Monier,Paris,FR,Sandra Debu,Paris,FR,13,3
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Matthieu CHIPPONI,Levallois-Perret,FR,******* *******,*******,**,13,3
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Alexandre Legrand,Chambéry,FR,RAKOTOELISON Andy,Nice,FR,13,3
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Remy FLIPO,Annecy,FR,Llorca Emilie,Sucy-en-Brie,FR,16,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Remi Carneiro,Prévessin Moens,FR,Audrey Gazzotti,venelles,FR,17,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Yann-Gael Debroise,Mennecy,FR,Frederique Klein-deiana,Pontavert,FR,18,
+3261600,3261803,Novice Strictly,Strictly Novice,OPEN_COUPLE,4582227,Prelim,False,LEADER,Jean-Claude Loyez,MARCK,FR,Severine WALLOIS,MARCK,FR,19,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Ruben Fagerli,Oslo,NO,Louise Øyen,Oslo,NO,1,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Bastien Lehmann,Plaisance-du-Touch,FR,Alexandra Branco,Lyon,FR,2,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Joshua Schubert,Freiburg,DE,Kathrin Schallenberg,Muenster,DE,3,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Lucio Ughi,Rome,IT,Andreia Ghimis,Brussels,BE,4,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Michael Ha,Paris,FR,******* *******,*******,**,5,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Simon CHARBIT,Charenton-le-Pont,FR,Laetitia Iung,Reims,FR,6,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Joris Mourre,Mons,FR,Cyndie PETIT,Montpellier,FR,7,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Suliman Lescot,Paris,FR,Sandrine Simmerling,Paris,FR,8,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Antoine Cantin,Lyon,FR,celine fournier,Montbrison,FR,9,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,******* *******,*******,**,Arantxa Lebon,Toulon,FR,10,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Stephane Gazzotti,Venelles,FR,******* *******,*******,**,11,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4582229,Finals,True,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,******* *******,*******,**,12,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Stephane HEBERT,ISSY LES MOULINEAUX,FR,Clemence Peybernes,Toulouse,FR,13,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Alexandre Roy,Toulon,FR,Valerie Freund,Paris,FR,14,2
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,******* *******,*******,**,Camille Bontems,Ottawa,CA,14,2
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Eric Cao,Paris,FR,Jessica Crochot,Paris,FR,16,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Lee Bartholomew,Hastings,GB,Sian Kirkham,Wirral,GB,17,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Aymery Saint-Loup,Saint-Loup,FR,******* *******,-,-,18,
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Simon Perrat,Paris,FR,Marine Le Dudal,Paris,FR,19,3
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Denis Detraux,Mazangé,BE,Katja Jama,Biberach an der Riss,DE,19,3
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Simon Henry,Ottawa,CA,Charline Grossard,PARIS,FR,19,3
+3261600,3261749,Intermediate Strictly,Strictly Intermediate,OPEN_COUPLE,4585250,Prelim,False,LEADER,Sebastien PALETTA,Vaux-le-Pénil,FR,Pilar Lopez De Luzuriaga,"Gigean, Occitanie",FR,22,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Coralie Chastel,PONT DU CHATEAU,FR,1,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,******* *******,*******,**,2,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Blandine Iche,Montpellier,FR,3,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Gwendoline LASSON,ORLEANS,FR,4,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Nir David,Nahariya,IL,Zhenya Dudukina,Москва,RU,5,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Sylvain Pele,Paris,FR,Sara Mouchon,Calatayud,ES,6,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Mickael Boissard,Nantes,FR,Anastasiia Babakhan,Moscow,RU,7,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Damien Lasson,Beaugency,FR,Delphine Asselineau,Paris,FR,8,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,Aymeline Felmy,Lyon,FR,9,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585251,Finals,True,LEADER,Julien Bec,Paris,FR,Christelle Ouvrard,Paris,FR,10,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Florian Lemoine,Paris,FR,Charlotte Mennetrey,Meudon,FR,11,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Chris Bojovic,Paris,FR,Laura Conforti-roussel,Montpellier,FR,12,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Gerald Imbratta,Paris,FR,Alexandra Branco,Lyon,FR,13,3
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Allan Thivoz,Lyon,FR,celine fournier,Montbrison,FR,13,3
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Yannick Gioia,Crouttes-sur-Marne,FR,******* *******,*******,**,13,3
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Suliman Lescot,Paris,FR,******* *******,-,-,16,
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Fabrice Peyrat,VILLEURBANNE,FR,Agnes Palat,Paris,FR,17,2
+3261600,3261746,Advanced/All Star Strictly,Advanced All Star Strictly,OPEN_COUPLE,4585252,Prelims,False,LEADER,Herve Cabuzel,Bois Le Roi,FR,Marie Lephay,Arpajon,FR,17,2
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Blandine Iche,Montpellier,FR,Steven Smith,Sydney,AU,1,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Zhenya Dudukina,Москва,RU,Bastien Lehmann,Plaisance-du-Touch,FR,2,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Elodie Blessemaille,Lyon,FR,Julien Bec,Paris,FR,3,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Emma Muller,Toulouse,FR,Julien Bec,Paris,FR,4,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Charlene Tournier,Villeurbanne,FR,sebastien cadet,Fabrègues,FR,5,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Flore Berne,Laval,CA,Frederic Raffin-Caboisse,Lyon,FR,6,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Andreia Ghimis,Brussels,BE,Raphael Ettedgui,Paris,FR,7,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,******* *******,*******,**,Vincent Jacquemin,Lyon,FR,8,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,celine fournier,Montbrison,FR,Michael Ha,Paris,FR,9,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,******* *******,*******,**,Lee Bartholomew,Hastings,GB,10,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Anna Lewis,London,GB,Antoine Cantin,Lyon,FR,11,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577721,Finals,True,FOLLOWER,Kathrin Schallenberg,Muenster,DE,Joris Mourre,Mons,FR,12,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Laura Conforti-roussel,Montpellier,FR,Lee Bartholomew,Hastings,GB,13,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Noemie Bonnin,Paris,FR,Herve Cabuzel,Bois Le Roi,FR,14,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,jessie-anne azoulay,Saint-Renan,FR,Fabrice Peyrat,VILLEURBANNE,FR,15,3
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Camille Bontems,Ottawa,CA,Nir David,Nahariya,IL,15,3
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,******* *******,*******,**,Steven Smith,Sydney,AU,15,3
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Aurelie Prior,Saint-Maur-des-Fossés,FR,Paul Pronk,Heerhugowaard,NL,18,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Miranda Lam,Huizen,NL,Gerald Imbratta,Paris,FR,19,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Alexandra Branco,Lyon,FR,Quentin Berrahal,Paris,FR,20,2
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Llorca Emilie,Sucy-en-Brie,FR,Byron Brunerie,Lyon,FR,20,2
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Arantxa Lebon,Toulon,FR,Adrien Rondeaux,Paris,FR,22,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,******* *******,*******,**,******* *******,*******,**,23,
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Heloisa Vallerio,Boulogne-Billancourt,FR,Lucas Megevand,Annecy,FR,24,2
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Lydia Giannesini,Villejuif,FR,Nir David,Nahariya,IL,24,2
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Celine Lombard,PARIS,FR,Thomas Ragel,Paris,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Sophie Mott,Lille,FR,Daniil Sinev,Hannover,DE,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Julie Meliot,Paris,FR,Paul Burkner,Münster,DE,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Philippe Bonvin,Le Mont-Pèlerin,CH,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Mariska Visser,Hagestein,NL,Sebastien PALETTA,Vaux-le-Pénil,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,******* *******,*******,**,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Marie-Charlotte Burtin,Paris,FR,******* *******,*******,**,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Emilienne Lanne,PAU,FR,Alexandre Zaag,Paris,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,******* *******,*******,**,Philippe Bonvin,Le Mont-Pèlerin,CH,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Kelly Tiercelet,Conflans Sainte Honorine,FR,Adrien Rondeaux,Paris,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Sandra CONSTANT,Lyons,FR,Paul Pronk,Heerhugowaard,NL,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Sandra Alefsen,Zurich,CH,Albin Kauffmann,Paris,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,******* *******,-,-,Paul Burkner,Münster,DE,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Cecile March,Paris,FR,Alexandre Roy,Toulon,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Sian Kirkham,Wirral,GB,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Marie Lephay,Arpajon,FR,Vincent Bost,Lyon,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Anne Paris-Gazerian,Lyon,FR,Armand Buisson,Paris,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Sandrine Nelet,Ozoir-la-Ferrière,FR,jeremy levasseur,Toulouse,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,catherine berrier,Épinay-sur-Orge,FR,Aymery Saint-Loup,Saint-Loup,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Marine Le Dudal,Paris,FR,Sebastien PALETTA,Vaux-le-Pénil,FR,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Emmanuelle Hamon,Brest,FR,******* *******,*******,**,26,22
+3261600,3261748,All European,All European,RANDOM_COUPLE,4577722,Prelims,False,FOLLOWER,Valerie Freund,Paris,FR,Remi Carneiro,Prévessin Moens,FR,26,22

@@ -1,0 +1,168 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Dieter Baur,Rottenburg am Neckar,DE,Katrin Wittmann,-unspecified-,DE,1,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Yali Sela,Ramat Gan,IL,Kathrin Weber,-unspecified-,DE,2,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Otmar Kirchgaßner,-unspecified-,DE,Katharina Wernick,-unspecified-,DE,3,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Michael Bauer,Brisbane,AU,Jelena Beise,-unspecified-,DE,4,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Olaf Encke,N/A,AF,Christina Schiffmann,n/a,RU,5,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Janik Zeppenfeld,Wenden,DE,Anita Arlt,-unspecified-,DE,6,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Bernhard Dierolf,-unspecified-,DE,Maria Vida,-unspecified-,HU,7,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717114,Finals,True,LEADER,Rainer Reichenberger,-unspecified-,DE,Katarzyna Gierasimczuk,Kraków,PL,8,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,LEADER,Axel Karlsson,-unspecified-,SE,,,,9,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,LEADER,Mickael Lam,Paris,FR,,,,10,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,LEADER,Jan Umlauft,-unspecified-,DE,,,,11,2
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,LEADER,Marvin Kohler,-unspecified-,DE,,,,11,2
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Svenja Koop,Tübingen,DE,,,,9,2
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Lisa Boardman,Adelaide,AU,,,,9,2
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Tanja Baur,Rottenburg,DE,,,,11,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Jessica Heinold,-unspecified-,DE,,,,12,
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Dana Tomasino,"Henderson, Nevada",US,,,,13,4
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Petra Schein,n/a,DE,,,,13,4
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Susanna Englmeier,-unspecified-,DE,,,,13,4
+706520,708840,Newcomer Jack'n'Jill ,Jack & Jill Novice,RANDOM_PARTNER,717115,Prelims,False,FOLLOWER,Ulrike Nowak,Munich,DE,,,,13,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Cataldo De Simone,-unspecified-,DE,Eliana Abraham,Bonn,DE,1,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Alix-Anne TERNAMIAN,-unspecified-,FR,2,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Pavel Crha,Brno,CZ,Miia Elo,Uusikaupunki,FI,3,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,David Fichet,Lyon,FR,Anna Zvereva,"Amstelveen, NH",NL,4,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Patrick Jung,Düsseldorf,DE,Евгения Нижнева,Москва,RU,5,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Bili Arnaud,Nouméa,NC,elit shaked,Tel Aviv-Yafo,IL,6,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Gabor Singer,Budapest,HU,Anni Hellwagen,Hamburg,DE,7,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Andreas Wulf,-unspecified-,DE,Livia Biskupicova,Brno,CZ,8,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Petr Kobrle,-,CZ,Olga Krzeczek,Cracow,PL,9,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Amaury Bleuse,Salies-de-Béarn,FR,Monika Rozpedzik,Krakow,PL,10,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Balazs Szakacs,Budapest,HU,Krisztina Jokai,Budapest,HU,11,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717116,Finals,True,LEADER,Gergely Horvath,Budapest,HU,Minna Kumpukallio,Finland,AF,12,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Danail Dekov,Sofía,BG,,,,13,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,An Ta Hoang,-unspecified-,DE,,,,14,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Maik Schumann,Munich,DE,,,,15,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Igal Korb,Netanya,IL,,,,16,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Andreas Kasper,Ulm,DE,,,,16,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Fabrice Archer,Avrillé,FR,,,,16,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Tymur Porkuian,Zürich,CH,,,,16,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Florent D'halluin,Zürich,CH,,,,20,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Holger Bister,-unspecified-,DE,,,,20,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,kevin giles,-unspecified-,DE,,,,20,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,LEADER,Noah Antebi,Rishon LeZion,IL,,,,20,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Pamela Battanta,Bern,CH,,,,13,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Bianca Schoettler,Duesseldorf,DE,,,,14,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Julia Mildenberger,London,GB,,,,14,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Jula Palenga,Freiburg,DE,,,,14,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Libuse Skorpikova,-unspecified-,CZ,,,,14,4
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Celine Roy,Tours,FR,,,,18,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Ines Dorsing,Hamburg,DE,,,,19,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Celine Llosa,Bayonne,FR,,,,19,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Katell Proyart,Saint-Herblain,FR,,,,21,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Doris Bittermann,N/A,AF,,,,22,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,718297,Semis,False,FOLLOWER,Helena Bednarikova,-unspecified-,CZ,,,,22,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,LEADER,Lars Trebing,N/A,AF,,,,24,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,LEADER,David Jilly,Riga,HU,,,,25,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,LEADER,Pavel Stumpf,Praha,CZ,,,,25,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,LEADER,Vaarnan Drolia,Zurich,CH,,,,27,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,LEADER,Axel Tetzlaff,-unspecified-,DE,,,,28,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Stepanka Voldrichova,-unspecified-,CZ,,,,24,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Joanna Kozienska,-unspecified-,PL,,,,24,2
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Ami Karlsson,"Coburg, VIC",AU,,,,26,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Sabrina Wagner,-unspecified-,DE,,,,27,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Susann Ewald,München,DE,,,,28,
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Linda Handschuh,Dübendorf,CH,,,,29,5
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Magnon Jessica,-unspecified-,FR,,,,29,5
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Bettina Benkoczi,-unspecified-,HU,,,,29,5
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Elena Tretyak,Zurich,CH,,,,29,5
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Sabine Bouleux,Saint-Jean-le-Blanc,FR,,,,29,5
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Uta Scheidereiter,Meerbusch,DE,,,,34,3
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Camille Roi,Assé-le-Boisne,FR,,,,34,3
+706520,708841,Novice Jack'n'Jill,Jack & Jill Novice,RANDOM_PARTNER,717117,Prelims,False,FOLLOWER,Anja Giesen,Düsseldorf,DE,,,,34,3
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Jaszai Zoltan,Budapest,HU,Melanie Zeltner,-unspecified-,DE,1,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Carlo Testa,Nersingen,DE,Nastya Leonenko,Moscow,RU,2,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Florian Lemoine,Paris,FR,Gillian Kespohl,Bonn,DE,3,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Marcin Peczkowski,Wrocław,PL,Elodie Chapon,Villeurbanne,FR,4,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,BERTRAND SORIN,-unspecified-,FR,Andrea Partos,Pusztazámor,HU,5,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Guy Livneh,Tel Aviv,IL,Juliane Wogram,Hamburg,DE,6,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Zoltan Szkuban,-unspecified-,HU,Gina Rolike,Düsseldorf ,DE,7,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Laurent Terracol,Blois,FR,Екатерина Шафеева,Tallinn,EE,8,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Benoit Chartier,Clermont-Ferrand,FR,Veronika Dobiasova,Brno,CZ,9,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717118,Finals,True,LEADER,Mark Drew,hampshire,GB,Agnieszka Filipowicz,Krakow,PL,10,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Tomasz Koniarz,Krakow,PL,,,,11,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Marcus Geis,-unspecified-,DE,,,,11,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Guy Benron,Tel Aviv,IL,,,,13,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Julien Oliver,Mérignac,FR,,,,14,4
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Arnaud Thomas,Olivet,FR,,,,14,4
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Udi Eylat,Tel Aviv,IL,,,,14,4
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Marcin Skalski,Krakow,PL,,,,14,4
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,18,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Neil Mayes,Southampton ,GB,,,,18,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Egil Mannerheim,Stockholm,SE,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Daren Roeder,San Francisco,US,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Jonas Nicklas,Gothenburg,SE,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Salvino Kevin,Geneva,CH,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Alia McCutcheon,Vancouver,CA,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,LEADER,Randal Boyd,Brighton,GB,,,,20,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Ольга Рубан,Киев,UA,,,,11,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Алеся Ковалева,Poznań,PL,,,,11,2
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Erika Hernborg,Stockholm,SE,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Evgenia Itkina,Berlin,DE,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Meike Robinson,Kreuzlingen,CH,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Kaisa Salminen,Tuusula,FI,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Katarzyna Skalska,Kraków,PL,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Maria Podolskaia,Moscow,RU,,,,13,6
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Lauriane Fromonot,Toulouse,FR,,,,19,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Tuire Mast,Tampere,FI,,,,20,
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Tamara Schittli,Zürich,CH,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Katherine Hayden,Silver Spring,US,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Kalina Kwiatkowska,Warsaw,PL,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Tereza Jerabkova,Brno,CZ,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Katja Roß,-unspecified-,DE,,,,21,7
+706520,708842,Intermediate Jack'n'Jill,Intermediate Jack & Jill,RANDOM_PARTNER,717119,Prelims,False,FOLLOWER,Ayla Hotich,Adelaide,AU,,,,21,7
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Jakub Jakoubek,Brno,CZ,Eszter Moricz,Zurich,CH,1,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Thomas Bachmann,Munich,DE,Matilda Tuomela,Tyresö,SE,2,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,"Raine ""rake"" Salo",Sastamala,FI,Daria Komkina,Санкт-Петербург,RU,3,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Olga Malafeevskaya,"Moscow, Moscow",RU,4,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Karin Kakun,Tel Aviv,IL,5,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Julian Lange,Hamburg,DE,Camille Fumanal,Lyon,FR,6,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718290,Finals,True,LEADER,Piotr Lenart,Warsaw,PL,Ardena Gojani,Ås,NO,7,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,Marc Heldt,Düsseldorf,DE,,,,8,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,Joe Wang,Reading,GB,,,,9,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,David Clavilier,Clermont-Ferrand,FR,,,,10,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,11,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,Scott Mehlberg,Grand Rapids,US,,,,12,2
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,LEADER,Markus Mast,Tampere,FI,,,,12,2
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Hanna Tuominen,Parola,FI,,,,8,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Coralie Chastel,Lezoux,FR,,,,9,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Marta Nita,Warsaw,PL,,,,10,
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Annika Valimaa,Oulu,FI,,,,11,2
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Verena Guschal,Freiburg,DE,,,,11,2
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Anna Tukachinskaya,Chicago,US,,,,13,3
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,13,3
+706520,708843,Advanced / All Stars Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,718296,Prelims,False,FOLLOWER,Giulia Rusch,Düsseldorf,DE,,,,13,3
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Patrick Jung,Düsseldorf,DE,Anni Hellwagen,Hamburg,DE,1,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Pavel Crha,Brno,CZ,Livia Biskupicova,Brno,CZ,2,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,elit shaked,Tel Aviv-Yafo,IL,3,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Balazs Szakacs,Budapest,HU,Krisztina Jokai,Budapest,HU,4,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Petr Kobrle,-,CZ,Libuse Skorpikova,-unspecified-,CZ,5,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Bili Arnaud,Nouméa,NC,Sabine Bouleux,Saint-Jean-le-Blanc,FR,6,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Gergely Horvath,Budapest,HU,Olga Krzeczek,Cracow,PL,7,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Axel Karlsson,-unspecified-,SE,Ami Karlsson,"Coburg, VIC",AU,8,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Andreas Wulf,-unspecified-,DE,Ines Dorsing,Hamburg,DE,9,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Gabor Singer,Budapest,HU,Bettina Benkoczi,-unspecified-,HU,10,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Tymur Porkuian,Zürich,CH,Elena Tretyak,Zurich,CH,11,
+706520,708844,Novice Strictly Swing ,Novice Strictly Swing,OPEN_COUPLE,718291,Finals,True,LEADER,Janik Zeppenfeld,Wenden,DE,Katrin Wittmann,-unspecified-,DE,12,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Jakub Jakoubek,Brno,CZ,Eszter Moricz,Zurich,CH,1,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Piotr Lenart,Warsaw,PL,Marta Nita,Warsaw,PL,2,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Olga Malafeevskaya,"Moscow, Moscow",RU,3,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,"Raine ""rake"" Salo",Sastamala,FI,Daria Komkina,Санкт-Петербург,RU,4,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,David Clavilier,Clermont-Ferrand,FR,Elodie Chapon,Villeurbanne,FR,5,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Julian Lange,Hamburg,DE,Karin Kakun,Tel Aviv,IL,6,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Matilda Tuomela,Tyresö,SE,7,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Thomas Bachmann,Munich,DE,Verena Guschal,Freiburg,DE,8,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718292,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Katja Roß,-unspecified-,DE,9,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Guy Benron,Tel Aviv,IL,Camille Fumanal,Lyon,FR,10,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Carlo Testa,Nersingen,DE,Melanie Zeltner,-unspecified-,DE,11,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Markus Mast,Tampere,FI,Tuire Mast,Tampere,FI,12,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Guy Livneh,Tel Aviv,IL,Nastya Leonenko,Moscow,RU,13,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Mika Vakiparta,Helsinki,FI,Hanna Tuominen,Parola,FI,14,2
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Marcin Skalski,Krakow,PL,Tamara Schittli,Zürich,CH,14,2
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Jaszai Zoltan,Budapest,HU,Andrea Teszko,Budapest,HU,16,
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Zoltan Szkuban,-unspecified-,HU,Veronika Dobiasova,Brno,CZ,17,4
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Laurent Terracol,Blois,FR,Pen Dy,Frankfurt,DE,17,4
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Marcin Peczkowski,Wrocław,PL,Kalina Kwiatkowska,Warsaw,PL,17,4
+706520,708845,Open Strictly Swing ,Open Strictly Swing,OPEN_COUPLE,718298,Prelims,False,LEADER,Marcus Geis,-unspecified-,DE,Kaisa Salminen,Tuusula,FI,17,4

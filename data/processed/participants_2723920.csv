@@ -1,0 +1,265 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Mateusz Niwa,Cracow,PL,Nicole Gluszak,Krakow,PL,1,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Tomer Twena,Holon,IL,******* *******,*******,**,2,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Jakub Goral,Bogumiłowice,PL,******* *******,*******,**,3,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Jerzy Zambrowski,Warsaw,PL,Paulina Połchłopek,Kraków,PL,4,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Marcin Kowalczyk,Kraków,PL,Magdalena Szymanska,Warsaw,PL,5,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Maciej Bularz,Cracow,PL,Justyna Przystas,Kraków,PL,6,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Mateusz Filip Malicki,Krakow,PL,Jadwiga Tokarska,Wrocław,PL,7,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Bartek Fuchs,Krakow,PL,Vivien Heredi,Budapest,HU,8,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Jacek Stobiecki,Kraków,PL,Anna Grzesiakowska,Kraków,PL,9,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Michał Urbanek,Kraków,PL,Anna Charzynska,Gdynia,PL,10,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903620,Final,True,LEADER,Adam Trawin,Kraków,PL,Judyta Korombel,Krakow,PL,11,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Piotr Sikorski,-,PL,,,,12,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Krzysztof Maciak,Kraków,PL,,,,12,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Yuval Deutscher,Be'er Sheva,IL,,,,14,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Dan Ben-Israel,Gibton,IL,,,,14,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Paweł Stobiecki,Kraków,PL,,,,16,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Łukasz Werner,Warsaw ,PL,,,,16,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Istvan Kolossvary,Budapest,HU,,,,18,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,LEADER,Krzysiek Charzynski,Gdynia,PL,,,,18,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Hadar Shkolnik,Tel Aviv-Yafo,IL,,,,12,3
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Anna Suchanska,Kraków,PL,,,,12,3
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Maria Zuzga,Warsaw,PL,,,,12,3
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Ewa Sikorska,Kraków,PL,,,,15,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Katarzyna Cybulska,Kraków,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Kateryna Minakova,Kharkiv,UA,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Johanna Karhu,Kuopio,FI,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Judyta Walega,Cracow,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Barbara Kasprzyk,Kraków,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Noa Kollander,Tel Aviv-Yafo,IL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Dominika Glabala,Warsaw,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Maria Gromek,Krakow,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Dorota Stobiecka,Kraków,PL,,,,16,9
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Shira Hammer,Tel Aviv-Yafo,IL,,,,25,
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,Karina Bettin,Warsaw,PL,,,,26,2
+2723920,2723966,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,4916210,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Jacek Bosiacki,Wrocław,PL,Lauren Jones,Vienna,GB,1,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Michał Marszałkowski,Gdańsk,PL,Krystyna Pajerska,Kraków,PL,2,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Daniel Dervaderics,Budapest,HU,Annamaria Mezei,Budapest,HU,3,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Fran Vidal,A Abelleira,ES,Or Marx,Rehovot,IL,4,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Florian Hoehner,Düsseldorf,DE,Katarzyna Gierasimczuk,Kraków,PL,5,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Julia Szymura,Kraków,PL,Monika Rozpedzik,Krakow,PL,6,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Noah Antebi,Rishon LeZion,IL,Julie Ringstad Larsen,Stjørdal,NO,7,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,******* *******,*******,**,Sandy Worbis,Cologne,DE,8,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,******* *******,*******,**,AGNIESZKA PŁONKA,Warsaw,PL,9,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Piotr Konsek,Rybnik,PL,Paulina Gorlewska,Kraków,PL,10,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Piotr Kosycarz,Wadowice,PL,Estelle Capelo,Fribourg,CH,11,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Moritz Altendorfer,Vienna,AT,Anna Zalite,Riga,LV,12,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Yuval Fledel,Tel Aviv-Yafo,IL,Julia Sianto,Riga,LV,13,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,******* *******,*******,**,Dominika Kuligowska,Warsaw,PL,14,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903621,Final,True,LEADER,Marcell Baranyi,Budapest,HU,Mariia Chornous,Kyiv,UA,15,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Eva Karoly,Érd,HU,,,,16,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Juuso Latva-Kiskola,Helsinki,FI,,,,17,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Dawid Leszczynski,Kraków,PL,,,,18,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Matyas Brenner,Prague,CZ,,,,18,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Игорь Игнатьев,Kharkiv,UA,,,,18,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,******* *******,*******,**,,,,18,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Viktor Heisenberger,Budapest,HU,,,,22,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Yuval Yaary,Vienna,AT,,,,23,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Daniel Klein,Szczecin,PL,,,,24,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,******* *******,*******,**,,,,25,3
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Mark Abraham,Bromma,SE,,,,25,3
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Miroslav Paulik,Brno,CZ,,,,25,3
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Michał Alichniewicz,Gdańsk,PL,,,,28,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Piotr Janusz,Warsaw,PL,,,,29,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Grzegorz Walczak,-,PL,,,,30,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Ori Ziv,Tel-Aviv,IL,,,,31,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,LEADER,Avishay Lavie,Tel Aviv,IL,,,,31,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Anastasia Yeroshenko,Kyiv,UA,,,,16,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Veronika Glinsner,-,AT,,,,17,5
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Анна Гирнык,Киев,UA,,,,17,5
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Наталья Лякина,Минск,BY,,,,17,5
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,******* *******,*******,**,,,,17,5
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,******* *******,*******,**,,,,17,5
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Екатерина Октысюк,Минск,BY,,,,22,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Tana Abeni,Tel Aviv-Yafo,IL,,,,23,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Anna Kolczyk,Kraków,PL,,,,23,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Anna Bobowska,Warszawa,PL,,,,25,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Anna Buszta,Kraków,PL,,,,25,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Krisztina Szamos,-,HU,,,,27,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Beate Louise Bjerke,Hønefoss,NO,,,,27,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Agnieszka Koziełek,Kraków,PL,,,,29,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,******* *******,*******,**,,,,29,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Beata Tracz,Kraków,PL,,,,29,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903623,Semis,False,FOLLOWER,Stefanie Motzokan,Neusäß,DE,,,,29,4
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Henri Karvinen,Jyväskylä,FI,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Bartosz Jusik,Poznań,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Przemysław Adamowicz,Warszawa,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Adam Jaskiernik,Kraków,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Tadeusz Raczek,Kraków,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Григорий Коваль,Kyiv,UA,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Krzysztof Narloch,Kraków,PL,,,,39,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Piotr Rusek,Poznań,PL,,,,39,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Matan Ziv,Tel Aviv,IL,,,,41,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,******* *******,*******,**,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,******* *******,*******,**,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Zigmars Reklaitis,Riga,LV,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Bence Szilagyi,Budapest,HU,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Wojciech Hudziak,Kraków,PL,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Marin Vojkovic,Lille,FR,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Rafal Grzelak,Warszawa,PL,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Michał Grezel,Kraków,PL,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Michał Wysoczanski,Warszawa,PL,,,,42,9
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Rafał Cibor,Kraków,PL,,,,51,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Teemu Kankaanpaa,Hämeenlinna,FI,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Алексей Охрименко,Киев,UA,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Bartłomiej Szczesniak,Wrocław,PL,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Oleksandr Slotiuk,Kyiv,UA,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Wojciech Skibinski,-,PL,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Robert Przygoda,"Warsaw, Masovian Voivodeship",PL,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Remy FLIPO,Annecy,FR,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Андрей Недельчев,Киев,UA,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Shachar Dascalu,Ra'anana,IL,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Christian Strahl,Hamburg,DE,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,LEADER,Norbert Nemeth,Budapest,HU,,,,52,11
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Renata Linka,Warsaw,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Hila Kojokaro,Tel Aviv,IL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Bogumiła Galinska,Szczecin,PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Katarzyna Stepek,"Warsaw, Masovian Voivodeship",PL,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Eva Panzl,Berlin,DE,,,,33,6
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Paulina Gawin,Wrocław,PL,,,,39,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Hadas Shamir,Tel Aviv,IL,,,,40,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Valentine Posth,CUGNAUX,FR,,,,41,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,******* *******,*******,**,,,,41,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Dora Szkuban,Budapest,HU,,,,43,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Anna Igielska,"Kraków, Lesser Poland Voivodeship",PL,,,,43,2
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Zuzanna Iwulska,Krakow,PL,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Emilia Reitamo,Helsinki,FI,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Daria Klimovitskaya,Tel Aviv-Yafo,IL,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Nora Csoke,Budapest,HU,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Silvie Brennerova,Prague,CZ,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Aleona Siehan,Киев,UA,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Magdalena Idec,Kraków,PL,,,,45,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Urszula Kaminska,Wrocław,PL,,,,52,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Cristina Sinn,Bolzano,IT,,,,53,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Alicja Stankiewicz,Wrocław,PL,,,,54,
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Katarzyna Giera,-,PL,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Kamila Oczkowska-Luczkos,Krakow,PL,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Sally Fullwood,Okehampton,GB,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Paola Lovati,ITALIA,IT,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Anna Ratajczak,Poznań,PL,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Anna Anishchenko,Kyiv,UA,,,,55,7
+2723920,2723964,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,4903622,Prelims,False,FOLLOWER,Janka Melicherova,-,SK,,,,55,7
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Alexandr Sibirsky,Berlin,DE,Miri Zilka,Brighton,GB,1,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Michael Boska,Vienna,AT,Svetlana Sukhushina,Kiev,UA,2,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Andrey Kopylov,Киев,UA,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,3,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Alon Samuel,Tel Aviv,IL,Timea Gombos,Pomáz,HU,4,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Emil Zetterstrom,Stugun,SE,Kathrin Schallenberg,Muenster,DE,5,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Rafał Skiba,Kraków,PL,Melisandre Caure,Caen,FR,6,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Pavel Crha,Brno,CZ,Brigitta Keller,Budapest,HU,7,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Konrad Kras,Kraków,PL,Paulina Gorka,Kraków,PL,8,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Adrien Sulpice,Zürich,CH,Joanna Ptak,Kraków,PL,9,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Denis Dobriakov,Kiev,UA,Mariya Kopylova,Kiev,UA,10,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Krzysztof Pietrzela,Gdansk,PL,Adrianna Dobosz,Cracow,PL,11,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Andreas Kasper,Ulm,DE,Hilma Kiuru,Helsinki,FI,12,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Francesco Ciavolino,Genova,IT,Olga Krzeczek,Cracow,PL,13,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Linards Goldsteins,Riga,LV,Ann Samoilenko,Hamburg,DE,14,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903624,Final,True,LEADER,Stas Yasinov,Tel Aviv,IL,Anna Niedzialek,Warsaw,PL,15,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Thomas Jouanny,Turku,FI,,,,16,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Graham Nimmo,Motherwell,GB,,,,16,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Franz Magen,Bonn ,DE,,,,18,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Jakub Szwiec,Kraków,PL,,,,19,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Lauri Laitinen,Espoo,FI,,,,20,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Konrad Kuligowski,Warsaw,PL,,,,20,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Marcus Geis,Düsseldorf,DE,,,,22,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Udi Eylat,Tel Aviv,IL,,,,22,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,simone macis,Gènova,IT,,,,24,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Grzegorz Bielecki,Kraków,PL,,,,25,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Randal Boyd,Brighton,GB,,,,26,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,LEADER,Sebastian Poell,Vienna,AT,,,,26,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Laura Diaz,Paris,FR,,,,16,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Annalisa Scarale,Milan,IT,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Michal Avraham,Givatayim,IL,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Susanne Kasper,Urdorf,CH,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Hanna Vammeljoki,Helsinki,FI,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Kathleen Salmi,vienne,AT,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Evija Goldsteine,Riga,LV,,,,17,6
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Krisztina Kukucska,Budapest,HU,,,,23,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Ida Israelsson,Stockholm,SE,,,,24,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Natasha Dobryakova,Киев,UA,,,,24,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Sonia Terribile,Genoa,IT,,,,26,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4920210,Semis,False,FOLLOWER,Livia Crhova,Brno,CZ,,,,27,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,******* *******,*******,**,,,,28,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Gabor Singer,Budapest,HU,,,,29,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Mikael Molsa,Helsinki,FI,,,,29,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Youcef Bettam,Aberdeen,GB,,,,31,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Kenneth Sætereng,Tønsberg,NO,,,,31,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,,,,31,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Robin Lysaker,Oslo,NO,,,,31,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,George Sherwood,Tel Aviv-Yafo,IL,,,,31,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,36,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Jacek Chmiel,Kraków,PL,,,,37,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Tal Dim,Ramat Hasharon ,IL,,,,38,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,LEADER,Olivier Raynal,Toulouse,FR,,,,38,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Joanna Kozienska,Kraków,PL,,,,28,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Martina Jedlickova,Prague,CZ,,,,28,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Izabela Szewczyk,Krakow,PL,,,,30,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Joanna Bujak-Pietrzela,Gdansk,PL,,,,31,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Tee Karweni,Uxbridge,GB,,,,32,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Hanna Kiminki,-,FI,,,,33,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Wiktoria Weimert,Stuttgart,DE,,,,33,2
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Claudia Beyer,Norrahammar,SE,,,,35,
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Krisztina Jokai,Budapest,HU,,,,36,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Gabriele Gorlich,Vienna,AT,,,,36,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Limor Sztern,Tel Aviv,IL,,,,36,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Hanna-Kaisa Hietajarvi,Salo,FI,,,,36,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Simone Lafos,Weinfelden ,CH,,,,36,5
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,41,3
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,Sarah Hollywood,Stirling,GB,,,,41,3
+2723920,2723965,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,4903625,Prelims,False,FOLLOWER,******* *******,*******,**,,,,41,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Attila Kobori,Vienna,AT,Hadas Rozanka,hod hasharon,IL,1,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Nikodem Karbowy,Łódź,PL,Andrea Partos,Pusztazámor,HU,2,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Markus Scherer,Cologne,DE,Raisa Khismatullina,Москва,RU,3,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Damian Gruszczynski,Wrocław,PL,Mia Pastor,Stamford,US,4,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Christopher Piffel,Vienna,AT,Martine Fjeldstad Sætereng,Tønsberg,NO,5,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Wayne Powell,Oxford,GB,Irina Popovichenko,Moscow,RU,6,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Clement Turpain,Berlin,DE,Lee Hoory,Tel Aviv,IL,7,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Sebastian Mielnicki,Warsaw,PL,Tamara Schittli,Zürich,CH,8,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Gyuri Dorko,Zurich,CH,Kalina Kwiatkowska,Warsaw,PL,9,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Viktor Miskolczy,Budapest,HU,Ольга Рубан,Киев,UA,10,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,Zsolt Vajda,Pomáz,HU,Agnieszka Filipowicz,Krakow,PL,11,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903626,Final,True,LEADER,James Bartlett,Birmingham,GB,Elena Logashina,Saint Petersburg,RU,12,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,,,,13,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Christian Kaller,Berlin,DE,,,,14,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Tomasz Koniarz,Krakow,PL,,,,15,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Ivan Katrunov,-,UA,,,,15,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Hannu-Pekka Schukov,Turku,FI,,,,17,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Andreas Danielsson,Jönköping,SE,,,,17,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Mark Miller,Aberdeen,GB,,,,19,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,David Perez,Cugnaux,FR,,,,19,2
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Guy Livneh,Tel Aviv,IL,,,,21,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Michael Milgrom,NY,US,,,,22,4
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Shachar Sapir,Ramat Ishay,IL,,,,22,4
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Zoltan Szkuban,Budapest,HU,,,,22,4
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,LEADER,Matt Mickle,Amsterdam,NL,,,,22,4
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Hanna Tuominen,Parola,FI,,,,13,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,******* *******,*******,**,,,,14,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Florence Déhais,Zürich,CH,,,,15,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,15,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Sanna Myllymaki,Helsinki,FI,,,,15,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Anna Gruszczynska,Wrocław,PL,,,,18,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Vanessa Slaski,Augsburg,DE,,,,19,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Aleksandra Grylak-Mielnicka,Warsaw,PL,,,,20,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Dominika Zołotarew,Łódź,PL,,,,21,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Sue Lambell,Uxbridge,GB,,,,22,
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Anni Hellwagen,Hamburg,DE,,,,23,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Eveline Lauchenauer,Lanzenneunforn,CH,,,,23,3
+2723920,2723962,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,4903627,Prelims,False,FOLLOWER,Lihi Milgrom,Even Yehuda,IL,,,,23,3
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Jaszai Zoltan,Budapest,HU,Ольга Хван,Colorado,US,1,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Philipp Wolff,Freiburg,DE,Matilda Tuomela,Tyresö,SE,2,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Laszlo Tarkanyi,Budapest,HU,Inga Kurcisa,Riga,LV,3,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Stella Maria Schletterer,Vienna,AT,4,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Kevin Town,England,GB,Marina Korzun,Minsk,BY,5,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4903628,Final,True,LEADER,Miquel Menendez,Perafort,ES,Ekaterina Wolff,Freiburg,DE,6,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,LEADER,Sylvain Pele,Paris,FR,,,,7,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,,,,8,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,LEADER,Sergey Khakhlev,Москва,RU,,,,9,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,LEADER,Joe Wang,Reading,GB,,,,10,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Hanna Ojanaho,Turku,FI,,,,7,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Agnieszka Dzierwa,Gdańsk,PL,,,,8,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Annika Valimaa,Oulu,FI,,,,9,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Aggie Town,London,GB,,,,10,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Wenche Malene Bjerke,Oslo,NO,,,,11,
+2723920,2723963,All-Star JnJ,All Star Jack & Jill,RANDOM_PARTNER,4916211,Prelims,False,FOLLOWER,Paloma Ponce,Budapest,HU,,,,12,

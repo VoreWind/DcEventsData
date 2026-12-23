@@ -1,0 +1,137 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,******* *******,*******,**,Diana Jenkins,Brisbane,AU,1,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Wayman Toa,"Brisbane, Queensland ",AU,Nicole Liu,Sydney,AU,2,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Shea Irwin,Gold Coast,AU,Emma Caddy,Perth,AU,3,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Lauro Flores,NSW,AU,Liz Maleevsky,Brisbane,AU,4,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Deepak Ramesh,Auckland,NZ,******* *******,*******,**,5,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Tony Cheng,,,Elin Nilsson,Umeå,SE,6,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Jane Streeter,"Rosny, TAS",AU,Frances Ferguson,Auckland,NZ,7,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Alysander Stanley,Victoria,AU,Ruth Byrnes,Brisbane,AU,8,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Desley Brimblecombe,Brisbane,AU,9,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,David Gleeson,Brisbane,AU,******* *******,*******,**,10,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Alan Moody,,,Melissa Sands,Brisbane,AU,11,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162290,Finals,True,LEADER,Thibaut Gery,Sydney,AU,Danielle Chojnacki,Brisbane,AU,12,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,David Maynard,Gold Coast,AU,,,,13,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Josiah Schwartfeger,Wellington,NZ,,,,14,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Paul Denniss,Perth,AU,,,,15,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Joshua Mann,Brisbane,AU,,,,16,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Tama Mitchell,Auckland,NZ,,,,17,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Trevor Raines,Adelaide,AU,,,,18,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,Gerard Aligheri,Gold Coast,AU,,,,19,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,LEADER,mario vlasic,Cannonvale,AU,,,,19,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Marika Osmotherly,Newcastle,AU,,,,13,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,13,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Natasha Johnstone,Brisbane,AU,,,,15,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,******* *******,*******,**,,,,16,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Anna Koczanadon,Madison,US,,,,17,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Bec Weaver,Brisbane,AU,,,,17,2
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Debora Ashcroft,"Canberra, ACT",AU,,,,19,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Catherine McDowall,Brisbane,AU,,,,20,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Charlotte Marbus,Riverwood,AU,,,,21,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,******* *******,*******,**,,,,22,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Karin Nilsson Helander,Sydney,AU,,,,23,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Rachel Van Der Zee,Perth,AU,,,,24,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Daynia Tupou,Sydney,AU,,,,25,
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Carinna Alighieri,Gold Coast,AU,,,,26,4
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Joanne Vlasic,Airlie Beach - Cannonvale,AU,,,,26,4
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Åsa Dargren,VÄLLINGBY,SE,,,,26,4
+4029720,4029822,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,6162291,Prelims,False,FOLLOWER,Mohini Eswaran,NSW,AU,,,,26,4
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Tom Swarbrick,Christchurch,NZ,Georgina Craft,Brisbane,AU,1,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Anh Kiet Nguyen,Sydney,AU,Ayla Hotich,Adelaide,AU,2,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Beth Andrews,Christchurch,NZ,3,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Caitlin Solomon,Christchurch,NZ,4,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Dan Andrews,Christchurch ,NZ,Tanya Turner,Brisbane,AU,5,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Robert Veale,Auckland,NZ,Michelle Ye,"Sydney, NSW",AU,6,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Frank Jiang,San Francisco,US,Jamie Lach,Seoul,KR,7,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Emily Richardson,Auckland,NZ,8,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162292,Finals,True,LEADER,Antony Hamer,Auckland,NZ,Charlotte Forster,Auckland,NZ,9,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Rhys Fallavollita,Newcastle,AU,,,,10,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Joshua Maynard,Brisbane,AU,,,,11,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,James Patrick,Perth,AU,,,,11,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Moe Aung,Perth,AU,,,,13,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,,,,14,3
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Damon Manning,Wellington,NZ,,,,14,3
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Farhad Mahmoudi,QLD,AU,,,,14,3
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,AC Chi,Auckland,NZ,,,,17,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Jure Lucic,Sydney,AU,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,John Squibb,Perth,AU,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Peter Fuller,Auckland,NZ,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Anthony Schembri,Sydney,AU,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Tristan Lewis,Brisbane,AU,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Petre Raynov,Auckland,NZ,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,LEADER,Ben York,Dallas,US,,,,18,8
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Brianna Want,Gold Coast,AU,,,,10,
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Tracey Neate,"Sydney, NSW",AU,,,,11,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Kylie Roots,Brisbane,AU,,,,11,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Courtney Roper,Brisbane,AU,,,,13,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Krystal Murphy,Sydney,AU,,,,13,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Alice Finch,Christchurch,NZ,,,,15,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Emma Keating,Gold Coast,AU,,,,15,2
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Karen Starr,Perth,AU,,,,17,4
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Rebecca Hammett,Newcastle,AU,,,,17,4
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Lidia Lucic,Sydney,AU,,,,17,4
+4029720,4029821,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,6162293,Prelims,False,FOLLOWER,Nikkela Jorritsma,Elermore Vale,AU,,,,17,4
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Mackenzie Sharp,Brisbane,AU,Madeleine Skinner,Brisbane,AU,1,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Zachary Skinner,Brisbane,AU,Kylie Fisher,"Gold Coast, QLD",AU,2,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,William Wu,Sydney,AU,Nicole Rebic,"Sydney, NSW",AU,3,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Anthony Truong,Sydney,AU,Raushaniya Maksudova,Brisbane,AU,4,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Amanda Truong,Sydney,AU,5,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Polina Radchenko,Brisbane,AU,6,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162294,Finals,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Samantha Pugmire,Auckland,NZ,7,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162295,Prelims,False,LEADER,Peter Koczanadon,Madison,US,,,,8,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162295,Prelims,False,LEADER,Chris Pugmire,albany,NZ,,,,9,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162295,Prelims,False,FOLLOWER,Lucilla Ronai,"Melbourne, VIC",AU,,,,8,
+4029720,4029824,WSDC Advanced/All-Star Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,6162295,Prelims,False,FOLLOWER,Kimberley Patrick,Perth,AU,,,,9,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Zachary Skinner,Brisbane,AU,Jamie Lach,Seoul,KR,1,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Brad Whelan,Gold Coast,AU,Beth Andrews,Christchurch,NZ,2,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Peter Fuller,Auckland,NZ,Madeleine Skinner,Brisbane,AU,3,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Elin Nilsson,Umeå,SE,4,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Tom Swarbrick,Christchurch,NZ,Tanya Turner,Brisbane,AU,5,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Rebecca Hammett,Newcastle,AU,6,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Lucilla Ronai,"Melbourne, VIC",AU,7,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Wayman Toa,"Brisbane, Queensland ",AU,Kylie Roots,Brisbane,AU,8,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Melissa Sands,Brisbane,AU,9,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Rhys Fallavollita,Newcastle,AU,Nicole Liu,Sydney,AU,10,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Dan Andrews,Christchurch ,NZ,Lidia Lucic,Sydney,AU,11,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Chris Pugmire,albany,NZ,Liz Maleevsky,Brisbane,AU,12,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Damon Manning,Wellington,NZ,Paula Squibb,Perth,AU,13,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,Scott Clausen,Auckland,NZ,Emma Caddy,Perth,AU,14,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162296,Finals,True,LEADER,James Patrick,Perth,AU,Anna Koczanadon,Madison,US,15,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Anthony Truong,Sydney,AU,******* *******,*******,**,16,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Peter Koczanadon,Madison,US,Krystal Murphy,Sydney,AU,16,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Antony Hamer,Auckland,NZ,Karen Starr,Perth,AU,18,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Mackenzie Sharp,Brisbane,AU,Daynia Tupou,Sydney,AU,19,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,AC Chi,Auckland,NZ,Carinna Alighieri,Gold Coast,AU,20,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Tama Mitchell,Auckland,NZ,Amanda Truong,Sydney,AU,21,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Farhad Mahmoudi,QLD,AU,Kimberley Patrick,Perth,AU,22,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Trevor Raines,Adelaide,AU,Samantha Pugmire,Auckland,NZ,23,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Nikkela Jorritsma,Elermore Vale,AU,23,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Anh Kiet Nguyen,Sydney,AU,Emily Richardson,Auckland,NZ,25,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Frank Jiang,San Francisco,US,Rachel Van Der Zee,Perth,AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Petre Raynov,Auckland,NZ,Sharon Bradshaw,Brisbane,AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Heidi Dezell,Sintra,PT,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Adrian Doczy,TORONTO,AU,Tracey Neate,"Sydney, NSW",AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Lauro Flores,NSW,AU,Brianna Want,Gold Coast,AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Desley Brimblecombe,Brisbane,AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Ben York,Dallas,US,Mohini Eswaran,NSW,AU,26,7
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Joshua Mann,Brisbane,AU,Nicole Rebic,"Sydney, NSW",AU,33,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Moe Aung,Perth,AU,Bec Weaver,Brisbane,AU,33,2
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Gerard Aligheri,Gold Coast,AU,Caitlin Solomon,Christchurch,NZ,35,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,******* *******,*******,**,Ayla Hotich,Adelaide,AU,36,
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Alan Moody,,,Ruth Byrnes,Brisbane,AU,37,4
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Deepak Ramesh,Auckland,NZ,Catherine McDowall,Brisbane,AU,37,4
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,Josiah Schwartfeger,Wellington,NZ,Danielle Chojnacki,Brisbane,AU,37,4
+4029720,4029823,All-International Jack-N-Jill,All International Jack & Jill,RANDOM_COUPLE,6162297,Prelims,False,LEADER,John Squibb,Perth,AU,Alice Finch,Christchurch,NZ,37,4
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Tanya Turner,Brisbane,AU,1,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Charles Pizzato,Brisbane,AU,Kylie Roots,Brisbane,AU,2,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Adrian Doczy,TORONTO,AU,Rebecca Hammett,Newcastle,AU,3,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Chris Pugmire,albany,NZ,Melissa Sands,Brisbane,AU,4,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Alan Moody,,,Emma Caddy,Perth,AU,5,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Jure Lucic,Sydney,AU,Lidia Lucic,Sydney,AU,6,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Rachel Van Der Zee,Perth,AU,7,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,******* *******,*******,**,Danielle Chojnacki,Brisbane,AU,8,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Peter Fuller,Auckland,NZ,Natasha Johnstone,Brisbane,AU,9,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,10,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Trevor Raines,Adelaide,AU,Ruth Byrnes,Brisbane,AU,11,
+4029720,4029820,Sophisticated Strictly Swing,Sophisticated Strictly Swing,OPEN_COUPLE,6162298,Finals,True,LEADER,Gerard Aligheri,Gold Coast,AU,Carinna Alighieri,Gold Coast,AU,12,

@@ -1,0 +1,85 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,James Berghan,Dunedin,NZ,Samantha Pugmire,Auckland,NZ,1,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Michael Li,Auckland,NZ,Jillian Bright,Auckland,NZ,2,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,James Steel,Christchurch,NZ,Raushaniya Maksudova,Brisbane,AU,3,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Robert Veale,Auckland,NZ,Mikaela Lewis,Waterloo,CA,4,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Alan Yeung,Christchurch,NZ,Victoria Young,Dubai,AE,5,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Russell Wescombe,Adelaide,AU,Holly Rabone,Taupo,NZ,6,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Andrew Boldero,Hamilton,NZ,Nicki Baughman,Christchurch,NZ,7,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Patrick Richards,Christchurch,NZ,Courtenay Brown,"Christchurch, Canterbury",NZ,8,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Jeremy Wilson,Auckland,NZ,Beth Andrews,Christchurch,NZ,9,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,716690,Finals,True,LEADER,Peter Fuller,Auckland,NZ,Caitlin Solomon,Christchurch,NZ,10,
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Antony Hamer,Auckland,NZ,,,,11,3
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,,,,11,3
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Scott Clausen,Auckland,NZ,,,,11,3
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Steven Carr,Auckland,NZ,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Josh Ward,Dunedin,NZ,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Yuvesh Sharma,"Templestowe, VIC",AU,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Sujit Menon,Brisbane City,AU,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Phill Miles,Hamilton,NZ,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Guido von Mulert,Wellington,NZ,,,,14,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Jack Pivac,Dunedin,NZ,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Euan Brouwers,Auckland,NZ,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,John Freeman,Tauranga,NZ,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Olaf Eskildsen,Auckland,NZ,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Vishal Shahdadpuri Aswani,-unspecified-,ES,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,LEADER,Dan Andrews,Christchurch ,NZ,,,,20,6
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Nikita Brown,Auckland,NZ,,,,11,2
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Sibylle Van Hove,Auckland,NZ,,,,11,2
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Hannah Burgess,Christchurch,NZ,,,,13,4
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Sarah Gilmour,Brisbane,NZ,,,,13,4
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Eva Mclaren,Berlin,DE,,,,13,4
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Jane Alderman,Adelaide,AU,,,,13,4
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Anita Fenton,Christchurch,NZ,,,,17,2
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Kate Ilsley,Wellington,NZ,,,,17,2
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Mohini Eswaran,NSW,AU,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Tina Cameron,"Cambridge, Waikato",NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Claudia Laqua,Cambridge,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Niccy Fraser,Auckland,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Alissa Thompson,"North Lakes, QLD",AU,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Sally Van Der Hulst,Christchurch,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Payal Ramritu,Wellington,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Gloria Wong,Auckland,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Amy Whitfield,"Auckland, Auckland",NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,******* *******,*******,**,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Pip Winchcombe,North Shore City,NZ,,,,19,12
+701810,701850,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,750710,Prelim,False,FOLLOWER,Dawn Hanley,Weston-super-Mare,GB,,,,19,12
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Chris Pugmire,albany,NZ,Elizabeth Fox,Auckland,NZ,1,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Lukas Van Der Merwe,Queensland,AU,Cara Kwan,Auckland,NZ,2,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Michael Poh,Auckland,NZ,Zoe Klomp,Christchurch,NZ,3,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Andrew Mullan,Auckland,NZ,Claire Casucci,Adelaide,AU,4,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Kate Herdman,Christchurch,NZ,5,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,716691,Finals,True,LEADER,Nick Law,Melbourne,AU,Mandi Stanton,Christchurch,NZ,6,
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754908,Prelim,False,LEADER,Kevin Lawrence,Adelaide,AU,,,,7,5
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754908,Prelim,False,LEADER,Ian Manson,Wellington,NZ,,,,7,5
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754908,Prelim,False,LEADER,AC Chi,Auckland,NZ,,,,7,5
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754908,Prelim,False,LEADER,Arthur Wang,Auckland,NZ,,,,7,5
+701810,701851,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,754908,Prelim,False,LEADER,Jordan Fox,London,GB,,,,7,5
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Andrew Boldero,Hamilton,NZ,Samantha Pugmire,Auckland,NZ,1,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,James Steel,Christchurch,NZ,Courtenay Brown,"Christchurch, Canterbury",NZ,2,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Robert Veale,Auckland,NZ,Nikita Brown,Auckland,NZ,3,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Alan Yeung,Christchurch,NZ,Hannah Burgess,Christchurch,NZ,4,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Scott Clausen,Auckland,NZ,Mikaela Lewis,Waterloo,CA,5,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Patrick Richards,Christchurch,NZ,Nicki Baughman,Christchurch,NZ,6,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Russell Wescombe,Adelaide,AU,Jane Alderman,Adelaide,AU,7,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Jeremy Wilson,Auckland,NZ,Anita Fenton,Christchurch,NZ,8,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,716693,Finals,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Sarah Gilmour,Brisbane,NZ,9,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Jack Pivac,Dunedin,NZ,Jillian Bright,Auckland,NZ,10,2
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Michael Li,Auckland,NZ,Eva Mclaren,Berlin,DE,10,2
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Antony Hamer,Auckland,NZ,Victoria Young,Dubai,AE,12,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Steven Carr,Auckland,NZ,Amy Whitfield,"Auckland, Auckland",NZ,13,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Sujit Menon,Brisbane City,AU,Mohini Eswaran,NSW,AU,14,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Phill Miles,Hamilton,NZ,Claudia Laqua,Cambridge,NZ,15,
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Guido von Mulert,Wellington,NZ,Gloria Wong,Auckland,NZ,16,5
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Peter Fuller,Auckland,NZ,Pip Winchcombe,North Shore City,NZ,16,5
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Vishal Shahdadpuri Aswani,-unspecified-,ES,Sibylle Van Hove,Auckland,NZ,16,5
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,John Freeman,Tauranga,NZ,Tina Cameron,"Cambridge, Waikato",NZ,16,5
+701810,701854,Strictly Swing - Novice ,Novice Strictly Swing,OPEN_COUPLE,754909,Prelim,False,LEADER,Josh Ward,Dunedin,NZ,Payal Ramritu,Wellington,NZ,16,5
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Chris Pugmire,albany,NZ,Cara Kwan,Auckland,NZ,1,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Jordan Fox,London,GB,Elizabeth Fox,Auckland,NZ,2,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Caitlin Solomon,Christchurch,NZ,3,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,AC Chi,Auckland,NZ,Holly Rabone,Taupo,NZ,4,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,James Berghan,Dunedin,NZ,Kate Herdman,Christchurch,NZ,5,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Lukas Van Der Merwe,Queensland,AU,Raushaniya Maksudova,Brisbane,AU,6,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Michael Poh,Auckland,NZ,Mandi Stanton,Christchurch,NZ,7,
+701810,715341,Strictly Swing - Intermediate,Intermediate Strictly Swing,OPEN_COUPLE,716694,Finals,True,LEADER,Nick Law,Melbourne,AU,Claire Casucci,Adelaide,AU,8,

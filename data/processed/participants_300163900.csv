@@ -1,0 +1,207 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Rebecca Fox,"Melbourne, VIC",AU,Briahne Holland,"Gold Coast, QLD",AU,1,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Aurora Harmathy,"Melbourne, VIC",AU,Li Ern Mah,"Melbourne, VIC",AU,2,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Benoiy Varghese,"Bentleigh East, VIC",AU,Kevin Formosa,"Mentone, VIC",AU,3,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,4,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Eliza Sprey,"Adelaide Airport, SA",AU,Kelly Sharrad,"Noarlunga Downs, SA",AU,5,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,******* *******,*******,**,Mia Mah,"Melbourne, VIC",AU,6,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Francis Batilo,"Melbourne, VIC",AU,Dylan Horn,"Greenhill, SA",AU,7,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769331,Jack & Jill Newcomer Final,True,LEADER,Alistair Wheatland,"Adelaide, SA",AU,******* *******,*******,**,8,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769335,Jack & Jill Newcomer Prelim,False,LEADER,******* *******,*******,**,,,,9,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769335,Jack & Jill Newcomer Prelim,False,LEADER,Dave Hill,"Healesville, VIC",AU,,,,10,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769335,Jack & Jill Newcomer Prelim,False,LEADER,******* *******,*******,**,,,,11,
+300163900,300163363,J&J Newcomer Division,Jack & Jill Novice,RANDOM_PARTNER,300769335,Jack & Jill Newcomer Prelim,False,FOLLOWER,Talie Van Groeningen,"Bayswater, VIC",AU,,,,9,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Kieran McGrath,Victoria,AU,Isabel Lembke,"Freiburg im Breisgau, BW",DE,1,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Dominic Van Groeningen,Melbourne,AU,Lara Arden,"Brisbane City, QLD",AU,2,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Chia Wei Goh,Singapore,SG,******* *******,*******,**,3,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Shaun Connor,Melbourne,AU,******* *******,*******,**,4,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Tegan Tisma,Melbourne,AU,Judita Vainauskaite,Vilnius,LT,5,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Andrew Lewis,Victor,AU,Mildred Wong,Melbourne,AU,6,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Glen Mangan,"Central Coast, NSW",AU,Alberto GeiWen,Taipei City,TW,7,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Zoe Boling,"Adelaide, SA",AU,******* *******,*******,**,8,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Chantelle Elson,Brisbane,AU,Aurora Harmathy,"Melbourne, VIC",AU,9,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Allan Pieroz,"Canberra, ACT",AU,Charlotte Marbus,Riverwood,AU,10,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Danielle Chojnacki,Brisbane,AU,Tegan Marshall,Adelaide,AU,11,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769441,Jack & Jill Novice Final,True,LEADER,Kevin Formosa,"Mentone, VIC",AU,******* *******,*******,**,12,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Tom Watson,Melbourne,AU,,,,13,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Matt Nolan,"Longford, VIC",AU,,,,13,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Gabriel Bizcarra,Sydney,AU,,,,15,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,******* *******,*******,**,,,,16,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Melissa Thomas,"Melbourne, VIC",AU,,,,17,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Dylan Horn,"Greenhill, SA",AU,,,,17,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,Justine Maclean,Melbourne,AU,,,,19,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,LEADER,******* *******,*******,**,,,,20,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Julia Vu,Melbourne,AU,,,,13,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Tegan Lowe,Sydney,AU,,,,13,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Kellie Gordon,Canberra,AU,,,,13,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Julia Fowler,Melbourne,AU,,,,16,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Shae Sawley,"Adelaide, SA",AU,,,,17,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Victoria Richardson,Perth,AU,,,,18,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Robert Buehrig,Brisbane,AU,,,,19,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769273,Jack & Jill Novice Semi,False,FOLLOWER,Marika Osmotherly,Newcastle,AU,,,,20,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Victor Dechnicz,"Newcastle, NSW",AU,,,,21,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Alysander Stanley,Victoria,AU,,,,22,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Benjamin Seyer,Melbourne,AU,,,,23,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Shaun Jansz,"Seaford, VIC",AU,,,,24,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Moses Mkusa,Melbourne,AU,,,,24,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Caleb Therkildsen,Melbourne,AU,,,,26,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,******* *******,*******,**,,,,27,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Luke Marshall,"Macclesfield, SA",AU,,,,28,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Lina CHENE,Faa'a,PF,,,,28,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,******* *******,*******,**,,,,28,3
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,LEADER,Paul Denniss,Perth,AU,,,,31,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Jei Li'Rann,Melbourne,AU,,,,21,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Rebecca Stanning,Melbourne,AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Rebecca Fox,"Melbourne, VIC",AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Eliza Sprey,"Adelaide Airport, SA",AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Neil Ashford,Brisbane,AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Cindy Sims,"Kensington, NSW",AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Jaffa -,"Brisbane, QLD",AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Kristal Clements,Perth,AU,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,22,10
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Hadas Balbin,Brighton,AU,,,,32,
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Tristan Lewis,Brisbane,AU,,,,33,5
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Ruth Sedunary,"Christies Beach, SA",AU,,,,33,5
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Rita D'agostini,"Adelaide, SA",AU,,,,33,5
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Kim Morton,Victoria,AU,,,,33,5
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,33,5
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Annuskha Dunstan,Auckland,NZ,,,,38,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,38,2
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Roberta Welling,Auckland,NZ,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Dorothy Hatch,"Swanbourne, WA",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Trish Wells,"Perth, Western Australia",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Melissa Henderson,Bomaderry,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Lindsay Davison,Victoria,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Vanessa Sutherland,Melbourne,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Lisa Kavvadias,"Melbourne, VIC",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Ingrid van der Aa,Sydney,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Karen Bickmore,"Adelaide, SA",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Ashley De Klerk,"Box Hill, VIC",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Shon-tahl Marks,"Fitzroy, VIC",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Sari Neal,Melbourne,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Michelle Gao,Sydney,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Rachael Cathcart,Melbourne,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Tayah Riesinger,Queanbeyan East,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Melissa Anthonisz,"Mitcham North, VIC",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Kaarin Mkusa,Melbourne,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,******* *******,*******,**,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Elizabeth Jackson,"Cranbourne South, VIC",AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Sally Young,Brisbane,AU,,,,40,22
+300163900,300163950,J&J Novice Division,Jack & Jill Novice,RANDOM_PARTNER,300769334,Jack & Jill Novice Prelim,False,FOLLOWER,Sabrena Arosh,Georgetown,MY,,,,40,22
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Steve Fitz,Perth,AU,Jess Mar,Sydney,AU,1,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Chris Reeves,"Campbellfield, VIC",AU,Tracey Neate,"Sydney, NSW",AU,2,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Anthony Schembri,Sydney,AU,Danielle Chojnacki,Brisbane,AU,3,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Sam Wilksch,Adelaide,AU,Melissa Thomas,"Melbourne, VIC",AU,4,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Tristan Lewis,Brisbane,AU,Alessandra Oliva,Melbourne,AU,5,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Beth Andrews,Christchurch,NZ,6,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Edward Truong,"Melbourne, VIC",AU,******* *******,*******,**,7,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Russell Wescombe,Adelaide,AU,Chantelle Elson,Brisbane,AU,8,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Bianca Davis,Sydney,AU,Marijana Rados,Melbourne,AU,9,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Jon Ham,Melbourne,AU,Jane Alderman,Adelaide,AU,10,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,David Walker,Sydney,AU,Stephanie Brown,Perth,AU,11,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769332,Jack & Jill Intermediate Final,True,LEADER,Francis Flores,"Blackburn North, VIC",AU,Zoe Boling,"Adelaide, SA",AU,12,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,Deepak Ramesh,Auckland,NZ,,,,13,2
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,James Patrick,Perth,AU,,,,13,2
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,Jaffa -,"Brisbane, QLD",AU,,,,15,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,Lauro Flores,NSW,AU,,,,16,2
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,Neil Ashford,Brisbane,AU,,,,16,2
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,LEADER,******* *******,*******,**,,,,18,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Julia Danchenko,"Central Coast, NSW",AU,,,,13,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Jacqui Kao,Melbourne,AU,,,,14,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Jodie Foreman,"Melbourne, VIC",AU,,,,15,
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Lidia Lucic,Sydney,AU,,,,16,3
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Alana Johnston,"Tarneit, VIC",AU,,,,16,3
+300163900,300163951,J&J Intermediate Division,Intermediate Jack & Jill,RANDOM_PARTNER,300769336,Jack & Jill Intermediate Prelim,False,FOLLOWER,Sonia Zielinski,Adelaide,AU,,,,16,3
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769333,Jack & Jill Advanced Final,True,LEADER,Guido von Mulert,Wellington,NZ,Reasmey Tith,Sydney,AU,1,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769333,Jack & Jill Advanced Final,True,LEADER,Nathan Walsh,Sydney,AU,Lai Yee Yeow,Singapore,SG,2,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769333,Jack & Jill Advanced Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Clara Deiters,Bavaria,DE,3,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769333,Jack & Jill Advanced Final,True,LEADER,Chris Schneider,Brisbane (QLD),AU,Rebecca Wilksch,Adelaide,AU,4,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769333,Jack & Jill Advanced Final,True,LEADER,Nick Law,Melbourne,AU,Cherise von Mulert,Wellington,NZ,5,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,LEADER,Robert Buehrig,Brisbane,AU,,,,6,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,LEADER,Chris Pugmire,albany,NZ,,,,7,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,LEADER,Juan Rando,Perth,AU,,,,8,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,FOLLOWER,Lucilla Ronai,"Melbourne, VIC",AU,,,,6,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,FOLLOWER,Bianca Davis,Sydney,AU,,,,7,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,FOLLOWER,Kimberley Patrick,Perth,AU,,,,8,
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,FOLLOWER,Craig Schubert,Adelaide,AU,,,,9,2
+300163900,300163952,J&J Advanced Division,Advanced Jack & Jill,RANDOM_PARTNER,300769442,Jack & Jill Advanced Prelim,False,FOLLOWER,Caitlin Solomon,Christchurch,NZ,,,,9,2
+300163900,300153497,J&J All Star Division,All Star Jack & Jill,RANDOM_PARTNER,300769274,Jack & Jill All Star Final,True,LEADER,Zachary Skinner,Brisbane,AU,Madeleine Skinner,Brisbane,AU,1,
+300163900,300153497,J&J All Star Division,All Star Jack & Jill,RANDOM_PARTNER,300769274,Jack & Jill All Star Final,True,LEADER,Brad Whelan,Gold Coast,AU,Libby Collins,Sale ,AU,2,
+300163900,300153497,J&J All Star Division,All Star Jack & Jill,RANDOM_PARTNER,300769274,Jack & Jill All Star Final,True,LEADER,Craig Schubert,Adelaide,AU,Katrina Ostrenski,"Hobart, TAS",AU,3,
+300163900,300153497,J&J All Star Division,All Star Jack & Jill,RANDOM_PARTNER,300769274,Jack & Jill All Star Final,True,LEADER,Shane Mcintyre,"Sydney, NSW",AU,Larissa Thayane,Queensland,AU,4,
+300163900,300153497,J&J All Star Division,All Star Jack & Jill,RANDOM_PARTNER,300769274,Jack & Jill All Star Final,True,LEADER,Clint Glasgow,Qld,AU,Keri Mclean,"Littleton, CO",AU,5,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Brad Whelan,Gold Coast,AU,Madeleine Skinner,Brisbane,AU,1,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Zachary Skinner,Brisbane,AU,Clara Deiters,Bavaria,DE,2,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Nathan Walsh,Sydney,AU,Reasmey Tith,Sydney,AU,3,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Guido von Mulert,Wellington,NZ,Cherise von Mulert,Wellington,NZ,4,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Nick Law,Melbourne,AU,Lai Yee Yeow,Singapore,SG,5,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Edward Truong,"Melbourne, VIC",AU,Lucilla Ronai,"Melbourne, VIC",AU,6,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Sam Wilksch,Adelaide,AU,Katrina Ostrenski,"Hobart, TAS",AU,7,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Juan Rando,Perth,AU,Stephanie Brown,Perth,AU,8,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Robert Buehrig,Brisbane,AU,Melissa Thomas,"Melbourne, VIC",AU,9,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769330,Open Strictly Final,True,LEADER,Chris Pugmire,albany,NZ,Bianca Davis,Sydney,AU,10,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Darryn Solomon,Christchurch,NZ,Tracey Neate,"Sydney, NSW",AU,11,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Russell Wescombe,Adelaide,AU,Rebecca Wilksch,Adelaide,AU,12,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Chris Reeves,"Campbellfield, VIC",AU,Jacqui Kao,Melbourne,AU,13,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,David Walker,Sydney,AU,Victoria Richardson,Perth,AU,14,3
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Steve Fitz,Perth,AU,Kristal Clements,Perth,AU,14,3
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Kevin Lawrence,Adelaide,AU,Jane Alderman,Adelaide,AU,14,3
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Jaffa -,"Brisbane, QLD",AU,Chantelle Elson,Brisbane,AU,17,
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,James Patrick,Perth,AU,Kimberley Patrick,Perth,AU,18,2
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Anthony Schembri,Sydney,AU,Rebecca Fox,"Melbourne, VIC",AU,18,2
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Dylan Horn,"Greenhill, SA",AU,Eliza Sprey,"Adelaide Airport, SA",AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Allan Pieroz,"Canberra, ACT",AU,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Alistair Wheatland,"Adelaide, SA",AU,Kelly Sharrad,"Noarlunga Downs, SA",AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Moses Mkusa,Melbourne,AU,Kaarin Mkusa,Melbourne,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Kieran McGrath,Victoria,AU,Mildred Wong,Melbourne,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Kevin Formosa,"Mentone, VIC",AU,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Benjamin Seyer,Melbourne,AU,Briahne Holland,"Gold Coast, QLD",AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Aurora Harmathy,"Melbourne, VIC",AU,Julia Fowler,Melbourne,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Shaun Jansz,"Seaford, VIC",AU,Elizabeth Jackson,"Cranbourne South, VIC",AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Dominic Van Groeningen,Melbourne,AU,Lindsay Davison,Victoria,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,******* *******,*******,**,Michelle Gao,Sydney,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Benoiy Varghese,"Bentleigh East, VIC",AU,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Jei Li'Rann,Melbourne,AU,Vanessa Sutherland,Melbourne,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,******* *******,*******,**,Cindy Sims,"Kensington, NSW",AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Jon Ham,Melbourne,AU,Judita Vainauskaite,Vilnius,LT,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Tegan Tisma,Melbourne,AU,Nadine Lindblom,Melbourne,AU,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Andrew Lewis,Victor,AU,******* *******,*******,**,20,20
+300163900,300153498,Open Strictly,Strictly Open,OPEN_COUPLE,300769440,Open Strictly Prelim,False,LEADER,Shaun Connor,Melbourne,AU,Melissa Anthonisz,"Mitcham North, VIC",AU,20,20
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769272,Switch Strictly Final,True,LEADER,Zoe Boling,"Adelaide, SA",AU,Rebecca Wilksch,Adelaide,AU,1,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769272,Switch Strictly Final,True,LEADER,Zachary Skinner,Brisbane,AU,Libby Collins,Sale ,AU,2,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769272,Switch Strictly Final,True,LEADER,Nathan Walsh,Sydney,AU,Reasmey Tith,Sydney,AU,3,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769272,Switch Strictly Final,True,LEADER,Tegan Tisma,Melbourne,AU,Julia Fowler,Melbourne,AU,4,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769272,Switch Strictly Final,True,LEADER,Melissa Thomas,"Melbourne, VIC",AU,Jodie Foreman,"Melbourne, VIC",AU,5,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Robert Buehrig,Brisbane,AU,Jei Li'Rann,Melbourne,AU,6,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Dominic Van Groeningen,Melbourne,AU,Jaffa -,"Brisbane, QLD",AU,7,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Dylan Horn,"Greenhill, SA",AU,Eliza Sprey,"Adelaide Airport, SA",AU,8,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Sam Wilksch,Adelaide,AU,Alessandra Oliva,Melbourne,AU,9,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Charlotte Marbus,Riverwood,AU,******* *******,*******,**,11,2
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,******* *******,*******,**,Aurora Harmathy,"Melbourne, VIC",AU,11,2
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Ruth Sedunary,"Christies Beach, SA",AU,Jane Alderman,Adelaide,AU,13,
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Neil Ashford,Brisbane,AU,Chantelle Elson,Brisbane,AU,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Benjamin Seyer,Melbourne,AU,Isabel Lembke,"Freiburg im Breisgau, BW",DE,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Anthony Schembri,Sydney,AU,Tracey Neate,"Sydney, NSW",AU,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Tristan Lewis,Brisbane,AU,Danielle Chojnacki,Brisbane,AU,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,******* *******,*******,**,Briahne Holland,"Gold Coast, QLD",AU,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,Kevin Formosa,"Mentone, VIC",AU,******* *******,*******,**,14,7
+300163900,300225790,Switch Strictly,Switch Strictly,OPEN_COUPLE,300769337,Switch Strictly Prelim,False,LEADER,******* *******,*******,**,Kellie Gordon,Canberra,AU,14,7
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Anthony Schembri,Sydney,AU,Tracey Neate,"Sydney, NSW",AU,1,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Juan Rando,Perth,AU,******* *******,*******,**,2,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,David Walker,Sydney,AU,Charlotte Marbus,Riverwood,AU,3,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Gabriel Bizcarra,Sydney,AU,Lidia Lucic,Sydney,AU,4,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Steve Fitz,Perth,AU,Justine Maclean,Melbourne,AU,5,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Russell Wescombe,Adelaide,AU,Karen Bickmore,"Adelaide, SA",AU,6,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,8,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Tony Stanton,Adelaide,AU,Ruth Sedunary,"Christies Beach, SA",AU,9,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Victor Dechnicz,"Newcastle, NSW",AU,Michelle Gao,Sydney,AU,11,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Michael Zielinski,Adelaide,AU,Sonia Zielinski,Adelaide,AU,12,
+300163900,300352218,Masters Strictly,Masters Strictly,OPEN_COUPLE,300769270,Masters Strictly Final,True,LEADER,Mark Farrell,Canberra,AU,Ingrid van der Aa,Sydney,AU,13,

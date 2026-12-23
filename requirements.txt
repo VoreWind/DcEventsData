@@ -1,0 +1,7 @@
+# Закреплённые версии прямых зависимостей (протестировано на Python 3.14.8).
+# Транзитивные зависимости (numpy, pyarrow, altair и пр.) resolvet'ит pip
+# в рамках ограничений streamlit. pandas 3.x требует Python >= 3.11.
+streamlit==1.69.0
+plotly==7.2.0
+pandas==3.1.2
+requests==2.34.2

@@ -1,0 +1,552 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996300,Finals,True,LEADER,Jonathan Mualim,Newington,US,Brenna Tedstrom,Portland,US,1,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996300,Finals,True,LEADER,Cassidy King,,US,Stephen Cronin,Hopkinton,US,2,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996300,Finals,True,LEADER,Bev Hollis,Littleton,US,James Wilder,Aurora,US,3,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996300,Finals,True,LEADER,Gabriel Rogers,Setagaya,JP,Annemarie Gereis,Sydney,AU,4,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996300,Finals,True,LEADER,Heather Harris,Colorado,US,Fox Dickey,Colorado Springs,US,5,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,LEADER,Lynne Perry,Billings,US,,,,6,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,LEADER,Shawn Chriswell,Longmont,US,,,,7,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Ligia Onofrei,Salt Lake City,US,,,,6,2
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,******* *******,*******,**,,,,6,2
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Skylar Thomas,Houston,US,,,,8,2
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Stella Kautzman,Fort Collins,US,,,,8,2
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Rachel Hughes,Centennial,US,,,,10,
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Anitia Archuleta,,US,,,,11,2
+7818260,7825474,Newcomer Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8019680,Prelims,False,FOLLOWER,Jeff Ort,"Wailuku, HI",US,,,,11,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Scott Goodhart,Steamboat Springs,US,Cheryl Noonan,Santa Fe,US,1,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Nick Hoffman,Denver,US,Valerie Valdez,Napa,US,2,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,******* *******,*******,**,Emory Roehrkasse,Denver,US,3,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Steve Penny,Boulder,US,Christa Farmer,San Diego,US,4,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Bruce Leonard,Salt Lake City,US,Celisse Idleman,"New Braunfels, TX",US,5,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Glen Moses,Texas,US,Kailyn Pritchard,Vancouver,CA,6,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Alyssa Arms,Colorado,US,Adalene Keller,Littleton,US,7,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Theodore Williams,Thornton,US,Caitlin Jackson,Arizona,US,8,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Christopher Bertram,Grand Junction,US,Michelle Limon,San Diego,US,9,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Leah Rathe,,,Sarah Faith Kim,Seattle,US,10,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Koby Allard,"Seattle, WA",US,Queenique Dinh,"Boulder, CO",US,11,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Shelly Callaghan,"Bend, OR",US,Britt Kitson,Fort Collins,US,12,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Michael Roberge,Gilbert,US,Mae Raica,"Tucson, AZ",US,13,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,Geoff Pan,Kraków,PL,Marina Cameron,Portland,US,14,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996310,Finals,True,LEADER,James Wilder,Aurora,US,Shaelynn Steed,Salt Lake City,US,15,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,Kanit Dararutana,Colorado Springs,US,,,,16,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,******* *******,*******,**,,,,17,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,Matthew Gerszewski,Minneapolis,US,,,,18,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,Erik Clark,Spokane,US,,,,19,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,Thomas Mitchell,Denver,US,,,,19,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,******* *******,*******,**,,,,19,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,******* *******,*******,**,,,,22,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,******* *******,*******,**,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,******* *******,*******,**,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,LEADER,Kyle Guillory,Colorado Springs,US,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Janet Mcclain,Colorado Springs,US,,,,16,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Vanessa Valdez,"North Highlands, CA",US,,,,16,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,KD Kaiser,Littleton,US,,,,18,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Laura Davis,Concord,US,,,,18,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Cassie Spurlock,Denver,US,,,,20,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Bonnie Hilstrom,Colorado Springs,US,,,,21,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,******* *******,*******,**,,,,22,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Joy Ajamian,America,US,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Michele Hatfield,Colorado Springs,US,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,8021400,Semis ,False,FOLLOWER,Nicolas Rael,Providence,US,,,,23,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,shane varhol,Minneapolis,US,,,,26,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Austin Rains,Albuquerque,US,,,,26,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Kameron Moore,Bend,US,,,,26,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Jeff Ort,"Wailuku, HI",US,,,,29,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Craig Christensen,"Omaha, NE",US,,,,30,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Kala Sanchez,Las Vegas,US,,,,31,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Caden Reynolds,America,US,,,,32,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Jason Torchinsky,Albuquerque,US,,,,33,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Michael Smith,Oklahoma City,US,,,,34,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Phillip Nicholson,Houston,US,,,,35,4
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Joshua Rahm,Colorado,US,,,,35,4
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Daniel Pailas,Denver,US,,,,35,4
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,LEADER,Richard Mora,Saratoga,US,,,,35,4
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,26,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,,,,26,2
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Nikki Tafoya,Colorado Springs,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Heather Harris,Colorado,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Anna Szymanski,Littleton,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Bev Hollis,Littleton,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Brooklyn Irby,North Las Vegas,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Jennifer Chen,Placentia,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Leah Murtagh,Minneapolis,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Mary Kelley Floyd,Golden,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Kathy Grothe,Lakewood,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Tanya Davis,Longmont,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,CJ Johnston,,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Shanon Gregory,Bend,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Benedetta Manocchio,Littleton,US,,,,28,14
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Olivia Lehman,Denver,US,,,,42,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,COURTNEY DEWINTER,Denver,US,,,,43,
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Tayloe Clements,Grandview,US,,,,44,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Angela Heinold,"Las Vegas, NV",US,,,,44,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Marcia Walsh-Aziz,Denver,US,,,,44,3
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Cassidy King,,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Jane Quispe,Arvada,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Pamela Jett,Phoenix,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Shelley Poole,Lafayette,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Diane Wrightson,Houston,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Kristina Turner,Seattle,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Amber Warder,Colorado Springs,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Diana Keller,Seattle,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Lana Adams,Irving,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Rebecca Parker,Pueblo,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Lynne Perry,Billings,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Natalie Hamilton,Golden,US,,,,47,13
+7818260,7824847,Novice Jack & Jill,Jack & Jill Novice,RANDOM_PARTNER,7996301,Prelims,False,FOLLOWER,Bethann Gold,Sayreville,US,,,,47,13
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Cole Mcallister,Riverton,US,Alexandria Bennett,Phoenix,US,1,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Jeren Kutcher,Toledo,US,Sierra Burford,Phoenix,US,2,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Andreas Kasper,Ulm,DE,Emilia Zalewska,Kraków,PL,3,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,******* *******,*******,**,Chase Warner,San Diego,US,4,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Yushi Wang,Belmont,US,Ellen Dudley,"Denver, CO",US,5,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,******* *******,*******,**,Julie Winspear,Dallas,US,6,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Savon Henderson,Denver,US,Rachel Carlson,Denver,US,7,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,******* *******,*******,**,Melissa Liao,San Francisco,US,8,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Gabriel Sebastian,Mesa,US,Chrissy Dongell,Gilbert,US,9,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Christopher Guthrie,Denver,US,Madison Morris (they/them),"Minneapolis, MN",US,10,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Dan Stempky,Indianapolis,US,Katelyn Brady,San Diego,US,11,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Yin Tang,Sandy,US,Adaire Bane,Denver,US,12,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,David James,Houston,US,Lindsay Becerra,Aurora,US,13,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Andres Cedeno,Cypress,US,Julia Doody,Denver,US,14,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,7996320,Finals,True,LEADER,Alexander Nguyen,Denver,US,Shelly Callaghan,"Bend, OR",US,15,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Connor Johnson,Aurora,US,,,,16,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Jon Good,Tempe,US,,,,17,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Stephen Cronin,Hopkinton,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Nicholas Payton,Alburquerque,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Bradley Webb,Salt Lake City,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Glenn Mccallum,Albuquerque,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Ivan Chen,"Atlanta, GA",US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Rachelle Irby,Shingle Springs,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Brad Austin,Nevada,US,,,,18,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,LEADER,Michael Hess,Salt Lake City,US,,,,25,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Charity Brain,Phoenix,US,,,,16,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Pamela Marr,Seattle,US,,,,16,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Kat Dachniwsky,Katy,US,,,,18,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Mona Kiinu,,,,,,18,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Naomi Skee,Colorado Springs,US,,,,20,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Brandi Caro,Nashville,US,,,,20,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Maria Pazdan,Kraków,PL,,,,22,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,******* *******,*******,**,,,,23,3
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Rushika Perera,Fort Collins,US,,,,23,3
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8021410,Semis ,False,FOLLOWER,Dagmar Rehse,Seattle,US,,,,23,3
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Tre Wentling,Monument,US,,,,26,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Vitalie Majullo,Jacksonville,US,,,,27,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Adam Hager,Aurora,US,,,,27,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Chase Yandell,Grapevine,US,,,,29,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Seth White,Salt Lake City,US,,,,29,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Benjamin Artz,"Hutto, TX",US,,,,31,5
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Joe McEndree,Denver,US,,,,31,5
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Nicolas Rael,Providence,US,,,,31,5
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Ulric Tyson,"Mesa, AZ",US,,,,31,5
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Jared Cogswell,Denver,US,,,,31,5
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,******* *******,*******,**,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Norm Caldwell,Arvada,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Ric Shube,Albuquerque,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Charles Buffington,Santa Clara,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Luke Markwordt,Arlington,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Elgin Santos,Sacramento,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Danny Holstein,Denver,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,LEADER,Michael Ruby,Jean,US,,,,36,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Kayla Coghlan,Morrisville,US,,,,26,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Mahala Fedor,"Spokane, WA",US,,,,27,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Will Atkinson,"Bryn Mawr-Skyway, WA",US,,,,28,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Alyssa Arms,Colorado,US,,,,28,2
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Joe Mendence,Austin,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Kala Sanchez,Las Vegas,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Kelcy Wilcox,Denver,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Kim Coulter,Englewood,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Emma McNagny,Rogersville,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Austin Neverman,Portland,US,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,******* *******,*******,**,,,,30,7
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Julia Gaffney,Denver,US,,,,37,
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Kelly Robinson,MONUMENT,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Anna Ramsey,Jackson,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Michelle Benham,Omaha,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Laura Hunter,Redmond,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Leah Rathe,,,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Tina Slusher,Atascadero,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Ariel Becker,Las Vegas,US,,,,38,8
+7818260,7825475,Intermediate Jack & Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8019681,Prelims,False,FOLLOWER,Sherry Shahan,Morro Bay,US,,,,38,8
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Juan Aguirre,Arizona,US,Katie Montgomery,Brisbane,AU,1,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Keerigan Rudd,Dallas,US,Mackenzie Keister,Simi Valley,US,2,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,William Hughes,Berkeley,US,Emily Schubert,Dallas,US,3,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Dayne Darden,Chandler,US,Sarah Hightower,Phoenix,US,4,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,James Wyke,Bend,US,******* *******,*******,**,5,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Leonardo Vidal,Denton,US,Ashley Broussard,Costa Mesa,US,6,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Jade Bryan,San Diego,US,Margaret Moreno,SAN FRANCISCO,US,7,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Philip Wang,Albuquerque,US,Mirabella Gibson,Kansas City,US,8,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Johnny Lee,Rancho Cordova,US,Mackenzie Herman-Olson,"Denver, CO",US,9,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Ryan Maldonado,Austin,US,Rose Martin,St Helena,US,11,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Nick Hughes,Orange,US,Caroline Paige,Dallas,US,12,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Mahala Fedor,"Spokane, WA",US,Dani Cosford,Sydney,AU,13,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Chase Warner,San Diego,US,******* *******,*******,**,14,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,7996311,Finals,True,LEADER,Austin Layne,Denver,US,Cheri Rafter,Lakewood,US,15,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Chase Henry,San Diego,US,,,,16,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Sean Rice,"Seattle, WA",US,,,,16,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,******* *******,*******,**,,,,18,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Kevin Steele,Seattle,US,,,,18,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,James Register,Oregon,US,,,,20,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Michael Caro,Nashville,US,,,,21,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Griffin Roy,"Tucson, AZ",US,,,,22,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Matthew Mueller,Carrollton,US,,,,23,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,LEADER,Rajarshi Chatterjee,Dallas,US,,,,24,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Cami Johnstonbaugh,Phoenix,US,,,,16,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Amanda Brubaker,Vancouver,CA,,,,17,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Elizabeth Wyke,"Bend, OR",US,,,,18,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Danielle Neal,Salt Lake City,US,,,,19,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Christy Parker,Manchester,US,,,,20,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Summer Yvonne,Austin,US,,,,21,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Jamie Daylor,Denver,US,,,,22,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Jalene Haramia,Denver,US,,,,23,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8027144,Semis ,False,FOLLOWER,Ruth Cnaany,San Mateo,US,,,,23,2
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,******* *******,*******,**,,,,25,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,******* *******,*******,**,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,******* *******,*******,**,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Will Atkinson,"Bryn Mawr-Skyway, WA",US,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Jonathan Wolfgram,St Louis,US,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,******* *******,*******,**,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Stefan Folkesson,Morrison,US,,,,26,6
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Tip West,North Hollywood,US,,,,32,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Kevin Steed,Sandy,US,,,,33,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Michael Guzman,Decorah,US,,,,34,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Galen Chen,New York,US,,,,35,5
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Christopher Ellwood,San Luis Obispo,US,,,,35,5
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Ed Halladay,"Springville, Utah",US,,,,35,5
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,James Baker,"Aurora, CO",US,,,,35,5
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,LEADER,Austin Neverman,Portland,US,,,,35,5
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Lois Petersen,"tampa, fl",US,,,,25,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Janie Deroche,Mobile,US,,,,26,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Izabela Szewczyk,Krakow,PL,,,,27,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Goga Fortin,Castle Rock,US,,,,28,
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,4
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Serena Elhard,Littleton,US,,,,29,4
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Kimberly Connolly,Denver,US,,,,29,4
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Jessica Miller,Houston,US,,,,29,4
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Kate Leach,New Hampshire,US,,,,33,3
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,3
+7818260,7825476,Advanced Jack & Jill,Advanced Jack & Jill,RANDOM_PARTNER,8019690,Prelims,False,FOLLOWER,Teveya West,"North Hollywood, CA",US,,,,33,3
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Jeff Wingo,San Diego,US,Dimitri Hector,New York,US,1,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Alec Grant,East Brunswick,US,Ashley Snow,Phoenix,US,2,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Za Thomaier,Seattle,US,Fernanda Dubiel,Curitiba,BR,3,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Jt Anderson,Texas,US,Rachel Shook,Austin,US,4,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Gabi Wasserman,Denver,US,Elizabeth Spann,Boulder City,US,5,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,******* *******,*******,**,Kristen Wallace,"Austin, TX",US,6,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Aidan Keith-Hynes,Los Angeles,US,Anna Wallace,Seattle,US,7,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Raymond Byun,Vallejo,US,Rosemary Whitson,Fountain Valley,US,8,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Andrew Opyrchal,Airdrie,CA,******* *******,*******,**,9,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019682,Finals,True,LEADER,Brad Whelan,Gold Coast,AU,Jennay Ferreira,Jersey City,US,10,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Kaiano Levine,"Saint Paul, MN",US,,,,11,5
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Frank Jiang,San Francisco,US,,,,11,5
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,,,,11,5
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Joshu Creel,"Chicago, IL",US,,,,11,5
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Paul Nunez,"San Francisco, CA",US,,,,11,5
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Brad Gallow,Kansas City,US,,,,16,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Alejandro Hernandez,Phelan,US,,,,17,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Jaden Pfeiffer,"Gilbert, Arizona",US,,,,18,3
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Ryan Pflumm,Raleigh,US,,,,18,3
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Chris On,Portland,US,,,,18,3
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Srikar Bhagavatula,Tustin,US,,,,21,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Gary Thompson,"Aliso Viejo, CA",US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,******* *******,*******,**,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,David Mulford,Mountain View,US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,John Su,Milpitas,US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Joe Mendence,Austin,US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Jonathan Prichard,Lakewood,US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,LEADER,Kevin Rafter,Austin Tx,US,,,,22,7
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Marie-Pascale Cote,Seattle,US,,,,11,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Ольга Хван,Colorado,US,,,,12,
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Brooklyn Lanham,Clearwater,US,,,,13,4
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,4
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Alexandra Mccarthey,"Denver, Colorado",US,,,,13,4
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Riley Crozier,Oakland,US,,,,13,4
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Jade Bryan,San Diego,US,,,,17,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Haley Hauglum,Dallas,US,,,,17,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Julia Sianto,Riga,LV,,,,19,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Avery Isaacs,Boston,US,,,,19,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Judith Asem,Dallas,US,,,,21,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Mia Pastor,Stamford,US,,,,21,2
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Mindy Halladay,Springville,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Rachelle Irby,Shingle Springs,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Melissa Stirton,Albuquerque,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Liz Ravdin,"Austin, TX",US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Molly King,Salt Lake City,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Phoenix Grey,Portland,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Christine Pitawanich,Portland,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Amanda Morrison,Portland,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Kelly Ponce De Leon,Salt Lake City,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Joanna Meinl,Richmond ,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Nicole Moes,Bristol,GB,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Alaina Rogozhin,Raleigh,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Kelly Wright,Austin,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Adela Su,"Charlottesville, VA",US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Ellen Peck,Denver,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Terra Summers,Denver,US,,,,23,17
+7818260,7827331,All Star Jack & Jill,All Star Jack & Jill,RANDOM_PARTNER,8019691,Prelims,False,FOLLOWER,Selina Her,San Francisco,US,,,,23,17
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Jim Slusher,Paso Robles,US,Goga Fortin,Castle Rock,US,1,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Tip West,North Hollywood,US,Mindy Halladay,Springville,US,2,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Gary Thompson,"Aliso Viejo, CA",US,******* *******,*******,**,3,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,******* *******,*******,**,Christy Parker,Manchester,US,4,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Michael Caro,Nashville,US,Brandi Caro,Nashville,US,5,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Michael Stephens,Houston,US,Carrie Lucus,Corona,US,6,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Ed Halladay,"Springville, Utah",US,Ruth Cnaany,San Mateo,US,7,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Danny Holstein,Denver,US,Jo Szymanski,Highlands Ranch,US,8,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Charles Buffington,Santa Clara,US,Laura Thompson,Aliso Viejo,US,9,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019700,Finals,True,LEADER,Ric Shube,Albuquerque,US,Lois Petersen,"tampa, fl",US,10,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,LEADER,Norm Caldwell,Arvada,US,,,,11,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,LEADER,Phillip Nicholson,Houston,US,,,,12,2
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,LEADER,Steven Eschenbach,Lakewood,US,,,,12,2
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Adela Su,"Charlottesville, VA",US,,,,11,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Michelle Benham,Omaha,US,,,,12,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Emma McNagny,Rogersville,US,,,,13,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Rushika Perera,Fort Collins,US,,,,14,3
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Tanya Davis,Longmont,US,,,,14,3
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Dee Waite,,,,,,14,3
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Lesly Adams,Grand Junction,US,,,,17,
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Mary Kelley Floyd,Golden,US,,,,18,2
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Tina Slusher,Atascadero,US,,,,18,2
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Sherry Shahan,Morro Bay,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Dee Becker,Lakewood,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Lora carlile,Greenwood Vilalge CO,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Jennifer Chen,Placentia,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,COURTNEY DEWINTER,Denver,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Benedetta Manocchio,Littleton,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Karen Larson,,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Kelly Robinson,MONUMENT,US,,,,20,11
+7818260,7825477,Masters Open Jack & Jill,Masters Open Jack & Jill,RANDOM_PARTNER,8019692,Prelims,False,FOLLOWER,Pamela Jett,Phoenix,US,,,,20,11
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8019683,Finals,True,LEADER,Glen Moses,Texas,US,Diane Wrightson,Houston,US,1,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8019683,Finals,True,LEADER,Jeff Ort,"Wailuku, HI",US,Kathy Grothe,Lakewood,US,2,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8019683,Finals,True,LEADER,Johnny Bennett,Chino,US,Valerie Valdez,Napa,US,3,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8019683,Finals,True,LEADER,Richard Mora,Saratoga,US,Jennifer Chen,Placentia,US,4,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8019683,Finals,True,LEADER,Phillip Nicholson,Houston,US,Bev Hollis,Littleton,US,5,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8027140,Prelims,False,LEADER,Shawn Chriswell,Longmont,US,,,,6,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8027140,Prelims,False,FOLLOWER,Lana Adams,Irving,US,,,,6,2
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8027140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,6,2
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8027140,Prelims,False,FOLLOWER,Lynne Perry,Billings,US,,,,8,
+7818260,7825472,Masters Novice Jack & Jill,Masters Novice Jack & Jill,RANDOM_PARTNER,8027140,Prelims,False,FOLLOWER,******* *******,*******,**,,,,9,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Yin Tang,Sandy,US,Julie Winspear,Dallas,US,1,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Jon Good,Tempe,US,Charity Brain,Phoenix,US,2,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Manzel Kiinu,Salt Lake City,US,Mona Kiinu,,,3,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Andreas Kasper,Ulm,DE,Maria Pazdan,Kraków,PL,4,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Nick Hoffman,Denver,US,Rachel Carlson,Denver,US,5,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Chase Yandell,Grapevine,US,Christa Farmer,San Diego,US,6,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Savon Henderson,Denver,US,Adaire Bane,Denver,US,7,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Ivan Chen,"Atlanta, GA",US,Kayla Coghlan,Morrisville,US,8,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Scott Goodhart,Steamboat Springs,US,Celisse Idleman,"New Braunfels, TX",US,9,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8019701,Finals,True,LEADER,Jared Cogswell,Denver,US,Julia Doody,Denver,US,10,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Michael Roberge,Gilbert,US,Katelyn Brady,San Diego,US,11,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Joe McEndree,Denver,US,Ellen Dudley,"Denver, CO",US,12,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Ric Shube,Albuquerque,US,Lisa Maynes,Albuquerque,US,13,2
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Alexander Nguyen,Denver,US,Emory Roehrkasse,Denver,US,13,2
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Laura Hunter,Redmond,US,15,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,******* *******,*******,**,Tanya Davis,Longmont,US,16,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Theodore Williams,Thornton,US,******* *******,*******,**,17,
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,******* *******,*******,**,Nikki Tafoya,Colorado Springs,US,18,3
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Michael Hess,Salt Lake City,US,Kristina Turner,Seattle,US,18,3
+7818260,7824845,Strictly B,Strictly B,OPEN_COUPLE,8024491,Prelims,False,LEADER,Benjamin Artz,"Hutto, TX",US,Heather Harris,Colorado,US,18,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Juan Aguirre,Arizona,US,Mackenzie Keister,Simi Valley,US,1,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Chase Henry,San Diego,US,Rose Martin,St Helena,US,2,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Austin Layne,Denver,US,Katie Montgomery,Brisbane,AU,3,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Leonardo Vidal,Denton,US,Dani Cosford,Sydney,AU,4,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,William Hughes,Berkeley,US,Sarah Hightower,Phoenix,US,5,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Griffin Roy,"Tucson, AZ",US,Amanda Brubaker,Vancouver,CA,6,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Philip Wang,Albuquerque,US,Izabela Szewczyk,Krakow,PL,7,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,Jonathan Wolfgram,St Louis,US,Britt Kitson,Fort Collins,US,8,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,James Wyke,Bend,US,Elizabeth Wyke,"Bend, OR",US,9,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8019702,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Rajarshi Chatterjee,Dallas,US,Mackenzie Herman-Olson,"Denver, CO",US,11,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Keerigan Rudd,Dallas,US,Mirabella Gibson,Kansas City,US,12,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Gabriel Sebastian,Mesa,US,Cami Johnstonbaugh,Phoenix,US,12,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,******* *******,*******,**,Sierra Burford,Phoenix,US,12,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Nomer Dumanon,Portland,US,Carlie Dumanon,Portland,US,15,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Chase Warner,San Diego,US,Cheri Rafter,Lakewood,US,16,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Ryan Maldonado,Austin,US,Emily Schubert,Dallas,US,17,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Jade Bryan,San Diego,US,Kate Leach,New Hampshire,US,17,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Tip West,North Hollywood,US,Teveya West,"North Hollywood, CA",US,17,3
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Kevin Steed,Sandy,US,Danielle Neal,Salt Lake City,US,20,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,James Register,Oregon,US,******* *******,*******,**,21,
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Adam Hager,Aurora,US,Kimberly Connolly,Denver,US,22,2
+7818260,7824846,Strictly A,Strictly A,OPEN_COUPLE,8024521,Prelims,False,LEADER,Christopher Bacon,Mesa,US,Alexandria Bennett,Phoenix,US,22,2
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Za Thomaier,Seattle,US,Anna Wallace,Seattle,US,1,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Gabi Wasserman,Denver,US,Ольга Хван,Colorado,US,2,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Aidan Keith-Hynes,Los Angeles,US,Joanna Meinl,Richmond ,US,3,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Andrew Opyrchal,Airdrie,CA,Ashley Snow,Phoenix,US,4,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Paul Nunez,"San Francisco, CA",US,Selina Her,San Francisco,US,5,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,******* *******,*******,**,Margaret Moreno,SAN FRANCISCO,US,6,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Jt Anderson,Texas,US,Kristen Wallace,"Austin, TX",US,7,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Alec Grant,East Brunswick,US,Mia Pastor,Stamford,US,8,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Alejandro Hernandez,Phelan,US,Julia Sianto,Riga,LV,9,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8019693,Finals,True,LEADER,Phoenix Grey,Portland,US,Rachel Shook,Austin,US,10,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Jaden Pfeiffer,"Gilbert, Arizona",US,Rosemary Whitson,Fountain Valley,US,11,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Kaiano Levine,"Saint Paul, MN",US,Avery Isaacs,Boston,US,12,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Brad Gallow,Kansas City,US,Marie-Pascale Cote,Seattle,US,13,3
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Jeff Wingo,San Diego,US,Rachelle Irby,Shingle Springs,US,13,3
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Chris On,Portland,US,Amanda Morrison,Portland,US,13,3
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Raymond Byun,Vallejo,US,Ellen Peck,Denver,US,16,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Janelle Guido,Santa Rosa,US,Jade Bryan,San Diego,US,17,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Joshu Creel,"Chicago, IL",US,Alexandra Mccarthey,"Denver, Colorado",US,18,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Joe Mendence,Austin,US,Nicole Moes,Bristol,GB,19,
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,David Mulford,Mountain View,US,Kelly Wright,Austin,US,20,3
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,Ryan Pflumm,Raleigh,US,Terra Summers,Denver,US,20,3
+7818260,7819638,Strictly All Star,All Star Strictly,OPEN_COUPLE,8024492,Prelims,False,LEADER,John Su,Milpitas,US,Alaina Rogozhin,Raleigh,US,20,3
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,KP Rutland,"Houston, TX",US,Nicole Ramirez,NA,FR,1,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Benji Schwimmer,California,US,Alyssa Glanville,San Francisco,US,2,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Maxime Zzaoui,Murrieta,US,Torri Zzaoui,Murrieta,US,3,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Sean McKeever,San Francisco,US,Bryn Anderson,Houston,US,4,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Robert Royston,Nyack,US,Cameo McHenry,Tracy CA ,US,5,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Conor McClure,San Jose,US,Elizabeth Spann,Boulder City,US,6,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Tatiana Mollmann,"Huntington Beach, CA",US,7,
+7818260,7825471,Champions Strictly,Champion Strictly,OPEN_COUPLE,8019684,Finals,True,LEADER,Ben McHenry,Tracy,US,Larisa Tingle,San Diego,US,8,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Sean McKeever,San Francisco,US,Laura Thompson,Aliso Viejo,US,1,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Robert Royston,Nyack,US,Carrie Lucus,Corona,US,2,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Hugo Miguez,Clearwater,US,Brandi Caro,Nashville,US,3,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,KP Rutland,"Houston, TX",US,Goga Fortin,Castle Rock,US,4,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Benji Schwimmer,California,US,Tina Slusher,Atascadero,US,5,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Gary Thompson,"Aliso Viejo, CA",US,Torri Zzaoui,Murrieta,US,6,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Conor McClure,San Jose,US,Adela Su,"Charlottesville, VA",US,7,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Ben McHenry,Tracy,US,Mindy Halladay,Springville,US,8,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Alex Kim,"Boston, MA",US,Ruth Cnaany,San Mateo,US,9,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8019694,Finals,True,LEADER,Ed Halladay,"Springville, Utah",US,Cameo McHenry,Tracy CA ,US,10,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Jim Slusher,Paso Robles,US,Nicole Ramirez,NA,FR,11,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Ryan Pflumm,Raleigh,US,Laureen Baldovi,Texas,US,12,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Michael Caro,Nashville,US,Stacy Kay,Clearwater,US,13,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Demetre Souliotes,Oceanside,US,Lana Adams,Irving,US,14,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,******* *******,*******,**,Alaina Rogozhin,Raleigh,US,15,2
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,******* *******,*******,**,Kelly Robinson,MONUMENT,US,15,2
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Steven Eschenbach,Lakewood,US,Terra Summers,Denver,US,17,
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Michael Stephens,Houston,US,Kimberly Connolly,Denver,US,18,4
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Christopher Guthrie,Denver,US,Joan Coval,Centennial,US,18,4
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Danny Holstein,Denver,US,Tanya Davis,Longmont,US,18,4
+7818260,7819639,Master’s Choice,Masters Choice,OPEN_COUPLE,8042513,Pre lims,False,LEADER,Kameron Moore,Bend,US,Mary Kelley Floyd,Golden,US,18,4
+7818260,7827332,ProAm Strictly Newcomer/Novice [L],Pro Am Strictly Novice L,PROAM_MIXED,8019685,Finals,True,LEADER,Michael Roberge,Gilbert,US,Skylar Pritchard,Las Vegas,US,1,
+7818260,7827332,ProAm Strictly Newcomer/Novice [L],Pro Am Strictly Novice L,PROAM_MIXED,8019685,Finals,True,LEADER,Kanit Dararutana,Colorado Springs,US,Tessa Cunningham-Munroe,Burnaby,CA,2,
+7818260,7827332,ProAm Strictly Newcomer/Novice [L],Pro Am Strictly Novice L,PROAM_MIXED,8019685,Finals,True,LEADER,Norm Caldwell,Arvada,US,Tashina Beckman King,San Diego,US,3,
+7818260,7827332,ProAm Strictly Newcomer/Novice [L],Pro Am Strictly Novice L,PROAM_MIXED,8019685,Finals,True,LEADER,Johnny Bennett,Chino,US,Tara Trafzer,Yucaipa,US,4,
+7818260,7827332,ProAm Strictly Newcomer/Novice [L],Pro Am Strictly Novice L,PROAM_MIXED,8019685,Finals,True,LEADER,Phillip Nicholson,Houston,US,Laureen Baldovi,Texas,US,5,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Kailyn Pritchard,Vancouver,CA,Ryan Pflumm,Raleigh,US,1,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,******* *******,*******,**,Alex Kim,"Boston, MA",US,2,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Tanya Davis,Longmont,US,Terra Summers,Denver,US,3,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Bev Hollis,Littleton,US,Nicholas King,Clovis,US,4,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Diane Wrightson,Houston,US,Michael Stephens,Houston,US,5,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Rebecca Parker,Pueblo,US,Ryan Pflumm,Raleigh,US,6,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,KD Kaiser,Littleton,US,Terra Summers,Denver,US,7,
+7818260,8024360,ProAm Strictly Newcomer/Novice [F],Pro Am Strictly Novice F,PROAM_MIXED,8024490,Finals,True,FOLLOWER,Bethann Gold,Sayreville,US,Ryan Pflumm,Raleigh,US,8,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Jeren Kutcher,Toledo,US,Skylar Pritchard,Las Vegas,US,1,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Savon Henderson,Denver,US,Elizabeth Spann,Boulder City,US,2,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Jared Cogswell,Denver,US,Terra Summers,Denver,US,3,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Rachel Shook,Austin,US,4,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Laura Hunter,Redmond,US,Tara Trafzer,Yucaipa,US,5,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Stephen Cronin,Hopkinton,US,Alaina Rogozhin,Raleigh,US,6,
+7818260,7824849,ProAm Strictly Intermediate [L],Pro Am Strictly Intermediate L,PROAM_MIXED,8019695,Finals,True,LEADER,Ivan Chen,"Atlanta, GA",US,Rosemary Whitson,Fountain Valley,US,7,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Katelyn Brady,San Diego,US,Conor McClure,San Jose,US,1,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Julie Winspear,Dallas,US,Keerigan Rudd,Dallas,US,2,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Alyssa Arms,Colorado,US,Ben McHenry,Tracy,US,3,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Pamela Marr,Seattle,US,Za Thomaier,Seattle,US,4,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Sierra Burford,Phoenix,US,Jung Choe,Seoul,KR,5,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Laura Hunter,Redmond,US,Robert Royston,Nyack,US,6,
+7818260,8023781,ProAm Strictly Intermediate [F],Pro Am Strictly Intermediate F,PROAM_MIXED,8024520,Finals,True,FOLLOWER,Kayla Coghlan,Morrisville,US,Kaiano Levine,"Saint Paul, MN",US,7,
+7818260,7827333,ProAm Routine,Pro Am Routine,PROAM_MIXED,8019686,Finals,True,FOLLOWER,Katelyn Brady,San Diego,US,Jade Bryan,San Diego,US,1,
+7818260,7827334,Rising Star Routines,Rising Star Routines,PERM_COUPLE,8019703,Finals,True,LEADER,Jeff Wingo,San Diego,US,Jade Bryan,San Diego,US,1,
+7818260,7827334,Rising Star Routines,Rising Star Routines,PERM_COUPLE,8019703,Finals,True,LEADER,Brad Gallow,Kansas City,US,Mirabella Gibson,Kansas City,US,2,
+7818260,7827334,Rising Star Routines,Rising Star Routines,PERM_COUPLE,8019703,Finals,True,LEADER,Chris On,Portland,US,Alexandra Mccarthey,"Denver, Colorado",US,3,
+7818260,7827334,Rising Star Routines,Rising Star Routines,PERM_COUPLE,8019703,Finals,True,LEADER,Geoff Pan,Kraków,PL,Maria Pazdan,Kraków,PL,4,
+7818260,7827370,Masters Routines,Masters Routines,PERM_COUPLE,8019687,Finals,True,LEADER,Jim Slusher,Paso Robles,US,Tina Slusher,Atascadero,US,1,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Emily Schubert,Dallas,US,Aidan Keith-Hynes,Los Angeles,US,1,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Elizabeth Spann,Boulder City,US,Joe Mendence,Austin,US,2,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Jade Bryan,San Diego,US,Philip Wang,Albuquerque,US,3,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Julia Sianto,Riga,LV,Juan Aguirre,Arizona,US,4,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Charity Brain,Phoenix,US,Aidan Keith-Hynes,Los Angeles,US,5,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Laureen Baldovi,Texas,US,Tip West,North Hollywood,US,6,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Alaina Rogozhin,Raleigh,US,Keerigan Rudd,Dallas,US,7,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Melissa Stirton,Albuquerque,US,******* *******,*******,**,8,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Kayla Coghlan,Morrisville,US,Alex Kim,"Boston, MA",US,9,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,******* *******,*******,**,Keerigan Rudd,Dallas,US,10,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Sarah Hightower,Phoenix,US,Ryan Pflumm,Raleigh,US,11,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Avery Isaacs,Boston,US,******* *******,*******,**,12,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Lisa Picard,San Diego,US,Ulric Tyson,"Mesa, AZ",US,13,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Elizabeth Wyke,"Bend, OR",US,Leonardo Vidal,Denton,US,14,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8019688,Finals,True,FOLLOWER,Scott Goodhart,Steamboat Springs,US,Nicholas King,Clovis,US,15,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Julia Gaffney,Denver,US,Jim Slusher,Paso Robles,US,16,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Katie Montgomery,Brisbane,AU,Glenn Mccallum,Albuquerque,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Sherry Shahan,Morro Bay,US,Ben McHenry,Tracy,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Jo Szymanski,Highlands Ranch,US,Dayne Darden,Chandler,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Mindy Halladay,Springville,US,******* *******,*******,**,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,Chase Warner,San Diego,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Tayloe Clements,Grandview,US,Jt Anderson,Texas,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Emma McNagny,Rogersville,US,Juan Aguirre,Arizona,US,17,7
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Terra Summers,Denver,US,Kevin Steed,Sandy,US,24,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Kailyn Pritchard,Vancouver,CA,Philip Wang,Albuquerque,US,25,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Tina Slusher,Atascadero,US,Za Thomaier,Seattle,US,26,4
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Shaelynn Steed,Salt Lake City,US,Jim Slusher,Paso Robles,US,26,4
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Mona Kiinu,,,Alejandro Hernandez,Phelan,US,26,4
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Kimberly Connolly,Denver,US,Michael Stephens,Houston,US,26,4
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Rosemary Whitson,Fountain Valley,US,Charles Buffington,Santa Clara,US,30,
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Bev Hollis,Littleton,US,Erik Clark,Spokane,US,31,2
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Pamela Marr,Seattle,US,Yin Tang,Sandy,US,31,2
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Fernanda Dubiel,Curitiba,BR,Jeff Ort,"Wailuku, HI",US,33,2
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Kate Leach,New Hampshire,US,John Su,Milpitas,US,33,2
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Dee Becker,Lakewood,US,Ben McHenry,Tracy,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Lynne Perry,Billings,US,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Kristina Turner,Seattle,US,Nicholas King,Clovis,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Karen Larson,,US,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Diana Keller,Seattle,US,Michael Ruby,Jean,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Nicolas Rael,Providence,US,Alejandro Hernandez,Phelan,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Bethann Gold,Sayreville,US,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Cassidy King,,US,Michael Stephens,Houston,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Teveya West,"North Hollywood, CA",US,Ivan Chen,"Atlanta, GA",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Serena Elhard,Littleton,US,Phillip Nicholson,Houston,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Benedetta Manocchio,Littleton,US,Alex Kim,"Boston, MA",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,COURTNEY DEWINTER,Denver,US,Leonardo Vidal,Denton,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Joan Coval,Centennial,US,Tip West,North Hollywood,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Cheri Rafter,Lakewood,US,Charles Buffington,Santa Clara,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Laura Hunter,Redmond,US,Michael Hess,Salt Lake City,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Valerie Valdez,Napa,US,Chase Yandell,Grapevine,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Queenique Dinh,"Boulder, CO",US,Jon Good,Tempe,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Lindsay Becerra,Aurora,US,Ulric Tyson,"Mesa, AZ",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Janie Deroche,Mobile,US,Norm Caldwell,Arvada,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Rebecca Parker,Pueblo,US,Kevin Steed,Sandy,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,******* *******,*******,**,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Christy Parker,Manchester,US,Jon Good,Tempe,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Anna Szymanski,Littleton,US,Will Atkinson,"Bryn Mawr-Skyway, WA",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,******* *******,*******,**,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Christa Farmer,San Diego,US,Jeff Ort,"Wailuku, HI",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Sarah Faith Kim,Seattle,US,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Tanya Davis,Longmont,US,Norm Caldwell,Arvada,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,******* *******,*******,**,Phillip Nicholson,Houston,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Angela Heinold,"Las Vegas, NV",US,Michael Hess,Salt Lake City,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Diane Wrightson,Houston,US,Jeren Kutcher,Toledo,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Cheryl Noonan,Santa Fe,US,Caden Reynolds,America,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Ligia Onofrei,Salt Lake City,US,Michael Ruby,Jean,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Lisa Maynes,Albuquerque,US,Nick Hoffman,Denver,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Briahn Witkoff,"Denver, CO",US,Ryan Pflumm,Raleigh,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Lora carlile,Greenwood Vilalge CO,US,******* *******,*******,**,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,KD Kaiser,Littleton,US,Chase Yandell,Grapevine,US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Jenna Shimek,Brevard,US,Ivan Chen,"Atlanta, GA",US,35,38
+7818260,7921240,All American Jack & Jill,All American Jack & Jill,RANDOM_COUPLE,8027142,Prelims,False,FOLLOWER,Gail Jacobson,Minneapolis,US,Galen Chen,New York,US,35,38
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Jade Bryan,San Diego,US,Skylar Pritchard,Las Vegas,US,1,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Janelle Guido,Santa Rosa,US,Joanna Meinl,Richmond ,US,2,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Austin Neverman,Portland,US,Phoenix Grey,Portland,US,3,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Elizabeth Spann,Boulder City,US,Kristen Wallace,"Austin, TX",US,4,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Mahala Fedor,"Spokane, WA",US,Chase Warner,San Diego,US,5,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Ashley Snow,Phoenix,US,Amanda Morrison,Portland,US,6,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,******* *******,*******,**,Rosemary Whitson,Fountain Valley,US,7,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Tessa Cunningham-Munroe,Burnaby,CA,Alex Kim,"Boston, MA",US,8,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Madison Morris (they/them),"Minneapolis, MN",US,Elaine Rhoades,Albuquerque,US,9,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,******* *******,*******,**,Britt Kitson,Fort Collins,US,10,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Michael Stephens,Houston,US,Kimberly Connolly,Denver,US,11,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Ulric Tyson,"Mesa, AZ",US,Nicolas Rael,Providence,US,12,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Will Atkinson,"Bryn Mawr-Skyway, WA",US,James Register,Oregon,US,13,
+7818260,7977142,Switchly Strictly,Switchly Strictly,OPEN_COUPLE,8019689,Finals,True,LEADER,Lindsay Becerra,Aurora,US,******* *******,*******,**,14,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Hugo Miguez,Clearwater,US,Bryn Anderson,Houston,US,1,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Christopher Dumond,"Portland, OR",US,Nicole Ramirez,NA,FR,2,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Thibault Ramirez,Toulon,FR,Alyssa Glanville,San Francisco,US,3,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,KP Rutland,"Houston, TX",US,Torri Zzaoui,Murrieta,US,4,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Sean McKeever,San Francisco,US,Brandi Guild,San Diego,US,5,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Robert Royston,Nyack,US,Dimitri Hector,New York,US,6,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Ben McHenry,Tracy,US,Tatiana Mollmann,"Huntington Beach, CA",US,7,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Maxime Zzaoui,Murrieta,US,Cameo McHenry,Tracy CA ,US,8,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Benji Schwimmer,California,US,Chantelle Pianetta,"San Diego, CA",US,9,
+7818260,8045010,Champion Jack & Jill [Finals],Champion Jack & Jill,RANDOM_PARTNER,8045200,Finals,True,LEADER,Jeff Wingo,San Diego,US,Larisa Tingle,San Diego,US,10,

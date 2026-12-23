@@ -1,0 +1,415 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Алексей Руднев,Москва,RU,Татьяна Старостина,Санкт-Петербург,RU,1,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Aleksey Larionov,Kazan,RU,Daria Ivanova,St Petersburg,RU,2,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,Екатерина Пиир,"Saint Petersburg, Saint Petersburg",RU,3,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Александр Долгих,Москва,RU,Eva Dage,Riga,LV,4,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Виталий Рындин,Санкт-Петербург,RU,Наталья Понпа,"Barnaul, Altai Krai",RU,5,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Oskars Abuhovs,Riga,LV,Vivian Morad,Ra'anana,IL,6,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Михаил Борисов,Самара,RU,Мария Борисова,Самара,RU,7,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311630,Final,True,LEADER,Alon Aviani,Petah Tikva,IL,Elena Bobkova,Москва,RU,8,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,LEADER,Evaldas Miliauskas,Kiev,UA,,,,9,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,LEADER,Андрей Грабежной,Москва,RU,,,,10,
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,LEADER,Виталий Чистяков,Санкт-Петербург,RU,,,,11,3
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,LEADER,Павел Беляев,Ульяновск,RU,,,,11,3
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,LEADER,Владимир Фирсанов,Москва,RU,,,,11,3
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,Нина Рындина,Санкт-петербург,RU,,,,9,2
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,Ilga Abuhova,Riga,LV,,,,9,2
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,2
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,Hadar Shkolnik,Tel Aviv-Yafo,IL,,,,11,2
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,Olena Perepolkina,Kyiv,UA,,,,13,2
+3194810,3194981,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,4311631,Prelims,False,FOLLOWER,Kati Hannikainen,Nokia,FI,,,,13,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Юрий Мартыненко,Санкт-Петербург,RU,Maria Arkhandopulo,Moscow,RU,1,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Donghee Kang,Seoul,KR,Нелли Зиганшина,Москва,RU,2,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Алексей Миронов,Казань,RU,Юлия Устинова,"Samara, Samara Oblast",RU,3,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Айдар Тукаев,Казань,RU,Kristine Krumberga,Riga,LV,4,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Александр Черноусов,Екатеринбург,RU,Evgeniya Razumova,"Moscow, МО",RU,5,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,******* *******,*******,**,Софья Волкова,Москва,RU,6,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,YEONJU CHO,Seoulteugbyeolsi,KR,7,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Aleksandr Chushkin,Moscow,RU,Юлия Лень,Санкт-Петербург,RU,8,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Андрей Каракотов,Yerevan,AM,Оксана Бойко,Краснодар,RU,9,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Игорь Ежов,Самара,RU,Регина Коханчикайте,Казань,RU,10,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Дмитрий Кузнецов,Санкт-Петербург,RU,Елена Афонасова,Новосибирск,RU,11,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Karlis Laksevics,-,LV,Evgeniya Akhmadeeva,Moscow,RU,12,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Евгений Гудков,Москва,RU,Nadia Qutaishat,Seoul,KR,13,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Franck Dhaese,Aix-en-Provence,FR,Марина Игнатова,Санкт-Петербург,RU,14,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Александр Карпов,Москва,RU,Валентина Фрайфельд,,,15,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Григорий Коваль,Kyiv,UA,******* *******,*******,**,16,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Martins Jansons,Riga,LV,,,,17,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Вячеслав Грачев,Москва,RU,,,,17,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Byeong Cheol Lee,Seoul,KR,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Ilyas Galiev,Москва,RU,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Айк Налчаджян,Москва,RU,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Jeongwook Kim,Seoul,KR,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Сергей Смолин,Москва,RU,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Taras Petrenko,Самара,RU,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Heejun Kim,Seoul,KR,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,,,,19,9
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Алексей Артемьев,Москва,RU,,,,28,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Антон Глухов,Саратов,RU,,,,29,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,LEADER,Antti Happonen,Lappeenranta,FI,,,,30,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Анна Иванина,Санкт-Петербург,RU,,,,17,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Наталья Лазарева,Москва,RU,,,,17,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Tatiana Abramova,Moscow,RU,,,,19,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Misun Kim,Seoul,KR,,,,20,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Ирина Славуцкая,Москва,RU,,,,21,5
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Виктория Сомова,Саратов,RU,,,,21,5
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Яна Короткова,Москва,RU,,,,21,5
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Елена Кравченко,Саратов,RU,,,,21,5
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Полина Долматова,Moscow,RU,,,,21,5
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Марина Дубовицкая,Москва,RU,,,,26,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Валентина Медведева,Санкт-Петербург,RU,,,,27,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Ирина Федорова,Владивосток,RU,,,,28,3
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,,,,28,3
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311634,Semis,False,FOLLOWER,Елизавета Цапок,Киев,UA,,,,28,3
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,,,,31,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Андрей Тюрин,Саратов,RU,,,,32,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,,,,33,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Алексей Зарубин,Москва,RU,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Andris Sirons,Riga,LV,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Ivars Zalitis,Riga,LV,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Alessandro Grossi,Biella,IT,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Сергей Щербаков,Санкт-Петербург,RU,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Павел Селезнев,Москва,RU,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Donald Peters,Kiev,UA,,,,34,10
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,******* *******,*******,**,,,,44,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Александр Дубровин,Краснодар,RU,,,,45,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,,,,45,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Кирилл Карп,Симферополь,RU,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Daniel Laubscher,Zuerich,CH,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Михаил Грицай,Краснодар,RU,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Jussi Kiiskila,Vantaa,FI,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Михаил Койгородов,Рязань,RU,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Panu Pesonen,Kerava,FI,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Алексей Тенюта,Минск,BY,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Андрей Малярчук,Санкт-Петербург,RU,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Thomas Liennard,Paris,FR,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Станислав Тихоновский,Москва,RU,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,,,,47,11
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ольга Демидова,Саратов,RU,,,,31,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Миля Ахметзянова,Казань,RU,,,,32,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ирина Романова,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Александра Воронова,Краснодар,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Kirsi Jarvenpaa,Espoo,FI,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Gal Romem Porat,Jerusalem,IL,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Инна Гаврилина,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Нина Терентьева,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,BURGAUD Anaelle,Lyon,FR,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Алена Витшас,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Светлана Туктарова,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Alise Zalite,Riga,LV,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Мария Ерохина,Санкт-Петербург,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ирина Окорочкова,Москва,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Olga Oleneva,Belgrade,RS,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Марина Щербакова,Санкт-Петербург,RU,,,,33,16
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,49,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Надежда Горчева,Санкт-Петербург,RU,,,,49,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Yulia Matveeva,Saint Petersburg,RU,,,,51,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Светлана Александрова,Москва,RU,,,,51,2
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Алена Бахтеева,Москва,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Liana Bikaeva,Ufa,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Юлия Пасько,Санкт-Петербург,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Maria Osti,Biella,IT,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,******* *******,*******,**,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Emilia Reitamo,Helsinki,FI,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ирина Герасимова,Санкт-Петербург,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Inae Kim,Seoul,KR,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Елена Маврикиди,Москва,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Anna Bobova,Moscow,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ада Шагалова,Москва,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Inga Senkane,Riga,LV,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Ekaterina Ezhova,Samara,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Александрина Стерлигова,Москва,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Hyeongha Kim,Seoulteugbyeolsi,KR,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Sandy Gay,VENELLES ,FR,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Людмила Люкшина,Саратов,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Aleksandra Telenkova,Москва,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Aleksandra Kazakova,Moscow,RU,,,,53,21
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311633,Prelims,False,FOLLOWER,Anastasiia Klinshova,Москва,RU,,,,53,21
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Andrey Kopylov,Киев,UA,Марина Прохорова,Саратов,RU,1,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Youngwan Kim,Yongin-si,KR,Yevgeniya Karachentsova,Санкт-Петербург,RU,2,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Ola Lansman,Helsinki,FI,Олеся Николенко,Москва,RU,3,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Роман Лавров,Москва,RU,Elena Logashina,Saint Petersburg,RU,4,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Vasili Puchko,Amsterdam,NL,Галина Щербакова,Москва,RU,5,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Alex Leyzer,Tel Aviv,IL,Natallia Mironova,Mogilev,BY,6,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Hyojin Kim,Seoul,KR,Екатерина Емелина,Москва,RU,7,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Евгений Данилов,Ljubljana,SI,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,8,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Руслан Мусякаев,Казань,RU,Hilma Kiuru,Helsinki,FI,9,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Дмитрий Афонасов,Новосибирск,RU,Эльвира Гильманова,Казань,RU,10,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,******* *******,*******,**,Gulʹnaz Leonova,Видное,RU,11,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Илия Тигин,Москва,RU,Олеся Ярош,Санкт-Петербург,RU,12,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Юран Скиба,Тула,RU,Misung Lee,-unspecified-,KR,13,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Evija Goldsteine,Riga,LV,14,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Yuri Erokhin,Zürich,CH,Carmen Hyunsook Kim,Seoul,KR,15,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Ростислав Торговников,Москва,RU,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,******* *******,*******,**,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Mikhail Kalambet,Москва,RU,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Александр Мухин,Саратов,RU,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Сергей Бородкин,Санкт-Петербург,RU,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Maxime Gay,VENELLES,FR,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Ivan Brykalov,Samara,RU,,,,16,7
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Jihun Chang,Seoul,KR,,,,23,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,24,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Maksim Zhukovich,Москва,RU,,,,25,4
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Ja Young Choi,Seoul,KR,,,,25,4
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Петр Зобков,Москва,RU,,,,25,4
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,LEADER,Евгений Федоров,Владивосток,RU,,,,25,4
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Маргарита Пятинина,Екатеринбург,RU,,,,16,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Elena Zakharenko,St. Petersburg,RU,,,,17,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Aleksandra Kravchenko,Владивосток,RU,,,,18,5
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,******* *******,*******,**,,,,18,5
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Dace Zunda,Riga,LV,,,,18,5
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,******* *******,*******,**,,,,18,5
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Liubov Romanova,"Belo Horizonte, MG",BR,,,,18,5
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Heli Mustalahti,Turku,FI,,,,23,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Mariya Kopylova,Kiev,UA,,,,23,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Людмила Чернечкова,Санкт-Петербург,RU,,,,25,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Мarina Shenayeva,Москва,RU,,,,26,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Галина Липатова,Саратов,RU,,,,27,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311637,Semis,False,FOLLOWER,Валентина Криворучко,Санкт-Петербург,RU,,,,27,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,,,,29,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Udi Eylat,Tel Aviv,IL,,,,29,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,,,,31,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Алексей Абрамов,Москва,RU,,,,31,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Денис Балакин,Валенсия,ES,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Александр Микитин,Санкт-Петербург,RU,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Юрий Сысоев,Санкт-Петербург,RU,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Алексей Смирнов,Москва,RU,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,******* *******,*******,**,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Sylvain TARDIEU,CAVAILLON,FR,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Антон Павлов,Саратов,RU,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,,,,33,8
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Юрий Атанов,Москва,RU,,,,41,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,,,,41,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Мария Куричева,Санкт-Петербург,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Любовь Волкова,Rostov-on-Don,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Olʹga Zenʹko,Saint Petersburg,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Olesya Belyaeva,St. Petersburg,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,******* *******,*******,**,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ekaterina Ponomarenko,Moscow,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ирина Никишина,Москва,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Helen Lee,Seoul,KR,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Tiane Vongphasouk,Aix-en-Provence,FR,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Anastasiya Kobyakova,Москва,RU,,,,29,14
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ольга Соколова,Владивосток,RU,,,,43,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Margarita Liapustina,Amsterdam,NL,,,,43,2
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ксения Оськина,Тольятти,RU,,,,45,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ина Селиванова,Киев,UA,,,,46,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Мария Кудрявцева,Москва,RU,,,,47,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Мария Сорокина,Казань,RU,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Мария Нардова,Санкт-Петербург,RU,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Ярослава Свирина,Новосибирск,RU,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Young Mi Park,Seoul,KR,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Anastasia Lipina,Казань,RU,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Hanna Vammeljoki,Helsinki,FI,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Татьяна Степаненко,москва,RU,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,jihyun park,,,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Hanna Kiminki,-,FI,,,,48,11
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311636,Prelims,False,FOLLOWER,Елена Цветова,Санкт-Петербург,RU,,,,48,11
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Raisa Khismatullina,Москва,RU,1,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Виталий Захаров,Москва,RU,Annika Valimaa,Oulu,FI,2,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Максим Феоктистов,Москва,RU,Анна Дмитриева,Уфа,RU,3,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Markus Mast,Tampere,FI,Ekaterina Goryanaya,Moscow,RU,4,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Mikhalina Malinovskaya,Санкт-Петербург,RU,5,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Andrey Shenayev,Москва,RU,Sanna Myllymaki,Helsinki,FI,6,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Pavel Katunin,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,7,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Анастасия Телегина,Москва,RU,8,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Artem Lebsak,Moscow,RU,Irina Popovichenko,Moscow,RU,9,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311638,Final,True,LEADER,Ivan Katrunov,-,UA,Emma Mandin,AIX EN PROVENCE,FR,10,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Pierre Kern,Toulouse,FR,,,,11,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,,,,12,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Михаил Жуков,Санкт-петербург,RU,,,,13,4
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Kwangho Shin,Seoul,KR,,,,13,4
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Александр Харин,Москва,RU,,,,13,4
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Hannu-Pekka Schukov,Turku,FI,,,,13,4
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Роман Андреев,Саратов,RU,,,,17,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Artem Shapovalov,Москва,RU,,,,18,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,LEADER,Андрей Юрков,Ростов-на-Дону,RU,,,,19,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Tamara Schittli,Zürich,CH,,,,11,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Татьяна Рультына,Санкт-Петербург,RU,,,,12,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Ксения Костюкова,Санкт-Петербург,RU,,,,13,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Мария Сливенко,Москва,RU,,,,13,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Мирослава Кириллова,Краснодар,RU,,,,15,
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Алла Мосякина,Москва,RU,,,,16,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Влада Мостовая,Москва,RU,,,,16,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,******* *******,*******,**,,,,18,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Fabienne Querol,Aix-en-Provence,FR,,,,18,2
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Svetlana Moskaleva,Saint Petersburg,RU,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Tatiana Kucherova,Москва,RU,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Оксана Чуднова,Moscow,RU,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Tuire Mast,Tampere,FI,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Anastasia Sidko,Bat Yam,IL,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Maria Podolskaia,Moscow,RU,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Дана Хазанова,Москва,RU,,,,20,9
+3194810,3194983,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,4311639,Semis,False,FOLLOWER,Инна Икрамова,Москва,RU,,,,20,9
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Konstantin Baranov,Москва,RU,Maria Elizarova,Саратов,RU,1,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Semion Ovsiannikov,Saratov,RU,Daria Komkina,Санкт-Петербург,RU,2,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Inga Kurcisa,Riga,LV,3,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Marina Motronenko,Moscow,RU,4,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Piotr Lenart,Warsaw,PL,Camille Fumanal,Lyon,FR,5,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,******* *******,*******,**,Ольга Хван,Colorado,US,6,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311720,Final,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,7,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,LEADER,Julian Lange,Hamburg,DE,,,,8,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,,,,9,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,,,,10,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Ekaterina Avlasevich,Москва,RU,,,,8,
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Heejung Jung,Seoul,KR,,,,9,2
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,******* *******,*******,**,,,,9,2
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Maria Bileychik,Dallas,US,,,,11,4
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Olʹga Usmanova,Санкт-Петербург,RU,,,,11,4
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Ilmira Galieva,"Moscow, Moscow",RU,,,,11,4
+3194810,3194986,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,4311721,Semis,False,FOLLOWER,Marta Nita,Warsaw,PL,,,,11,4
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Айдар Тукаев,Казань,RU,Регина Коханчикайте,Казань,RU,1,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Илия Тигин,Москва,RU,Tatiana Abramova,Moscow,RU,2,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Aleksandr Chushkin,Moscow,RU,Яна Короткова,Москва,RU,3,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Stephane Pillevesse,Aix-en-Provence,FR,Sandy Gay,VENELLES ,FR,4,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Вячеслав Грачев,Москва,RU,Нелли Зиганшина,Москва,RU,5,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Александр Карпов,Москва,RU,Aleksandra Telenkova,Москва,RU,6,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Сергей Смолин,Москва,RU,Aleksandra Kazakova,Moscow,RU,7,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Петр Зобков,Москва,RU,Maria Arkhandopulo,Moscow,RU,8,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Joun Young Lee,Namyangju-si,KR,Nadia Qutaishat,Seoul,KR,10,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Михаил Виноградов,Москва,RU,Helen Lee,Seoul,KR,11,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,Young Mi Park,Seoul,KR,12,4
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Andrei Kasabutski,Kraków,PL,Natallia Mironova,Mogilev,BY,12,4
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Алексей Миронов,Казань,RU,Anastasia Lipina,Казань,RU,12,4
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Антон Глухов,Саратов,RU,Виктория Сомова,Саратов,RU,12,4
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Jeongwook Kim,Seoul,KR,Валентина Фрайфельд,,,16,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,Светлана Александрова,Москва,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Ivars Zalitis,Riga,LV,Alise Zalite,Riga,LV,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Евгений Гудков,Москва,RU,Софья Волкова,Москва,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Игорь Ежов,Самара,RU,Ekaterina Ezhova,Samara,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Ja Young Choi,Seoul,KR,YEONJU CHO,Seoulteugbyeolsi,KR,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,******* *******,*******,**,Ирина Герасимова,Санкт-Петербург,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Donghee Kang,Seoul,KR,Misun Kim,Seoul,KR,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Karlis Laksevics,-,LV,Kristine Krumberga,Riga,LV,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Айк Налчаджян,Москва,RU,Инна Гаврилина,Москва,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Антон Павлов,Саратов,RU,Evgeniya Akhmadeeva,Moscow,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Анна Иванина,Санкт-Петербург,RU,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,******* *******,*******,**,Vivian Morad,Ra'anana,IL,17,12
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,Ирина Окорочкова,Москва,RU,29,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Дмитрий Устинин,Yerevan,AM,Мария Ерохина,Санкт-Петербург,RU,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Алексей Зарубин,Москва,RU,Olga Oleneva,Belgrade,RS,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,Inae Kim,Seoul,KR,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Oskars Abuhovs,Riga,LV,Ilga Abuhova,Riga,LV,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,Yulia Matveeva,Saint Petersburg,RU,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Donald Peters,Kiev,UA,Елизавета Цапок,Киев,UA,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Alon Aviani,Petah Tikva,IL,Gal Romem Porat,Jerusalem,IL,30,8
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Jussi Kiiskila,Vantaa,FI,Kirsi Jarvenpaa,Espoo,FI,30,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Aleksey Vorotnikov,Заря,RU,Elena Logashina,Saint Petersburg,RU,1,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Илия Тигин,Москва,RU,Natallia Mironova,Mogilev,BY,2,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Роман Лавров,Москва,RU,Олеся Николенко,Москва,RU,3,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Alex Leyzer,Tel Aviv,IL,Ксения Оськина,Тольятти,RU,4,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Andrey Kopylov,Киев,UA,Ekaterina Ponomarenko,Moscow,RU,5,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Александр Микитин,Санкт-Петербург,RU,Галина Щербакова,Москва,RU,6,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Udi Eylat,Tel Aviv,IL,Hilma Kiuru,Helsinki,FI,7,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Youngwan Kim,Yongin-si,KR,Carmen Hyunsook Kim,Seoul,KR,8,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Yuri Erokhin,Zürich,CH,Olʹga Zenʹko,Saint Petersburg,RU,9,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Роман Андреев,Саратов,RU,******* *******,*******,**,10,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,******* *******,*******,**,Галина Липатова,Саратов,RU,11,4
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Jihun Chang,Seoul,KR,Jungeun Youn,Seoul,KR,11,4
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,******* *******,*******,**,Екатерина Емелина,Москва,RU,11,4
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,jihyun park,,,11,4
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Ростислав Торговников,Москва,RU,Дина Аслямова,Москва,RU,15,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Денис Балакин,Валенсия,ES,Мария Кудрявцева,Москва,RU,16,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Евгений Данилов,Ljubljana,SI,Мария Нардова,Санкт-Петербург,RU,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Руслан Мусякаев,Казань,RU,******* *******,*******,**,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Петр Зобков,Москва,RU,******* *******,*******,**,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Юрий Сысоев,Санкт-Петербург,RU,Elena Zakharenko,St. Petersburg,RU,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,Елена Афонасова,Новосибирск,RU,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Sylvain TARDIEU,CAVAILLON,FR,Liron Dvir,Tel Aviv Region,IL,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Jaehyuk Jung,Seoulsi,KR,Hyeongha Kim,Seoulteugbyeolsi,KR,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Ivan Brykalov,Samara,RU,Эльвира Гильманова,Казань,RU,17,8
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Franck Dhaese,Aix-en-Provence,FR,Tiane Vongphasouk,Aix-en-Provence,FR,25,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,26,2
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Mikhail Kalambet,Москва,RU,Aleksandra Kravchenko,Владивосток,RU,26,2
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Алексей Абрамов,Москва,RU,Татьяна Степаненко,москва,RU,28,6
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Ola Lansman,Helsinki,FI,Hanna Vammeljoki,Helsinki,FI,28,6
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Heejun Kim,Seoul,KR,Misung Lee,-unspecified-,KR,28,6
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Наиль Мотыгуллин,Набережные Челны,RU,Ярослава Свирина,Новосибирск,RU,28,6
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Евгений Федоров,Владивосток,RU,Ольга Соколова,Владивосток,RU,28,6
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Сергей Бородкин,Санкт-Петербург,RU,Olesya Belyaeva,St. Petersburg,RU,28,6
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Semion Ovsiannikov,Saratov,RU,Camille Fumanal,Lyon,FR,1,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Konstantin Baranov,Москва,RU,Raisa Khismatullina,Москва,RU,2,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Ольга Хван,Colorado,US,3,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Piotr Lenart,Warsaw,PL,Maria Elizarova,Саратов,RU,4,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Анна Дмитриева,Уфа,RU,5,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,******* *******,*******,**,Heejung Jung,Seoul,KR,6,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Irina Popovichenko,Moscow,RU,7,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Pavel Katunin,Москва,RU,Maria Bileychik,Dallas,US,8,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Andrey Shenayev,Москва,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,9,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Daric Lion,Jouxtens-Mézery,CH,Anastasia Lokshina,Jouxtens-Mézery,CH,10,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Александр Харин,Москва,RU,Ekaterina Goryanaya,Moscow,RU,11,2
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Inga Kurcisa,Riga,LV,11,2
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Julian Lange,Hamburg,DE,Daria Komkina,Санкт-Петербург,RU,13,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Мария Сливенко,Москва,RU,14,2
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Artem Lebsak,Moscow,RU,Оксана Чуднова,Moscow,RU,14,2
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Kwangho Shin,Seoul,KR,Ксения Костюкова,Санкт-Петербург,RU,16,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,Влада Мостовая,Москва,RU,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Роман Андреев,Саратов,RU,Галина Липатова,Саратов,RU,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Markus Mast,Tampere,FI,Tuire Mast,Tampere,FI,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,Анастасия Телегина,Москва,RU,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Ivan Katrunov,-,UA,Ilmira Galieva,"Moscow, Moscow",RU,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,Татьяна Рультына,Санкт-Петербург,RU,17,7
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Franck Dhaese,Aix-en-Provence,FR,Emma Mandin,AIX EN PROVENCE,FR,17,7
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Ivan Katrunov,-,UA,Ekaterina Avlasevich,Москва,RU,1,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Andrey Shenayev,Москва,RU,Галина Щербакова,Москва,RU,2,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Александр Мухин,Саратов,RU,Raisa Khismatullina,Москва,RU,3,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Yuri Erokhin,Zürich,CH,Yevgeniya Karachentsova,Санкт-Петербург,RU,4,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Artem Shapovalov,Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,5,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Alessandro Grossi,Biella,IT,Maria Osti,Biella,IT,6,
+3194810,3194985,Rising Star Routines,Rising Star Routines,PERM_COUPLE,4311728,Final,True,LEADER,Дмитрий Афонасов,Новосибирск,RU,Ярослава Свирина,Новосибирск,RU,7,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,LEADER,Петр Зобков,Москва,RU,Marina Motronenko,Moscow,RU,1,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,LEADER,Сергей Ефремов,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,2,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,Olʹga Usmanova,Санкт-Петербург,RU,3,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,FOLLOWER,Tatiana Abramova,Moscow,RU,Semion Ovsiannikov,Saratov,RU,1,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,FOLLOWER,Алена Витшас,Москва,RU,Vladimir Leonov,"Видное, Moscow Oblast",RU,2,
+3194810,4020621,Pro Am Routines,Pro Am Routines,PROAM_STRICTLY,4311729,Final,True,FOLLOWER,Дина Аслямова,Москва,RU,Pavel Katunin,Москва,RU,3,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Elena Logashina,Saint Petersburg,RU,1,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Максим Феоктистов,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,2,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Ярослава Свирина,Новосибирск,RU,3,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Yuri Erokhin,Zürich,CH,Camille Fumanal,Lyon,FR,4,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Julian Lange,Hamburg,DE,Ekaterina Goryanaya,Moscow,RU,5,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Heejung Jung,Seoul,KR,6,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Роман Лавров,Москва,RU,Анастасия Телегина,Москва,RU,7,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311780,Final,True,LEADER,Ivan Katrunov,-,UA,Марина Прохорова,Саратов,RU,8,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Youngwan Kim,Yongin-si,KR,Yevgeniya Karachentsova,Санкт-Петербург,RU,9,4
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,Галина Щербакова,Москва,RU,9,4
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Pavel Katunin,Москва,RU,Evgeniya Akhmadeeva,Moscow,RU,9,4
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Мarina Shenayeva,Москва,RU,9,4
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Александр Харин,Москва,RU,Оксана Чуднова,Moscow,RU,13,2
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Руслан Мусякаев,Казань,RU,Daria Komkina,Санкт-Петербург,RU,13,2
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Artem Lebsak,Moscow,RU,Нелли Зиганшина,Москва,RU,15,3
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Andrey Shenayev,Москва,RU,Carmen Hyunsook Kim,Seoul,KR,15,3
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,Елена Афонасова,Новосибирск,RU,15,3
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Михаил Койгородов,Рязань,RU,Ekaterina Avlasevich,Москва,RU,18,
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Евгений Федоров,Владивосток,RU,Emma Mandin,AIX EN PROVENCE,FR,19,2
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Роман Андреев,Саратов,RU,Fabienne Querol,Aix-en-Provence,FR,19,2
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Jakub Jakoubek,Brno,CZ,Ирина Окорочкова,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Сергей Смолин,Москва,RU,Mikhalina Malinovskaya,Санкт-Петербург,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,Tamara Schittli,Zürich,CH,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Вячеслав Грачев,Москва,RU,Влада Мостовая,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Антон Павлов,Саратов,RU,Елена Кравченко,Саратов,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Kwangho Shin,Seoul,KR,Tiane Vongphasouk,Aix-en-Provence,FR,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Frederic Lavaud,AIx en provence,FR,Яна Короткова,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Hyojin Kim,Seoul,KR,******* *******,*******,**,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Pierre Kern,Toulouse,FR,Алена Витшас,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,Elena Zakharenko,St. Petersburg,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Алексей Артемьев,Москва,RU,YEONJU CHO,Seoulteugbyeolsi,KR,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Павел Селезнев,Москва,RU,Marina Motronenko,Moscow,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Mikhail Kalambet,Москва,RU,Нина Терентьева,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Дмитрий Афонасов,Новосибирск,RU,Anastasiya Kobyakova,Москва,RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,21,16
+3194810,3194887,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,4311781,Prelims,False,LEADER,Ростислав Торговников,Москва,RU,Мария Ерохина,Санкт-Петербург,RU,21,16

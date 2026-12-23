@@ -1,0 +1,116 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Shachar Dascalu,Ra'anana,IL,Gal Romem Porat,Jerusalem,IL,1,
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Gal Gureni,Petach Tikva,IL,Darcia George,Bournemouth,GB,2,
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Ori Ziv,Tel-Aviv,IL,Eva Lomazov,Los Altos,US,3,
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Magnus Evensberget,Oslo,NO,Libby Johnson,Bournemouth,GB,4,
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Shahar Bar,Tel Aviv-Yafo,IL,Joanna Hetnarowicz,Warsaw,PL,5,
+885061,885316,J&J Newcomer,Jack & Jill Novice,RANDOM_PARTNER,1207684,Finals,True,LEADER,Yuri Brizaty,Tel Aviv-Yafo,IL,Izabela Paprotna,Opole,PL,6,
+885061,885317,J&J All Star,All Star Jack & Jill,RANDOM_PARTNER,1210897,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Camille Fumanal,Lyon,FR,1,
+885061,885317,J&J All Star,All Star Jack & Jill,RANDOM_PARTNER,1210897,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Karin Kakun,Tel Aviv,IL,2,
+885061,885317,J&J All Star,All Star Jack & Jill,RANDOM_PARTNER,1210897,Finals,True,LEADER,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,Paloma Ponce,Budapest,HU,3,
+885061,885317,J&J All Star,All Star Jack & Jill,RANDOM_PARTNER,1210897,Finals,True,LEADER,Gary Ulaner,Laguna Hills,US,Angelique Pernotte,Pusignan,FR,4,
+885061,885317,J&J All Star,All Star Jack & Jill,RANDOM_PARTNER,1210897,Finals,True,LEADER,Attila Partos,Pusztazámor,HU,Daria Komkina,Санкт-Петербург,RU,5,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Uriya Rosenbaum,Tel Aviv,IL,elit shaked,Tel Aviv-Yafo,IL,1,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,Ольга Соколова,Владивосток,RU,2,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Jakub Szwiec,Kraków,PL,Liron Dvir,Tel Aviv Region,IL,3,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Anna Zvereva,"Amstelveen, NH",NL,4,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,Myroslava Zubach,Kiev,UA,5,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Michal Avraham,Givatayim,IL,6,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Krzysztof Pietrzela,Gdansk,PL,Cinzia Grappi,Castellarano,IT,7,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Tom Kotler,Tel Aviv-Yafo,IL,Tana Abeni,Tel Aviv-Yafo,IL,8,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,Matan Ziv,Tel Aviv,IL,Ann Samoilenko,Hamburg,DE,9,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207680,Finals,True,LEADER,ortal elior,Tel Aviv-Yafo,IL,yael elgarat,Ramat Gan,IL,10,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Ketil Aukrust,Nordre Follo,NO,,,,11,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,,,,12,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,13,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,******* *******,*******,**,,,,14,5
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Avishay Lavie,Tel Aviv,IL,,,,14,5
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Mikael Molsa,Helsinki,FI,,,,14,5
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,******* *******,*******,**,,,,14,5
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Barak Itkin,Givatayim,IL,,,,14,5
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,Arrow Pride,Seattle,US,,,,19,2
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,LEADER,sinai yoktan,tel aviv,IL,,,,19,2
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Sigal Van Krefeld,Givaataim,IL,,,,11,2
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,carmel marie-louise herold,eilat,IL,,,,11,2
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Hila Kojokaro,Tel Aviv-Yafo,IL,,,,13,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Katja Jama,Biberach an der Riss,DE,,,,14,4
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Or Marx,Rehovot,IL,,,,14,4
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Su-Ann Yeow,Singapore,SG,,,,14,4
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Аделя Сафина,Москва,RU,,,,14,4
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Limor Sztern,Tel Aviv,IL,,,,18,
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Limor Mekaiten,Tel Aviv-Yafo,IL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Shaked Amar,Ramat Gan,IL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Gal Ben Shimol,Haifa,IL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,T Statman,Phoenix,US,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Katarzyna Delezynska,Gdańsk,PL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Tamar Shahar,Holon,IL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Joanna Bujak-Pietrzela,Gdansk,PL,,,,19,8
+885061,885310,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,1207681,Prelims,False,FOLLOWER,Naama Ben-Arie,Herzliya,IL,,,,19,8
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Adam Klein,Ramat Gan,IL,Marjorie Bertrand,-unspecified-,FR,1,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Roee Enbar,Tel Aviv,IL,Мarina Shenayeva,Москва,RU,2,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Jordan AUBAULT,Seynod,FR,Hadas Rozanka,hod hasharon,IL,3,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Viktor Miskolczy,Budapest,HU,Anastasia Sidko,Bat Yam,IL,4,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Marcin Peczkowski,Wrocław,PL,Trine Nordkvelle,Oslo,NO,5,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Guy Livneh,Tel Aviv,IL,Annalisa Scarale,Milan,IT,6,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Brigitta Keller,Budapest,HU,7,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Igal Korb,Netanya,IL,Melinda Szanyi,Budapest,HU,8,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Udi Eylat,Tel Aviv,IL,Stavit Abish,tel aviv,IL,9,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Guy Benron,Tel Aviv,IL,Jelena Beise,Hamburg ,DE,10,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Lukas Kolbener,Zurich,CH,Marine Monin,Lyon,FR,11,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207682,Finals,True,LEADER,Leo Lorenzo,Palavas les flots,FR,Alena Ulaner,"Laguna Hills, CA",US,12,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,LEADER,Nir David,Nahariya,IL,,,,13,3
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,LEADER,MAXIME FEBREY,Marseille,FR,,,,13,3
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,LEADER,******* *******,*******,**,,,,13,3
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,LEADER,Adam Zeira,Tel Aviv,IL,,,,16,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,LEADER,Randal Boyd,Brighton,GB,,,,17,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,13,2
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,Елена Назарова,Минск,BY,,,,13,2
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,Michal Ardentsy,Tel Aviv,IL,,,,15,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,inbar shachar,Netanya,IL,,,,16,
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,2
+885061,885315,J&J Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,1207683,Prelims,False,FOLLOWER,Miri Zilka,Brighton,GB,,,,17,2
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,Lee Hoory,Tel Aviv,IL,1,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Andrea Partos,Pusztazámor,HU,2,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Jaszai Zoltan,Budapest,HU,Gillian Kespohl,Bonn,DE,3,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Julian Lange,Hamburg,DE,Ekaterina Wolff,Freiburg,DE,4,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Jordan George,bourn,GB,Nastya Leonenko,Moscow,RU,5,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Thomas Bachmann,Munich,DE,Charlotte Mennetrey,Meudon,FR,6,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Joe Wang,Reading,GB,Shani Harpak,Tel Aviv,IL,7,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Tamara Schittli,Zürich,CH,8,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Julien MANOUKIAN,Saint-Symphorien-d'Ozon,FR,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,9,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207685,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Алеся Ковалева,Poznań,PL,10,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,LEADER,Tommaso Piemontese,Milan,IT,,,,11,
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,LEADER,Sean Sommer,Oakland,US,,,,12,2
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,LEADER,Julien Oliver,Mérignac,FR,,,,12,2
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,LEADER,Zsigmond Marias,Budapest,HU,,,,14,2
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,LEADER,Pierre Katz,Puteaux,FR,,,,14,2
+885061,885312,J&J Advanced,Advanced Jack & Jill,RANDOM_PARTNER,1207686,Prelims,False,FOLLOWER,Lauriane Fromonot,Toulouse,FR,,,,11,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Uriya Rosenbaum,Tel Aviv,IL,elit shaked,Tel Aviv-Yafo,IL,1,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,T Statman,Phoenix,US,2,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Krzysztof Pietrzela,Gdansk,PL,Joanna Bujak-Pietrzela,Gdansk,PL,3,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,******* *******,*******,**,Tana Abeni,Tel Aviv-Yafo,IL,4,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Uri Shomroni,Tel Aviv-Yafo,IL,Limor Sztern,Tel Aviv,IL,5,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Eva Lomazov,Los Altos,US,6,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Tal Dim,Ramat Hasharon ,IL,Gal Ben Shimol,Haifa,IL,7,
+885061,885314,Strictly Novice,Strictly Novice,OPEN_COUPLE,1207687,Finals,True,LEADER,Noah Antebi,Rishon LeZion,IL,Tamar Shahar,Holon,IL,8,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Miguel Ortega,Lyon,FR,Angelique Pernotte,Pusignan,FR,1,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Attila Partos,Pusztazámor,HU,Ludovic Pelegrin Pardou,"Annemasse, Auvergne-Rhône-Alpes",FR,2,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Karin Kakun,Tel Aviv,IL,3,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Mathieu Compagnon,Lyon,FR,Lee Hoory,Tel Aviv,IL,4,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Lukas Kolbener,Zurich,CH,Daria Komkina,Санкт-Петербург,RU,5,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Gillian Kespohl,Bonn,DE,6,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Jaszai Zoltan,Budapest,HU,Paloma Ponce,Budapest,HU,7,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207688,Finals,True,LEADER,Bertrand Sorin,Tours,FR,Алеся Ковалева,Poznań,PL,8,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Julian Lange,Hamburg,DE,Nastya Leonenko,Moscow,RU,9,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Viktor Miskolczy,Budapest,HU,Brigitta Keller,Budapest,HU,10,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Zsigmond Marias,Budapest,HU,Andrea Partos,Pusztazámor,HU,11,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Jordan AUBAULT,Seynod,FR,Marine Monin,Lyon,FR,12,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Julien Oliver,Mérignac,FR,Lauriane Fromonot,Toulouse,FR,13,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Adam Klein,Ramat Gan,IL,Ekaterina Wolff,Freiburg,DE,14,
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Andrey Shenayev,Москва,RU,Мarina Shenayeva,Москва,RU,15,4
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Tommaso Piemontese,Milan,IT,Charlotte Mennetrey,Meudon,FR,15,4
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Sean Sommer,Oakland,US,Trine Nordkvelle,Oslo,NO,15,4
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Guy Livneh,Tel Aviv,IL,Hadas Rozanka,hod hasharon,IL,15,4
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Nir David,Nahariya,IL,Stavit Abish,tel aviv,IL,19,3
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Udi Eylat,Tel Aviv,IL,inbar shachar,Netanya,IL,19,3
+885061,885311,Strictly Open,Strictly Open,OPEN_COUPLE,1207689,Prelims,False,LEADER,Roee Enbar,Tel Aviv,IL,Elena Kotelnikova,"Saint Petersburg, Saint Petersburg",RU,19,3

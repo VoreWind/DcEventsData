@@ -1,0 +1,158 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Максим Анисимов,Санкт-Петребург,RU,Olʹga Zenʹko,Saint Petersburg,RU,1,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Алексей Абрамов,Москва,RU,Евгения Нижнева,Москва,RU,2,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Joachim Skold,Gävle,SE,Olga Krzeczek,Cracow,PL,3,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Philipp Holzinger,Riga,AT,Stella Maria Schletterer,Vienna,AT,4,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Raphael Ettedgui,Paris,FR,Lea Cimelli,Paris,FR,5,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Andrei Kasabutski,Kraków,PL,Ина Селиванова,Киев,UA,6,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Marcin Peczkowski,Wrocław,PL,Dominika Mroz,Gmina Jaworze,PL,7,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Dace Zunda,Riga,LV,8,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,******* *******,*******,**,Irina Popovichenko,Moscow,RU,9,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Christian Kaller,Berlin,DE,Anni Hellwagen,Hamburg,DE,10,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Peter Aho,Oulu,FI,Niina Ala-Krekola,Riga,FI,11,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Thien-An NGUYEN,Paris,FR,Amelie Combier,Paris,FR,12,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Jacek Bosiacki,Wrocław,PL,Hanna-Kaisa Hietajarvi,Salo,FI,13,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Nikodem Karbowy,Łódź,PL,Dominika Zołotarew,Łódź,PL,14,
+630090,633010,Strictly Novice,Strictly Novice,OPEN_COUPLE,676601,Finals,True,LEADER,Mikael Molsa,Helsinki,FI,Heli Korhonen,Vantaa,FI,15,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Irina Avdeyeva,Москва,RU,1,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Мария Сливенко,Москва,RU,2,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Gillian Kespohl,Bonn,DE,3,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Pierre Katz,Puteaux,FR,Daria Komkina,Санкт-Петербург,RU,4,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Александр Харин,Москва,RU,Inga Kurcisa,Riga,LV,5,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Damian Gruszczynski,Wrocław,PL,Marta Nita,Warsaw,PL,6,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,Nataliya Kane,Kiev,UA,7,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,676602,Finals,True,LEADER,Laszlo Tarkanyi,Budapest,HU,Марина Корзун,Минск,BY,8,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Michael Mathieu,Berlin,DE,Annika Valimaa,Oulu,FI,9,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Marcus Geis,Düsseldorf,DE,Henna Tuominen,Helsinki,FI,10,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Piotr Lenart,Warsaw,PL,Kalina Kwiatkowska,Warsaw,PL,11,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,Татьяна Рультына,Санкт-Петербург,RU,12,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,13,
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Александр Микитин,Санкт-Петербург,RU,OLGA EVGRAFOVA,Riga,RU,14,2
+630090,633011,Strictly Open,Strictly Open,OPEN_COUPLE,677302,Prelims,False,LEADER,Veli-Matti Kiminki,Hamula,FI,Hanna Kiminki,-,FI,14,2
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Sebastian Mielnicki,Warsaw,PL,Agnieszka Orzeł,Warsaw,PL,1,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,KONSTANTIN TUZOV,Саратов,RU,Agnieszka Koziełek,Kraków,PL,2,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Jacek Bosiacki,Wrocław,PL,Alena Kalbaska,Riga,BY,3,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Nikodem Karbowy,Łódź,PL,Beata Tracz,Kraków,PL,4,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Michal Janeczek,Krakow,PL,Dominika Kowalik,Gdańsk,PL,5,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Jakub Mikulski,Riga,PL,Bogumila Niedzialek,Warsaw,PL,6,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Yann Guthmann,Garches,FR,Kristine Krumberga,Riga,LV,7,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676603,Finals,True,LEADER,Ossian Hartig,Helsinki,FI,Zane Veidemane,Riga,LV,8,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Marcin Wiejak,Warsaw ,PL,,,,9,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Antti Happonen,Lappeenranta,FI,,,,10,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Brian Lara,Miami,US,,,,11,4
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Ottar Solve Sletvold,Gjølme,NO,,,,11,4
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Thomas Koch,Riga,CH,,,,11,4
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,leif aasen,Trondheim,NO,,,,11,4
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Linards Goldsteins,Riga,LV,,,,15,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Artur Babagulyyev,Riga,UA,,,,16,2
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,LEADER,Michal Sosnowski,Riga,PL,,,,16,2
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Kaisa Katka,HELSINKI,FI,,,,9,2
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Marta Kondraciuk,Riga,PL,,,,9,2
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Ioana Koch,Riga,CH,,,,11,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Paivi Savolainen,Kuopio,FI,,,,12,
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Eva Panzl,Berlin,DE,,,,13,3
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Katarzyna Stepek,"Warsaw, Masovian Voivodeship",PL,,,,13,3
+630090,633012,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,676604,Prelims,False,FOLLOWER,Magdalena Witkowska,Kraków,PL,,,,13,3
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Toni Seppalainen,Riga,FI,Dace Zunda,Riga,LV,1,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Marcin Peczkowski,Wrocław,PL,Елена Цветова,Санкт-Петербург,RU,2,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Максим Анисимов,Санкт-Петребург,RU,Галина Липатова,Саратов,RU,3,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Andrei Kasabutski,Kraków,PL,Irina Popovichenko,Moscow,RU,4,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Joachim Skold,Gävle,SE,Caroline Skaar,Tempe,US,5,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Philipp Holzinger,Riga,AT,Hannah Norrgard,Göteborg,SE,6,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Jakub Jagodzinski,Warsaw,PL,Elena Shabanova,München,DE,7,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Сергей Смолин,Москва,RU,Евгения Нижнева,Москва,RU,8,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,AAsmund Solberg Nilsen,Riga,NO,Olʹga Zenʹko,Saint Petersburg,RU,9,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Сергей Жарков,Рига,LV,Anna Gruszczynska,Wrocław,PL,10,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Lukasz Mandziara,Gdynia,PL,Stella Maria Schletterer,Vienna,AT,11,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Veli-Matti Kiminki,Hamula,FI,Sandra Magnbrant,Riga,SE,12,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Patrick Jung,Düsseldorf,DE,Ина Селиванова,Киев,UA,13,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Lauri Laitinen,Espoo,FI,Veronika Langmo,Oslo,NO,14,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676605,Finals,True,LEADER,Christian Kaller,Berlin,DE,******* *******,*******,**,15,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Peter Aho,Oulu,FI,,,,16,3
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Krzysztof Pietrzela,Gdansk,PL,,,,16,3
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Raphael Ettedgui,Paris,FR,,,,16,3
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Михаил Попов,Санкт-Петербург,RU,,,,19,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Павел Каберда,Минск,BY,,,,20,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Mikael Molsa,Helsinki,FI,,,,20,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,20,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Алексей Абрамов,Москва,RU,,,,20,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Максим Марченко,Киев,UA,,,,24,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Nang Pov,Fontenay aux roses,FR,,,,25,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Andris Sirons,Riga,LV,,,,25,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Gabriel Jonsson,Oslo,NO,,,,25,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,LEADER,Алексей Васик,Saint Petersburg,RU,,,,25,4
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Irina Artiuschik,Минск,BY,,,,16,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Yulia Fedorova,Kyiv,UA,,,,17,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Miia Elo,Uusikaupunki,FI,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Ekaterina Ponomarenko,Moscow,RU,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Мария Нардова,Санкт-Петербург,RU,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Наталья Миронова,Зеленоград,RU,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Евгения Третьякова,Киев,UA,,,,18,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Adrianna Dobosz,Cracow,PL,,,,24,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Linda Rieksta,Riga,LV,,,,25,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Anni Hellwagen,Hamburg,DE,,,,25,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Ольга Демидова,Саратов,RU,,,,27,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,677303,Semis,False,FOLLOWER,Evgeniya Razumova,"Moscow, МО",RU,,,,28,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,LEADER,Thien-An NGUYEN,Paris,FR,,,,29,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,LEADER,Michał Szymanowski,Kraków,PL,,,,30,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,LEADER,******* *******,*******,**,,,,30,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Dominika Mroz,Gmina Jaworze,PL,,,,29,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Hanna-Kaisa Hietajarvi,Salo,FI,,,,29,2
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Olga Krzeczek,Cracow,PL,,,,31,
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Dominika Zołotarew,Łódź,PL,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Monika Rozpedzik,Krakow,PL,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Paulina Gorlewska,Kraków,PL,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Lea Cimelli,Paris,FR,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Niina Ala-Krekola,Riga,FI,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Наталія Гонтарик,Киев,UA,,,,32,6
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Heli Korhonen,Vantaa,FI,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Victoria Nguyen,Riga,LV,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Анна Рева,Санкт-Петербург,RU,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Amelie Combier,Paris,FR,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Екатерина Октысюк,Минск,BY,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Jenny Nokbin,Riga,SE,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Agata Nitka,Gdańsk,PL,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Alize Dhote,Paris,FR,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,38,10
+630090,633013,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,676606,Prelims,False,FOLLOWER,Joanna Bujak-Pietrzela,Gdansk,PL,,,,38,10
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Roman Kuzmin,Riga,BY,Екатерина Шафеева,Tallinn,EE,1,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Damian Gruszczynski,Wrocław,PL,Gillian Kespohl,Bonn,DE,2,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Anatoliy Kurichev,Екатеринбург,RU,OLGA EVGRAFOVA,Riga,RU,3,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Egil Mannerheim,Stockholm,SE,Sanna Myllymaki,Helsinki,FI,4,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Александр Микитин,Санкт-Петербург,RU,Татьяна Рультына,Санкт-Петербург,RU,5,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Valentin Dhote,Paris,FR,Jennina Farm,Tampere,FI,6,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Christian Hofman,Riga,AT,Oksana Aleksandrovich,Saint Petersburg,RU,7,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Kalle Jalava,Riga,FI,Инна Икрамова,Москва,RU,8,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676608,Finals,True,LEADER,Marcus Geis,Düsseldorf,DE,Elena Logashina,Saint Petersburg,RU,9,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Tatiana Kucherova,Москва,RU,,,,10,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Tatiana Kossianova,Москва,RU,,,,11,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Алеся Ковалева,Poznań,PL,,,,12,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,12,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Matleena Kortesalmi,Finland,FI,,,,12,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Jennie Spanning,Trondheim,NO,,,,12,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Марина Прохорова,Саратов,RU,,,,16,2
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Ekaterina Bredneva,Riga,RU,,,,16,2
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Kalina Kwiatkowska,Warsaw,PL,,,,18,
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Anne-Riina Hurskainen,Turku,FI,,,,19,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Hanna Kiminki,-,FI,,,,19,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Julie R. Andersen,Riga,NO,,,,19,4
+630090,633015,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,676609,Prelims,False,FOLLOWER,Олеся Николенко,Москва,RU,,,,19,4
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,Марина Корзун,Минск,BY,1,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Laszlo Tarkanyi,Budapest,HU,Nataliya Kane,Kiev,UA,2,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Inga Kurcisa,Riga,LV,3,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Ольга Хван,Colorado,US,4,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Xi Duennhoff,Cologne,DE,Maria Elizarova,Саратов,RU,5,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Aleksey Grigoriev,Moscow,RU,Daria Komkina,Санкт-Петербург,RU,6,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677300,Finals,True,LEADER,Piotr Lenart,Warsaw,PL,Annika Valimaa,Oulu,FI,7,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Александр Харин,Москва,RU,,,,8,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Pierre Katz,Puteaux,FR,,,,9,2
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,,,,9,2
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Ариэл Черный,Москва,RU,,,,11,4
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Franck Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,11,4
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Dirk Haage,Munich,DE,,,,11,4
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,LEADER,Michael Mathieu,Berlin,DE,,,,11,4
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,FOLLOWER,Marta Nita,Warsaw,PL,,,,8,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,FOLLOWER,Мария Сливенко,Москва,RU,,,,9,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,FOLLOWER,Hanna Tuominen,Parola,FI,,,,10,
+630090,633016,Jack'n'Jill Advanced/All-Star,Advanced Jack & Jill,RANDOM_PARTNER,677304,Prelims,False,FOLLOWER,Emilie Nativel-Fontaine,Saint-Maur-des-Fosses,FR,,,,11,

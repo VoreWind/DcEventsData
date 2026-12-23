@@ -1,0 +1,629 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,******* *******,*******,**,Chee Yen Ngeh,Petaling Jaya,MY,1,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Harith Iskandar Chai,Penang,MY,******* *******,*******,**,2,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Caine Chan,Selangor,MY,Krystabel Kok,Kuala Lumpur,MY,3,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,******* *******,*******,**,Cassandra Chong,Singapore,SG,4,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Ryan Choong Ee Goh,Kajang,MY,Katrina Chi-Hui Fu,Taipei,TW,6,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Aizu H,Kuala Lumpur,MY,******* *******,*******,**,7,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Ian Jon Albert,Kuala Lumpur,MY,******* *******,*******,**,8,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,YiHsuan Sun,Taipei City,TW,Ning Han,Taipei,TW,9,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,******* *******,*******,**,Jenn Su,Singapore,SG,10,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Ariane Ang,"Melbourne, VIC",AU,Jack Huang,New Taipei City,TW,11,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,******* *******,*******,**,Jessie Lim,Singapore,SG,12,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Neil Yu,Taipei City,TW,******* *******,*******,**,13,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Henry Chiang,Taipei,TW,******* *******,*******,**,14,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534584,Newcomer_JJ_Final,True,LEADER,Bella Deng,Chengdu,CN,Claudia Cheong,"Sek 1 Puchong, Selangor",MY,15,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Kael Lee,Singapore,SG,,,,16,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,******* *******,*******,**,,,,17,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Jarrod Chee,Singapore,SG,,,,18,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Katy Hung,Taipei,TW,,,,19,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Denton Kuo,Taipei,TW,,,,19,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Benedict Chua,Singapore,SG,,,,21,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,******* *******,*******,**,,,,22,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,LEADER,Edward Choh,Petaling Jaya,MY,,,,22,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,Alyssa Chua,Singapore,SG,,,,16,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,Leanna Tan,Singapore,SG,,,,16,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,18,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,Kai Jun,Singapore,SG,,,,18,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,20,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,20,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,22,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533216,Newcomer_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,22,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,24,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,LEADER,Faz Hussen,Singapore,SG,,,,25,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,26,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Susana Sinardinata,Singapore,SG,,,,24,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Rank Yang,Chengdu,CN,,,,25,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Kieu Trang Phan,Singapore,SG,,,,25,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,27,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Grace Wong,Singapore,SG,,,,28,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Graham Aiken,Auckland,NZ,,,,29,5
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,James Kao,Redwood City,US,,,,29,5
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,29,5
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,29,5
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Joel Lam,Singapore,SG,,,,29,5
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,34,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Sabrena Arosh,Georgetown,MY,,,,35,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Kate Kramer,Washington D.C.,US,,,,36,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Lichi Tsai,Taipei,TW,,,,37,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Kingpai Koosakulnirund,Bangkok,TH,,,,37,2
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Charmaine Chua,Singapore,SG,,,,39,
+8197760,8221483,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8544313,Newcomer_JJ_Prelim,False,FOLLOWER,Ahmed Hilali,Kuala Lumpur,MY,,,,40,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,Ting Lu,Taipei,TW,1,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Jie Han Chng,Singapore,SG,******* *******,*******,**,2,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,******* *******,*******,**,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,3,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Yewin Fong,Shah Alam,MY,Janis Klavins,Taipei,TW,4,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,TaeHoon Jun,Seongnam-si,KR,******* *******,*******,**,6,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Amanda Chung,Singapore,SG,Monica Huang,Austin,US,7,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,8,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Syed Nazri,Singapore,SG,Jess Mar,Sydney,AU,9,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,ROMAIN NIEDERST,Vitrolles,FR,Amy Hoe,Petaling Jaya,MY,11,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Joel Lam,Singapore,SG,Katie Lee,Petaling Jaya,MY,12,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Wan Yu Lin,Taipei,TW,******* *******,*******,**,13,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Calvin Yio,Singapore,SG,Vinna Roque,Singapore,SG,14,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8534585,Novice_JJ_Final,True,LEADER,Irene Bivas,Paris,FR,******* *******,*******,**,15,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Nathan Wong,Austin,US,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Tom Gillespie,Christchurch,NZ,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Jaffa -,"Brisbane, QLD",AU,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Victor Tay,Singapore,SG,,,,16,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Jack Huang,New Taipei City,TW,,,,22,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,23,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Mark Xavier,Kuala Lumpur,MY,,,,24,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Graham Aiken,Auckland,NZ,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Nataniel Wong,Singapore,SG,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Tadeas Moravec,Brno,CZ,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Teng Chek Lim,Singapore,SG,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Namwoo Song,Anyang,KR,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Kenton Leo,Singapore,SG,,,,25,7
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Karthik Prathaban,Singapore,SG,,,,32,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Greg Chin,Adelaide,AU,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Kenneth Tan,Singapore,SG,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,******* *******,*******,**,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,James Kao,Redwood City,US,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Youkang Lam,Singapore,SG,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Deepak Ramesh,Auckland,NZ,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,LEADER,Guy Lescalier,Marseille,FR,,,,33,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Jungmi Park,Seoul,KR,,,,16,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Marilyn Leo,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,,,,16,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Eva Mclaren,Berlin,DE,,,,16,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,******* *******,*******,**,,,,16,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Andres Cedeno,Cypress,US,,,,16,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Jen Leong,Singapore,SG,,,,21,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Florencetina Chew,Petaling Jaya,MY,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Celisse Idleman,"New Braunfels, TX",US,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Melissa Parrinello,Singapore,SG,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Lisa McMahon,Vitrolles,FR,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Lynna Noor,Singapore,SG,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Ji Yeon Ku,Seoul,KR,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Ee Lin Tek,Kuala Lumpur,MY,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,******* *******,*******,**,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Magdalena Zieba,Taipei,TW,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Jean Lee,Singapore,SG,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Marlene Teo,Singapore,SG,,,,22,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Nishka Khendry,London,GB,,,,33,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,YU TAMURA,Tokyo,JP,,,,34,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Esther Lukins,Sydney,AU,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Joey Tham,Singapore,SG,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Sarah Adam,"Syracuse, NY",US,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Sarah Baldwin,Porto,PT,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8574700,Novice Semi,False,FOLLOWER,Mar Burgess,Oregon,US,,,,35,6
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Joel Loong,Carefree,SG,,,,41,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Keith Lee,Singapore,SG,,,,41,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Aeron Ho,Kuala Lumpur,MY,,,,41,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Kieran McGrath,Victoria,AU,,,,41,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Serge Chua,Kuala Lumpur,MY,,,,41,5
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,46,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Shiming Lin,singapore,SG,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Euan McKee,Auckland,NZ,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Paul Denniss,Perth,AU,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Johann Chan,Brooklyn,US,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Thomas Goodwin,Wellington,NZ,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,47,8
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,55,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Sarah Hutchins,Berlin,DE,,,,56,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Rank Yang,Chengdu,CN,,,,56,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Jesse Sheehan,Auckland,NZ,,,,58,3
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Gordon Lu,Singapore,SG,,,,58,3
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,58,3
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Glen Mangan,"Central Coast, NSW",AU,,,,61,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Bor-Kuan (BK) Song,Auckland,NZ,,,,61,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Konrad Kuc,Singapore,SG,,,,63,4
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Ijaas Yunoos,Kuala Lumpur,MY,,,,63,4
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Ahmed Hilali,Kuala Lumpur,MY,,,,63,4
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,LEADER,Isaac Hou,Taipei,TW,,,,63,4
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Chantelle Elson,Brisbane,AU,,,,41,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,41,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Melissa Gillespie,Christchurch,NZ,,,,43,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Stephanie Ng,Singapore,SG,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Abby Weaver,Kansas City,US,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Yanning Xu,Singapore,SG,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Bella Deng,Chengdu,CN,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Carmen Chan,Kuala Lumpur,MY,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Judith Tan,Singapore,SG,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Melissa Thomas,"Melbourne, VIC",AU,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Elizabeth Chen,Singapore,SG,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Victoria Hamlin,Jersey City,US,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Thomas Yap,Subang Jaya,MY,,,,44,13
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,57,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Mariah Levin,California,US,,,,57,2
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Hwee Meng Yeak,Singapore,SG,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Adila Khairul Anuar,Kuala Lumpur,MY,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Rachael Cathcart,Melbourne,AU,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Marina Goto,Singapore,SG,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Shu Chen Ong,Singapore,SG,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Wenya Poh,Singapore,SG,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Angela Tunison,Spring Hill,US,,,,59,9
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Angeline Wong,Singapore,SG,,,,68,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Terhi Mahlamaki,Turku,FI,,,,69,
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Ariane Ang,"Melbourne, VIC",AU,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Peter Fuller,Auckland,NZ,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Saba Rathore,Singapore,SG,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Deanna Tan,Singapore,SG,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Rita Betro,Toronto,CA,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Anett Soti,Budapest,HU,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Lana Adams,Irving,US,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,70,11
+8197760,8197856,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,8533217,Novice_JJ_Prelim,False,FOLLOWER,Julia Fowler,Melbourne,AU,,,,70,11
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Gus Takow,-unspecified-,MY,Pamela Yeh,Singapore,SG,1,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Thomas Yap,Subang Jaya,MY,Mackenzie Sharp,Brisbane,AU,2,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Ngoc Walter,Munich,DE,Keighlee Baker,Christchurch,NZ,3,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Donghee Kang,Seoul,KR,Kar Men Siow,Petaling Jaya,MY,4,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Maksim Zhukovich,Москва,RU,Anna Mischenko,St Petersburg,RU,5,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Zhong Xuan Khwa,Singapore,SG,Margaret Tan Soo Gie,Subang Jaya,MY,6,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Emil Lau,Singapore,SG,Nadia Qutaishat,Seoul,KR,7,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Michael Poh,Auckland,NZ,Sharyl Thung,-unspecified-,SG,8,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Songyan Chow,Singapore,SG,Grace Clarricoats,Palmerston North,NZ,9,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Thomas Sturman,Christchurch,NZ,Ying Yi Siow,Singapore,SG,10,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Janis Klavins,Taipei,TW,Wen Chung,Sydney,AU,11,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Brandon Julian,Virginia,US,Minttu Raudasoja Heinola,Jyväskylä,FI,12,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Brett Rhyne,Charlotte,US,Estelle Yeak,Singapore,SG,13,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Bili Arnaud,Nouméa,NC,Yihwa Yoon,Seoul,KR,14,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8534586,Intermediate_JJ_Final,True,LEADER,Debarshi Pratihar,Singapore,SG,Anastasia Mysina,"San Diego, CA",US,15,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Kwangil Kim,Seoul,KR,,,,16,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Sangmin Lee,Seoul,KR,,,,17,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Logan Clarricoats,Palmerston North,NZ,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Andres Cedeno,Cypress,US,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Samuel Yeun,Singapore,SG,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Joshua Chng,singapore,SG,,,,22,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,******* *******,*******,**,,,,22,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Casey Margules,Minneapolis,US,,,,22,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Ivan Chen,"Atlanta, GA",US,,,,25,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Scott Clausen,Auckland,NZ,,,,26,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Thomas Grefsrud,Oslo,NO,,,,27,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,LEADER,Jeongbae Kim,Seoul,KR,,,,28,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,16,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Chaeyu Geun,Seoul,KR,,,,17,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Mindy Choong,Petaling Jaya,MY,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Wan Yu Lin,Taipei,TW,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Clarice Luo,Singapore,SG,,,,18,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Hyunmi Kim,Seoul,KR,,,,22,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,22,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Misun Kim,Seoul,KR,,,,24,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,25,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Sol Lee,Seoul,KR,,,,25,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Amanda Chung,Singapore,SG,,,,25,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8544315,Intermediate_JJ_Semi,False,FOLLOWER,Stephanie Gan,Singapore,SG,,,,25,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,29,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Kyoung Min Lee,Seoul,KR,,,,29,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Katie Montgomery,Brisbane,AU,,,,31,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,31,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,33,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Борис Сизов,Москва,RU,,,,33,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Michael Barreto,Saint Paul,US,,,,33,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,David Walker,Sydney,AU,,,,33,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,,,,33,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Fadzli Jumahat,Singapore,SG,,,,38,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Wilsen Hadiwikarsa,Seattle,US,,,,39,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Jordan Keith,Dallas,US,,,,39,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Scott Paynter,Sydney,AU,,,,41,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Shelly Callaghan,"Bend, OR",US,,,,41,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Michael Mai,Silver Spring,SG,,,,43,
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Peter Fuller,Auckland,NZ,,,,44,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,44,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,LEADER,Wendall McClellan,Beltsville,US,,,,44,3
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Maria Sudermann,Berlin,DE,,,,29,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Irene Bivas,Paris,FR,,,,29,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,31,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,semi ahn,Seoul,KR,,,,31,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Emily Richardson,Auckland,NZ,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Victoria Bian,New York,US,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Inga Lisa Axman Sara,Östersund,SE,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Danielle Chojnacki,Brisbane,AU,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Svetlana Egorshina,Москва,RU,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Katie Wolgamuth,New York,US,,,,33,7
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Tracey Neate,"Sydney, NSW",AU,,,,40,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,David Phan,Perth,AU,,,,40,2
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,42,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Inae Kim,Seoul,KR,,,,42,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Tiane Vongphasouk,Aix-en-Provence,FR,,,,42,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Marsha Tsang,Perth,AU,,,,42,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,42,5
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Eugene Wong,Singapore,SG,,,,47,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Kiah Corrin,Minneapolis,US,,,,47,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Frances Ferguson,Auckland,NZ,,,,47,4
+8197760,8197858,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,8533218,Intermediate_JJ_Prelim,False,FOLLOWER,Sarah Hutchins,Berlin,DE,,,,47,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Alexandre Roy,Toulon,FR,Zachary Skinner,Brisbane,AU,1,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Samantha Tan,Singapore,SG,2,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,******* *******,*******,**,Althea Lew,Singapore,SG,3,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,David Kono,Singapore,SG,Jasmin Klee,Karlsruhe,DE,4,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Yie Hahn Hwong,Kuala Lumpur,MY,Michelle Braun,Karlsruhe,DE,5,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Tze Ming Wee,Singapore,SG,Samantha Pugmire,Auckland,NZ,6,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Anthony Borgese,Haverford,US,******* *******,*******,**,7,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Leonardo Vidal,Denton,US,Cherise von Mulert,Wellington,NZ,8,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Edwin Aw,Singapore,SG,Yuna Ma,seoul,KR,9,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Ats Nisov,Helsinki,FI,******* *******,*******,**,10,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,******* *******,*******,**,Charlotte Forster,Auckland,NZ,11,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8533219,Advanced_JJ_Final,True,LEADER,Gyuri Dorko,Zurich,CH,Carmen Hyunsook Kim,Seoul,KR,12,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Kwangho Shin,Seoul,KR,,,,13,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Chetan Parthiban,New York,US,,,,13,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Andrew Ng,Paris,FR,,,,13,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Aloisuz Chan,Singapore,SG,,,,13,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,******* *******,*******,**,,,,17,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Min Kyu Kang,Seoul,KR,,,,18,2
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Stas Yasinov,Tel Aviv,IL,,,,18,2
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,,,,20,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Nathan Walsh,Sydney,AU,,,,21,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Hsueh Ming Qu,Sin,SG,,,,21,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Tom Swarbrick,Christchurch,NZ,,,,21,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Guido von Mulert,Wellington,NZ,,,,21,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Yuki Tamura,Tokyo,JP,,,,21,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Nick Law,Melbourne,AU,,,,26,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,David Phan,Perth,AU,,,,27,3
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,******* *******,*******,**,,,,27,3
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Eugene Wong,Singapore,SG,,,,27,3
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Michael Mathieu,Berlin,DE,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Henry Phan,Redmond,US,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Youngwan Kim,Yongin-si,KR,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,David James,Houston,US,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,******* *******,*******,**,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Chris Pugmire,albany,NZ,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,Florian Grabe,Karlsruhe,DE,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,LEADER,******* *******,*******,**,,,,30,8
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Jamie Lach,Seoul,KR,,,,13,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Mirabella Gibson,Kansas City,US,,,,14,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,15,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Reasmey Tith,Sydney,AU,,,,15,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Jung Kang,Seoul,KR,,,,15,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Clement Turpain,Berlin,DE,,,,15,4
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Anna Suzuki,Tokyo,JP,,,,19,
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Elena Shabanova,München,DE,,,,20,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Miranda Lam,Huizen,NL,,,,20,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Louise Capps,Brisbane City,AU,,,,20,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Jodie Tarpo,San Francisco,US,,,,20,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Dani Cosford,Sydney,AU,,,,20,5
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Shelly Callaghan,"Bend, OR",US,,,,25,3
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,25,3
+8197760,8197859,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,8534842,Advanced_JJ_Semi,False,FOLLOWER,Catherine Cogut,Watertown,US,,,,25,3
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Zachary Skinner,Brisbane,AU,Ariel Peck,Kansas City,US,1,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Vanessa Bachmann,,,2,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Kevin Kane,"San Carlos, CA",US,Raushaniya Maksudova,Brisbane,AU,3,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Khayree Jones,Sydney,AU,Madeleine Skinner,Brisbane,AU,4,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Joseph Tong,Austin,US,Lauren Jones,Vienna,GB,5,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Kyle FitzGerald,Toronto,CA,Emma Collyer,Sydney,AU,6,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Tschen Fung Wang,,,Raisa Khismatullina,Москва,RU,7,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Jacques-Olivier Hache,Singapore,SG,Aymeline Felmy,Lyon,FR,8,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Richard Chung,Seoul,KR,Sharon Her,Long Beach,US,9,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Neil Joshi,"Ahmedabad, Gujarat",IN,Fernanda Dubiel,Curitiba,BR,10,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Clement Turpain,Berlin,DE,Nataliya Kane,Kiev,UA,11,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8549940,AllStar_JJ_Final,True,LEADER,Frank Jiang,San Francisco,US,Nam Lim Kim,South Korea,KR,12,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Thomas Bachmann,Munich,DE,,,,13,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Raphael Krauthann,Augsburg,DE,,,,14,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Jacob Albritton,San Francisco,US,,,,15,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Ville Immonen,Oulu,FI,,,,16,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,John Carrez,Annecy,FR,,,,17,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Matt Nicholls,Sacramento,US,,,,18,4
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Barry Goh,Singapore,SG,,,,18,4
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,Shawn Mahmood,Portland,US,,,,18,4
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,LEADER,John Su,Milpitas,US,,,,18,4
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Jennay Ferreira,Jersey City,US,,,,13,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Olga Malafeevskaya,"Moscow, Moscow",RU,,,,14,
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Karolina Gabara,Warszawa,PL,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Katie Montgomery,Brisbane,AU,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Jennina Farm,Tampere,FI,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Lara Deni,Falls Church,US,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Emily Schubert,Dallas,US,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Anastasia Sidko,Bat Yam,IL,,,,15,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Eunice Wong,Singapore,SG,,,,21,3
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,******* *******,*******,**,,,,21,3
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Haley Hauglum,Dallas,US,,,,21,3
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Mara Flores,Maryland,US,,,,24,2
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Selina Her,San Francisco,US,,,,24,2
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Molly King,Salt Lake City,US,,,,26,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Casey Margules,Minneapolis,US,,,,26,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Alexandra Mccarthey,"Denver, Colorado",US,,,,26,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Lucie RENAUD,Léguevin,FR,,,,26,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Marianne Low,Singapore,SG,,,,26,6
+8197760,8197853,WSDC AllStar-Champions Jack-N-Jill,All Star Champion Jack & Jill,RANDOM_PARTNER,8544316,AllStar_JJ_Semi,False,FOLLOWER,Margaret Moreno,SAN FRANCISCO,US,,,,26,6
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Janis Klavins,Taipei,TW,Stephanie Gan,Singapore,SG,1,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Brandon Julian,Virginia,US,Clarice Luo,Singapore,SG,2,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Maksim Zhukovich,Москва,RU,Carmen Chan,Kuala Lumpur,MY,3,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Zhong Xuan Khwa,Singapore,SG,Ting Lu,Taipei,TW,4,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Songyan Chow,Singapore,SG,Ying Yi Siow,Singapore,SG,5,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Donghee Kang,Seoul,KR,Nadia Qutaishat,Seoul,KR,6,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Ngoc Walter,Munich,DE,******* *******,*******,**,7,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Thomas Yap,Subang Jaya,MY,******* *******,*******,**,8,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Yewin Fong,Shah Alam,MY,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,9,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Jeongbae Kim,Seoul,KR,******* *******,*******,**,10,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,Joun Young Lee,Namyangju-si,KR,Misun Kim,Seoul,KR,11,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8544312,Novice-Intermediate_SS_Final,True,LEADER,******* *******,*******,**,Melissa Parrinello,Singapore,SG,12,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Kwangil Kim,Seoul,KR,Hyunmi Kim,Seoul,KR,13,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,******* *******,*******,**,Kar Men Siow,Petaling Jaya,MY,13,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Kelsey Morgenstern,Singapore,SG,Estelle Yeak,Singapore,SG,13,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Debarshi Pratihar,Singapore,SG,Wan Yu Lin,Taipei,TW,13,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,Mindy Choong,Petaling Jaya,MY,17,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Scott Clausen,Auckland,NZ,Danielle Chojnacki,Brisbane,AU,17,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Jie Han Chng,Singapore,SG,Margaret Tan Soo Gie,Subang Jaya,MY,19,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,TaeHoon Jun,Seongnam-si,KR,Jungmi Park,Seoul,KR,20,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Sangmin Lee,Seoul,KR,Yihwa Yoon,Seoul,KR,20,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Logan Clarricoats,Palmerston North,NZ,Grace Clarricoats,Palmerston North,NZ,22,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Joshua Chng,singapore,SG,Sol Lee,Seoul,KR,23,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,******* *******,*******,**,Florencetina Chew,Petaling Jaya,MY,23,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Samuel Yeun,Singapore,SG,Judith Tan,Singapore,SG,23,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Wilsen Hadiwikarsa,Seattle,US,Amanda Chung,Singapore,SG,23,4
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,******* *******,*******,**,YU TAMURA,Tokyo,JP,27,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Chia Wei Goh,Singapore,SG,Jean Lee,Singapore,SG,28,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Ivan Chen,"Atlanta, GA",US,Minttu Raudasoja Heinola,Jyväskylä,FI,29,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534583,Novice-Intermediate_SS_Semi,False,LEADER,Victor Tay,Singapore,SG,Chaeyu Geun,Seoul,KR,30,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Rank Yang,Chengdu,CN,Bella Deng,Chengdu,CN,31,5
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Mark Xavier,Kuala Lumpur,MY,Vinna Roque,Singapore,SG,31,5
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Kieran McGrath,Victoria,AU,Melissa Thomas,"Melbourne, VIC",AU,31,5
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Bili Arnaud,Nouméa,NC,Pamela Yeh,Singapore,SG,31,5
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Fadzli Jumahat,Singapore,SG,******* *******,*******,**,31,5
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Calvin Yio,Singapore,SG,Marlene Teo,Singapore,SG,36,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,Wenya Poh,Singapore,SG,36,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Kyoung Min Lee,Seoul,KR,Frances Ferguson,Auckland,NZ,38,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Glen Mangan,"Central Coast, NSW",AU,Jess Mar,Sydney,AU,39,3
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Jack Huang,New Taipei City,TW,******* *******,*******,**,39,3
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Борис Сизов,Москва,RU,Svetlana Egorshina,Москва,RU,39,3
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Deepak Ramesh,Auckland,NZ,Harshi Sisodia,Auckland,NZ,42,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Johann Chan,Brooklyn,US,Wen Chung,Sydney,AU,43,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Syed Nazri,Singapore,SG,******* *******,*******,**,43,2
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Ryan Choong Ee Goh,Kajang,MY,Alyssa Chua,Singapore,SG,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Kenton Leo,Singapore,SG,Shu Chen Ong,Singapore,SG,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Teng Chek Lim,Singapore,SG,Marina Goto,Singapore,SG,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Michael Poh,Auckland,NZ,Rachael Cathcart,Melbourne,AU,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Euan McKee,Auckland,NZ,Krystabel Kok,Kuala Lumpur,MY,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Karthik Prathaban,Singapore,SG,******* *******,*******,**,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Ian Jon Albert,Kuala Lumpur,MY,Elizabeth Chen,Singapore,SG,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Nataniel Wong,Singapore,SG,Esther Lukins,Sydney,AU,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Aizu H,Kuala Lumpur,MY,******* *******,*******,**,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Greg Chin,Adelaide,AU,Marsha Tsang,Perth,AU,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,YiHsuan Sun,Taipei City,TW,Cassandra Chong,Singapore,SG,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Patrick Thompson,New York,US,Ariane Ang,"Melbourne, VIC",AU,45,16
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,Marilyn Leo,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,61,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Namwoo Song,Anyang,KR,Ji Yeon Ku,Seoul,KR,62,
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Kael Lee,Singapore,SG,Leanna Tan,Singapore,SG,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Steven Parker,Singapore,SG,******* *******,*******,**,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,******* *******,*******,**,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Shiming Lin,singapore,SG,Yanning Xu,Singapore,SG,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,David Walker,Sydney,AU,Inga Lisa Axman Sara,Östersund,SE,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,Edward Choh,Petaling Jaya,MY,******* *******,*******,**,63,7
+8197760,8197900,Novice-Intermediate Strictly Swing,Novice Intermediate Strictly Swing,OPEN_COUPLE,8534582,Novice-Intermediate_SS_Prelim,False,LEADER,******* *******,*******,**,Melissa Gillespie,Christchurch,NZ,63,7
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Richard Chung,Seoul,KR,Nam Lim Kim,South Korea,KR,1,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Khayree Jones,Sydney,AU,Madeleine Skinner,Brisbane,AU,2,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Zachary Skinner,Brisbane,AU,Fernanda Dubiel,Curitiba,BR,3,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Kevin Kane,"San Carlos, CA",US,Dalena Lee,Singapore,SG,4,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,John-Paul Masson,"Artarmon, NSW",AU,Althea Lew,Singapore,SG,5,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Mackenzie Sharp,Brisbane,AU,Raushaniya Maksudova,Brisbane,AU,6,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Kyle FitzGerald,Toronto,CA,Lara Deni,Falls Church,US,7,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Neil Joshi,"Ahmedabad, Gujarat",IN,Aymeline Felmy,Lyon,FR,8,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Clement Turpain,Berlin,DE,Vanessa Bachmann,,,9,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566700,Open Strictly Final,True,LEADER,Thomas Bachmann,Munich,DE,Nataliya Kane,Kiev,UA,10,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,John Carrez,Annecy,FR,Sharon Her,Long Beach,US,11,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Jacques-Olivier Hache,Singapore,SG,Selina Her,San Francisco,US,12,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Frank Jiang,San Francisco,US,Raisa Khismatullina,Москва,RU,13,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Joseph Tong,Austin,US,Jennay Ferreira,Jersey City,US,14,2
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Tschen Fung Wang,,,******* *******,*******,**,14,2
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Yuki Tamura,Tokyo,JP,Mara Flores,Maryland,US,16,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Florian Grabe,Karlsruhe,DE,Margaret Moreno,SAN FRANCISCO,US,17,3
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,John Su,Milpitas,US,Emma Collyer,Sydney,AU,17,3
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Raphael Krauthann,Augsburg,DE,Jasmin Klee,Karlsruhe,DE,17,3
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,******* *******,*******,**,Jennina Farm,Tampere,FI,20,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Barry Goh,Singapore,SG,******* *******,*******,**,21,
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,David James,Houston,US,Andrea Ang,Singapore,SG,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Tom Swarbrick,Christchurch,NZ,Sharyl Thung,-unspecified-,SG,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Min Kyu Kang,Seoul,KR,Minkyu Kang,"Wonju-si, Gangwon-do",KR,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Guido von Mulert,Wellington,NZ,Reasmey Tith,Sydney,AU,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Henry Phan,Redmond,US,Jodie Tarpo,San Francisco,US,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Moojin Lee,Seoulteugbyeolsi,KR,Marianne Low,Singapore,SG,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,David Kono,Singapore,SG,Haley Hauglum,Dallas,US,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Jacob Albritton,San Francisco,US,Eunice Wong,Singapore,SG,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Stas Yasinov,Tel Aviv,IL,Samantha Pugmire,Auckland,NZ,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,******* *******,*******,**,Anna Suzuki,Tokyo,JP,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Youngwan Kim,Yongin-si,KR,Yuna Ma,seoul,KR,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Leonardo Vidal,Denton,US,Dani Cosford,Sydney,AU,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Nathan Walsh,Sydney,AU,Cherise von Mulert,Wellington,NZ,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Eugene Wong,Singapore,SG,Louise Capps,Brisbane City,AU,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Aloisuz Chan,Singapore,SG,Anastasia Mysina,"San Diego, CA",US,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Tze Ming Wee,Singapore,SG,Casey Margules,Minneapolis,US,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,David Phan,Perth,AU,Jung Kang,Seoul,KR,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Hsueh Ming Qu,Sin,SG,Carmen Hyunsook Kim,Seoul,KR,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Nick Law,Melbourne,AU,Charlotte Forster,Auckland,NZ,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Thomas Sturman,Christchurch,NZ,Samantha Tan,Singapore,SG,22,21
+8197760,8197854,Open Strictly Swing,Open Strictly Swing,OPEN_COUPLE,8566701,Open Strictly Prelim,False,LEADER,Edwin Aw,Singapore,SG,Emily Schubert,Dallas,US,22,21
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Maksim Zhukovich,Москва,RU,,,,1,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Zhong Xuan Khwa,Singapore,SG,,,,2,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Songyan Chow,Singapore,SG,,,,3,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Thomas Yap,Subang Jaya,MY,,,,4,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Janis Klavins,Taipei,TW,,,,5,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,LEADER,Syed Nazri,Singapore,SG,,,,6,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Kar Men Siow,Petaling Jaya,MY,,,,1,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Nadia Qutaishat,Seoul,KR,,,,2,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Stephanie Gan,Singapore,SG,,,,3,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Wan Yu Lin,Taipei,TW,,,,4,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Ting Lu,Taipei,TW,,,,5,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8544317,ProAm_JJ_Final,True,FOLLOWER,Mindy Choong,Petaling Jaya,MY,,,,6,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,7,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Debarshi Pratihar,Singapore,SG,,,,8,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,TaeHoon Jun,Seongnam-si,KR,,,,9,5
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Donghee Kang,Seoul,KR,,,,9,5
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kwangil Kim,Seoul,KR,,,,9,5
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Joshua Chng,singapore,SG,,,,9,5
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,,,,9,5
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Thomas Sturman,Christchurch,NZ,,,,14,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Graham Aiken,Auckland,NZ,,,,15,
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Victor Tay,Singapore,SG,,,,16,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Michael Barreto,Saint Paul,US,,,,16,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Scott Clausen,Auckland,NZ,,,,16,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Aeron Ho,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Samuel Yeun,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Борис Сизов,Москва,RU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Ahmed Hilali,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Deepak Ramesh,Auckland,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Jeongbae Kim,Seoul,KR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Brett Rhyne,Charlotte,US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Mark Xavier,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Gordon Lu,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Jordan Keith,Dallas,US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kael Lee,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Jarrod Chee,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Aizu H,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Jack Huang,New Taipei City,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Faz Hussen,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Greg Chin,Adelaide,AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Benedict Chua,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Rita Betro,Toronto,CA,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Keith Lee,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Neil Yu,Taipei City,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Denton Kuo,Taipei,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,YiHsuan Sun,Taipei City,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Henry Chiang,Taipei,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kieran McGrath,Victoria,AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Shiming Lin,singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Scott Paynter,Sydney,AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Johann Chan,Brooklyn,US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kelvin Bradshaw,Brisbane,AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Michael Mai,Silver Spring,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Robert Tunison,Spring Hill,US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Jie Han Chng,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Irene Bivas,Paris,FR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Isaac Hou,Taipei,TW,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Bor-Kuan (BK) Song,Auckland,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Joel Loong,Carefree,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Teng Chek Lim,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Logan Clarricoats,Palmerston North,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Ivan Chen,"Atlanta, GA",US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,David Walker,Sydney,AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Peter Fuller,Auckland,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Leilani Sharp,"Acacia Ridge, QLD",AU,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Guy Lescalier,Marseille,FR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Sangmin Lee,Seoul,KR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Thomas Goodwin,Wellington,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Ian Jon Albert,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Ijaas Yunoos,Kuala Lumpur,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Kyoung Min Lee,Seoul,KR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Minttu Raudasoja Heinola,Jyväskylä,FI,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Miranda Lam,Huizen,NL,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Tom Gillespie,Christchurch,NZ,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,******* *******,*******,**,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Caine Chan,Selangor,MY,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Calvin Yio,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Karthik Prathaban,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Nataniel Wong,Singapore,SG,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,LEADER,Joun Young Lee,Namyangju-si,KR,,,,19,67
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Jen Leong,Singapore,SG,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Anastasia Mysina,"San Diego, CA",US,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Adila Khairul Anuar,Kuala Lumpur,MY,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Keighlee Baker,Christchurch,NZ,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Jungmi Park,Seoul,KR,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Ying Yi Siow,Singapore,SG,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Sharyl Thung,-unspecified-,SG,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Sol Lee,Seoul,KR,,,,7,8
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Amanda Chung,Singapore,SG,,,,15,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Hyunmi Kim,Seoul,KR,,,,15,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,15,3
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Margaret Tan Soo Gie,Subang Jaya,MY,,,,18,2
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Vinna Roque,Singapore,SG,,,,18,2
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Jess Mar,Sydney,AU,,,,20,4
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Melissa Parrinello,Singapore,SG,,,,20,4
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Pamela Yeh,Singapore,SG,,,,20,4
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,20,4
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Hwee Meng Yeak,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Sarah Hutchins,Berlin,DE,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Marlene Teo,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Judith Tan,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Kai Jun,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Jenn Su,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Susana Sinardinata,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Wenya Poh,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Kieu Trang Phan,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Joey Tham,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Yanning Xu,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Julia Fowler,Melbourne,AU,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Cassandra Chong,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Estelle Yeak,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Danielle Chojnacki,Brisbane,AU,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Victoria Bian,New York,US,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Shu Chen Ong,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Stephanie Ng,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Alyssa Chua,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Leanna Tan,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Clarice Luo,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Saba Rathore,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Charmaine Chua,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Ee Lin Tek,Kuala Lumpur,MY,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Nishka Khendry,London,GB,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Marsha Tsang,Perth,AU,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Chee Yen Ngeh,Petaling Jaya,MY,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Jean Lee,Singapore,SG,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Misun Kim,Seoul,KR,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Minkyu Kang,"Wonju-si, Gangwon-do",KR,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Ariane Ang,"Melbourne, VIC",AU,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Inae Kim,Seoul,KR,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Wen Chung,Sydney,AU,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Harshi Sisodia,Auckland,NZ,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Katie Wolgamuth,New York,US,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Magdalena Zieba,Taipei,TW,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,******* *******,*******,**,,,,24,54
+8197760,8197857,ProAm Jack-N-Jill,Pro Am Jack & Jill,PROAM_JNJ,8534843,ProAm_JJ_Prelim,False,FOLLOWER,Sabrena Arosh,Georgetown,MY,,,,24,54

@@ -1,0 +1,83 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Chuan-Zheng Lee,Auckland,NZ,Jennifer Zaslona,Luxembourg,LU,1,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Alex Woodford,Wellington,NZ,Charlotte Holmes,Auckland,NZ,2,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Mudit Dalmia,Auckland,NZ,Frances Ferguson,Auckland,NZ,3,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Deepak Ramesh,Auckland,NZ,Julia Broughton,Auckland,NZ,4,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Jaymit Patel,Auckland,NZ,Payal Ramritu,Wellington,NZ,5,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Perekorangi Herewini-Te Awa,"Hamilton, Waikato Region",NZ,Naomi Holt,Whangārei,NZ,6,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Tuan LE,Auckland,NZ,Adelaine Hansson,Christchurch,NZ,7,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6563623,Final,True,LEADER,Tama Mitchell,Auckland,NZ,Renee Brown,Hamilton,NZ,8,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Tony Cheng,,,Rebecca Hine,Kenmore,AU,9,2
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Nik Edwards,Auckland,NZ,******* *******,*******,**,9,2
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,John Freeman,Tauranga,NZ,Anisa Samrethnimol,Tauranga,NZ,11,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Henry Conquer,Auckland,NZ,Ren Pritchard,Wellington,NZ,12,
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Blake Bedford-Palmer,Christchurch,NZ,Sianne Chapman,Auckland,NZ,13,3
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Gregory Hicks,Christchurch,NZ,Lauren Douglas,Christchurch,NZ,13,3
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Tom Dinh,Mt Eden,NZ,Lorraine Johns,Christchurch,NZ,13,3
+6309220,6309267,Newcomer/Novice Strictly,Strictly Novice,OPEN_COUPLE,6567680,Heats,False,LEADER,Anthony Broatch,Auckland,NZ,Sarah Areina,Auckland,NZ,16,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Joel Gibson,San Francisco,US,Danielle Hoult,Wellington,NZ,1,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Michael Li,Auckland,NZ,Charlotte Forster,Auckland,NZ,2,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Darryn Solomon,Christchurch,NZ,Beth Andrews,Christchurch,NZ,3,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Robert Veale,Auckland,NZ,Cherise von Mulert,Wellington,NZ,4,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Arthur Wang,Auckland,NZ,Samantha Pugmire,Auckland,NZ,5,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6563622,Final,True,LEADER,Michael Poh,Auckland,NZ,Cara Kwan,Auckland,NZ,6,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6570250,Heats,False,LEADER,Dan Andrews,Christchurch ,NZ,Caitlin Solomon,Christchurch,NZ,7,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6570250,Heats,False,LEADER,Scott Clausen,Auckland,NZ,Laura Trethewey,Auckland,NZ,8,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6570250,Heats,False,LEADER,Guido von Mulert,Wellington,NZ,Damon Manning,Wellington,NZ,9,
+6309220,6309310,Open Strictly (Adv+ please partner with Int),Open Strictly Advanced Please Partner With Intermediate,OPEN_COUPLE,6570250,Heats,False,LEADER,Scott Curtis,Wellington,NZ,Melissa Sutjipto,Auckland,NZ,10,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Mudit Dalmia,Auckland,NZ,Frances Ferguson,Auckland,NZ,1,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Deepak Ramesh,Auckland,NZ,Charlotte Holland,Christchurch,NZ,2,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Daniel Smith,Auckland,NZ,Jennifer Zaslona,Luxembourg,LU,3,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Chuan-Zheng Lee,Auckland,NZ,Grace Clarricoats,Palmerston North,NZ,4,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Nik Edwards,Auckland,NZ,Lorraine Johns,Christchurch,NZ,5,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Corey Jenkins,"Auckland, Auckland",NZ,Charlotte Holmes,Auckland,NZ,6,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Henry Conquer,Auckland,NZ,Crystal Bayliss,Auckland,NZ,7,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Tama Mitchell,Auckland,NZ,******* *******,*******,**,8,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Jaymit Patel,Auckland,NZ,Sally Van Der Hulst,Christchurch,NZ,9,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563621,Final ,True,LEADER,Tuan LE,Auckland,NZ,Anisa Samrethnimol,Tauranga,NZ,10,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Perekorangi Herewini-Te Awa,"Hamilton, Waikato Region",NZ,,,,11,2
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Steven Carr,Auckland,NZ,,,,11,2
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Blake Bedford-Palmer,Christchurch,NZ,,,,13,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Tony Cheng,,,,,,13,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Alex Woodford,Wellington,NZ,,,,13,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Gregory Hicks,Christchurch,NZ,,,,16,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Scott Curtis,Wellington,NZ,,,,17,4
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,John Freeman,Tauranga,NZ,,,,17,4
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Tom Dinh,Mt Eden,NZ,,,,17,4
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,LEADER,Anthony Broatch,Auckland,NZ,,,,17,4
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Adelaine Hansson,Christchurch,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Ksenia Kurdyumova,Auckland,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Ren Pritchard,Wellington,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Lauren Douglas,Christchurch,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Naomi Holt,Whangārei,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Brenda Baker,Auckland,NZ,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Rebecca Hine,Kenmore,AU,,,,11,7
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Kelsea Whyte,Wellington ,NZ,,,,18,
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Jessica Webb,Auckland,NZ,,,,19,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Payal Ramritu,Wellington,NZ,,,,19,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Amy Sleeper,"San Diego, CA",US,,,,19,3
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Manon Nickler,Strasbourg,FR,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Logan Clarricoats,Palmerston North,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Sianne Chapman,Auckland,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Renee Brown,Hamilton,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Natalya Smith,Auckland,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Sarah Areina,Auckland,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Julia Broughton,Auckland,NZ,,,,22,8
+6309220,6309312,Jack & Jill - Novice,Jack & Jill Novice,RANDOM_PARTNER,6563680,Heats,False,FOLLOWER,Charlotte Ashmore,Auckland ,NZ,,,,22,8
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Damon Manning,Wellington,NZ,Aneta Miskova,Tauranga,NZ,1,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Robert Veale,Auckland,NZ,Victoria Young,Dubai,AE,2,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Scott Clausen,Auckland,NZ,Caitlin Solomon,Christchurch,NZ,3,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Arthur Wang,Auckland,NZ,Cherise von Mulert,Wellington,NZ,4,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Guido von Mulert,Wellington,NZ,Beth Andrews,Christchurch,NZ,5,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Michael Poh,Auckland,NZ,Charlotte Forster,Auckland,NZ,6,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563620,Final,True,LEADER,Dan Andrews,Christchurch ,NZ,Cara Kwan,Auckland,NZ,7,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,LEADER,Petre Raynov,Auckland,NZ,,,,8,2
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,LEADER,Joel Gibson,San Francisco,US,,,,8,2
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,LEADER,Peter Fuller,Auckland,NZ,,,,10,
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,FOLLOWER,Laura Trethewey,Auckland,NZ,,,,8,2
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,FOLLOWER,Melissa Sutjipto,Auckland,NZ,,,,8,2
+6309220,6309311,Jack & Jill - Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,6563624,Heats,False,FOLLOWER,Alissa Thompson,"North Lakes, QLD",AU,,,,10,
+6309220,6309269,Advanced/All-Star Show,Advanced All Star Show,RANDOM_PARTNER,6563610,Adv/All Star Show,True,LEADER,Andrew Mullan,Auckland,NZ,Ani Fuller,Auckland,NZ,1,
+6309220,6309269,Advanced/All-Star Show,Advanced All Star Show,RANDOM_PARTNER,6563610,Adv/All Star Show,True,LEADER,Darryn Solomon,Christchurch,NZ,Abigail Vogels,"Auckland, Auckland",NZ,2,
+6309220,6309269,Advanced/All-Star Show,Advanced All Star Show,RANDOM_PARTNER,6563610,Adv/All Star Show,True,LEADER,Shanon Coxall-Jones,Auckland,NZ,Danielle Hoult,Wellington,NZ,3,
+6309220,6309269,Advanced/All-Star Show,Advanced All Star Show,RANDOM_PARTNER,6563610,Adv/All Star Show,True,LEADER,Chris Pugmire,albany,NZ,Samantha Pugmire,Auckland,NZ,4,

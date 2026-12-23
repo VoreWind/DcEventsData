@@ -1,0 +1,128 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053250,Final,True,LEADER,Adam Firdaus Tan,Singapore,SG,Yun Ting Peng,Singapore,SG,1,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053250,Final,True,LEADER,Daryl Goh,Singapore,SG,Shiming Lin,singapore,SG,2,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053250,Final,True,LEADER,Aaron Chang,Singapore,SG,Jasmine Abdurahman,Singapore,SG,3,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053250,Final,True,LEADER,Celio Wakamatsu,Singapore,SG,Fan Yi Zeng,Singapore,SG,4,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053250,Final,True,LEADER,Ahmed Hilali,Kuala Lumpur,MY,Chloe Liu,Taipei City,TW,5,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,LEADER,Sean Neo,Singapore,SG,,,,6,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,LEADER,******* *******,*******,**,,,,7,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,LEADER,******* *******,*******,**,,,,8,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,LEADER,Jake Woo,Singapore,SG,,,,9,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,FOLLOWER,******* *******,*******,**,,,,6,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,FOLLOWER,Marisa Lange,Göttingen,DE,,,,7,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,FOLLOWER,Judy Ang,Singapore,SG,,,,8,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,FOLLOWER,Kimberly HS,Singapore,SG,,,,9,
+300650011,300804656,WSDC Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051066,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Arnold Cheong,Petaling Jaya,MY,Taehee Lim,Seoul,KR,1,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Alferd Febriel,Jakarta,ID,Virginie Petricola,Jakarta Selatan,ID,2,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,******* *******,*******,**,Stefany Lolyta,Jakarta,ID,3,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Shiming Lin,singapore,SG,Michelle Quah,Singapore,SG,4,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Kael Lee,Singapore,SG,Jen Leong,Singapore,SG,5,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,YiHsuan Sun,Taipei City,TW,Cassandra Chong,Singapore,SG,6,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Nataniel Wong,Singapore,SG,Adeline Chan,Singapore,SG,7,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Ryan Lim,Singapore,SG,Lynna Noor,Singapore,SG,8,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Ting Lu,Taipei,TW,******* *******,*******,**,9,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Zhixiang Zhang,Ashburn,SG,******* *******,*******,**,10,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Zheng Yi Tham,Singapore,SG,******* *******,*******,**,11,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051067,Finals,True,LEADER,Ahmed Bahajjaj,Singapore,SG,Donna Holiwod,Kuala Lumpur,MY,12,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Youkang Lam,Singapore,SG,,,,13,3
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,******* *******,*******,**,,,,13,3
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Neil Yu,Taipei City,TW,,,,13,3
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Aidan Mock,Singapore,SG,,,,16,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Hwee Meng Yeak,Singapore,SG,,,,17,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Teng Chek Lim,Singapore,SG,,,,18,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Felix Tan,Singapore,SG,,,,18,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,,,,18,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Calvin Yio,Singapore,SG,,,,18,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Pranay Mathur,Singapore,SG,,,,22,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Christian Lewis,Aarhus,DK,,,,22,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,LEADER,Will Hubbard,Singapore,SG,,,,22,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Jean Lee,Singapore,SG,,,,13,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Florencetina Chew,Petaling Jaya,MY,,,,13,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Shu Chen Ong,Singapore,SG,,,,13,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Joanna Lam,"Shinjuku City, Tokyo",JP,,,,13,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Herlin Anis,"Depok, Jogja",ID,,,,17,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Jessie Lim,Singapore,SG,,,,17,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Mar Burgess,Oregon,US,,,,19,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Rainbow Tse,Hong Kong,HK,,,,19,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,Decen Ng,Penang,MY,,,,21,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,******* *******,*******,**,,,,22,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,******* *******,*******,**,,,,23,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301051087,Semis,False,FOLLOWER,ManYi Lew,None,SG,,,,24,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,LEADER,James Kao,Redwood City,US,,,,26,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,LEADER,Jeremy Lim,Singapore,SG,,,,27,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,LEADER,******* *******,*******,**,,,,27,2
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Claudia Cheong,"Sek 1 Puchong, Selangor",MY,,,,26,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,******* *******,*******,**,,,,26,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Wenya Poh,Singapore,SG,,,,26,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Wenda Taufik,West Java,ID,,,,26,4
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Anett Soti,Budapest,HU,,,,30,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Veronica Boh,Kuala Lumpur,MY,,,,31,
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,marina nose,Singapore,SG,,,,32,6
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Marlene Teo,Singapore,SG,,,,32,6
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Fera Fei,East Java,ID,,,,32,6
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,******* *******,*******,**,,,,32,6
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Valentina Ho,Singapore,SG,,,,32,6
+300650011,300651383,WSDC Novice Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,301053253,Prelims,False,FOLLOWER,Stephanie Ng,Singapore,SG,,,,32,6
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301051069,Finals,True,LEADER,Gabriel Rogers,Setagaya,JP,Ting Lu,Taipei,TW,1,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301051069,Finals,True,LEADER,Joun Young Lee,Namyangju-si,KR,Sonja Lam,Singapore,SG,2,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301051069,Finals,True,LEADER,Joshua Chng,singapore,SG,Carmen Chan,Kuala Lumpur,MY,3,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301051069,Finals,True,LEADER,Keith Lee,Singapore,SG,Alice Nuryati,Jakarta,ID,4,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301051069,Finals,True,LEADER,Emil Lau,Singapore,SG,Amanda Chung,Singapore,SG,4,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,LEADER,Sean Hahm,Singapore,SG,,,,6,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,LEADER,Victor Tay,Singapore,SG,,,,7,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,LEADER,******* *******,*******,**,,,,8,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,,,,8,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,LEADER,Brian Moothian,"Strasbourg, Grand Est",FR,,,,10,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,FOLLOWER,Piyi See,"Kuala Lumpur, Federal Territory of Kuala Lumpur",MY,,,,6,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,FOLLOWER,Vinna Roque,Singapore,SG,,,,7,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,FOLLOWER,Alyssa Chua,Singapore,SG,,,,7,2
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,FOLLOWER,Joey Tham,Singapore,SG,,,,9,
+300650011,300651382,WSDC Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,301053860,Prelims,False,FOLLOWER,Szuyu Lin,New Taipei City,TW,,,,10,3
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053861,Finals,True,LEADER,Zhong Xuan Khwa,Singapore,SG,******* *******,*******,**,1,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053861,Finals,True,LEADER,Elliot Wong,Singapore,SG,Lai Yee Yeow,Singapore,SG,2,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053861,Finals,True,LEADER,Bernard Phua,Singapore,SG,Nadia Qutaishat,Seoul,KR,3,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053861,Finals,True,LEADER,Tze Ming Wee,Singapore,SG,Samantha Tan,Singapore,SG,4,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053861,Finals,True,LEADER,Jacob Pernell,Seoul,KR,Carmen Hyunsook Kim,Seoul,KR,5,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,LEADER,******* *******,*******,**,,,,6,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,LEADER,Gus Takow,-unspecified-,MY,,,,7,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,LEADER,Yie Hahn Hwong,Kuala Lumpur,MY,,,,8,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,LEADER,Aloisuz Chan,Singapore,SG,,,,9,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,LEADER,Hsueh Ming Qu,Sin,SG,,,,10,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,FOLLOWER,Mandy Liu,Londonderry,GB,,,,6,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,FOLLOWER,Kar Men Siow,Petaling Jaya,MY,,,,7,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,FOLLOWER,Pamela Yeh,Singapore,SG,,,,8,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,FOLLOWER,Nevena Banov,Vienna,AT,,,,9,
+300650011,300651381,WSDC Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,301053862,Prelims,False,FOLLOWER,Sok Hui Tay,Singapore,SG,,,,10,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Marianne Low,Singapore,SG,Zachary Skinner,Brisbane,AU,1,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Lauren Jones,Vienna,GB,Khayree Jones,Sydney,AU,2,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Savana Barreau,"Annemasse, Auvergne-Rhône-Alpes",FR,Edwin Aw,Singapore,SG,3,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Althea Lew,Singapore,SG,John-Paul Masson,"Artarmon, NSW",AU,4,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Emma Collyer,Sydney,AU,Jacques-Olivier Hache,Singapore,SG,5,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Dalena Lee,Singapore,SG,Barry Goh,Singapore,SG,6,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Madeleine Skinner,Brisbane,AU,Khayree Jones,Sydney,AU,7,
+300650011,301001710,WSDC All-Star Jack-N-Jill,All Star Jack & Jill,RANDOM_PARTNER,301053863,Finals,True,FOLLOWER,Eunice Wong,Singapore,SG,David Kono,Singapore,SG,8,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,LEADER,Doug Silton,Gresham,US,Eunice Wong,Singapore,SG,1,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,FOLLOWER,Ting Lu,Taipei,TW,Yie Hahn Hwong,Kuala Lumpur,MY,2,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,FOLLOWER,Sok Hui Tay,Singapore,SG,YiHsuan Sun,Taipei City,TW,3,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,LEADER,Tze Ming Wee,Singapore,SG,Nevena Banov,Vienna,AT,4,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,LEADER,Jacques-Olivier Hache,Singapore,SG,Zhong Xuan Khwa,Singapore,SG,5,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,FOLLOWER,******* *******,*******,**,******* *******,*******,**,6,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,LEADER,Bernard Phua,Singapore,SG,Amanda Chung,Singapore,SG,7,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053864,Finals,True,LEADER,Keith Lee,Singapore,SG,******* *******,*******,**,8,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,FOLLOWER,Amanda Chung,Singapore,SG,,,,9,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,******* *******,*******,**,,,,10,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,FOLLOWER,Nevena Banov,Vienna,AT,,,,11,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,FOLLOWER,Eunice Wong,Singapore,SG,,,,12,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,YiHsuan Sun,Taipei City,TW,,,,14,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Zhong Xuan Khwa,Singapore,SG,,,,15,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Yie Hahn Hwong,Kuala Lumpur,MY,,,,16,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,David Kono,Singapore,SG,,,,17,2
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Jacob Pernell,Seoul,KR,,,,17,2
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,TaeHoon Jun,Seongnam-si,KR,,,,19,2
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Joshua Chng,singapore,SG,,,,19,2
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Neil Yu,Taipei City,TW,,,,21,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Brian Moothian,"Strasbourg, Grand Est",FR,,,,22,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,FOLLOWER,Jen Leong,Singapore,SG,,,,23,
+300650011,300808512,Switch Jack-N-Jill,Switch Roles Jack & Jill,SWITCH_JNJ,301053255,Prelims,False,LEADER,Zhixiang Zhang,Ashburn,SG,,,,24,

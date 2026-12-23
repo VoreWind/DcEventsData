@@ -1,0 +1,205 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Nathan Walsh,Sydney,AU,Tanya Turner,Brisbane,AU,1,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,AC Chi,Auckland,NZ,Katie Cooling,Brisbane,AU,2,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,James Patrick,Perth,AU,Nicole Rebic,"Sydney, NSW",AU,3,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Jonathan Brownlee,England,GB,Reasmey Tith,Sydney,AU,4,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Nick Law,Melbourne,AU,Amanda Nullmeyers,Perth,AU,5,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Gabriel Ehn,Sydney,AU,Karina Acosta,Perth,AU,6,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Scott Clausen,Auckland,NZ,Caitlin Solomon,Christchurch,NZ,7,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Tim Maleevsky,Brisbane,AU,Holly Rabone,Taupo,NZ,8,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Julien Bouillet,-unspecified-,AU,Jaz Stewart,Brisbane,AU,9,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Alina Hah,Singapore,SG,10,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475513,Finals,True,LEADER,Alan Moody,,,Kimberley Patrick,Perth,AU,11,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,James Steel,Christchurch,NZ,,,,12,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Alan Smith,Brisbane,AU,,,,13,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Jiten Bhatt,Perth,AU,,,,13,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Jeffrey Bryant,Perth,AU,,,,13,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,John Squibb,Perth,AU,,,,13,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,James Geary,Auckland,NZ,,,,17,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Andrea Rindone,Perth,AU,,,,18,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Olaf Eskildsen,Auckland,NZ,,,,19,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,David Phan,Perth,AU,,,,19,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,,,,19,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Brent Harding,Gold Coast,AU,,,,22,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Luke Arnold,-unspecified-,AU,,,,23,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Ty Randle,Brisbane,AU,,,,23,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,David Maynard,Gold Coast,AU,,,,23,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Taylor King,Sydney,AU,,,,23,4
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Craig Packer,"Aberfoyle Park, SA",AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Gabriel Bizcarra,Sydney,AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Trevor Hobbs,Canberra,AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Simon Costain,"Dulwich Hill, NSW",AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,MYRON LEIBOWITZ,Melbourne,AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,LEADER,Trevor Raines,Adelaide,AU,,,,27,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Melanie Lloyd,Brisbane,AU,,,,12,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Danielle Hoult,Wellington,NZ,,,,12,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Su-Ann Yeow,Singapore,SG,,,,12,3
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Georgia Meichtry,"Hikuai, Waikato Region",NZ,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Cindy Baldwin,Perth,AU,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Linda Fairweather,"Mount Maunganui, Bay of Plenty Region",NZ,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Karen Starr,Perth,AU,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Nicki Baughman,Christchurch,NZ,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Natasha Johnstone,Brisbane,AU,,,,15,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Sheena Melrose,Perth,AU,,,,21,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Mikaela Lewis,Waterloo,CA,,,,22,2
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Sibylle Van Hove,Auckland,NZ,,,,22,2
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Sharon Bradshaw,Brisbane,AU,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Anita Fenton,Christchurch,NZ,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Debora Ashcroft,"Canberra, ACT",AU,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Jillian Head,Melbourne,AU,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Lena Likos,Adelaide,AU,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Shannon Ring,Auckland,NZ,,,,24,6
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Audrey Raulo,Forest Lake,AU,,,,30,
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Josephine Browne,Brisbane,AU,,,,31,2
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Sally Van Der Hulst,Christchurch,NZ,,,,31,2
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Samantha Pugmire,Auckland,NZ,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Shari Walker,Christchurch,NZ,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Bronwen Evans,Adelaide,AU,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Tanya Aherne,-unspecified-,AU,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Crystle Bamberry,-unspecified-,AU,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Natasha Clough,-unspecified-,AU,,,,33,7
+427382,427384,Novice WCS Jack-N-Jill,Novice WCS Jack & Jill,RANDOM_PARTNER,475514,Prelims,False,FOLLOWER,Kylie Roots,Brisbane,AU,,,,33,7
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Kadu Pires,-unspecified-,AU,Emma Keating,Gold Coast,AU,1,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Juan Rando,Perth,AU,Anna Krechowicz,Subiaco,AU,2,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Chris Pugmire,albany,NZ,Paula Squibb,Perth,AU,3,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Mervin Almeida,Gold Coast,AU,Larissa Thayane,Queensland,AU,4,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Kjell Schwab,Brisbane,AU,Marjorie Bertrand,-unspecified-,FR,5,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Tracey Neate,"Sydney, NSW",AU,6,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475515,Finals,True,LEADER,William Wu,Sydney,AU,Brianna Want,Gold Coast,AU,7,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Ian Lee,Sydney,AU,,,,8,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Joshua Maynard,Brisbane,AU,,,,9,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Robert Want,"Upper Coomera, QLD",AU,,,,10,2
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Stephen Knell,Brisbane,AU,,,,10,2
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,David Mun,Melbourne,AU,,,,12,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Will Hallam,Chatswood,AU,,,,13,2
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Lukas Van Der Merwe,Queensland,AU,,,,13,2
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,LEADER,Anthony Schembri,Sydney,AU,,,,15,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,FOLLOWER,Tanya Dodi,Brukunga,AU,,,,8,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,FOLLOWER,Laura Mackie,Perth,AU,,,,9,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,FOLLOWER,Leanne Landels,Sydney,AU,,,,10,
+427382,427386,Intermediate WCS Jack-N-Jill,Intermediate WCS Jack & Jill,RANDOM_PARTNER,475516,Prelims,False,FOLLOWER,Julie Gunn,Sydney,AU,,,,11,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Chris Pugmire,Auckland,NZ,Craig Schubert,Adelaide,AU,1,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Jess Sweeny,-unspecified-,AU,Zachary Skinner,Brisbane,AU,2,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Madeleine Skinner,Brisbane,AU,Peter Fradley,Adelaide,AU,3,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Kirri Robinson,Sydney,AU,Brady Stanton,Melbourne,AU,4,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Louise Capps,Brisbane City,AU,Casey Fowler,Brisbane,AU,5,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Dani Cosford,Sydney,AU,Chris Schneider,Brisbane (QLD),AU,6,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Ely King,"Sydney, NSW",AU,Eric Gray,Auckland,NZ,7,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Emily Allen-Rose,Perth,AU,Eric Gray,Auckland,NZ,8,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Kylie Fisher,"Gold Coast, QLD",AU,Matt Grevett,Brisbane,AU,9,
+427382,427388,Advanced/All-Star WCS Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,475517,Finals,True,FOLLOWER,Michelle Fletcher,Sydney,AU,Justin Zadro,Brisbane,AU,10,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Abhishek Shaw,Blackwood,AU,Anna Krechowicz,Subiaco,AU,1,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Craig Packer,"Aberfoyle Park, SA",AU,Heidi Cone,Auckland,NZ,2,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,David Mun,Melbourne,AU,Natalie Rens,Brisbane,AU,3,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Nikki K Wood,Victoria,AU,4,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Matt Grevett,Brisbane,AU,Tanya Dodi,Brukunga,AU,5,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,David Farritor,Canberra,AU,Jillian Head,Melbourne,AU,6,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Zachary Skinner,Brisbane,AU,Lisa Harris,Melbourne,AU,7,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Ty Randle,Brisbane,AU,Jane Streeter,"Rosny, TAS",AU,8,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Andy Ho,Perth,AU,Lucy Walker,-unspecified-,AU,9,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Kyle Nicholson,Wellington,NZ,Shenae Taylor,Auckland,NZ,10,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Daniel Munro,Auckland,NZ,Madeleine Skinner,Brisbane,AU,11,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,******* *******,*******,**,Audrey Raulo,Forest Lake,AU,12,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Eric Gray,Auckland,NZ,Lucy Nicolls,Sydney,AU,13,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Luke Arnold,-unspecified-,AU,Su-Ann Yeow,Singapore,SG,14,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475518,Finals,True,LEADER,Juan Rando,Perth,AU,Louise Capps,Brisbane City,AU,15,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,MYRON LEIBOWITZ,Melbourne,AU,,,,16,
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,Will Hallam,Chatswood,AU,,,,17,2
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,,,,17,2
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,David Tarr,-unspecified-,AU,,,,19,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,Alan Smith,Brisbane,AU,,,,19,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,LEADER,James Steel,Christchurch,NZ,,,,19,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Anita Fenton,Christchurch,NZ,,,,16,2
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Tanya Aherne,-unspecified-,AU,,,,16,2
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Nicki Baughman,Christchurch,NZ,,,,18,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Chris Pugmire,Auckland,NZ,,,,18,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Alina Hah,Singapore,SG,,,,18,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Debora Ashcroft,"Canberra, ACT",AU,,,,21,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Sheena Melrose,Perth,AU,,,,21,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Crystle Bamberry,-unspecified-,AU,,,,21,3
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Sally Van Der Hulst,Christchurch,NZ,,,,24,5
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Holly Rabone,Taupo,NZ,,,,24,5
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Danielle Hoult,Wellington,NZ,,,,24,5
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Kim Nguyen,-unspecified-,AU,,,,24,5
+427382,427580,Novice Zouk Jack-N-Jill,Bzdc Novice Zouk Jack & Jill,RANDOM_PARTNER,475519,Prelims,False,FOLLOWER,Rena Hirani,Sydney,AU,,,,24,5
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Shaun Williams,Adelaide,AU,Kylie Roots,Brisbane,AU,1,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Jiten Bhatt,Perth,AU,Kristin Heilsher,-unspecified-,AU,2,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Duncan Stark,-unspecified-,AU,Cornelia Mu,Auckland,NZ,3,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Jonathan O'Hara,Melbourne,AU,Rhiannon Farlow,-unspecified-,AU,4,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,John Suficiencia,-unspecified-,AU,Nikki Potter,Stirling,AU,5,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Scott Callow,Birmingham Gardens,AU,Shannon Ring,Auckland,NZ,6,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475520,Finals,True,LEADER,Dharshana Ratnayake,-unspecified-,AU,Ali Van Hemert,-unspecified-,AU,7,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,LEADER,Darren Chee,Melbourne,AU,,,,8,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,LEADER,Darren Reddacliff,-unspecified-,AU,,,,9,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,LEADER,Jack Dhaliwal,-unspecified-,AU,,,,10,3
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,LEADER,Adam Polaczuk,-unspecified-,AU,,,,10,3
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,LEADER,Matthew Chen,Sydney,AU,,,,10,3
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Izzy Washington,Melbourne,AU,,,,8,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Veronika Emetc,Sydney,AU,,,,9,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Sonia Starosta,Melbourne,AU,,,,10,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Jane Garmarnik,-unspecified-,AU,,,,11,
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Severine Coulanges,-unspecified-,AU,,,,12,2
+427382,427582,Intermediate Zouk Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,475521,Prelims,False,FOLLOWER,Karen Rutherfoord,Canberra,AU,,,,12,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,Tim Maleevsky,Brisbane,AU,Katie Cooling,Brisbane,AU,1,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,James Patrick,Perth,AU,Amanda Nullmeyers,Perth,AU,2,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,Nathan Walsh,Sydney,AU,Reasmey Tith,Sydney,AU,3,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,Alan Smith,Brisbane,AU,Georgia Meichtry,"Hikuai, Waikato Region",NZ,4,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,Andrea Rindone,Perth,AU,Kimberley Patrick,Perth,AU,5,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,Jonathan Brownlee,England,GB,Tanya Turner,Brisbane,AU,6,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473437,Finals,True,LEADER,AC Chi,Auckland,NZ,Sibylle Van Hove,Auckland,NZ,7,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Alan Moody,,,Karina Acosta,Perth,AU,8,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Jeffrey Bryant,Perth,AU,Holly Rabone,Taupo,NZ,9,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Nick Law,Melbourne,AU,Mikaela Lewis,Waterloo,CA,10,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Nathan Finch,"Wigram, Canterbury Region",NZ,Nicole Rebic,"Sydney, NSW",AU,10,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Scott Clausen,Auckland,NZ,Nicki Baughman,Christchurch,NZ,12,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Taylor King,Sydney,AU,Jaz Stewart,Brisbane,AU,13,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,David Maynard,Gold Coast,AU,Linda Fairweather,"Mount Maunganui, Bay of Plenty Region",NZ,14,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Olaf Eskildsen,Auckland,NZ,Michelle Ye,"Sydney, NSW",AU,14,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Sujit Menon,Brisbane City,AU,Jillian Head,Melbourne,AU,16,
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Trevor Hobbs,Canberra,AU,Debora Ashcroft,"Canberra, ACT",AU,17,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Ty Randle,Brisbane,AU,Sharon Bradshaw,Brisbane,AU,17,2
+427382,427584,Novice Strictly WCS,Novice Strictly WCS,OPEN_COUPLE,473438,Prelims,False,LEADER,Simon Costain,"Dulwich Hill, NSW",AU,Sally Van Der Hulst,Christchurch,NZ,19,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Chris Pugmire,albany,NZ,Tanya Dodi,Brukunga,AU,1,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Darryn Solomon,Christchurch,NZ,Caitlin Solomon,Christchurch,NZ,2,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Robert Want,"Upper Coomera, QLD",AU,Brianna Want,Gold Coast,AU,3,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Juan Rando,Perth,AU,Anna Krechowicz,Subiaco,AU,4,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Mervin Almeida,Gold Coast,AU,Emma Keating,Gold Coast,AU,5,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,473439,Finals,True,LEADER,Stephen Knell,Brisbane,AU,Laura Mackie,Perth,AU,6,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,497290,Prelims,False,LEADER,William Wu,Sydney,AU,Julie Gunn,Sydney,AU,7,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,497290,Prelims,False,LEADER,Joshua Maynard,Brisbane,AU,Alina Hah,Singapore,SG,8,
+427382,427586,Intermediate Strictly WCS,Intermediate Strictly WCS,OPEN_COUPLE,497290,Prelims,False,LEADER,John Squibb,Perth,AU,Paula Squibb,Perth,AU,9,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Casey Fowler,Brisbane,AU,Madeleine Skinner,Brisbane,AU,1,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Zachary Skinner,Brisbane,AU,Jess Sweeny,-unspecified-,AU,2,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Brady Stanton,Melbourne,AU,Chris Pugmire,Auckland,NZ,3,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Eric Gray,Auckland,NZ,Kirri Robinson,Sydney,AU,4,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Justin Zadro,Brisbane,AU,Louise Capps,Brisbane City,AU,5,
+427382,427588,Advanced Strictly WCS,Advanced Strictly WCS,OPEN_COUPLE,475510,Finals,True,LEADER,Craig Schubert,Adelaide,AU,Ely King,"Sydney, NSW",AU,6,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Daniel Munro,Auckland,NZ,Heidi Cone,Auckland,NZ,1,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,David Phan,Perth,AU,Amanda Nullmeyers,Perth,AU,2,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Craig Schubert,Adelaide,AU,Ely King,"Sydney, NSW",AU,3,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,James Geary,Auckland,NZ,Shenae Taylor,Auckland,NZ,4,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,******* *******,*******,**,Anna Mossman,-unspecified-,AU,5,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Eric Gray,Auckland,NZ,Chris Pugmire,Auckland,NZ,6,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Will Hallam,Chatswood,AU,Alina Hah,Singapore,SG,7,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Joshua Maynard,Brisbane,AU,Madeleine Skinner,Brisbane,AU,8,
+427382,427590,Novice Strictly Zouk,Novice Strictly Zouk,OPEN_COUPLE,475522,Finals,True,LEADER,Kyle Nicholson,Wellington,NZ,Danielle Hoult,Wellington,NZ,9,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Shaun Williams,Adelaide,AU,Nikki Potter,Stirling,AU,1,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Duncan Stark,-unspecified-,AU,Jane Garmarnik,-unspecified-,AU,2,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Darren Chee,Melbourne,AU,Ali Van Hemert,-unspecified-,AU,3,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Dharshana Ratnayake,-unspecified-,AU,Rhiannon Farlow,-unspecified-,AU,4,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Luke Jorgensen,Brisbane,AU,Kylie Roots,Brisbane,AU,5,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Adam Polaczuk,-unspecified-,AU,Veronika Emetc,Sydney,AU,6,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Jonathan O'Hara,Melbourne,AU,Maryna Fyshtyk,Melbourne,AU,7,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Darren Reddacliff,-unspecified-,AU,Natalie Rens,Brisbane,AU,8,
+427382,427592,Intermediate Strictly Zouk,Intermediate Strictly Zouk,OPEN_COUPLE,475523,Finals,True,LEADER,Matthew Chen,Sydney,AU,Cornelia Mu,Auckland,NZ,9,
+427382,427598,ProAm Zouk Routines,Pro Am Zouk Routines,PERM_COUPLE,475526,Finals,True,LEADER,Kadu Pires,-unspecified-,AU,Audrey Raulo,Forest Lake,AU,1,
+427382,427598,ProAm Zouk Routines,Pro Am Zouk Routines,PERM_COUPLE,475526,Finals,True,LEADER,Jiten Bhatt,Perth,AU,Poornima Jayawardana,-unspecified-,AU,2,
+427382,427598,ProAm Zouk Routines,Pro Am Zouk Routines,PERM_COUPLE,475526,Finals,True,LEADER,Dharshana Ratnayake,-unspecified-,AU,Shenae Taylor,Auckland,NZ,3,
+427382,427598,ProAm Zouk Routines,Pro Am Zouk Routines,PERM_COUPLE,475526,Finals,True,LEADER,Edward Theologis,Melbourne,AU,Ali Van Hemert,-unspecified-,AU,4,
+427382,427598,ProAm Zouk Routines,Pro Am Zouk Routines,PERM_COUPLE,475526,Finals,True,LEADER,MYRON LEIBOWITZ,Melbourne,AU,Ali Van Hemert,-unspecified-,AU,5,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,Zachary Skinner,Brisbane,AU,Madeleine Skinner,Brisbane,AU,1,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,Kadu Pires,-unspecified-,AU,Larissa Thayane,Queensland,AU,2,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,Peter Fradley,Adelaide,AU,Michelle Fletcher,Sydney,AU,3,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,Brady Stanton,Melbourne,AU,Kylie Fisher,"Gold Coast, QLD",AU,4,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,Andrea Rindone,Perth,AU,Amanda Nullmeyers,Perth,AU,5,
+427382,427614,Classic WCS,Classic WCS,PERM_COUPLE,475511,Finals,True,LEADER,James Patrick,Perth,AU,Kimberley Patrick,Perth,AU,6,

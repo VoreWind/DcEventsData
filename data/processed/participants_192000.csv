@@ -1,0 +1,105 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Hyojin Kim,Seoul,KR,Jungeun Youn,Seoul,KR,1,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Donghwan Seo,Seoul,KR,Hee-Kyung Choo,Seoul,KR,2,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Евгений Федоров,Владивосток,RU,Ольга Соколова,Владивосток,RU,2,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Jeongbae Kim,Seoul,KR,Soyoung Kim,Seoul,KR,4,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,DAUN JEONG,Seoul,KR,Hyejun Park,Seoul,KR,5,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Jihun Chang,Seoul,KR,semi ahn,Seoul,KR,6,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Heejun Kim,Seoul,KR,Misung Lee,-unspecified-,KR,7,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Ja Young Choi,Seoul,KR,Yuna Ma,seoul,KR,8,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,sedin jung,Seoul,KR,Jung-Ah Ryu,Seoul,KR,9,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759471,Novice Strictly Finals,True,LEADER,Uido Kim,Sungnam,KR,yeo kyung lee,-unspecified-,KR,10,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Byeong Cheol Lee,Seoul,KR,Young Mi Park,Seoul,KR,11,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Chungjun Lee,Seoul,KR,Sol Lee,Seoul,KR,11,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Thomas Jouanny,Turku,FI,Aleksandra Kravchenko,Владивосток,RU,13,
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Jae Kim,Seoul,KR,Людмила Науменко,Владивосток,RU,14,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Heungjae Han,Seoul,KR,Christel Matias,Geneva,CH,14,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,지형 이,Incheon,KR,Sae-Ra Son,Seoul,KR,16,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Hideno KIBA,Kawasaki Town,JP,16,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Алексей Кочев,Владивосток,RU,Svetlana Kocheva,Владивосток,RU,18,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Jaehyuk Jung,Seoulsi,KR,Hyeongha Kim,Seoulteugbyeolsi,KR,18,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,******* *******,*******,**,Ji-Young Han,seoul,KR,20,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Kang June Lee,Seoulteugbyeolsi,KR,Hyunjoo Chang,Seoul,KR,20,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Yoichiro Tachibana,Tokyo,JP,Aya Sugihira,"Koto City, Tokyo",JP,22,2
+192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Yeon-Ho Jeong,Seoul,KR,Eunsook Kim,Seoul,KR,22,2
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Mira Choi,SEOUL,KR,Алексей Кочев,Владивосток,RU,1,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Svetlana Kocheva,Владивосток,RU,Kang June Lee,Seoulteugbyeolsi,KR,2,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,아름 강,Seoul,KR,Yeon-Ho Jeong,Seoul,KR,3,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Ji-Young Han,seoul,KR,Yeon-Ho Jeong,Seoul,KR,4,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,은주 이,Seoul,KR,Donghwan Seo,Seoul,KR,5,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,희영 최,Seoul,KR,Kang June Lee,Seoulteugbyeolsi,KR,6,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Masumi Seki,OSAKA,JP,Seong Ho Cho,Seoul,KR,7,
+192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Hanako Ishida,Nara,JP,Donghwan Seo,Seoul,KR,8,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Markus Mast,Tampere,FI,Tuire Mast,Tampere,FI,1,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Nam Lim Kim,South Korea,KR,2,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Kwangho Shin,Seoul,KR,jihyun park,,,3,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,4,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Sung Jae Byun,Seoul,KR,Marjorie Bertrand,-unspecified-,FR,5,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Daniel Hong,Singapore,SG,Rashidah Lim,Singapore,SG,6,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Kwangil Kim,Seoul,KR,Hyunmi Kim,Seoul,KR,7,
+192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,******* *******,*******,**,Liubov Romanova,"Belo Horizonte, MG",BR,8,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Hyojin Kim,Seoul,KR,Jung-Ah Ryu,Seoul,KR,1,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,sedin jung,Seoul,KR,******* *******,*******,**,2,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Евгений Федоров,Владивосток,RU,Yuna Ma,seoul,KR,3,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Kwangil Kim,Seoul,KR,Rashidah Lim,Singapore,SG,4,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Jihun Chang,Seoul,KR,Aleksandra Kravchenko,Владивосток,RU,5,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Uido Kim,Sungnam,KR,Hyejun Park,Seoul,KR,6,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,DAUN JEONG,Seoul,KR,Sol Lee,Seoul,KR,7,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Ja Young Choi,Seoul,KR,Misung Lee,-unspecified-,KR,8,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,******* *******,*******,**,Ольга Соколова,Владивосток,RU,9,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Byeong Cheol Lee,Seoul,KR,Hyunju Park,Seoul,KR,10,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,지형 이,Incheon,KR,Валерия Селюк,"Vladivostok, Primorsky Krai",RU,11,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759474,Novice J&J Finals,True,LEADER,Jae Kim,Seoul,KR,Soyoung Kim,Seoul,KR,12,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Thomas Jouanny,Turku,FI,,,,13,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Donghwan Seo,Seoul,KR,,,,13,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Toshio Hayakawa,Nagoya,JP,,,,15,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Алексей Кочев,Владивосток,RU,,,,15,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Heungjae Han,Seoul,KR,,,,17,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Jeongbae Kim,Seoul,KR,,,,17,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,,,,17,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Heejun Kim,Seoul,KR,,,,17,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Chungjun Lee,Seoul,KR,,,,21,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Seong Ho Cho,Seoul,KR,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Byung-In An,"Gwangju-si, Gyeonggi-do",KR,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,LEADER,Yeon-Ho Jeong,Seoul,KR,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Lisa Gazan,Tokyo,JP,,,,13,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Liubov Romanova,"Belo Horizonte, MG",BR,,,,14,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Aya Sugihira,"Koto City, Tokyo",JP,,,,14,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Christel Matias,Geneva,CH,,,,14,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Jungeun Youn,Seoul,KR,,,,14,4
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Kristine Dougherty,San Diego,US,,,,18,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,SEOYOUNG KANG,SEOUL,KR,,,,19,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Jung Kang,Seoul,KR,,,,19,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Людмила Науменко,Владивосток,RU,,,,21,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Ирина Федорова,Владивосток,RU,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,yeo kyung lee,-unspecified-,KR,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,769580,Semi,False,FOLLOWER,Hyunjoo Chang,Seoul,KR,,,,22,3
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,LEADER,Jaehyuk Jung,Seoulsi,KR,,,,25,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,LEADER,Yoichiro Tachibana,Tokyo,JP,,,,26,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,LEADER,Kang June Lee,Seoulteugbyeolsi,KR,,,,26,2
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Sae-Ra Son,Seoul,KR,,,,25,5
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Helen Lee,Seoul,KR,,,,25,5
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,semi ahn,Seoul,KR,,,,25,5
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,상정 이,Seoul,KR,,,,25,5
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Hee-Kyung Choo,Seoul,KR,,,,25,5
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Hyeongha Kim,Seoulteugbyeolsi,KR,,,,30,
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Svetlana Kocheva,Владивосток,RU,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Kye ju Lee,Daejeon,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Mira Choi,SEOUL,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Eunsook Kim,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,현경 김,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,chul soo kim,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Young Mi Park,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,미정 심,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,은주 이,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,아름 강,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Hanako Ishida,Nara,JP,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Hideno KIBA,Kawasaki Town,JP,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,jihyun park,,,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,희영 최,Seoul,KR,,,,31,15
+192000,611640,J&J Novice,Jack & Jill Novice,RANDOM_PARTNER,759475,0Novice J&J Prelims,False,FOLLOWER,Ji-Young Han,seoul,KR,,,,31,15
+192000,611641,J&J Int,Intermediate Jack & Jill,RANDOM_PARTNER,759476,Intermediate J&J Finals,True,LEADER,Kwangho Shin,Seoul,KR,Carmen Hyunsook Kim,Seoul,KR,1,
+192000,611641,J&J Int,Intermediate Jack & Jill,RANDOM_PARTNER,759476,Intermediate J&J Finals,True,LEADER,******* *******,*******,**,Heejung Jung,Seoul,KR,2,
+192000,611641,J&J Int,Intermediate Jack & Jill,RANDOM_PARTNER,759476,Intermediate J&J Finals,True,LEADER,Sung Jae Byun,Seoul,KR,Marjorie Bertrand,-unspecified-,FR,3,
+192000,611641,J&J Int,Intermediate Jack & Jill,RANDOM_PARTNER,759476,Intermediate J&J Finals,True,LEADER,Daniel Hong,Singapore,SG,Hyunmi Kim,Seoul,KR,4,
+192000,611641,J&J Int,Intermediate Jack & Jill,RANDOM_PARTNER,759476,Intermediate J&J Finals,True,LEADER,******* *******,*******,**,Tuire Mast,Tampere,FI,5,

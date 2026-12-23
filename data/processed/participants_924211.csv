@@ -1,0 +1,336 @@
+event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Александр Заремба,Санкт-Петербург,RU,******* *******,*******,**,1,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Александр Андреев,Санкт-Петербург,RU,Виктория Дружинина,Moscow,RU,2,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Алексей Тенюта,Минск,BY,Мария Хмелинина,Санкт-Петербург,RU,3,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Станислав Тихоновский,Москва,RU,Евгения Петренко,Красноярск,RU,4,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Дмитрий Осипов,Санкт-Петербург,RU,Yulia Matveeva,Saint Petersburg,RU,5,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255040,Finals,True,LEADER,Андрей Бритов,Москва,RU,Александра Воронова,Краснодар,RU,6,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Ирина Романова,Москва,RU,,,,7,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Алена Бахтеева,Москва,RU,,,,8,
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Наталья Уланова,СПБ,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Elena Bobkova,Москва,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,София Котельникова,Санкт-Петербург,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Екатерина Тихомирова,Санкт-Петербург,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Анна Савенкова,Санкт-Петербург,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Дарья Чинская,Санкт-Петербург,RU,,,,9,7
+924211,924266,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,2255041,Prelims,False,FOLLOWER,Anastasia Nikolaeva,Saint Petersburg,RU,,,,9,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Linards Goldsteins,Riga,LV,Yevgeniya Karachentsova,Санкт-Петербург,RU,1,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Юрий Атанов,Москва,RU,Марина Гильманова,Москва,RU,2,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Sylvain TARDIEU,CAVAILLON,FR,Мария Лазарева,Moscow,RU,3,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Yelizaveta Romanova,Зеленоград,RU,4,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Jakub Szwiec,Kraków,PL,Anastasiya Andreyeva,Belgrade,RS,5,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Дмитрий Кузнецов,Санкт-Петербург,RU,Elena Zakharenko,St. Petersburg,RU,6,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Ivars Zalitis,Riga,LV,Оксана Бойко,Краснодар,RU,7,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Денис Балакин,Валенсия,ES,Anna Krohwinkel,Stockholm,SE,8,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Alon Samuel,Tel Aviv,IL,Мария Ерохина,Санкт-Петербург,RU,9,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Андрей Каракотов,Yerevan,AM,Celine Mathieu,Paris,FR,10,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Aleksandr Chushkin,Moscow,RU,Elisabeth Gleirscher,Stubaital,AT,11,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Илья Колодяжный,Москва,RU,Софья Волкова,Москва,RU,12,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Сергей Смолин,Москва,RU,Олеся Ярош,Санкт-Петербург,RU,13,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Михаил Краснов,Москва,RU,Hanna Vammeljoki,Helsinki,FI,14,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255042,Finals,True,LEADER,Илия Тигин,Москва,RU,Olesya Belyaeva,St. Petersburg,RU,15,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Станислав Костенко,Ростов-на-Дону,RU,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Павел Каберда,Минск,BY,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Mateusz Zaborski,Kraków,PL,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Михаил Попов,Санкт-Петербург,RU,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Stas Yasinov,Tel Aviv,IL,,,,20,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Петр Зобков,Москва,RU,,,,20,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Александр Карпов,Москва,RU,,,,22,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Hector Chillitupa Munoz,Cusco,PE,,,,23,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Александр Дубровин,Краснодар,RU,,,,24,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Andris Sirons,Riga,LV,,,,24,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Алексей Коровин,Орехово-Зуево,RU,,,,26,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,,,,27,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,******* *******,*******,**,,,,28,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Максим Авдеев,Yegoryevsk,RU,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,Михаил Грицай,Краснодар,RU,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,LEADER,******* *******,*******,**,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Maria Arkhandopulo,Moscow,RU,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Наталья Лякина,Минск,BY,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Мария Куричева,Санкт-Петербург,RU,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Екатерина Ярыгина,Санкт-Петербург,RU,,,,16,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Наталья Лазарева,Москва,RU,,,,20,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Яна Репина,Краснодар,RU,,,,21,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Paulina Gorlewska,Kraków,PL,,,,22,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Валентина Криворучко,Санкт-Петербург,RU,,,,22,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Марина Дубовицкая,Москва,RU,,,,22,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Валентина Медведева,Санкт-Петербург,RU,,,,22,4
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Liudmila Dmitrieva,Moscow,RU,,,,26,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Aleksandra Kazakova,Moscow,RU,,,,27,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Laura Diaz,Paris,FR,,,,27,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Dana Vereanu,Ramat Gan,IL,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Tatiana Abramova,Moscow,RU,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255044,Semis,False,FOLLOWER,Evgeniya Razumova,"Moscow, МО",RU,,,,29,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Antti Happonen,Lappeenranta,FI,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Алексей Васик,Saint Petersburg,RU,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Noah Antebi,Rishon LeZion,IL,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Matan Ziv,Tel Aviv,IL,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Игорь Ежов,Самара,RU,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Павел Селезнев,Москва,RU,,,,32,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Ingo Wolf,Murnau am Staffelsee,DE,,,,39,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Константин Гладий,Москва,RU,,,,40,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Иван Шишкарев,Saint Petersburg,RU,,,,41,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Юрий Мартыненко,Санкт-Петербург,RU,,,,42,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Petri Sipola,Kuopio,FI,,,,42,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Алексей Зарубин,Москва,RU,,,,42,3
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Станислав Асламазов,Москва,RU,,,,45,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,******* *******,*******,**,,,,45,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Станислав Гурский,Краснодар,RU,,,,47,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Сергей Щербаков,Санкт-Петербург,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Павел Лобанов,Санкт-Петербург,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Dmitry Dmitriev,Moscow,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Maksim Lazeba,Tallinn,EE,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Ori Ziv,Tel-Aviv,IL,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,,,,48,8
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Елена Афонасова,Новосибирск,RU,,,,32,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Ольга Селехова,Санкт-Петербург,RU,,,,33,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Елизавета Суворова,Ростов-на-Дону,RU,,,,34,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Юлия Лень,Санкт-Петербург,RU,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Екатерина Ежова,Самара,RU,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,******* *******,*******,**,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Татьяна Яцук,Минск,BY,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Полина Долматова,Moscow,RU,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Марина Щербакова,Санкт-Петербург,RU,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Ольга Демидова,Саратов,RU,,,,35,7
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Inna Mironova,Москва,RU,,,,42,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Natallia Mironova,Mogilev,BY,,,,42,2
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Елена Кравченко,Саратов,RU,,,,44,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Alise Zalite,Riga,LV,,,,45,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Tatiana Panushkina,Санкт-Петербург,RU,,,,46,
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Charlotte Pettit,London,GB,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Светлана Гулиянц,Москва,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Anastasia Kuznetsova,Санкт-Петербург,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Татьяна Самарина,Москва,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Алена Витшас,Москва,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Полина Аничкова,Санкт-Петербург,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Олеся Сарсенова,Ростов-на-Дону,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Анна Гулиянц,Москва,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Марина Игнатова,Санкт-Петербург,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Анна Волошина,Саратов,RU,,,,47,10
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Marta Rozite,Riga,LV,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Magdalena Witkowska,Kraków,PL,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Ирина Шишкина,Казань,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Dina Smaeva,Санкт-Петербург,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Ада Шагалова,Москва,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Татьяна Белова,Красноярск,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Lucy Ivanova,Moscow,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Renata Linka,Warsaw,PL,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Ирина Герасимова,Санкт-Петербург,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Екатерина Каргапольцева,Екатеринбург,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Марина Терехова,Saint-Petersburg,RU,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Paivi Savolainen,Leppävirta,FI,,,,57,13
+924211,924265,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,2255043,Prelims,False,FOLLOWER,Анна Балакина,Санкт-Петербург,RU,,,,57,13
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Руслан Мусякаев,Казань,RU,Raisa Khismatullina,Москва,RU,1,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Оксана Чуднова,Moscow,RU,2,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Галина Щербакова,Москва,RU,3,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Мирослава Кириллова,Краснодар,RU,4,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Pierre Kern,Toulouse,FR,Elena Logashina,Saint Petersburg,RU,5,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Sergey Smirnov,Krasnodar,RU,Hilma Kiuru,Helsinki,FI,6,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Максим Феоктистов,Москва,RU,Ксения Оськина,Тольятти,RU,7,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Tero Rahko,Helsinki,FI,Анастасия Телегина,Москва,RU,8,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Артем Осиков,Уфа,RU,Влада Мостовая,Москва,RU,9,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Дана Хазанова,Москва,RU,10,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Aleksey Vorotnikov,Заря,RU,Kalina Kwiatkowska,Warsaw,PL,11,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Андрей Юрков,Ростов-на-Дону,RU,Maria Podolskaia,Moscow,RU,12,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Heli Mustalahti,Turku,FI,13,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255045,Finals,True,LEADER,Łukasz Łukaszewicz,Gdańsk,PL,Liubov Romanova,"Belo Horizonte, MG",BR,14,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Andrey Kopylov,Киев,UA,,,,15,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Александр Мухин,Саратов,RU,,,,16,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Александр Микитин,Санкт-Петербург,RU,,,,16,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Dmitry Sorokin,Riga,LV,,,,16,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Роман Лавров,Москва,RU,,,,16,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Юран Скиба,Тула,RU,,,,20,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Nir David,Nahariya,IL,,,,21,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Alex Leyzer,Tel Aviv,IL,,,,22,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Владимир Ралло,Красноярск,RU,,,,23,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Mikhail Kalambet,Москва,RU,,,,24,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Yuri Erokhin,Zürich,CH,,,,25,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Алексей Абрамов,Москва,RU,,,,25,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,LEADER,Александр Провоторов,Санкт-Петербург,RU,,,,25,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Gulʹnaz Leonova,Видное,RU,,,,15,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Виктория Провоторова,"Saint Petersburg, Saint Petersburg",RU,,,,15,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Adrianna Dobosz,Cracow,PL,,,,15,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Ekaterina Ponomarenko,Moscow,RU,,,,18,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Любовь Волкова,Rostov-on-Don,RU,,,,18,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Katarzyna Skalska,Kraków,PL,,,,20,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Дина Аслямова,Москва,RU,,,,21,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Мarina Shenayeva,Москва,RU,,,,22,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Ирина Никишина,Москва,RU,,,,22,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,,,,24,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,******* *******,*******,**,,,,24,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Mariya Kopylova,Kiev,UA,,,,26,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255047,Semis,False,FOLLOWER,Елена Цветова,Санкт-Петербург,RU,,,,26,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Ростислав Торговников,Москва,RU,,,,28,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,******* *******,*******,**,,,,28,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Hannu-Pekka Schukov,Turku,FI,,,,28,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Сергей Бородкин,Санкт-Петербург,RU,,,,31,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,,,,32,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Максим Анисимов,Санкт-Петребург,RU,,,,32,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Thomas Jouanny,Turku,FI,,,,34,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,MAXIME FEBREY,Marseille,FR,,,,34,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Ola Lansman,Helsinki,FI,,,,34,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Alexander Karasev,Москва,RU,,,,34,4
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Thierry Lou,Paris,FR,,,,38,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,,,,38,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Anastasia Lipina,Казань,RU,,,,28,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Natalia Rallo,Красноярск,RU,,,,29,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Mari Salonen,Turku,FI,,,,29,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Anna Novinskaya,Заря,RU,,,,29,3
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Ksenia Chuykova,Москва,RU,,,,32,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Nadezhda Kamenskaya,"Moscow, Moscow",RU,,,,33,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Людмила Чернечкова,Санкт-Петербург,RU,,,,33,2
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Olʹga Zenʹko,Saint Petersburg,RU,,,,35,
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Ирина Богатырева,Санкт-Петербург,RU,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Наталья Миронова,Зеленоград,RU,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Liron Dvir,Tel Aviv Region,IL,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Anastasiya Kobyakova,Москва,RU,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Елизавета Иванова,Егорьевск,RU,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Мария Нардова,Санкт-Петербург,RU,,,,36,6
+924211,924269,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,2255046,Prelims,False,FOLLOWER,Dace Zunda,Riga,LV,,,,42,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,Inga Kurcisa,Riga,LV,1,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Виталий Захаров,Москва,RU,Ekaterina Wolff,Freiburg,DE,2,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Renars Sirotins,Riga,LV,Ilmira Galieva,"Moscow, Moscow",RU,3,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Marcin Skalski,Krakow,PL,Анна Дмитриева,Уфа,RU,4,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Pavel Katunin,Москва,RU,Irina Popovichenko,Moscow,RU,5,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Мария Сливенко,Москва,RU,6,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Gulʹnara Arkhipova,Moscow,RU,7,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Tomasz Koniarz,Krakow,PL,Mikhalina Malinovskaya,Санкт-Петербург,RU,8,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Artem Dmitriyev,Сестрорецк,RU,Алла Мосякина,Москва,RU,9,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255048,Finals,True,LEADER,Miquel Menendez,Perafort,ES,Nastya Leonenko,Moscow,RU,10,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Александр Харин,Москва,RU,,,,11,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Boris Borenko,Обнинск,RU,,,,12,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,,,,13,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Lukas Kolbener,Zurich,CH,,,,14,2
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Michael Zhukov,Saint Petersburg,RU,,,,14,2
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,LEADER,Ариэл Чёрный,Москва,RU,,,,16,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Татьяна Рультына,Санкт-Петербург,RU,,,,11,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Anna Zvereva,"Amstelveen, NH",NL,,,,12,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Ксения Костюкова,Санкт-Петербург,RU,,,,13,3
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Fabienne Querol,Aix-en-Provence,FR,,,,13,3
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Tatiana Kossianova,Москва,RU,,,,13,3
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Svetlana Moskaleva,Saint Petersburg,RU,,,,16,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,4
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Алеся Ковалева,Poznań,PL,,,,17,4
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Инна Икрамова,Москва,RU,,,,17,4
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Ольга Евграфова,Казань,RU,,,,17,4
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Марианна Гингуляк,москва,RU,,,,21,
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Екатерина Шафеева,Tallinn,EE,,,,22,6
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Oksana Aleksandrovich,Saint Petersburg,RU,,,,22,6
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Sanna Myllymaki,Helsinki,FI,,,,22,6
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Tatiana Kucherova,Москва,RU,,,,22,6
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,******* *******,*******,**,,,,22,6
+924211,924264,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,2255049,Prelims,False,FOLLOWER,Outi Salonen,Helsinki,FI,,,,22,6
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Olga Malafeevskaya,"Moscow, Moscow",RU,Konstantin Baranov,Москва,RU,1,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Iryna Polikovska,Киев,UA,Philipp Wolff,Freiburg,DE,2,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Ольга Хван,Colorado,US,Piotr Lenart,Warsaw,PL,3,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Ekaterina Avlasevich,Москва,RU,Григорий Лебедев,Москва,RU,4,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Марина Корзун,Минск,BY,Andrey Navolotskiy,Санкт-Петербург,RU,5,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Daria Komkina,Санкт-Петербург,RU,Sergey Khakhlev,Москва,RU,6,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Marta Nita,Warsaw,PL,Andrey Navolotskiy,Санкт-Петербург,RU,7,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,Olʹga Usmanova,Санкт-Петербург,RU,Sergey Khakhlev,Москва,RU,8,
+924211,924263,Jack'n'Jill All Star,All Star Jack & Jill,RANDOM_PARTNER,2255200,Finals,True,FOLLOWER,******* *******,*******,**,Joe Wang,Reading,GB,9,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,1,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Сергей Смолин,Москва,RU,Марина Гильманова,Москва,RU,2,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Stas Yasinov,Tel Aviv,IL,Celine Mathieu,Paris,FR,3,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Sylvain TARDIEU,CAVAILLON,FR,Валентина Криворучко,Санкт-Петербург,RU,4,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Александр Дубровин,Краснодар,RU,Яна Репина,Краснодар,RU,5,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Илья Колодяжный,Москва,RU,Полина Долматова,Moscow,RU,6,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Aleksandr Chushkin,Moscow,RU,Anastasiya Andreyeva,Belgrade,RS,7,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Илия Тигин,Москва,RU,Tatiana Abramova,Moscow,RU,8,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Игорь Ежов,Самара,RU,Екатерина Ежова,Самара,RU,9,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255201,Finals,True,LEADER,Станислав Костенко,Ростов-на-Дону,RU,Елизавета Суворова,Ростов-на-Дону,RU,10,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,Наталья Миронова,Зеленоград,RU,11,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Linards Goldsteins,Riga,LV,Anna Krohwinkel,Stockholm,SE,12,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,Наталья Лазарева,Москва,RU,13,2
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Петр Зобков,Москва,RU,Yelizaveta Romanova,Зеленоград,RU,13,2
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Алексей Васик,Saint Petersburg,RU,Inna Mironova,Москва,RU,15,
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Алексей Коровин,Орехово-Зуево,RU,Мария Ерохина,Санкт-Петербург,RU,16,3
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Petri Sipola,Kuopio,FI,Hanna Vammeljoki,Helsinki,FI,16,3
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Ivars Zalitis,Riga,LV,Alise Zalite,Riga,LV,16,3
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Сергей Ефремов,Москва,RU,Aleksandra Kazakova,Moscow,RU,19,2
+924211,924268,Strictly Novice,Strictly Novice,OPEN_COUPLE,2255202,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,Марина Щербакова,Санкт-Петербург,RU,19,2
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Aleksey Vorotnikov,Заря,RU,Влада Мостовая,Москва,RU,1,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Anastasiia Babakhan,Moscow,RU,2,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Sergey Smirnov,Krasnodar,RU,Анастасия Телегина,Москва,RU,3,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Андрей Юрков,Ростов-на-Дону,RU,Любовь Волкова,Rostov-on-Don,RU,4,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Артем Осиков,Уфа,RU,Elena Logashina,Saint Petersburg,RU,5,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Hannu-Pekka Schukov,Turku,FI,Hilma Kiuru,Helsinki,FI,6,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Ростислав Торговников,Москва,RU,Галина Щербакова,Москва,RU,7,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Nir David,Nahariya,IL,Maria Podolskaia,Moscow,RU,8,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Алексей Абрамов,Москва,RU,Olesya Belyaeva,St. Petersburg,RU,9,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Роман Лавров,Москва,RU,Мирослава Кириллова,Краснодар,RU,10,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Юран Скиба,Тула,RU,Дана Хазанова,Москва,RU,11,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255203,Finals,True,LEADER,Александр Микитин,Санкт-Петербург,RU,Gulʹnaz Leonova,Видное,RU,12,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Tero Rahko,Helsinki,FI,Heli Mustalahti,Turku,FI,13,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,FREDERIC JOVER,Aix-en-Provence,FR,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,14,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Andrey Kopylov,Киев,UA,Mariya Kopylova,Kiev,UA,15,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Максим Анисимов,Санкт-Петребург,RU,Olʹga Zenʹko,Saint Petersburg,RU,16,2
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Мarina Shenayeva,Москва,RU,16,2
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,MAXIME FEBREY,Marseille,FR,Ксения Оськина,Тольятти,RU,18,2
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Mikhail Kalambet,Москва,RU,Мария Нардова,Санкт-Петербург,RU,18,2
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Yuri Erokhin,Zürich,CH,Liubov Romanova,"Belo Horizonte, MG",BR,20,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Руслан Мусякаев,Казань,RU,Liron Dvir,Tel Aviv Region,IL,21,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,Елена Афонасова,Новосибирск,RU,22,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,Nadezhda Kamenskaya,"Moscow, Moscow",RU,23,4
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Alex Leyzer,Tel Aviv,IL,Ирина Богатырева,Санкт-Петербург,RU,23,4
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Юрий Сысоев,Санкт-Петербург,RU,Елена Цветова,Санкт-Петербург,RU,23,4
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Ola Lansman,Helsinki,FI,Mari Salonen,Turku,FI,23,4
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Thomas Jouanny,Turku,FI,Дина Аслямова,Москва,RU,27,
+924211,924267,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,2255204,Prelims,False,LEADER,Alexander Karasev,Москва,RU,Ирина Никишина,Москва,RU,28,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Ольга Хван,Colorado,US,1,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,******* *******,*******,**,2,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Miquel Menendez,Perafort,ES,Mikhalina Malinovskaya,Санкт-Петербург,RU,3,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Konstantin Baranov,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,4,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Renars Sirotins,Riga,LV,Inga Kurcisa,Riga,LV,5,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Александр Харин,Москва,RU,Irina Avdeyeva,Москва,RU,6,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,7,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255205,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Мария Сливенко,Москва,RU,8,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Виталий Захаров,Москва,RU,Анна Дмитриева,Уфа,RU,9,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Pavel Katunin,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,10,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Marcin Skalski,Krakow,PL,Ekaterina Wolff,Freiburg,DE,11,2
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,Татьяна Рультына,Санкт-Петербург,RU,11,2
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Александр Рожков,Санкт-Петербург,RU,Алеся Ковалева,Poznań,PL,13,3
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Григорий Лебедев,Москва,RU,Ekaterina Avlasevich,Москва,RU,13,3
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Boris Borenko,Обнинск,RU,Марина Корзун,Минск,BY,13,3
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Andrey Shenayev,Москва,RU,Алла Мосякина,Москва,RU,16,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Piotr Lenart,Warsaw,PL,Kalina Kwiatkowska,Warsaw,PL,17,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Артем Осиков,Уфа,RU,Irina Popovichenko,Moscow,RU,18,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Lukas Kolbener,Zurich,CH,Daria Komkina,Санкт-Петербург,RU,19,
+924211,926191,Strictly Open,Strictly Open,OPEN_COUPLE,2255206,Prelims,False,LEADER,Thomas Jouanny,Turku,FI,Outi Salonen,Helsinki,FI,20,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Patty Vo,Charlotte,US,1,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Ben Morris,Huntington Beach,US,Мария Лазарева,Moscow,RU,2,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Александр Рожков,Санкт-Петербург,RU,Inga Kurcisa,Riga,LV,3,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Piotr Lenart,Warsaw,PL,Marina Motronenko,Moscow,RU,4,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Michael Kielbasa,San Diego,US,Anastasia Lipina,Казань,RU,5,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Boris Borenko,Обнинск,RU,Ekaterina Wolff,Freiburg,DE,6,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Ольга Евграфова,Казань,RU,7,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Роман Лавров,Москва,RU,Оксана Чуднова,Moscow,RU,8,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Philipp Wolff,Freiburg,DE,Olesya Belyaeva,St. Petersburg,RU,9,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255207,Finals,True,LEADER,Pavel Katunin,Москва,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,10,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Mikhail Kalambet,Москва,RU,Anastasiya Andreyeva,Belgrade,RS,11,2
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Renars Sirotins,Riga,LV,Дина Аслямова,Москва,RU,11,2
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Дмитрий Васильев,Санкт-Петербург,RU,Олеся Ярош,Санкт-Петербург,RU,13,
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Ростислав Торговников,Москва,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,14,5
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Elena Zakharenko,St. Petersburg,RU,14,5
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,Dana Vereanu,Ramat Gan,IL,14,5
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Miquel Menendez,Perafort,ES,Мария Ерохина,Санкт-Петербург,RU,14,5
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Yuri Erokhin,Zürich,CH,******* *******,*******,**,14,5
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Nir David,Nahariya,IL,Natallia Mironova,Mogilev,BY,19,2
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Thomas Jouanny,Turku,FI,Mikhalina Malinovskaya,Санкт-Петербург,RU,19,2
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Руслан Мусякаев,Казань,RU,Celine Mathieu,Paris,FR,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Илья Крамаренко,Санкт-Петербург,RU,Elena Logashina,Saint Petersburg,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Thierry Lou,Paris,FR,Anna Krohwinkel,Stockholm,SE,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Pierre Kern,Toulouse,FR,Алена Витшас,Москва,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,Людмила Чернечкова,Санкт-Петербург,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Илия Тигин,Москва,RU,Hanna Vammeljoki,Helsinki,FI,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Ilya Obshadko,"Discovery Bay, CA",US,Laura Diaz,Paris,FR,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Павел Селезнев,Москва,RU,Oksana Aleksandrovich,Saint Petersburg,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Hector Chillitupa Munoz,Cusco,PE,Екатерина Ярыгина,Санкт-Петербург,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Алексей Митрофанов,Санкт-Петербург,RU,******* *******,*******,**,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Evgenii Bogdanov,Saint Petersburg,RU,Daria Komkina,Санкт-Петербург,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Artem Lebsak,Moscow,RU,Ольга Демидова,Саратов,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Николай Зайцев,Санкт-Петербург,RU,Полина Аничкова,Санкт-Петербург,RU,21,14
+924211,926190,Dress up JackPot,Dress Up JackPot,RANDOM_COUPLE,2255208,Prelims,False,LEADER,Artem Shapovalov,Москва,RU,Евгения Петренко,Красноярск,RU,21,14
