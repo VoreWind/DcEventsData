@@ -16,6 +16,7 @@ import pandas as pd
 import streamlit as st
 
 from viz import charts, filters
+from viz.data import DataStore
 
 TOP_PERFORMANCES_N = 5
 TIMELINE_HEIGHT = 420
@@ -31,11 +32,19 @@ def format_rank(m: dict) -> str:
     return f"{rank}{FINAL_STAR}" if m["is_final"] else rank
 
 
-def _event_meta() -> dict[str, dict]:
+@st.cache_resource(show_spinner=False)
+def _event_meta_cached(version: tuple) -> dict[str, dict]:
+    """event_id → {year, name, start_date} из events.csv в памяти."""
+    from viz import data
+    events = data.load_all().events
+    return {eid: {"year": int(year), "name": str(name), "start_date": str(start_date)}
+            for eid, year, name, start_date
+            in zip(events["event_id"], events["year"], events["name"], events["start_date"])}
+
+
+def _event_meta(store: DataStore) -> dict[str, dict]:
     """event_id → {year, name, start_date} из events.csv."""
-    return {r["event_id"]: {"year": int(r["year"]), "name": str(r["name"]),
-                            "start_date": str(r["start_date"])}
-            for _, r in filters.load_events().iterrows()}
+    return _event_meta_cached(store.version)
 
 
 def _latest_known(mentions: list[dict]) -> tuple[str, str]:
@@ -47,9 +56,9 @@ def _latest_known(mentions: list[dict]) -> tuple[str, str]:
     return country, city
 
 
-def _duplicates_block(person: str) -> None:
+def _duplicates_block(person: str, store: DataStore) -> None:
     """Блок дублей/вариантов из needs_review.csv (трёхсостояний)."""
-    pairs = filters.load_needs_review_by_person().get(person, [])
+    pairs = filters.load_needs_review_by_person(store).get(person, [])
     if not pairs:
         return
     undecided = [p for p in pairs if p["decision"] not in ("same", "different")]
@@ -68,7 +77,7 @@ def _duplicates_block(person: str) -> None:
                 st.markdown(f"⚠ Возможный дубль: «{a}» ↔ «{b}» (решение не принято)")
 
 
-def _timeline(mentions: list[dict], meta: dict) -> None:
+def _timeline(mentions: list[dict], meta: dict, store: DataStore) -> None:
     st.subheader("Тайлайн участия")
     st.caption("👇 Кликните по строке тайлайна — откроется это мероприятие "
                "(экран 2).")
@@ -98,7 +107,7 @@ def _timeline(mentions: list[dict], meta: dict) -> None:
     if not rows_sel:
         return
     event_id = mentions[int(rows_sel[0])]["event_id"]
-    events_df = filters.load_events()
+    events_df = filters.load_events(store)
     row = events_df[events_df["event_id"] == event_id]
     if row.empty:  # такого быть не должно: упоминание пришло из файла события
         st.warning(f"Мероприятие {event_id} не найдено в events.csv")
@@ -142,15 +151,15 @@ def _rank_distribution(ranked: list[dict]) -> None:
                "во всех мероприятиях. Категории пересекаются (это не непересекающиеся доли).")
 
 
-def render(person: str) -> None:
+def render(person: str, store: DataStore) -> None:
     """Экран участника по ключу личности (person_id из индекса упоминаний)."""
-    index = filters.load_mentions_index()
-    info = filters.person_display_names().get(person)
+    index = filters.load_mentions_index(store)
+    info = filters.person_display_names(store).get(person)
     if info is None:
         st.error(f"Нет данных по участнику {person!r}: нет упоминаний в participants_*.csv")
         return
     mentions = index.get(person, [])
-    meta = _event_meta()
+    meta = _event_meta(store)
     mentions = sorted(mentions, key=lambda m: (meta.get(m["event_id"], {}).get("start_date", ""),
                                                m["event_id"]))
     ranked = [m for m in mentions if m["rank"] is not None]
@@ -166,11 +175,11 @@ def render(person: str) -> None:
         st.caption(f"Страна/город (последнее известное): {country or '—'}, {city or '—'} · "
                    f"первое мероприятие: {meta.get(mentions[0]['event_id'], {}).get('start_date', '?')} · "
                    f"последнее: {meta.get(mentions[-1]['event_id'], {}).get('start_date', '?')}")
-    _duplicates_block(person)
+    _duplicates_block(person, store)
 
     if not mentions:
         st.info("Участник не найден в данных мероприятий.")
         return
-    _timeline(mentions, meta)
+    _timeline(mentions, meta, store)
     _top_performances(ranked, meta)
     _rank_distribution(ranked)

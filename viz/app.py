@@ -29,7 +29,7 @@ if str(_ROOT) not in sys.path:
 
 import streamlit as st
 
-from viz import filters
+from viz import data, filters
 
 SCREEN_LABELS = {
     "by_year": "Мероприятия по годам",
@@ -78,7 +78,7 @@ def go_back() -> None:
     st.rerun()
 
 
-def render_sidebar():
+def render_sidebar(store: data.DataStore):
     """Сайдбар: навигация по экранам + общие фильтры. Возвращает (screen, events, year)."""
     pending = st.session_state.pop("pending_screen", None)
     if pending is not None:
@@ -92,14 +92,14 @@ def render_sidebar():
 
     st.sidebar.header("Фильтры")
     only_russia = st.sidebar.checkbox("Только Россия", value=True, key="only_russia")
-    events = filters.filter_events(filters.load_events(), only_russia)
+    events = filters.filter_events(filters.load_events(store), only_russia)
     year = filters.year_selector(events)
 
     st.sidebar.header("Поиск участника")
     query = st.sidebar.text_input("Имя участника", key="person_query",
                                   placeholder="напр. Катунин")
     if query.strip():
-        matches = filters.search_persons(query)
+        matches = filters.search_persons(query, store)
         if not matches:
             st.sidebar.caption("Совпадений нет")
         else:
@@ -117,7 +117,7 @@ def render_sidebar():
     group_query = st.sidebar.text_input("Название серии", key="history_query",
                                         placeholder="напр. Шуба Дуба")
     if group_query.strip():
-        group_matches = filters.search_event_groups(group_query)
+        group_matches = filters.search_event_groups(group_query, store)
         if not group_matches:
             st.sidebar.caption("Совпадений нет")
         else:
@@ -133,7 +133,7 @@ def render_sidebar():
     return screen, events, year
 
 
-def render_event_screen() -> None:
+def render_event_screen(store: data.DataStore) -> None:
     ev = st.session_state.selected_event
     if not ev:
         st.info("Мероприятие не выбрано: перейдите на «Мероприятия по годам» "
@@ -142,11 +142,11 @@ def render_event_screen() -> None:
             goto("by_year")
         return
     from viz.screens import event_page
-    event_page.render(ev)
-    ginfo = filters.event_group_info(ev["event_id"])
+    event_page.render(ev, store)
+    ginfo = filters.event_group_info(ev["event_id"], store)
     if ginfo:
         group_key, n_editions = ginfo
-        editions = filters.load_event_groups()[group_key]
+        editions = filters.load_event_groups(store)[group_key]
         display = filters.group_display_name(group_key, editions)
         if st.button(f"История серии «{display}» ({n_editions} выпусков)"):
             st.session_state.selected_group = group_key
@@ -159,11 +159,11 @@ def render_event_screen() -> None:
         go_back()
 
 
-def render_history_screen() -> None:
+def render_history_screen(store: data.DataStore) -> None:
     group_key = st.session_state.get("selected_group")
     if group_key:
         from viz.screens import event_history
-        event_history.render(group_key)
+        event_history.render(group_key, store)
     else:
         st.title("История мероприятия")
         st.info("Серия не выбрана: используйте поиск в сайдбаре или кнопку "
@@ -172,12 +172,12 @@ def render_history_screen() -> None:
         go_back()
 
 
-def render_participant_screen() -> None:
+def render_participant_screen(store: data.DataStore) -> None:
     person = st.session_state.selected_participant or {}
     person_id = person.get("person")
     if person_id:
         from viz.screens import participant_page
-        participant_page.render(person_id)
+        participant_page.render(person_id, store)
     elif person.get("name"):
         st.title(f"Участник: {person['name']}")
         st.info("Не удалось открыть карточку участника: выберите его через поиск "
@@ -194,14 +194,15 @@ def main() -> None:
     st.set_page_config(page_title="DcContests — статистика мероприятий danceconvention.net",
                        page_icon="💃", layout="wide")
     init_state()
-    screen, events, year = render_sidebar()
+    store = data.load_all()
+    screen, events, year = render_sidebar(store)
 
     if screen == "event":
-        render_event_screen()
+        render_event_screen(store)
     elif screen == "participant":
-        render_participant_screen()
+        render_participant_screen(store)
     elif screen == "history":
-        render_history_screen()
+        render_history_screen(store)
     else:
         from viz.screens import by_year
         by_year.render(events, year)

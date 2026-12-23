@@ -20,19 +20,19 @@ import streamlit as st
 from viz import charts, filters
 
 
-def render(event: dict) -> None:
+def render(event: dict, store) -> None:
     st.title(f"Мероприятие: {event['name']}")
     st.caption(f"{event['date']} · {event['location']} · {event['country']} "
                f"· id {event['event_id']}")
     st.markdown(f"[Открыть страницу мероприятия на сайте]({event['url']})")
 
-    df = filters.load_participants(str(event["event_id"]))
+    df = filters.load_participants(str(event["event_id"]), store)
     if df.empty:
         st.info("Результатов нет: на мероприятии не было конкурсов или "
                 "результаты не опубликованы.")
         return
 
-    persons, masked_rows = filters.event_persons(df)
+    persons, masked_rows = filters.event_persons_for_event(str(event["event_id"]), store)
     total = len(persons)
 
     c1, c2, c3, c4 = st.columns(4)

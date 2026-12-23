@@ -18,19 +18,25 @@ import pandas as pd
 import streamlit as st
 
 from viz import charts, filters
+from viz.data import DataStore
 
 GEO_TOP_N = {"Страны": 8, "Города": 10}
 
 
-def _edition_stats(edition: dict) -> dict:
+@st.cache_resource(show_spinner=False)
+def _edition_stats_cached(event_id: str, version: tuple) -> dict:
     """По выпускам: уникальные участники, гео-счётчики, числа по категориям."""
-    df = filters.load_participants(edition["event_id"])
-    persons, masked = filters.event_persons(df)
+    persons, masked = filters.event_persons_for_event(event_id)
     countries = Counter(p["country"] for p in persons.values() if p["country"])
     cities = Counter(p["city"] for p in persons.values() if p["city"])
-    contests = filters.contest_person_counts(df)
+    contests = filters.contest_person_counts_for_event(event_id)
     return {"persons": len(persons), "masked": masked,
             "countries": countries, "cities": cities, "contests": contests}
+
+
+def _edition_stats(edition: dict, store: DataStore) -> dict:
+    """Статистика выпуска из DataFrame в памяти (пересчёта при кликах нет)."""
+    return _edition_stats_cached(str(edition["event_id"]), store.version)
 
 
 def _geo_changes(editions: list[dict], stats: list[dict],
@@ -61,8 +67,8 @@ def _edition_labels(editions: list[dict]) -> list[str]:
     return labels
 
 
-def render(group_key: str) -> None:
-    groups = filters.load_event_groups()
+def render(group_key: str, store: DataStore) -> None:
+    groups = filters.load_event_groups(store)
     editions = groups.get(group_key)
     if not editions:
         st.error(f"Серия {group_key!r} не найдена в event_groups.csv")
@@ -72,7 +78,7 @@ def render(group_key: str) -> None:
     st.title(f"Серия: {display}")
     st.caption(f"{len(editions)} выпусков, {years[0]}–{years[-1]}")
 
-    stats = [_edition_stats(e) for e in editions]
+    stats = [_edition_stats(e, store) for e in editions]
 
     # --- Выпуски по годам (клик → экран 2) ---
     st.subheader("Выпуски по годам")

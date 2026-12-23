@@ -1,0 +1,201 @@
+"""Однократная загрузка всех CSV в pandas-DataFrame (кэш по путь + mtime).
+
+Все обращения к data/ сосредоточены здесь и происходят один раз на старте
+приложения: app.main() вызывает load_all(), а экраны и фильтры работают
+только с полученным DataStore в памяти — при кликах файловых операций нет.
+"""
+from __future__ import annotations
+
+import csv
+import os
+from collections.abc import Callable
+from dataclasses import dataclass
+
+import pandas as pd
+import streamlit as st
+
+from src import constants
+
+_EVENT_TEXT_COLUMNS = ("start_date", "end_date", "location", "country")
+_STATIC_FILES = (
+    "processed/events.csv",
+    "processed/event_groups.csv",
+    "processed/name_map.csv",
+    "processed/contest_map.csv",
+    "needs_review.csv",
+)
+_KEY_TTL = 60
+
+
+@dataclass(frozen=True)
+class DataStore:
+    """Все таблицы приложения в памяти + ключ версии всех CSV (путь, mtime)."""
+    version: tuple[tuple[str, float], ...]
+    events: pd.DataFrame
+    event_groups: pd.DataFrame
+    name_map: pd.DataFrame
+    needs_review: pd.DataFrame
+    contest_map: pd.DataFrame
+    participants: pd.DataFrame
+    participants_by_event: dict[str, pd.DataFrame]
+    resolver: tuple[dict[str, str], Callable[[str], str]]
+
+    def participants_of(self, event_id: str) -> pd.DataFrame:
+        """DataFrame участников события без колонки event_id (пусто → пустой DataFrame)."""
+        return self.participants_by_event.get(str(event_id), pd.DataFrame())
+
+
+@st.cache_data(ttl=_KEY_TTL, show_spinner=False)
+def file_keys() -> tuple[tuple[str, float], ...]:
+    """Ключ всех CSV: кортеж (путь, mtime) для инвалидации кэшей по правке файла."""
+    keys: list[tuple[str, float]] = []
+    for rel in _STATIC_FILES:
+        path = constants.DATA_DIR / rel
+        if path.exists():
+            keys.append((str(path), path.stat().st_mtime))
+    with os.scandir(constants.PROCESSED_DIR) as entries:
+        for entry in entries:
+            if entry.name.startswith("participants_") and entry.name.endswith(".csv"):
+                keys.append((entry.path, entry.stat(follow_symlinks=False).st_mtime))
+    return tuple(sorted(keys))
+
+
+@st.cache_data(show_spinner=False)
+def _events_cached(path: str, mtime: float) -> pd.DataFrame:
+    """events.csv → DataFrame; event_id — str, year — int64, пустые тексты → ''."""
+    df = pd.read_csv(path, dtype={"event_id": str, "year": "int64"})
+    for col in _EVENT_TEXT_COLUMNS:
+        if col in df.columns:
+            df[col] = df[col].fillna("").astype(str)
+    return df
+
+
+@st.cache_data(show_spinner=False)
+def _text_table_cached(path: str, mtime: float) -> pd.DataFrame:
+    """Простая таблица CSV: все значения — str, пустые не превращаются в NaN."""
+    return pd.read_csv(path, dtype=str, keep_default_na=False)
+
+
+@st.cache_data(show_spinner=False)
+def _missing_table_cached(path: str) -> pd.DataFrame:
+    """Пустая таблица для отсутствующего опционального CSV (обёртка кэша)."""
+    return pd.DataFrame()
+
+
+@st.cache_data(show_spinner=False)
+def _participants_file_cached(path: str, mtime: float) -> pd.DataFrame:
+    """Один participants_<id>.csv → DataFrame всех строк как str."""
+    with open(path, encoding="utf-8", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    if not rows:
+        return pd.DataFrame()
+    return pd.DataFrame.from_records([{k: ("" if v is None else v)
+                                       for k, v in row.items()} for row in rows])
+
+
+@st.cache_data(show_spinner=False)
+def _participants_all_cached(
+        file_keys_tuple: tuple[tuple[str, float], ...]) -> pd.DataFrame:
+    """Все participants-файлы → единый DataFrame в порядке(path, mtime)."""
+    frames = [_participants_file_cached(path, mtime)
+              for path, mtime in file_keys_tuple if "/participants_" in path]
+    frames = [frame for frame in frames if not frame.empty]
+    if not frames:
+        return pd.DataFrame()
+    return pd.concat(frames, ignore_index=True, copy=False)
+
+
+def _cached_table(path_str: str, mtime: float, loader) -> pd.DataFrame:
+    if not path_str or mtime == 0.0:
+        return _missing_table_cached(path_str)
+    return loader(path_str, mtime)
+
+
+def _build_resolver(name_map: pd.DataFrame,
+                    needs_review: pd.DataFrame) -> tuple[dict[str, str], Callable[[str], str]]:
+    """(raw→canonical, find слияний decision=same) — как в src/report.py."""
+    canonical_of = dict(zip(name_map["raw_name"], name_map["canonical_name"]))
+    parent: dict[str, str] = {}
+
+    def find(x: str) -> str:
+        parent.setdefault(x, x)
+        root = x
+        while parent[root] != root:
+            root = parent[root]
+        while parent[x] != root:  # сжатие путей
+            parent[x], x = root, parent[x]
+        return root
+
+    def union(a: str, b: str) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[ra] = rb
+
+    for row in needs_review.itertuples(index=False, name=None):
+        rec = dict(zip(needs_review.columns, row))
+        if (rec.get("decision") or "").strip().lower() == "same":
+            union(rec["name_a"], rec["name_b"])
+    return canonical_of, find
+
+
+@st.cache_resource(show_spinner=False)
+def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
+    """Собрать DataStore один раз на версию файлов, без копирования при кликах."""
+    by_path = dict(keys)
+    path_of = lambda rel: str(constants.DATA_DIR / rel)
+
+    events_path = path_of("processed/events.csv")
+    event_groups_path = path_of("processed/event_groups.csv")
+    name_map_path = path_of("processed/name_map.csv")
+    events = _cached_table(events_path, by_path.get(events_path, 0.0), _events_cached)
+    event_groups = _cached_table(event_groups_path, by_path.get(event_groups_path, 0.0),
+                                 _text_table_cached)
+    name_map = _cached_table(name_map_path, by_path.get(name_map_path, 0.0), _text_table_cached)
+    review_path = path_of("needs_review.csv")
+    needs_review = _cached_table(review_path, by_path.get(review_path, 0.0), _text_table_cached)
+    contest_map_path = path_of("processed/contest_map.csv")
+    contest_map = _cached_table(contest_map_path, by_path.get(contest_map_path, 0.0),
+                                _text_table_cached)
+
+    participant_keys = tuple(k for k in keys if "/participants_" in k[0])
+    participants = _participants_all_cached(participant_keys)
+    if participants.empty:
+        by_event: dict[str, pd.DataFrame] = {}
+    else:
+        by_event = {str(eid): frame.drop(columns=["event_id"])
+                    for eid, frame in participants.groupby("event_id", sort=True)}
+    return DataStore(
+        version=keys,
+        events=events,
+        event_groups=event_groups,
+        name_map=name_map,
+        needs_review=needs_review,
+        contest_map=contest_map,
+        participants=participants,
+        participants_by_event=by_event,
+        resolver=_build_resolver(name_map, needs_review),
+    )
+
+
+def load_all() -> DataStore:
+    """Загрузить все CSV один раз через @st.cache_data и собрать DataFrame'ы."""
+    keys = file_keys()
+    by_path = dict(keys)
+    path_of = lambda rel: str(constants.DATA_DIR / rel)
+
+    events_path = path_of("processed/events.csv")
+    if events_path not in by_path:
+        st.error("Нет data/processed/events.csv — сначала выполните: "
+                 "python -m src.fetch_events и python -m src.enrich_events --write")
+        st.stop()
+    name_map_path = path_of("processed/name_map.csv")
+    if name_map_path not in by_path:
+        st.error("Нет data/processed/name_map.csv — сначала выполните: python -m src.dedupe")
+        st.stop()
+    groups_path = path_of("processed/event_groups.csv")
+    if groups_path not in by_path:
+        st.error("Нет data/processed/event_groups.csv — сначала выполните: "
+                 "python -m src.event_groups --write")
+        st.stop()
+
+    return _store_cached(keys)

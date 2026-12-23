@@ -1,53 +1,37 @@
 """Загрузка данных и общие фильтры (VIZ_SPEC.md): «только Россия», селектор года.
 
-Приложение только ЧИТАЕТ данные: events.csv и participants_*.csv здесь никогда
-не изменяются. Единственный загруженный DataFrame мероприятий используют все
-экраны — расхождения подсчётов между экранами исключены. Здесь же — ЕДИНАЯ
+Приложение только ЧИТАЕТ данные: все CSV загружаются один раз в viz.data
+через @st.cache_data (ключ — путь + mtime) в pandas-DataFrame на старте;
+фильтры и экраны работают только с этими DataFrame в памяти. Здесь же — ЕДИНАЯ
 функция подсчёта уникальных участников события (event_persons), её используют
 все экраны (правило VIZ_SPEC.md).
 """
 from __future__ import annotations
 
-import csv
 import difflib
-import glob
 import html
 import re
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
 from src import constants
 from src.dedupe import canonicalize
-from src.report import build_person_resolver
+from viz import data
 
 EVENTS_CSV = constants.PROCESSED_DIR / "events.csv"
 RUSSIA = "RU"
 _TEXT_COLUMNS = ("start_date", "end_date", "location", "country")
 
 
-@st.cache_data
-def _events_cached(path: str, mtime: float) -> pd.DataFrame:
-    """Внутренний кэш events.csv; ключ — путь + mtime (VIZ_SPEC, V-итерация 4)."""
-    df = pd.read_csv(path, dtype={"event_id": str, "year": "int64"})
-    for col in _TEXT_COLUMNS:
-        if col in df.columns:
-            df[col] = df[col].fillna("").astype(str)
-    return df
+def _store(store: data.DataStore | None = None) -> data.DataStore:
+    return store if store is not None else data.load_all()
 
 
-def load_events() -> pd.DataFrame:
-    """events.csv → DataFrame; event_id — str, year — int64, пустые тексты → ''.
-
-    Кэш по ключу «путь + mtime»: ручная правка файла инвалидирует кэш.
-    """
-    if not EVENTS_CSV.exists():
-        st.error(f"Нет {EVENTS_CSV} — сначала выполните: python -m src.fetch_events "
-                 "и python -m src.enrich_events --write")
-        st.stop()
-    return _events_cached(str(EVENTS_CSV), EVENTS_CSV.stat().st_mtime)
+def load_events(store: data.DataStore | None = None) -> pd.DataFrame:
+    """events.csv из загруженного на старте DataStore; event_id — str, year — int64."""
+    return _store(store).events
 
 
 def date_range(start: str, end: str) -> str:
@@ -145,53 +129,22 @@ def normalize_city(raw: str) -> str:
     return constants.CITY_ALIASES.get(city.casefold(), city)
 
 
-@st.cache_resource
-def _resolver_cached(name_map_path: str, name_map_mtime: float,
-                     review_path: str, review_mtime: float):
-    """Внутренний кэш resolver'а; ключ — пути + mtime обоих файлов (V-итерация 4)."""
-    with open(name_map_path, encoding="utf-8", newline="") as fh:
-        canonical_of = {r["raw_name"]: r["canonical_name"] for r in csv.DictReader(fh)}
-    find, _ = build_person_resolver()
-    return canonical_of, find
-
-
-def get_person_resolver():
+def get_person_resolver(store: data.DataStore | None = None):
     """(raw→canonical, find слияний decision=same) — как в src/report.py.
 
     Единый источник определений личности для всех экранов; кэш
     инвалидируется изменением name_map.csv или needs_review.csv.
     """
-    name_map_path = constants.PROCESSED_DIR / "name_map.csv"
-    if not name_map_path.exists():
-        st.error(f"Нет {name_map_path} — сначала выполните: python -m src.dedupe")
-        st.stop()
-    review_path = constants.DATA_DIR / "needs_review.csv"
-    review_mtime = review_path.stat().st_mtime if review_path.exists() else 0.0
-    return _resolver_cached(str(name_map_path), name_map_path.stat().st_mtime,
-                            str(review_path), review_mtime)
+    return _store(store).resolver
 
 
-@st.cache_data
-def _participants_cached(path: str, mtime: float) -> pd.DataFrame:
-    """Внутренний кэш participants-файла; ключ — путь + mtime (V-итерация 4)."""
-    try:
-        return pd.read_csv(path, dtype=str, keep_default_na=False)
-    except pd.errors.EmptyDataError:
-        return pd.DataFrame()
+def load_participants(event_id: str,
+                      store: data.DataStore | None = None) -> pd.DataFrame:
+    """participants_<event_id>.csv из DataStore (все значения — str)."""
+    return _store(store).participants_of(str(event_id))
 
 
-def load_participants(event_id: str) -> pd.DataFrame:
-    """participants_<event_id>.csv → DataFrame (все значения — str).
-
-    Отсутствующий или пустой файл → пустой DataFrame (событие без результатов).
-    """
-    path = constants.PROCESSED_DIR / f"participants_{event_id}.csv"
-    if not path.exists() or path.stat().st_size == 0:
-        return pd.DataFrame()
-    return _participants_cached(str(path), path.stat().st_mtime)
-
-
-def event_persons(df: pd.DataFrame) -> tuple[dict[str, dict], int]:
+def event_persons(df: pd.DataFrame, resolver=None) -> tuple[dict[str, dict], int]:
     """ЕДИНЫЙ подсчёт уникальных участников события (используют все экраны).
 
     Личность = канон-имя + слияния decision=same (src/report.py); имя берётся
@@ -210,7 +163,7 @@ def event_persons(df: pd.DataFrame) -> tuple[dict[str, dict], int]:
     """
     if df.empty:
         return {}, 0
-    canonical_of, find = get_person_resolver()
+    canonical_of, find = resolver if resolver is not None else get_person_resolver()
 
     names: dict[str, Counter] = defaultdict(Counter)
     cities: dict[str, Counter] = defaultdict(Counter)
@@ -220,12 +173,25 @@ def event_persons(df: pd.DataFrame) -> tuple[dict[str, dict], int]:
     placements: Counter = Counter()
     masked_rows = 0
 
-    for _, row in df.iterrows():
+    def column(field: str) -> list:
+        return df[field].tolist() if field in df.columns else [""] * len(df)
+
+    comp_names = column("competitor_name")
+    comp_cities = column("competitor_city")
+    comp_countries = column("competitor_country")
+    part_names = column("partner_name")
+    part_cities = column("partner_city")
+    part_countries = column("partner_country")
+    ranks = column("rank")
+    contest_canonicals = column("contest_canonical")
+    contest_names = column("contest_name")
+
+    for i in range(len(df)):
         row_masked = False
-        for name_f, city_f, country_f in (
-                ("competitor_name", "competitor_city", "competitor_country"),
-                ("partner_name", "partner_city", "partner_country")):
-            name = (row.get(name_f) or "").strip()
+        for name_raw, city_raw, country_raw in (
+                (comp_names[i], comp_cities[i], comp_countries[i]),
+                (part_names[i], part_cities[i], part_countries[i])):
+            name = (name_raw or "").strip()
             if not name:
                 continue
             if MASK_MARKER in name:
@@ -233,20 +199,19 @@ def event_persons(df: pd.DataFrame) -> tuple[dict[str, dict], int]:
                 continue
             person = find(canonical_of.get(name) or canonicalize(name))
             names[person][name] += 1
-            city = normalize_city(row.get(city_f) or "")
+            city = normalize_city(city_raw or "")
             if city:
                 cities[person][city] += 1
-            country = (row.get(country_f) or "").strip()
+            country = (country_raw or "").strip()
             if country and country != MASK_MARKER * 2:
                 countries[person][country] += 1
-            rank_raw = (row.get("rank") or "").strip()
+            rank_raw = (ranks[i] or "").strip()
             if rank_raw.isdigit():
                 rank = int(rank_raw)
                 placements[person] += 1
                 if person not in best or rank < best[person]:
                     best[person] = rank
-                    category_of[person] = (row.get("contest_canonical")
-                                           or row.get("contest_name") or "")
+                    category_of[person] = (contest_canonicals[i] or contest_names[i] or "")
         if row_masked:
             masked_rows += 1
 
@@ -264,48 +229,69 @@ def event_persons(df: pd.DataFrame) -> tuple[dict[str, dict], int]:
     return persons, masked_rows
 
 
+@st.cache_resource(show_spinner=False)
+def _event_persons_cached(event_id: str, version: tuple):
+    """Кэш результата ЕДИНОЙ функции event_persons по одному событию."""
+    store = data.load_all()
+    return event_persons(store.participants_of(event_id), store.resolver)
+
+
+def event_persons_for_event(event_id: str,
+                            store: data.DataStore | None = None) -> tuple[dict[str, dict], int]:
+    """Уникальные участники события через event_persons, без пересчёта при кликах."""
+    return _event_persons_cached(str(event_id), _store(store).version)
+
+
 # ---------- Глобальный индекс участника (экран 3, V-итерация 3) ----------
 
-@st.cache_data
-def _mentions_index_cached(file_keys: tuple) -> dict[str, list[dict]]:
-    """Внутренний кэш индекса; ключ — кортеж (путь, mtime) всех файлов (V-итерация 4)."""
-    canonical_of, find = get_person_resolver()
+_MENTION_COLUMNS = (
+    "event_id", "competitor_name", "partner_name", "contest_name",
+    "contest_canonical", "division_type", "round_name", "is_final", "rank",
+    "competitor_city", "competitor_country", "partner_city", "partner_country",
+)
+
+
+@st.cache_resource(show_spinner=False)
+def _mentions_index_cached(version: tuple) -> dict[str, list[dict]]:
+    """Индекс упоминаний из единого participants-DataFrame DataStore."""
+    store = data.load_all()
+    canonical_of, find = store.resolver
     index: dict[str, list[dict]] = defaultdict(list)
-    for path, _mtime in file_keys:
-        event_id = path.rsplit("participants_", 1)[1].removesuffix(".csv")
-        with open(path, encoding="utf-8", newline="") as fh:
-            for row in csv.DictReader(fh):
-                competitor = (row.get("competitor_name") or "").strip()
-                partner = (row.get("partner_name") or "").strip()
-                rank_raw = (row.get("rank") or "").strip()
-                rank = int(rank_raw) if rank_raw.isdigit() else None
-                for side, name, other, city_f, country_f in (
-                        ("competitor", competitor, partner,
-                         "competitor_city", "competitor_country"),
-                        ("partner", partner, competitor,
-                         "partner_city", "partner_country")):
-                    if not name or MASK_MARKER in name:
-                        continue
-                    person = find(canonical_of.get(name) or canonicalize(name))
-                    index[person].append({
-                        "event_id": event_id,
-                        "side": side,
-                        "name": name,
-                        "partner": other if other and MASK_MARKER not in other else "",
-                        "contest_name": row.get("contest_name") or "",
-                        "contest_canonical": row.get("contest_canonical") or "",
-                        "division_type": row.get("division_type") or "",
-                        "round_name": row.get("round_name") or "",
-                        "is_final": row.get("is_final") == "True",
-                        "rank": rank,
-                        "city": (row.get(city_f) or "").strip(),
-                        "country": (row.get(country_f) or "").strip(),
-                    })
+    frame = store.participants[list(_MENTION_COLUMNS)]
+    columns = [frame[col].tolist() for col in _MENTION_COLUMNS]
+    for values in zip(*columns):
+        row = dict(zip(_MENTION_COLUMNS, values))
+        competitor = (row.get("competitor_name") or "").strip()
+        partner = (row.get("partner_name") or "").strip()
+        rank_raw = (row.get("rank") or "").strip()
+        rank = int(rank_raw) if rank_raw.isdigit() else None
+        for side, name, other, city_f, country_f in (
+                ("competitor", competitor, partner,
+                 "competitor_city", "competitor_country"),
+                ("partner", partner, competitor,
+                 "partner_city", "partner_country")):
+            if not name or MASK_MARKER in name:
+                continue
+            person = find(canonical_of.get(name) or canonicalize(name))
+            index[person].append({
+                "event_id": row["event_id"],
+                "side": side,
+                "name": name,
+                "partner": other if other and MASK_MARKER not in other else "",
+                "contest_name": row.get("contest_name") or "",
+                "contest_canonical": row.get("contest_canonical") or "",
+                "division_type": row.get("division_type") or "",
+                "round_name": row.get("round_name") or "",
+                "is_final": row.get("is_final") == "True",
+                "rank": rank,
+                "city": (row.get(city_f) or "").strip(),
+                "country": (row.get(country_f) or "").strip(),
+            })
     return dict(index)
 
 
-def load_mentions_index() -> dict[str, list[dict]]:
-    """Однократный проход всех participants_*.csv: личность → список упоминаний.
+def load_mentions_index(store: data.DataStore | None = None) -> dict[str, list[dict]]:
+    """Однократный проход всех participants: личность → список упоминаний.
 
     Упоминание = одна строка файла, где имя личности встречается в
     competitor_name или partner_name (маски «***» пропущены). Поля упоминания:
@@ -314,20 +300,13 @@ def load_mentions_index() -> dict[str, list[dict]]:
     contest_name, contest_canonical (итерация 9: каноническое название
     конкурса, JnJ-семейство схлопнуто), division_type, round_name, is_final,
     rank (int или None), city, country (сырые значения как в CSV).
-    Кэш — по кортежу (путь, mtime) всех файлов: любое изменение любого
-    participants-файла инвалидирует индекс.
     """
-    paths = sorted(glob.glob(str(constants.PROCESSED_DIR / "participants_*.csv")))
-    file_keys = tuple((p, Path(p).stat().st_mtime) for p in paths)
-    return _mentions_index_cached(file_keys)
+    return _mentions_index_cached(_store(store).version)
 
 
-@st.cache_data
-def person_display_names() -> dict[str, dict]:
-    """Личность → {"display": имя для показа, "variants": множество сырых написаний}.
-
-    Отображаемое имя — самое частое написание личности во всех данных.
-    """
+@st.cache_resource(show_spinner=False)
+def _person_display_names_cached(version: tuple) -> dict[str, dict]:
+    """Личность → {"display": имя для показа, "variants": множество сырых написаний}."""
     index = load_mentions_index()
     out: dict[str, dict] = {}
     for person, mentions in index.items():
@@ -339,46 +318,42 @@ def person_display_names() -> dict[str, dict]:
     return out
 
 
-@st.cache_data
-def _needs_review_cached(review_path: str, mtime: float) -> dict[str, list[dict]]:
-    """Внутренний кэш needs_review; ключ — путь + mtime (V-итерация 4)."""
-    _, find = get_person_resolver()
+def person_display_names(store: data.DataStore | None = None) -> dict[str, dict]:
+    """Отображаемое имя — самое частое написание личности во всех данных."""
+    return _person_display_names_cached(_store(store).version)
+
+
+@st.cache_resource(show_spinner=False)
+def _needs_review_by_person_cached(version: tuple) -> dict[str, list[dict]]:
+    """Личность → пары из needs_review.csv: {"pair": (a, b), "reason", "decision"}."""
+    store = data.load_all()
+    _, find = store.resolver
     by_person: dict[str, list[dict]] = defaultdict(list)
-    with open(review_path, encoding="utf-8", newline="") as fh:
-        for row in csv.DictReader(fh):
-            a, b = row["name_a"], row["name_b"]
-            item = {"pair": (a, b),
-                    "reason": row.get("reason") or "",
-                    "decision": (row.get("decision") or "").strip().lower()}
-            root_a = find(a)
-            by_person[root_a].append(item)
-            root_b = find(b)
-            if root_b != root_a:
-                by_person[root_b].append(dict(item))
+    frame = store.needs_review
+    columns = [frame[col].tolist() for col in ("name_a", "name_b", "reason", "decision")]
+    for a, b, reason, decision in zip(*columns):
+        item = {"pair": (a, b),
+                "reason": reason or "",
+                "decision": (decision or "").strip().lower()}
+        root_a = find(a)
+        by_person[root_a].append(item)
+        root_b = find(b)
+        if root_b != root_a:
+            by_person[root_b].append(dict(item))
     return dict(by_person)
 
 
-def load_needs_review_by_person() -> dict[str, list[dict]]:
-    """Личность → пары из data/needs_review.csv: {"pair": (a, b), "reason", "decision"}.
-
-    Пары decision=same уже слиты в одну личность (intersection по union-find);
-    decision=different — явно разные люди; пустой decision — не разобрано.
-    """
-    review_path = constants.DATA_DIR / "needs_review.csv"
-    if not review_path.exists():
-        return {}
-    return _needs_review_cached(str(review_path), review_path.stat().st_mtime)
+def load_needs_review_by_person(store: data.DataStore | None = None) -> dict[str, list[dict]]:
+    """Личность → пары из data/needs_review.csv: {"pair": (a, b), "reason", "decision"}."""
+    return _needs_review_by_person_cached(_store(store).version)
 
 
 FUZZY_THRESHOLD = 0.6
 
 
-def search_persons(query: str, limit: int = 10) -> list[dict]:
-    """Поиск личности по имени: точное совпадение > подстрока > difflib-сходство.
-
-    Возвращает [{"person", "name", "events"}], отсортированный по релевантности;
-    events — число мероприятий личности (для различения однофамильцев).
-    """
+@st.cache_resource(show_spinner=False)
+def _search_persons_cached(query: str, version: tuple, limit: int) -> list[dict]:
+    """Поиск личности по имени: точное совпадение > подстрока > difflib-сходство."""
     q = (query or "").strip().casefold()
     if not q:
         return []
@@ -409,36 +384,36 @@ def search_persons(query: str, limit: int = 10) -> list[dict]:
     return results
 
 
+def search_persons(query: str, store: data.DataStore | None = None,
+                   limit: int = 10) -> list[dict]:
+    """Поиск личности по имени: точное совпадение > подстрока > difflib-сходство."""
+    return _search_persons_cached(query, _store(store).version, limit)
+
+
 # ---------- История мероприятия (экран «history», V-итерация 5) ----------
 
 EVENT_GROUPS_CSV = constants.PROCESSED_DIR / "event_groups.csv"
 
 
-@st.cache_data
-def _event_groups_cached(path: str, mtime: float) -> list[dict]:
-    """Внутренний кэш event_groups.csv; ключ — путь + mtime (как везде)."""
-    with open(path, encoding="utf-8", newline="") as fh:
-        return list(csv.DictReader(fh))
-
-
-def load_event_groups() -> dict[str, list[dict]]:
-    """group_key → список выпусков серии (словари events.csv, хронологически).
-
-    Источник — data/processed/event_groups.csv (python -m src.event_groups --write).
-    """
-    if not EVENT_GROUPS_CSV.exists():
-        st.error(f"Нет {EVENT_GROUPS_CSV} — сначала выполните: python -m src.event_groups --write")
-        st.stop()
-    rows = _event_groups_cached(str(EVENT_GROUPS_CSV), EVENT_GROUPS_CSV.stat().st_mtime)
-    ev_by_id = {r["event_id"]: event_dict(r) for _, r in load_events().iterrows()}
+@st.cache_resource(show_spinner=False)
+def _event_groups_cached(version: tuple) -> dict[str, list[dict]]:
+    """group_key → список выпусков серии (словари events.csv, хронологически)."""
+    store = data.load_all()
+    ev_by_id = {r["event_id"]: event_dict(r) for _, r in store.events.iterrows()}
     groups: dict[str, list[dict]] = defaultdict(list)
-    for r in rows:
-        ev = ev_by_id.get(r["event_id"])
+    for row in store.event_groups.itertuples(index=False, name=None):
+        rec = dict(zip(store.event_groups.columns, row))
+        ev = ev_by_id.get(rec["event_id"])
         if ev is not None:
-            groups[r["group_key"]].append(ev)
+            groups[rec["group_key"]].append(ev)
     for evs in groups.values():
         evs.sort(key=lambda e: (e["start_date"], e["event_id"]))
     return dict(groups)
+
+
+def load_event_groups(store: data.DataStore | None = None) -> dict[str, list[dict]]:
+    """group_key → список выпусков серии (словари events.csv, хронологически)."""
+    return _event_groups_cached(_store(store).version)
 
 
 def group_display_name(group_key: str, editions: list[dict]) -> str:
@@ -450,7 +425,8 @@ def group_display_name(group_key: str, editions: list[dict]) -> str:
     return name or latest["name"]
 
 
-def search_event_groups(query: str, limit: int = 10) -> list[dict]:
+@st.cache_resource(show_spinner=False)
+def _search_event_groups_cached(query: str, version: tuple, limit: int) -> list[dict]:
     """Поиск серии по названию: точное > подстрока > difflib; только серии ≥2 выпусков."""
     q = (query or "").strip().casefold()
     if not q:
@@ -479,7 +455,14 @@ def search_event_groups(query: str, limit: int = 10) -> list[dict]:
             for _, _, _, gk, display, n, y0, y1 in results[:limit]]
 
 
-def event_group_info(event_id: str) -> tuple[str, int] | None:
+def search_event_groups(query: str, store: data.DataStore | None = None,
+                        limit: int = 10) -> list[dict]:
+    """Поиск серии по названию: точное > подстрока > difflib; только серии ≥2 выпусков."""
+    return _search_event_groups_cached(query, _store(store).version, limit)
+
+
+@st.cache_resource(show_spinner=False)
+def _event_group_info_cached(event_id: str, version: tuple) -> tuple[str, int] | None:
     """(group_key, число выпусков), если событие входит в серию из ≥2 выпусков."""
     groups = load_event_groups()
     eid = str(event_id)
@@ -489,7 +472,26 @@ def event_group_info(event_id: str) -> tuple[str, int] | None:
     return None
 
 
-def contest_person_counts(df: pd.DataFrame) -> dict[str, int]:
+def event_group_info(event_id: str,
+                     store: data.DataStore | None = None) -> tuple[str, int] | None:
+    """(group_key, число выпусков), если событие входит в серию из ≥2 выпусков."""
+    return _event_group_info_cached(str(event_id), _store(store).version)
+
+
+@st.cache_resource(show_spinner=False)
+def _contest_person_counts_cached(event_id: str, version: tuple) -> dict[str, int]:
+    """Каноническое имя конкурса → число уникальных участников (кэш по событию)."""
+    store = data.load_all()
+    return contest_person_counts(store.participants_of(event_id), store.resolver)
+
+
+def contest_person_counts_for_event(event_id: str,
+                                    store: data.DataStore | None = None) -> dict[str, int]:
+    """Подсчёт по категориям события через contest_person_counts → event_persons."""
+    return _contest_person_counts_cached(str(event_id), _store(store).version)
+
+
+def contest_person_counts(df: pd.DataFrame, resolver=None) -> dict[str, int]:
     """Каноническое имя конкурса → число уникальных участников.
 
     Группировка по contest_canonical (итерация 9: JnJ/Jack'n'Jill/J&J —
@@ -503,6 +505,6 @@ def contest_person_counts(df: pd.DataFrame) -> dict[str, int]:
         return counts
     col = "contest_canonical" if "contest_canonical" in df.columns else "contest_name"
     for contest, sub in df.groupby(col):
-        persons, _ = event_persons(sub)
+        persons, _ = event_persons(sub, resolver)
         counts[str(contest)] = len(persons)
     return counts
