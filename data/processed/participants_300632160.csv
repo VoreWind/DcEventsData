@@ -226,19 +226,19 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 300632160,300632333,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,301051072,Prelims,False,FOLLOWER,Nina Yershova,Заря,RU,,,,20,5
 300632160,300632333,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,301051072,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,5
 300632160,300632333,Advanced Jack'n'Jill,Advanced Jack & Jill,RANDOM_PARTNER,301051072,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,5
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301051082,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,1,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301051082,Final,True,LEADER,Pavel Katunin,Москва,RU,Ekaterina Goryanaya,Moscow,RU,2,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301051082,Final,True,LEADER,Andrey Shenayev,Москва,RU,Maria Arkhandopulo,Moscow,RU,3,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301051082,Final,True,LEADER,Artem Shapovalov,Москва,RU,Anastasiya Yuzhakova,Москва,RU,4,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301051082,Final,True,LEADER,Konstantin Baranov,Москва,RU,Irina Popovichenko,Moscow,RU,5,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Sergey Khakhlev,Москва,RU,,,,6,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Daric Lion,Jouxtens-Mézery,CH,,,,7,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Dmitrii Fionov,Саратов/Москва,RU,,,,8,2
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,,,,8,2
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,,,,10,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Aleksey Grigoriev,Moscow,RU,,,,11,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,FOLLOWER,Zhenya Dudukina,Москва,RU,,,,6,
-300632160,300635285,All Star,All Star,RANDOM_PARTNER,301080600,Prelims,False,FOLLOWER,Anastasia Lokshina,Jouxtens-Mézery,CH,,,,7,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301051082,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Ilmira Galieva,"Moscow, Moscow",RU,1,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301051082,Final,True,LEADER,Pavel Katunin,Москва,RU,Ekaterina Goryanaya,Moscow,RU,2,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301051082,Final,True,LEADER,Andrey Shenayev,Москва,RU,Maria Arkhandopulo,Moscow,RU,3,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301051082,Final,True,LEADER,Artem Shapovalov,Москва,RU,Anastasiya Yuzhakova,Москва,RU,4,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301051082,Final,True,LEADER,Konstantin Baranov,Москва,RU,Irina Popovichenko,Moscow,RU,5,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Sergey Khakhlev,Москва,RU,,,,6,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Daric Lion,Jouxtens-Mézery,CH,,,,7,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Dmitrii Fionov,Саратов/Москва,RU,,,,8,2
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Aleksey Vorotnikov,Заря,RU,,,,8,2
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,,,,10,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,LEADER,Aleksey Grigoriev,Moscow,RU,,,,11,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,FOLLOWER,Zhenya Dudukina,Москва,RU,,,,6,
+300632160,300635285,All Star,All Star Jack & Jill,RANDOM_PARTNER,301080600,Prelims,False,FOLLOWER,Anastasia Lokshina,Jouxtens-Mézery,CH,,,,7,
 300632160,300632334,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,301051073,Final,True,LEADER,Artem Lebsak,Moscow,RU,Olʹga Usmanova,Санкт-Петербург,RU,1,
 300632160,300632334,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,301051073,Final,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Ekaterina Goryanaya,Moscow,RU,2,
 300632160,300632334,Sophisticated Jack'n'Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,301051073,Final,True,LEADER,Artem Shapovalov,Москва,RU,******* *******,*******,**,3,

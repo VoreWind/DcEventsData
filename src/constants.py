@@ -267,15 +267,21 @@ CONTEST_BRACKET_NOISE = {"final", "finals"}
 CONTEST_DISPLAY_OVERRIDES = {"wcs": "WCS", "zouk": "Zouk", "pro": "Pro", "am": "Am",
                              "jackpot": "JackPot"}
 
-# «Голые» уровни, которые на самом деле являются уровнями Jack & Jill
-# (на событии параллельно идут Strictly/Routines — отдельное подтверждение).
-# Ключ — contest_key сырого имени, значение — каноническое отображаемое имя.
-# Решение пользователя 2026-12-23: «Novice» эквивалентна «Jack & Jill Novice»
-# (тайлайн Shooba Dooba Swing). Действует на весь ключ, поэтому «Newcomer»
-# (алиас newcomer→novice, итерация 9) и «WSDC Novice» попадают туда же —
-# иначе в одном событии остались бы две категории одного уровня.
-# Остальные голые уровни (Intermediate, Advanced, All Star) ждут решения.
-CONTEST_BARE_LEVEL_CANONICAL = {"novice": "Jack & Jill Novice"}
+# «Голые» уровни конкурсов — это уровни Jack & Jill: на событии параллельно идут
+# Strictly/Routines с яльными названиями, поэтому «Novice», «Intermediate»,
+# «Advanced», «All Star» — те же категории, что и «… Jack & Jill …» (иначе в
+# одном событии и в heatmap серии две категории одного уровня).
+# Ключ — contest_key голого уровня, значение — contest_key его JnJ-кластера;
+# каноническое имя берётся у этого кластера (единый источник, без хардкода
+# отображаемых имён). Действует на весь ключ, поэтому «Newcomer» (алиас
+# newcomer→novice, итерация 9) и «WSDC Novice» попадают туда же.
+# Решение пользователя 2026-12-23: novice, intermediate, advanced, allstar.
+CONTEST_BARE_LEVEL_TO_JNJ = {
+    "novice": "jnj novice",
+    "intermediate": "intermediate jnj",
+    "advanced": "advanced jnj",
+    "allstar": "allstar jnj",
+}
 
 # Порядок уровней в display-имени (низший → высший).
 CONTEST_LEVEL_ORDER = ("novice", "intermediate", "sophisticated",

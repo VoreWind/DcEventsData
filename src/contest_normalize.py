@@ -335,16 +335,23 @@ def build_canonical_map(stats: dict[str, dict]) -> tuple[dict[str, str], list[tu
     groups: dict[str, list[str]] = defaultdict(list)
     for key in clusters:
         groups[uf.find(key)].append(key)
-    raw_to_canon: dict[str, str] = {}
+    canon_by_key: dict[str, str] = {}
     for keys in groups.values():
         raws = [r for k in keys for r in clusters[k]]
         canon = contest_display(representative(raws, stats))
-        for r in raws:
-            raw_to_canon[r] = canon
-    for raw in raw_to_canon:
-        override = constants.CONTEST_BARE_LEVEL_CANONICAL.get(contest_key(raw))
-        if override:
-            raw_to_canon[raw] = override
+        for key in keys:
+            canon_by_key[key] = canon
+    raw_to_canon = {raw: canon_by_key[contest_key(raw)] for raw in stats}
+    for raw, canon in list(raw_to_canon.items()):
+        target = constants.CONTEST_BARE_LEVEL_TO_JNJ.get(contest_key(raw))
+        if not target:
+            continue
+        if target not in canon_by_key:
+            print(f"ПРЕДУПРЕЖДЕНИЕ: голый уровень {contest_key(raw)!r} → JnJ-кластер "
+                  f"{target!r} отсутствует в данных — имя оставлено как есть",
+                  file=sys.stderr)
+            continue
+        raw_to_canon[raw] = canon_by_key[target]
     return raw_to_canon, merged
 
 
@@ -377,11 +384,22 @@ def load_contest_map() -> dict[str, str]:
 
 
 def canonical_for(raw: str) -> str:
-    """Каноническое имя для сырого: решение по голому уровню → contest_map.csv → детерминированно."""
-    override = constants.CONTEST_BARE_LEVEL_CANONICAL.get(contest_key(raw))
-    if override:
-        return override
-    return load_contest_map().get(raw) or contest_display(raw)
+    """Каноническое имя для сырого: contest_map.csv → голый уровень через JnJ → детерминированно.
+
+    Голые уровни («Novice», «Intermediate», …) в карте уже разрешены (python -m
+    src.contest_normalize --map); ветка с JnJ-ключом — запасной путь, если карта
+    ещё не перегенерирована.
+    """
+    contest_map = load_contest_map()
+    mapped = contest_map.get(raw)
+    if mapped:
+        return mapped
+    target = constants.CONTEST_BARE_LEVEL_TO_JNJ.get(contest_key(raw))
+    if target:
+        for raw_name, canonical in contest_map.items():
+            if contest_key(raw_name) == target:
+                return canonical
+    return contest_display(raw)
 
 
 def write_review_csv(rows: list[dict], old_decisions) -> None:
@@ -449,16 +467,24 @@ BARE_LEVELS = ("novice", "intermediate", "sophisticated", "advanced", "allstar")
 
 
 def print_bare_levels(stats, clusters) -> None:
-    """Голые уровни: где встречаются и что с ними решено (constants)."""
-    print("\n=== Голые уровни (решение — в constants.CONTEST_BARE_LEVEL_CANONICAL) ===")
+    """Голые уровни: где встречаются и в какой JnJ-кластер схлопнуты (constants)."""
+    print("\n=== Голые уровни (решение — в constants.CONTEST_BARE_LEVEL_TO_JNJ) ===")
     for level in BARE_LEVELS:
         raws = [r for r in stats if contest_key(r) == level]
         if not raws:
             continue
         placements = sum(stats[r]["placements"] for r in raws)
         events = sorted({e for r in raws for e in stats[r]["events"]})
-        decided = constants.CONTEST_BARE_LEVEL_CANONICAL.get(level)
-        status = f"решено → {decided!r}" if decided else "ЖДЁТ РЕШЕНИЯ"
+        target = constants.CONTEST_BARE_LEVEL_TO_JNJ.get(level)
+        if target:
+            raws_jnj = [r for r in stats if contest_key(r) == target]
+            if raws_jnj:
+                canon = contest_display(representative(raws_jnj, stats))
+                status = f"→ JnJ {target!r} ({canon!r})"
+            else:
+                status = f"→ JnJ {target!r} — КЛАСТЕРА НЕТ В ДАННЫХ"
+        else:
+            status = "ЖДЁТ РЕШЕНИЯ"
         print(f"  {level!r}: {len(raws)} сырых имён, {placements} placements, "
               f"{len(events)} событий — {status}")
         for r in sorted(raws, key=lambda r: -stats[r]["placements"]):
