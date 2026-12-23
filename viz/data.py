@@ -45,6 +45,14 @@ class DataStore:
         return self.participants_by_event.get(str(event_id), pd.DataFrame())
 
 
+def _require_dir() -> None:
+    if not constants.PROCESSED_DIR.is_dir():
+        st.error(f"Нет {constants.PROCESSED_DIR} — данные не найдены: проверьте, "
+                 "что в репозитории есть data/processed (на Streamlit Cloud — "
+                 "git add data/processed && git commit && git push)")
+        st.stop()
+
+
 @st.cache_data(ttl=_KEY_TTL, show_spinner=False)
 def file_keys() -> tuple[tuple[str, float], ...]:
     """Ключ всех CSV: кортеж (путь, mtime) для инвалидации кэшей по правке файла."""
@@ -179,6 +187,7 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
 
 def load_all() -> DataStore:
     """Загрузить все CSV один раз через @st.cache_data и собрать DataFrame'ы."""
+    _require_dir()
     keys = file_keys()
     by_path = dict(keys)
     path_of = lambda rel: str(constants.DATA_DIR / rel)

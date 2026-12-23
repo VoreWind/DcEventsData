@@ -8,8 +8,11 @@ REQUEST_DELAY = 1.5  # сек между запросами
 MAX_RETRIES = 3      # всего попыток на запрос
 BACKOFF_BASE = 1.5   # exponential backoff: 1.5, 3.0, ...
 
-# Каталоги данных (относительно корня проекта).
-DATA_DIR = Path("data")
+# Каталоги данных: абсолютные от корня проекта (src/constants.py → parents[1]),
+# а не относительные от CWD — иначе приложение падает при запуске из другого
+# каталога (Streamlit Cloud: рабочий каталог не совпадает с корнем репозитория).
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = BASE_DIR / "data"
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 
