@@ -16,32 +16,32 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301273270,301273507,Novice Strictly,Strictly Novice,OPEN_COUPLE,301638600,Prelims,False,LEADER,Shigeyuki KIBA,"Kawasaki, Kanagawa",JP,Aki Yamada,"Ibaraki, Osaka",JP,15,
 301273270,301273507,Novice Strictly,Strictly Novice,OPEN_COUPLE,301638600,Prelims,False,LEADER,Celio Wakamatsu,Singapore,SG,******* *******,*******,**,16,
 301273270,301273507,Novice Strictly,Strictly Novice,OPEN_COUPLE,301638600,Prelims,False,LEADER,Mission Kang,"Pyeongtaek-si, Gyeonggi-do",KR,Julie Tran,"Melbourne, VIC",AU,17,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Mission Kang,"Pyeongtaek-si, Gyeonggi-do",KR,Chi En Lee,Taipei City,TW,1,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Dhruv Jain,Singapore,SG,Julie Tran,"Melbourne, VIC",AU,2,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Artemii Efimov,Basel,CH,Chris Aviva,Shanghai,CN,3,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Richard Chan,Singapore,SG,******* *******,*******,**,4,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,lee chern hao,Singapore,SG,KYUNG HEE YU,Daejeon,KR,5,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,6,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Ingoo Yi,"Bucheon-si, Gyeonggi-do",KR,,,,8,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Jim Tseng,Taipei City,TW,,,,9,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Jeroen Dijkhuizen,Singapore,SG,,,,10,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,******* *******,*******,**,,,,11,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,YY YEH,"Zhongli, Taoyuan City",TW,,,,12,3
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,******* *******,*******,**,,,,12,3
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Kaniel Shi,Singapore,SG,,,,12,3
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Pamela Peh,Singapore,SG,,,,8,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Clary Wan,Taoyuan City,TW,,,,9,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Kim Mihwa,"Jeju-si, Jeju-do",KR,,,,12,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,EUNJUNG YOUN,"Gwacheon-si, Gyeonggi-do",KR,,,,13,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Haiko Wang,Taipei City,TW,,,,13,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Hazel Angela Law,Singapore,SG,,,,15,
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Myunghee Kim,Daejeon,KR,,,,16,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Aki Yamada,"Ibaraki, Osaka",JP,,,,16,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,CHEN-YI/Sophia WU,Taipei City,TW,,,,18,2
-301273270,301273550,WSDC Newcomer,Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Mission Kang,"Pyeongtaek-si, Gyeonggi-do",KR,Chi En Lee,Taipei City,TW,1,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Dhruv Jain,Singapore,SG,Julie Tran,"Melbourne, VIC",AU,2,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Artemii Efimov,Basel,CH,Chris Aviva,Shanghai,CN,3,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,Richard Chan,Singapore,SG,******* *******,*******,**,4,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,lee chern hao,Singapore,SG,KYUNG HEE YU,Daejeon,KR,5,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,6,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638273,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,7,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Ingoo Yi,"Bucheon-si, Gyeonggi-do",KR,,,,8,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Jim Tseng,Taipei City,TW,,,,9,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Jeroen Dijkhuizen,Singapore,SG,,,,10,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,******* *******,*******,**,,,,11,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,YY YEH,"Zhongli, Taoyuan City",TW,,,,12,3
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,******* *******,*******,**,,,,12,3
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,LEADER,Kaniel Shi,Singapore,SG,,,,12,3
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Pamela Peh,Singapore,SG,,,,8,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Clary Wan,Taoyuan City,TW,,,,9,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Kim Mihwa,"Jeju-si, Jeju-do",KR,,,,12,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,EUNJUNG YOUN,"Gwacheon-si, Gyeonggi-do",KR,,,,13,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Haiko Wang,Taipei City,TW,,,,13,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Hazel Angela Law,Singapore,SG,,,,15,
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Myunghee Kim,Daejeon,KR,,,,16,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,Aki Yamada,"Ibaraki, Osaka",JP,,,,16,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,CHEN-YI/Sophia WU,Taipei City,TW,,,,18,2
+301273270,301273550,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,301638274,Prelims,False,FOLLOWER,******* *******,*******,**,,,,18,2
 301273270,301497850,Da Gatchi J&J (All-Levels),Dagachi Jack & Jill All Level,RANDOM_COUPLE,301638581,Finals,True,FOLLOWER,Althea Lew,Singapore,SG,Максим Феоктистов,Москва,RU,1,
 301273270,301497850,Da Gatchi J&J (All-Levels),Dagachi Jack & Jill All Level,RANDOM_COUPLE,301638581,Finals,True,FOLLOWER,Sol Lee,Seoul,KR,******* *******,*******,**,2,
 301273270,301497850,Da Gatchi J&J (All-Levels),Dagachi Jack & Jill All Level,RANDOM_COUPLE,301638581,Finals,True,FOLLOWER,Анна Цапурина,Москва,RU,Aleksey Vorotnikov,Заря,RU,3,

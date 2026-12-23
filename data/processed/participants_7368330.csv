@@ -57,56 +57,56 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7368330,7369993,Novice Strictly,Strictly Novice,OPEN_COUPLE,7445342,Prelims,False,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,Саломе Туркия,Москва,RU,13,
 7368330,7369993,Novice Strictly,Strictly Novice,OPEN_COUPLE,7445342,Prelims,False,LEADER,Maxim Yatskovskiy,Москва,RU,Svetlana Boychenko,Москва,RU,14,
 7368330,7369993,Novice Strictly,Strictly Novice,OPEN_COUPLE,7445342,Prelims,False,LEADER,Кристина Якубова,Москва,RU,Ольга Ким,"Moscow, Moscow",RU,15,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,Анна Тарасенко,Санкт-Петербург,RU,1,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Sergei Chekulaev,Москва,RU,Юлия Орлова,Москва,RU,2,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Александр Борисенко,Екатеринбург,RU,Elena Zaytseva,Moscow,RU,3,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Сергей Ефремов,Москва,RU,Olga Kanevskaya,Ryazan,RU,4,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,******* *******,*******,**,Татьяна Лопатникова,Тула,RU,5,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Мурат Байчоров,Москва,RU,******* *******,*******,**,6,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Алексей Суслов,Москва,RU,Ольга Самойлова,Москва,RU,7,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Дмитрий Мартиросов,Москва,RU,Мария Хлебникова,Москва ,RU,8,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,******* *******,*******,**,Olga Oleneva,Belgrade,RS,9,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Валерия Захарчук,Москва,RU,10,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Руслан Мукмензянов,Самара,RU,Мария Казакова,"Moscow, Moscow",RU,11,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Игорь Городничев,Москва,RU,Нина Гусева,Москва,RU,12,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Максим Зайченко,Москва,RU,Зарина Бабаева,Москва,RU,13,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Сергей Меркулов,Москва,RU,Гульназ Убасева,Казань,RU,14,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Кристина Якубова,Москва,RU,Evgeniya Kilkis,"Moscow, Moscow",RU,15,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Клим Борисов,Москва,RU,,,,16,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Сергей Гизатуллин,Москва,RU,,,,17,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Maxim Yatskovskiy,Москва,RU,,,,18,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Григорий Кочнев,Москва,RU,,,,19,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Sergei Pronin,Moscow,RU,,,,20,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Антон Герасимов,Москва,RU,,,,21,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Vasily Zaytsev,Moscow,RU,,,,22,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Всеволод Серебряный,Москва,RU,,,,23,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Василий Мороко,Москва,RU,,,,24,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Алёна Никольская,"Samara, Samara Oblast",RU,,,,16,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Светлана Каленова,Москва,RU,,,,17,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Алена Максенкова,Moscow,RU,,,,18,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Ксения Моренова,Самара,RU,,,,19,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Анастасия Радюшина,Тула,RU,,,,19,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Елена Повторейко,Дубна,RU,,,,21,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Юлия Прокопьева,Москва,RU,,,,22,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Елена Угарова,Москва,RU,,,,23,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Natalya Andrianova,Moscow,RU,,,,23,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,,,,25,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Anastasiya Lishtovnaya,Санкт-Петербург,RU,,,,25,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ирина Окорочкова,Москва,RU,,,,25,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Анастасия Носиковская,Москва,RU,,,,27,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ольга Ким,"Moscow, Moscow",RU,,,,28,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,30,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ольга Першина,Тула,RU,,,,30,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Дарья Крамаренко,Санкт-Петербург,RU,,,,32,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Mariya Polyanskaya,Moscow,RU,,,,33,
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Elena Lebedeva,Moscow,RU,,,,34,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Саломе Туркия,Москва,RU,,,,34,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Людмила Карпова,Нижний Новгород,RU,,,,36,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Екатерина Шувалова,Москва,RU,,,,36,2
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Miroslava Levitskaya,Москва,RU,,,,38,3
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Юлия Арсеньева,Москва,RU,,,,38,3
-7368330,7369994,Novice,Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Вера Шишова,Москва,RU,,,,38,3
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,Анна Тарасенко,Санкт-Петербург,RU,1,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Sergei Chekulaev,Москва,RU,Юлия Орлова,Москва,RU,2,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Александр Борисенко,Екатеринбург,RU,Elena Zaytseva,Moscow,RU,3,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Сергей Ефремов,Москва,RU,Olga Kanevskaya,Ryazan,RU,4,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,******* *******,*******,**,Татьяна Лопатникова,Тула,RU,5,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Мурат Байчоров,Москва,RU,******* *******,*******,**,6,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Алексей Суслов,Москва,RU,Ольга Самойлова,Москва,RU,7,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Дмитрий Мартиросов,Москва,RU,Мария Хлебникова,Москва ,RU,8,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,******* *******,*******,**,Olga Oleneva,Belgrade,RS,9,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Валерия Захарчук,Москва,RU,10,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Руслан Мукмензянов,Самара,RU,Мария Казакова,"Moscow, Moscow",RU,11,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Игорь Городничев,Москва,RU,Нина Гусева,Москва,RU,12,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Максим Зайченко,Москва,RU,Зарина Бабаева,Москва,RU,13,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Сергей Меркулов,Москва,RU,Гульназ Убасева,Казань,RU,14,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445350,Final,True,LEADER,Кристина Якубова,Москва,RU,Evgeniya Kilkis,"Moscow, Moscow",RU,15,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Клим Борисов,Москва,RU,,,,16,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Сергей Гизатуллин,Москва,RU,,,,17,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Maxim Yatskovskiy,Москва,RU,,,,18,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Григорий Кочнев,Москва,RU,,,,19,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Sergei Pronin,Moscow,RU,,,,20,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Антон Герасимов,Москва,RU,,,,21,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Vasily Zaytsev,Moscow,RU,,,,22,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Всеволод Серебряный,Москва,RU,,,,23,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,LEADER,Василий Мороко,Москва,RU,,,,24,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Алёна Никольская,"Samara, Samara Oblast",RU,,,,16,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Светлана Каленова,Москва,RU,,,,17,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Алена Максенкова,Moscow,RU,,,,18,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Ксения Моренова,Самара,RU,,,,19,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Анастасия Радюшина,Тула,RU,,,,19,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Елена Повторейко,Дубна,RU,,,,21,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Юлия Прокопьева,Москва,RU,,,,22,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Елена Угарова,Москва,RU,,,,23,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445335,Semi-final,False,FOLLOWER,Natalya Andrianova,Moscow,RU,,,,23,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,LEADER,Михаил Виноградов,Москва,RU,,,,25,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Anastasiya Lishtovnaya,Санкт-Петербург,RU,,,,25,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ирина Окорочкова,Москва,RU,,,,25,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Анастасия Носиковская,Москва,RU,,,,27,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ольга Ким,"Moscow, Moscow",RU,,,,28,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,******* *******,*******,**,,,,28,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Svetlana Boychenko,Москва,RU,,,,30,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Ольга Першина,Тула,RU,,,,30,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Дарья Крамаренко,Санкт-Петербург,RU,,,,32,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Mariya Polyanskaya,Moscow,RU,,,,33,
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Elena Lebedeva,Moscow,RU,,,,34,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Саломе Туркия,Москва,RU,,,,34,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Людмила Карпова,Нижний Новгород,RU,,,,36,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Екатерина Шувалова,Москва,RU,,,,36,2
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Miroslava Levitskaya,Москва,RU,,,,38,3
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Юлия Арсеньева,Москва,RU,,,,38,3
+7368330,7369994,Novice,Jack & Jill Novice,RANDOM_PARTNER,7445331,Prelims,False,FOLLOWER,Вера Шишова,Москва,RU,,,,38,3
 7368330,7369745,Intermediate,Intermediate,RANDOM_PARTNER,7445351,Finals,True,LEADER,Tim Ejov,Самара,RU,Anastasiya Yuzhakova,Москва,RU,1,
 7368330,7369745,Intermediate,Intermediate,RANDOM_PARTNER,7445351,Finals,True,LEADER,Pavel Kozlov,Moscow,RU,Anastasiya Ivanova,Санкт-Петербург,RU,2,
 7368330,7369745,Intermediate,Intermediate,RANDOM_PARTNER,7445351,Finals,True,LEADER,Алексей Артемьев,Москва,RU,Polina Gorushkina,Москва,RU,3,
@@ -146,18 +146,18 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7368330,7369746,All Star,All Star,RANDOM_PARTNER,7448260,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Irina Popovichenko,Moscow,RU,3,
 7368330,7369746,All Star,All Star,RANDOM_PARTNER,7448260,Finals,True,LEADER,Artem Dmitriyev,Сестрорецк,RU,Anastasiia Babakhan,Moscow,RU,4,
 7368330,7369746,All Star,All Star,RANDOM_PARTNER,7448260,Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Daria Komkina,Санкт-Петербург,RU,5,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Татьяна Москвичева,Москва,RU,Андрей Кокорев,Москва,RU,1,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Марина Суслова,Москва,RU,Андрей Кокорев,Москва,RU,2,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Анфиса Дмитриева,Москва,RU,Владимир Новосельцев,Москва,RU,3,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Лана Малинина,Москва,RU,Владимир Новосельцев,Москва,RU,4,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Вера Зиман,Москва,RU,******* *******,*******,**,5,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Екатерина Коровкина,Москва,RU,******* *******,*******,**,6,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Екатерина Шахбазова,Москва,RU,,,,7,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Екатерина Ильинская,Москва,RU,,,,8,
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Мария Мартынова,Москва,RU,,,,9,2
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Tatiana Ratkina,Moscow,RU,,,,9,2
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Ксения Борискина,Москва,RU,,,,11,2
-7368330,7371236,Newcomer,Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Любовь Блинова,Moscow,RU,,,,11,2
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Татьяна Москвичева,Москва,RU,Андрей Кокорев,Москва,RU,1,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Марина Суслова,Москва,RU,Андрей Кокорев,Москва,RU,2,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Анфиса Дмитриева,Москва,RU,Владимир Новосельцев,Москва,RU,3,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Лана Малинина,Москва,RU,Владимир Новосельцев,Москва,RU,4,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Вера Зиман,Москва,RU,******* *******,*******,**,5,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445333,Finals,True,FOLLOWER,Екатерина Коровкина,Москва,RU,******* *******,*******,**,6,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Екатерина Шахбазова,Москва,RU,,,,7,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Екатерина Ильинская,Москва,RU,,,,8,
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Мария Мартынова,Москва,RU,,,,9,2
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Tatiana Ratkina,Moscow,RU,,,,9,2
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Ксения Борискина,Москва,RU,,,,11,2
+7368330,7371236,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7445334,Prelims,False,FOLLOWER,Любовь Блинова,Moscow,RU,,,,11,2
 7368330,7442781,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,7445344,Finals,True,LEADER,Mikhail Kalambet,Москва,RU,Мария Нардова,Санкт-Петербург,RU,1,
 7368330,7442781,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,7445344,Finals,True,LEADER,Михаил Борисов,Самара,RU,Ekaterina Goryanaya,Moscow,RU,2,
 7368330,7442781,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,7445344,Finals,True,LEADER,Павел Сыроваткин,Краснодар,RU,******* *******,*******,**,3,

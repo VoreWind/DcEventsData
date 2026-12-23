@@ -1,0 +1,109 @@
+city_a,city_b,base_city,mentions_a,events_a,mentions_b,events_b,reason,recommendation,decision
+Brisbane,Brisbane City,Brisbane,2199,107,156,49,name_tail,?,same
+Brisbane,Brisbane (QLD),Brisbane,2199,107,53,30,bracket_region,same,same
+Sydney,Sydney NSW,Sydney,2018,112,12,9,region_tail,same,same
+Sydney,Sydney Olympic Park,Sydney,2018,112,2,2,name_tail,?,same
+Auckland,Auckland Central,Auckland,1792,83,5,3,name_tail,?,same
+Seoul,Seoulteugbyeolsi,Seoul,1528,50,108,20,name_tail,?,same
+Seoul,Seoulsi,Seoul,1528,50,39,12,name_tail,?,different
+Seoul,Seouls Corners,Seoul,1528,50,4,1,name_tail,?,same
+Perth,Perth WA,Perth,1089,71,11,7,region_tail,same,same
+Perth,Perth East,Perth,1089,71,4,4,name_tail,?,same
+Austin,Austin Tx,Austin,963,35,4,3,region_tail,same,same
+Christchurch,Christchurch Central City,Christchurch,916,57,10,9,name_tail,?,same
+Adelaide,Adelaide Airport,Adelaide,798,78,19,8,name_tail,?,same
+Adelaide,Adelaide SA,Adelaide,798,78,3,2,region_tail,same,same
+San Diego,San Diego California,San Diego,580,54,8,3,name_tail,?,same
+Казань,поселок Мирный (Казань),Казань,507,70,21,10,bracket_inner_city,?,different
+Tel Aviv,Tel Aviv-Yafo,Tel Aviv,350,52,148,26,name_tail,?,different
+Саратов,Саратов/Москва,Саратов,358,70,77,39,name_tail,?,different
+Tel Aviv,Tel Aviv Region,Tel Aviv,350,52,53,27,name_tail,?,same
+Buda,Budapest,Budapest,3,1,205,34,name_tail,?,same
+TOUL,Toulouse,Toulouse,1,1,190,43,name_tail,?,same
+Taipei,Taipei City,Taipei,121,23,53,14,name_tail,?,same
+Salt Lake,Salt Lake City,Salt Lake City,14,10,156,25,name_tail,?,same
+Freiburg,Freiburg im Breisgau,Freiburg,131,44,17,7,name_tail,?,same
+San Jose,San Jose CA,San Jose,135,24,10,4,region_tail,same,same
+Vancouver,Vancouver Washington,Vancouver,134,30,7,5,name_tail,?,different
+Vancouver,Vancouver BC,Vancouver,134,30,6,4,region_tail,same,same
+London,Londonderry,London,135,56,4,4,name_tail,?,different
+San Antonio,San Antonio Texas,San Antonio,101,16,36,8,name_tail,?,same
+Bergen,Bergen op Zoom,Bergen,116,19,2,2,name_tail,?,same
+Berg,Bergen,Bergen,1,1,116,19,name_tail,?,different
+Boston,Boston MA,Boston,105,21,4,3,region_tail,same,same
+Hamilton,Hamilton Hill,Hamilton,102,29,2,1,name_tail,?,same
+Colorado,Colorado Springs,Colorado,54,27,31,12,name_tail,?,same
+New York,New York City,New York,82,22,3,2,name_tail,?,same
+Ростов-на-Дону,ростов,Ростов-на-Дону,80,21,1,1,name_tail,?,same
+TOUL,Toulon,Toulon,1,1,76,31,name_tail,?,same
+Palmerston,Palmerston North,Palmerston North,8,4,67,17,name_tail,?,same
+Saratov,Saratov Oblast,Saratov,71,37,2,1,name_tail,?,same
+Subang,Subang Jaya,Subang Jaya,1,1,71,20,name_tail,?,same
+Sebastopol,Sebastopol CA,Sebastopol,64,23,5,2,region_tail,same,same
+Kawasaki,Kawasaki Town,Kawasaki,34,15,34,14,name_tail,?,same
+Yongin,Yongin-si,Yongin-si,2,1,58,19,name_tail,?,same
+Boulder,Boulder City,Boulder City,20,10,36,12,name_tail,?,same
+Campbell,Campbellfield,Campbellfield,26,9,30,19,name_tail,?,same
+Victor,Victoria,Victoria,4,3,41,18,name_tail,?,same
+Washington,Washington D.C.,Washington,27,12,18,9,name_tail,?,same
+Bryan,Bryant,Bryan,36,9,7,4,name_tail,?,same
+Jakarta,Jakarta Selatan,Jakarta,31,7,10,4,name_tail,?,same
+Charlotte,Charlottesville,Charlotte,27,10,12,6,name_tail,?,different
+Torrance,Torrance House,Torrance,35,13,2,1,name_tail,?,same
+Ottawa,Ottawa Ontario,Ottawa,33,8,2,1,name_tail,?,same
+Tracy,Tracy CA,Tracy,17,11,16,13,region_tail,same,same
+Troms,Tromsø,Tromsø,5,3,28,16,name_tail,?,same
+Spokane,Spokane Valley,Spokane,29,11,3,2,name_tail,?,same
+New Taipei,New Taipei City,New Taipei City,3,2,28,8,name_tail,?,same
+Oklahoma,Oklahoma City,Oklahoma City,6,4,25,9,name_tail,?,same
+Charlotte,Charlottetown,Charlotte,27,10,3,1,name_tail,?,different
+Milan,Milano,Milan,24,11,5,4,name_tail,?,same
+Indiana,Indianapolis,Indianapolis,13,3,15,7,name_tail,?,different
+Boulder,Boulder Creek,Boulder,20,10,3,2,name_tail,?,different
+Ridgefield,Ridgefield Park,Ridgefield,21,9,2,1,name_tail,?,same
+Canyon,Canyon Country,Canyon Country,2,1,20,9,name_tail,?,same
+Jackson,Jacksonville,Jacksonville,1,1,19,10,name_tail,?,different
+Madison,Madisonville,Madison,18,9,2,1,name_tail,?,different
+Nevada,Nevada City,Nevada,11,5,7,5,name_tail,?,same
+Virginia,Virginia Beach,Virginia,15,6,3,2,name_tail,?,different
+Franklin,Franklinton,Franklinton,2,1,15,8,name_tail,?,different
+Sandy,Sandy Bay,Sandy,14,5,3,1,name_tail,?,same
+Tulsa,Tulsa Village,Tulsa,14,4,3,2,name_tail,?,same
+Bournemouth,bourn,Bournemouth,13,8,3,2,name_tail,?,same
+Providence,Providence Village,Providence Village,7,3,9,3,name_tail,?,same
+Sefton,Sefton Park,Sefton Park,1,1,15,6,name_tail,?,same
+Walnut,Walnut Creek,Walnut Creek,1,1,15,10,name_tail,?,same
+Pyeongtaek,Pyeongtaek-si,Pyeongtaek,8,4,7,4,name_tail,?,same
+Salo,Salon-de-Provence,Salo,12,8,2,2,name_tail,?,same
+Burlington,Burlington Vermont,Burlington,11,4,2,1,name_tail,?,same
+Spring,Spring Hill,Spring Hill,2,1,11,5,name_tail,?,different
+Spring,Springville,Springville,2,1,11,2,name_tail,?,different
+Wichita,Wichita Falls,Wichita Falls,5,1,8,5,name_tail,?,same
+Avon,Avonhead,Avon,6,3,6,3,name_tail,?,same
+Châtillon,Châtillon-sur-Seine 92,Châtillon,10,4,2,1,name_tail,?,same
+Nara,Narangba,Nara,6,3,6,3,name_tail,?,same
+Barcelona,RUBI (BARCELONA),Barcelona,10,7,1,1,bracket_inner_city,?,same
+Birmingham,Birmingham Gardens,Birmingham,8,5,3,2,name_tail,?,same
+Mission,Mission Viejo,Mission Viejo,2,2,9,7,name_tail,?,same
+Porto,Porto Alegre,Porto Alegre,5,4,6,3,name_tail,?,same
+Santa Fe,Santa Fe Springs,Santa Fe Springs,2,1,9,6,name_tail,?,same
+Bellevue,Bellevue Hill,Bellevue,5,3,4,3,name_tail,?,same
+Rosny,Rosny-sous-Bois,Rosny,7,6,2,1,name_tail,?,same
+Chino,Chino Hills,Chino,5,4,3,3,name_tail,?,same
+Frankfurt,Frankfurt am Main,Frankfurt,6,5,2,2,name_tail,?,same
+Monterey,Monterey Park,Monterey Park,1,1,7,5,name_tail,?,same
+Bellevue,Bellevue WA,Bellevue,5,3,2,1,region_tail,same,same
+Miami,Miami Gardens,Miami Gardens,3,3,4,2,name_tail,?,same
+Berg,Bergisch Gladbach,Bergisch Gladbach,1,1,5,3,name_tail,?,different
+Glendale,Glendale Heights,Glendale Heights,2,1,4,1,name_tail,?,same
+Hillsboro,Hillsborough,Hillsborough,2,2,4,3,name_tail,?,same
+SPRINGFIELD,SPRINGFIELD LAKES,SPRINGFIELD,4,2,2,2,name_tail,?,different
+SPRINGFIELD,Spring,SPRINGFIELD,4,2,2,1,name_tail,?,different
+Rogers,Rogersville,Rogersville,2,1,3,1,name_tail,?,different
+Balma,Balmain,Balma,2,1,2,1,name_tail,?,different
+SPRINGFIELD LAKES,Spring,SPRINGFIELD LAKES,2,2,2,1,name_tail,?,different
+Saint-Ouen,Saint-Ouen-l'Aumône,Saint-Ouen,2,2,2,1,name_tail,?,same
+Berg,Bergen op Zoom,Bergen op Zoom,1,1,2,2,name_tail,?,different
+Berg,Bergharen,Bergharen,1,1,2,1,name_tail,?,different
+Graz,Graz-Ragnitz,Graz-Ragnitz,1,1,2,2,name_tail,?,different
+Highland,Highlands Ranch,Highlands Ranch,1,1,2,1,name_tail,?,different

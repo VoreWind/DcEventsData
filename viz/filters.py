@@ -114,19 +114,13 @@ def year_selector(df: pd.DataFrame) -> int | None:
 MASK_MARKER = "*"
 
 
-def normalize_city(raw: str) -> str:
-    """Лёгкая нормализация города (VIZ_SPEC, V-итерация 2).
+def normalize_city(raw: str, city_display=None, city_map=None) -> str:
+    """Лёгкая нормализация города (VIZ_SPEC, V-итерация 2; V-итерация 7 — регистр).
 
-    Пробелы → «до первой запятой» («Moscow, Moscow» → Moscow) → снятие «г.» →
-    CITY_ALIASES (Moscow → Москва). Пусто и маскировка «**» → "" (неизвестно).
+    Реализация и словарь отображаемых имён живут в viz/data.py (слой данных);
+    здесь — ре-экспорт, чтобы вызовы viz.filters.normalize_city не менялись.
     """
-    city = re.sub(r"\s+", " ", (raw or "").strip())
-    if not city or "*" in city:  # пусто или маскировка («**», «*******») → неизвестно
-        return ""
-    if "," in city:
-        city = city.split(",", 1)[0].strip()
-    city = re.sub(r"^г\.\s*", "", city)
-    return constants.CITY_ALIASES.get(city.casefold(), city)
+    return data.normalize_city(raw, city_display, city_map)
 
 
 def get_person_resolver(store: data.DataStore | None = None):
@@ -144,7 +138,8 @@ def load_participants(event_id: str,
     return _store(store).participants_of(str(event_id))
 
 
-def event_persons(df: pd.DataFrame, resolver=None) -> tuple[dict[str, dict], int]:
+def event_persons(df: pd.DataFrame, resolver=None, city_display=None,
+                  city_map=None) -> tuple[dict[str, dict], int]:
     """ЕДИНЫЙ подсчёт уникальных участников события (используют все экраны).
 
     Личность = канон-имя + слияния decision=same (src/report.py); имя берётся
@@ -199,7 +194,7 @@ def event_persons(df: pd.DataFrame, resolver=None) -> tuple[dict[str, dict], int
                 continue
             person = find(canonical_of.get(name) or canonicalize(name))
             names[person][name] += 1
-            city = normalize_city(city_raw or "")
+            city = normalize_city(city_raw or "", city_display, city_map)
             if city:
                 cities[person][city] += 1
             country = (country_raw or "").strip()
@@ -233,7 +228,8 @@ def event_persons(df: pd.DataFrame, resolver=None) -> tuple[dict[str, dict], int
 def _event_persons_cached(event_id: str, version: tuple):
     """Кэш результата ЕДИНОЙ функции event_persons по одному событию."""
     store = data.load_all()
-    return event_persons(store.participants_of(event_id), store.resolver)
+    return event_persons(store.participants_of(event_id), store.resolver,
+                         store.city_display, store.city_map)
 
 
 def event_persons_for_event(event_id: str,
@@ -486,7 +482,8 @@ def event_group_info(event_id: str,
 def _contest_person_counts_cached(event_id: str, version: tuple) -> dict[str, int]:
     """Каноническое имя конкурса → число уникальных участников (кэш по событию)."""
     store = data.load_all()
-    return contest_person_counts(store.participants_of(event_id), store.resolver)
+    return contest_person_counts(store.participants_of(event_id), store.resolver,
+                                 store.city_display, store.city_map)
 
 
 def contest_person_counts_for_event(event_id: str,
@@ -495,7 +492,8 @@ def contest_person_counts_for_event(event_id: str,
     return _contest_person_counts_cached(str(event_id), _store(store).version)
 
 
-def contest_person_counts(df: pd.DataFrame, resolver=None) -> dict[str, int]:
+def contest_person_counts(df: pd.DataFrame, resolver=None, city_display=None,
+                          city_map=None) -> dict[str, int]:
     """Каноническое имя конкурса → число уникальных участников.
 
     Группировка по contest_canonical (итерация 9: JnJ/Jack'n'Jill/J&J —
@@ -509,6 +507,6 @@ def contest_person_counts(df: pd.DataFrame, resolver=None) -> dict[str, int]:
         return counts
     col = "contest_canonical" if "contest_canonical" in df.columns else "contest_name"
     for contest, sub in df.groupby(col):
-        persons, _ = event_persons(sub, resolver)
+        persons, _ = event_persons(sub, resolver, city_display, city_map)
         counts[str(contest)] = len(persons)
     return counts

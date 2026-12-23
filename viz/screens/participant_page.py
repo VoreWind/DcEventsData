@@ -47,12 +47,13 @@ def _event_meta(store: DataStore) -> dict[str, dict]:
     return _event_meta_cached(store.version)
 
 
-def _latest_known(mentions: list[dict]) -> tuple[str, str]:
+def _latest_known(mentions: list[dict], city_display=None, city_map=None) -> tuple[str, str]:
     """(страна, город) по самому позднему упоминанию с непустым/незамаскированным значением."""
     country = next((m["country"] for m in reversed(mentions)
                     if (m["country"] or "").strip() not in ("", "**")), "")
-    city = next((filters.normalize_city(m["city"]) for m in reversed(mentions)
-                 if filters.normalize_city(m["city"])), "")
+    city = next((filters.normalize_city(m["city"], city_display, city_map)
+                 for m in reversed(mentions)
+                 if filters.normalize_city(m["city"], city_display, city_map)), "")
     return country, city
 
 
@@ -166,7 +167,7 @@ def render(person: str, store: DataStore) -> None:
 
     st.title(f"Участник: {info['display']}")
     events_count = len({m["event_id"] for m in mentions})
-    country, city = _latest_known(mentions)
+    country, city = _latest_known(mentions, store.city_display, store.city_map)
     c1, c2, c3 = st.columns(3)
     c1.metric("Мероприятий", events_count)
     c2.metric("Результатов с местом", len(ranked))

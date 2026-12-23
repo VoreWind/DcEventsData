@@ -8,20 +8,23 @@ from __future__ import annotations
 
 import csv
 import os
-from collections.abc import Callable
+from collections import Counter
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 
 import pandas as pd
 import streamlit as st
 
-from src import constants
+from src import city_normalize, constants
 
 _EVENT_TEXT_COLUMNS = ("start_date", "end_date", "location", "country")
+_CITY_COLUMNS = ("competitor_city", "partner_city")
 _STATIC_FILES = (
     "processed/events.csv",
     "processed/event_groups.csv",
     "processed/name_map.csv",
     "processed/contest_map.csv",
+    "processed/city_map.csv",
     "needs_review.csv",
 )
 _KEY_TTL = 60
@@ -39,10 +42,51 @@ class DataStore:
     participants: pd.DataFrame
     participants_by_event: dict[str, pd.DataFrame]
     resolver: tuple[dict[str, str], Callable[[str], str]]
+    city_display: dict[str, str]
+    city_map: dict[str, str]
 
     def participants_of(self, event_id: str) -> pd.DataFrame:
         """DataFrame участников события без колонки event_id (пусто → пустой DataFrame)."""
         return self.participants_by_event.get(str(event_id), pd.DataFrame())
+
+
+def normalize_city(raw: str, city_display: Mapping[str, str] | None = None,
+                   city_map: Mapping[str, str] | None = None) -> str:
+    """Город → нормализованное имя (реализация в src/city_normalize.py).
+
+    Визуальный слой использует ту же функцию, что и CLI-аудит городов, —
+    расхождения между экранами и отчётами исключены. city_map — решения
+    decision=same из data/processed/city_map.csv (пустой, если файла нет).
+    """
+    return city_normalize.normalize_city(raw, city_display, city_map)
+
+
+def build_city_map(city_map_df: pd.DataFrame) -> dict[str, str]:
+    """city_map.csv → casefold-ключ города → каноническое имя (пусто, если файла нет)."""
+    if city_map_df.empty or "city_key" not in city_map_df.columns:
+        return {}
+    return {str(key).casefold(): str(value)
+            for key, value in zip(city_map_df["city_key"], city_map_df["city_canonical"])}
+
+
+def build_city_display(participants: pd.DataFrame) -> dict[str, str]:
+    """casefold-ключ города → самое частое написание во всех данных.
+
+    Счёт собирает этот модуль (по DataFrame в памяти), а выбор имени — та же
+    функция city_normalize.pick_display, что и в CLI-аудите городов: правила
+    совпадают побайтово, расхождения экранов и отчётов исключены.
+    """
+    if participants.empty:
+        return {}
+    counts: Counter = Counter()
+    columns = [participants[col].tolist() for col in _CITY_COLUMNS
+               if col in participants.columns]
+    for values in zip(*columns) if columns else ():
+        for raw in values:
+            city = normalize_city(raw or "")
+            if city:
+                counts[city] += 1
+    return city_normalize.build_city_display(counts)
 
 
 def _require_dir() -> None:
@@ -164,6 +208,9 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
     contest_map_path = path_of("processed/contest_map.csv")
     contest_map = _cached_table(contest_map_path, by_path.get(contest_map_path, 0.0),
                                 _text_table_cached)
+    city_map_path = path_of("processed/city_map.csv")
+    city_map_df = _cached_table(city_map_path, by_path.get(city_map_path, 0.0),
+                                _text_table_cached)
 
     participant_keys = tuple(k for k in keys if "/participants_" in k[0])
     participants = _participants_all_cached(participant_keys)
@@ -182,6 +229,8 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
         participants=participants,
         participants_by_event=by_event,
         resolver=_build_resolver(name_map, needs_review),
+        city_display=build_city_display(participants),
+        city_map=build_city_map(city_map_df),
     )
 
 

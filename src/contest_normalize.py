@@ -341,6 +341,10 @@ def build_canonical_map(stats: dict[str, dict]) -> tuple[dict[str, str], list[tu
         canon = contest_display(representative(raws, stats))
         for r in raws:
             raw_to_canon[r] = canon
+    for raw in raw_to_canon:
+        override = constants.CONTEST_BARE_LEVEL_CANONICAL.get(contest_key(raw))
+        if override:
+            raw_to_canon[raw] = override
     return raw_to_canon, merged
 
 
@@ -373,7 +377,10 @@ def load_contest_map() -> dict[str, str]:
 
 
 def canonical_for(raw: str) -> str:
-    """Каноническое имя для сырого: из contest_map.csv, иначе детерминированно."""
+    """Каноническое имя для сырого: решение по голому уровню → contest_map.csv → детерминированно."""
+    override = constants.CONTEST_BARE_LEVEL_CANONICAL.get(contest_key(raw))
+    if override:
+        return override
     return load_contest_map().get(raw) or contest_display(raw)
 
 
@@ -434,6 +441,28 @@ def print_report(stats, clusters, review_rows) -> None:
         print("\n=== Имена с очисткой скобок/нелатыни (для сведения) ===")
         for raw, flag in sorted(flagged):
             print(f"  [{flag}] {raw!r} → {contest_display(raw)!r}")
+
+    print_bare_levels(stats, clusters)
+
+
+BARE_LEVELS = ("novice", "intermediate", "sophisticated", "advanced", "allstar")
+
+
+def print_bare_levels(stats, clusters) -> None:
+    """Голые уровни: где встречаются и что с ними решено (constants)."""
+    print("\n=== Голые уровни (решение — в constants.CONTEST_BARE_LEVEL_CANONICAL) ===")
+    for level in BARE_LEVELS:
+        raws = [r for r in stats if contest_key(r) == level]
+        if not raws:
+            continue
+        placements = sum(stats[r]["placements"] for r in raws)
+        events = sorted({e for r in raws for e in stats[r]["events"]})
+        decided = constants.CONTEST_BARE_LEVEL_CANONICAL.get(level)
+        status = f"решено → {decided!r}" if decided else "ЖДЁТ РЕШЕНИЯ"
+        print(f"  {level!r}: {len(raws)} сырых имён, {placements} placements, "
+              f"{len(events)} событий — {status}")
+        for r in sorted(raws, key=lambda r: -stats[r]["placements"]):
+            print(f"      {stats[r]['placements']:6d}  {r!r}  ({len(stats[r]['events'])} событ.)")
 
 
 def main() -> int:

@@ -173,6 +173,12 @@ CITY_ALIASES = {
     "slc": "Salt Lake City",
 }
 
+# Кандидаты на объединение городов (src/city_normalize.py): административные
+# префиксы, снимаемые перед сравнением; короткий хвост префикса/аббревиатуры
+# (CITY_PREFIX_MIN_LEN) считается кандидатом только при длине длинного ≥ 6.
+CITY_ADMIN_PREFIXES = ("посёлок", "поселок", "город", "г.", "деревня", "с.", "пгт", "мыз")
+CITY_PREFIX_MIN_LEN = 4
+
 # Группировка выпусков мероприятий в серии/франшизы (src/event_groups.py,
 # VIZ_SPEC V-итерация 5). Пороги — по результатам аудита от 2026-12-22.
 EVENT_FUZZY_THRESHOLD = 0.85   # автообъединение — только пары одной страны
@@ -260,6 +266,16 @@ CONTEST_BRACKET_NOISE = {"final", "finals"}
 # Отображение токенов в display-имя (иначе — token.capitalize()).
 CONTEST_DISPLAY_OVERRIDES = {"wcs": "WCS", "zouk": "Zouk", "pro": "Pro", "am": "Am",
                              "jackpot": "JackPot"}
+
+# «Голые» уровни, которые на самом деле являются уровнями Jack & Jill
+# (на событии параллельно идут Strictly/Routines — отдельное подтверждение).
+# Ключ — contest_key сырого имени, значение — каноническое отображаемое имя.
+# Решение пользователя 2026-12-23: «Novice» эквивалентна «Jack & Jill Novice»
+# (тайлайн Shooba Dooba Swing). Действует на весь ключ, поэтому «Newcomer»
+# (алиас newcomer→novice, итерация 9) и «WSDC Novice» попадают туда же —
+# иначе в одном событии остались бы две категории одного уровня.
+# Остальные голые уровни (Intermediate, Advanced, All Star) ждут решения.
+CONTEST_BARE_LEVEL_CANONICAL = {"novice": "Jack & Jill Novice"}
 
 # Порядок уровней в display-имени (низший → высший).
 CONTEST_LEVEL_ORDER = ("novice", "intermediate", "sophisticated",

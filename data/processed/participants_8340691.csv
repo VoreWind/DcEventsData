@@ -1,118 +1,118 @@
 event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,******* *******,*******,**,Zarah Melander,Norrköping,SE,1,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Agnieszka Lidke,Warsaw,PL,Karina Gebauere,Riga,LV,2,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Andris Strauts,Riga,LV,Weronika Zawadzka,Kraków,PL,4,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Jon Niccoli,Elbert,US,Minna Mattila,Lahti,FI,5,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Robert Tabaczynski,Warsaw,PL,Zoe Lina Waschwill,Berlin,DE,6,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Akseli Ingervo,Helsinki,FI,Michelle Juler,Stavanger,NO,7,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Andrey Byk,Vilnius,LT,Volha Bakharava,Vilnius,LT,8,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Teisutis Petraitis,Šiauliai,LT,Andrea Stark,Salzburg,AT,9,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Damian Piorun,Łódź,PL,******* *******,*******,**,10,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Justinas S,Vilnius,LT,,,,11,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Daniel Slungard,Stjørdal,NO,,,,12,5
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Ole Arne Jakobsen Steen,Oslo,NO,,,,12,5
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Jonas Steentoft,Uppsala,SE,,,,12,5
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Mateusz Zawadzki,Krakow,PL,,,,12,5
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,******* *******,*******,**,,,,12,5
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Henrik Berglund,Västra Götaland,SE,,,,17,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Oscar Lindblom,Helsinki,FI,,,,18,2
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Krzysztof Hanzlik,Galway,IE,,,,18,2
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Faz Hussen,Singapore,SG,,,,20,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Dzintars Smans,Riga,LV,,,,20,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Immo Stark,Salzburg,AT,,,,20,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Marek Sikora,Warsaw,PL,,,,11,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Ieva Justine Greivule,Jelgava,LV,,,,14,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Julija Maldaua,Riga,LV,,,,15,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Elise Grindstad Rundhovde,Oslo,NO,,,,18,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,19,
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,IRYNA BYK,Vilnius,LT,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Sabine Beca,Riga,LV,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Rima Petraitiene,,,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Anita Zagorska,Ogre,LV,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,7
-8340691,8448980,Newcomer,Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Helene Hølaas,Stjørdal,NO,,,,20,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Corrado Mazzarelli,Greenville,US,Aleksandra Lewandowska,Toruń,PL,1,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Rafał Jasionkowski,Toruń,PL,Siv-Karin Rødhyll,Brønnøysund,NO,2,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Adam Smaka,Wrocław,PL,Agnieszka Lidke,Warsaw,PL,3,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Sabina Sandstrom,Stockholm,SE,Marlene Schaufler,Vienna,AT,4,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Trond Anders Bjerkli,Bodø,NO,******* *******,*******,**,5,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Bartłomiej Szczesniak,Wrocław,PL,Anna Moore,Cambs,GB,6,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Lorris Chardonnens,Lutry,CH,Magdalena Idec,Kraków,PL,7,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Frode Nordfjellmark,Brønnøysund,NO,******* *******,*******,**,8,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Kjetil Stokke,Bergen,NO,Alicja Stankiewicz,Wrocław,PL,9,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Amadeusz Masny,Kraków,PL,Anna Suchanska,Kraków,PL,10,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Mateusz Filip Malicki,Krakow,PL,Hanna Hager,Karlsruhe,DE,11,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,******* *******,*******,**,Linda Upite,Riga,LV,12,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,13,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Juha Manninen,Helsinki,FI,Ewa Majcherczyk,Warsaw,PL,14,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Michael Schmidt,Bonn,DE,Hannah Klebel,Vienna,AT,15,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,16,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Markus Pommermayr,Linz,AT,,,,17,5
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Sourav Sarkar,Uppsala,SE,,,,17,5
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,17,5
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Andrei Kasabutski,Kraków,PL,,,,17,5
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,17,5
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Clement Bleuet,Pau,FR,,,,22,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Marcin Załuski,Warsaw,PL,,,,22,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Ина Селиванова,Киев,UA,,,,22,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,,,,16,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Lina Karlsson,Gothenburg,SE,,,,17,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,******* *******,*******,**,,,,17,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Magdalena Łukowicz,Cracovie,PL,,,,19,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Priscilla Josh,Kuala Lumpur,MY,,,,20,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Maria Zuzga,Warsaw,PL,,,,20,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Diana-Cristina Iancu,Oslo,NO,,,,22,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Regine Kolstad Tjore,Sandefjord,NO,,,,22,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Kseniia Vensko,Riga,LV,,,,24,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Jonas Arvidson,Örebro,SE,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Florian Bruederle,Kiel,DE,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Raam Mleczkovicz,Göteborg,SE,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,*******,**,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Ivars Zalitis,Riga,LV,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Christian Xie,Oslo,NO,,,,25,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Mathias Langfeld,Karlsruhe,DE,,,,31,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Zigmars Reklaitis,Riga,LV,,,,32,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,*******,**,,,,32,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,32,3
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Kamil Stepin,Gdańsk,PL,,,,35,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Andreas Johansson,Örebro,SE,,,,35,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Oskars Mikanovskis,Ogre,LV,,,,35,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Marek Sikora,Warsaw,PL,,,,35,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Łukasz Bartocha,Kraków,PL,,,,39,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Jacob Marquard,Copenhagen,DK,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Christian Lewis,Aarhus,DK,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Tor Øvrebotten,Sandnes,NO,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Andrew Balmer,Boston,US,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,-,-,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Eric Williamson,Vancouver,CA,,,,40,6
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Sandra Sluka,Riga,LV,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Mina Lee,Seoul,KR,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Connie Yndal Pedersen,København,DK,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Janis Klavins,Taipei,TW,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Katharina Schmidt,Berlin,DE,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Lena Sofie Rakvaag,Vega,NO,,,,25,8
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Hannah Thompson,Northampton,GB,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Aleksandra Sliwinska,Poznań,PL,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Jelena Steinberga,Riga,LV,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Anna Komnatna,Kyiv,UA,,,,33,7
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Bjørg Charlene Engelhard,Stavanger,NO,,,,40,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,2
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Adriana Nikova,Brno,CZ,,,,42,
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Anna Ivanova,Riga,LV,,,,43,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,43,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Maria Hjort,Leksand,SE,,,,43,4
-8340691,8449040,Novice,Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Dewi Wibowo,"Arrondissement of Mechelen, Flanders",BE,,,,43,4
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,******* *******,*******,**,Zarah Melander,Norrköping,SE,1,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Agnieszka Lidke,Warsaw,PL,Karina Gebauere,Riga,LV,2,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,3,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Andris Strauts,Riga,LV,Weronika Zawadzka,Kraków,PL,4,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Jon Niccoli,Elbert,US,Minna Mattila,Lahti,FI,5,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Robert Tabaczynski,Warsaw,PL,Zoe Lina Waschwill,Berlin,DE,6,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Akseli Ingervo,Helsinki,FI,Michelle Juler,Stavanger,NO,7,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Andrey Byk,Vilnius,LT,Volha Bakharava,Vilnius,LT,8,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Teisutis Petraitis,Šiauliai,LT,Andrea Stark,Salzburg,AT,9,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299952741,Finals,True,LEADER,Damian Piorun,Łódź,PL,******* *******,*******,**,10,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Justinas S,Vilnius,LT,,,,11,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Daniel Slungard,Stjørdal,NO,,,,12,5
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Ole Arne Jakobsen Steen,Oslo,NO,,,,12,5
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Jonas Steentoft,Uppsala,SE,,,,12,5
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Mateusz Zawadzki,Krakow,PL,,,,12,5
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,******* *******,*******,**,,,,12,5
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Henrik Berglund,Västra Götaland,SE,,,,17,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Oscar Lindblom,Helsinki,FI,,,,18,2
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Krzysztof Hanzlik,Galway,IE,,,,18,2
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Faz Hussen,Singapore,SG,,,,20,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Dzintars Smans,Riga,LV,,,,20,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,LEADER,Immo Stark,Salzburg,AT,,,,20,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,11,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Marek Sikora,Warsaw,PL,,,,11,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Ieva Justine Greivule,Jelgava,LV,,,,14,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Julija Maldaua,Riga,LV,,,,15,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,15,3
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Elise Grindstad Rundhovde,Oslo,NO,,,,18,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,19,
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,IRYNA BYK,Vilnius,LT,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Sabine Beca,Riga,LV,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Rima Petraitiene,,,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Anita Zagorska,Ogre,LV,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,******* *******,*******,**,,,,20,7
+8340691,8448980,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,299943956,Prelims,False,FOLLOWER,Helene Hølaas,Stjørdal,NO,,,,20,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Corrado Mazzarelli,Greenville,US,Aleksandra Lewandowska,Toruń,PL,1,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Rafał Jasionkowski,Toruń,PL,Siv-Karin Rødhyll,Brønnøysund,NO,2,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Adam Smaka,Wrocław,PL,Agnieszka Lidke,Warsaw,PL,3,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Sabina Sandstrom,Stockholm,SE,Marlene Schaufler,Vienna,AT,4,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Trond Anders Bjerkli,Bodø,NO,******* *******,*******,**,5,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Bartłomiej Szczesniak,Wrocław,PL,Anna Moore,Cambs,GB,6,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Lorris Chardonnens,Lutry,CH,Magdalena Idec,Kraków,PL,7,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Frode Nordfjellmark,Brønnøysund,NO,******* *******,*******,**,8,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Kjetil Stokke,Bergen,NO,Alicja Stankiewicz,Wrocław,PL,9,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Amadeusz Masny,Kraków,PL,Anna Suchanska,Kraków,PL,10,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Mateusz Filip Malicki,Krakow,PL,Hanna Hager,Karlsruhe,DE,11,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,******* *******,*******,**,Linda Upite,Riga,LV,12,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,13,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Juha Manninen,Helsinki,FI,Ewa Majcherczyk,Warsaw,PL,14,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943957,Finals,True,LEADER,Michael Schmidt,Bonn,DE,Hannah Klebel,Vienna,AT,15,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,16,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Markus Pommermayr,Linz,AT,,,,17,5
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Sourav Sarkar,Uppsala,SE,,,,17,5
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,17,5
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Andrei Kasabutski,Kraków,PL,,,,17,5
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,******* *******,*******,**,,,,17,5
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Clement Bleuet,Pau,FR,,,,22,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Marcin Załuski,Warsaw,PL,,,,22,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,LEADER,Ина Селиванова,Киев,UA,,,,22,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Keum-ryoung Lee,Seoul,KR,,,,16,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Lina Karlsson,Gothenburg,SE,,,,17,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,******* *******,*******,**,,,,17,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Magdalena Łukowicz,Cracovie,PL,,,,19,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Priscilla Josh,Kuala Lumpur,MY,,,,20,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Maria Zuzga,Warsaw,PL,,,,20,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Diana-Cristina Iancu,Oslo,NO,,,,22,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Regine Kolstad Tjore,Sandefjord,NO,,,,22,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943959,Semi-Finals,False,FOLLOWER,Kseniia Vensko,Riga,LV,,,,24,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Jonas Arvidson,Örebro,SE,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Florian Bruederle,Kiel,DE,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Raam Mleczkovicz,Göteborg,SE,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,*******,**,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Ivars Zalitis,Riga,LV,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Christian Xie,Oslo,NO,,,,25,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Mathias Langfeld,Karlsruhe,DE,,,,31,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Zigmars Reklaitis,Riga,LV,,,,32,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,*******,**,,,,32,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Juhapekka Helo,Helsinki,FI,,,,32,3
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Kamil Stepin,Gdańsk,PL,,,,35,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Andreas Johansson,Örebro,SE,,,,35,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Oskars Mikanovskis,Ogre,LV,,,,35,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Marek Sikora,Warsaw,PL,,,,35,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Łukasz Bartocha,Kraków,PL,,,,39,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Jacob Marquard,Copenhagen,DK,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Christian Lewis,Aarhus,DK,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Tor Øvrebotten,Sandnes,NO,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Andrew Balmer,Boston,US,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,******* *******,-,-,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,LEADER,Eric Williamson,Vancouver,CA,,,,40,6
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Sandra Sluka,Riga,LV,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Mina Lee,Seoul,KR,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Connie Yndal Pedersen,København,DK,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Janis Klavins,Taipei,TW,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Katharina Schmidt,Berlin,DE,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Lena Sofie Rakvaag,Vega,NO,,,,25,8
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Hannah Thompson,Northampton,GB,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Aleksandra Sliwinska,Poznań,PL,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Jelena Steinberga,Riga,LV,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Anna Komnatna,Kyiv,UA,,,,33,7
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Bjørg Charlene Engelhard,Stavanger,NO,,,,40,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,40,2
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Adriana Nikova,Brno,CZ,,,,42,
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Anna Ivanova,Riga,LV,,,,43,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,******* *******,*******,**,,,,43,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Maria Hjort,Leksand,SE,,,,43,4
+8340691,8449040,Novice,Jack & Jill Novice,RANDOM_PARTNER,299943958,Prelims,False,FOLLOWER,Dewi Wibowo,"Arrondissement of Mechelen, Flanders",BE,,,,43,4
 8340691,8448171,Intermediate,Intermediate,RANDOM_PARTNER,299952742,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
 8340691,8448171,Intermediate,Intermediate,RANDOM_PARTNER,299952742,Finals,True,LEADER,******* *******,*******,**,Anna Lebed,Kyiv,UA,2,
 8340691,8448171,Intermediate,Intermediate,RANDOM_PARTNER,299952742,Finals,True,LEADER,Mateusz Zaborski,Kraków,PL,Wan Yu Lin,Taipei,TW,3,

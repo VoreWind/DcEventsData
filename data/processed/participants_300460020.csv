@@ -80,27 +80,27 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 300460020,300460256,Novice Strictly,Strictly Novice,OPEN_COUPLE,300903607,Prelims,False,LEADER,Ahmed Bahajjaj,Singapore,SG,Vinnie Yee,Singapore,SG,15,
 300460020,300460256,Novice Strictly,Strictly Novice,OPEN_COUPLE,300903607,Prelims,False,LEADER,Gabriel MARBOT,Hong Kong,HK,Marie Fremin,Hong Kong,HK,16,
 300460020,300460256,Novice Strictly,Strictly Novice,OPEN_COUPLE,300903607,Prelims,False,LEADER,Tetsuya Osada,Tokyo,JP,SHINOBU OSADA,Tokyo,JP,17,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Yi-Hsiang Chen,Taipei City,TW,Dina Megat,"Sri Hartamas, Federal Territory of Kuala Lumpur",MY,1,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,HUEI WEN JANG,New Taipei City,TW,2,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Anett Soti,Budapest,HU,******* *******,*******,**,3,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,Ke Yan Wang,Taipei City,TW,4,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Andrew Crossland,England,GB,Yerin Cha,"Nonsan-si, Chungcheongnam-do",KR,5,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,6,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Royal Tsang,Hong Kong,HK,Jennifer Chen,"New Taipei, Banqiao District",TW,7,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,8,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,Shinho Lee,Seoul,KR,,,,9,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,10,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,11,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,12,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,YOONJUNG CHA,Daejeon,KR,,,,13,2
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,Jenny Hsu,Taipei City,TW,,,,15,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,Chloe Liu,Taipei City,TW,,,,16,
-300460020,300460259,WSDC Newcomer,Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Yi-Hsiang Chen,Taipei City,TW,Dina Megat,"Sri Hartamas, Federal Territory of Kuala Lumpur",MY,1,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,HUEI WEN JANG,New Taipei City,TW,2,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Anett Soti,Budapest,HU,******* *******,*******,**,3,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,Ke Yan Wang,Taipei City,TW,4,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Andrew Crossland,England,GB,Yerin Cha,"Nonsan-si, Chungcheongnam-do",KR,5,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,6,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903210,Final,True,LEADER,Royal Tsang,Hong Kong,HK,Jennifer Chen,"New Taipei, Banqiao District",TW,7,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,8,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,Shinho Lee,Seoul,KR,,,,9,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,10,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,LEADER,******* *******,*******,**,,,,11,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,8,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,10,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,12,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,13,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,YOONJUNG CHA,Daejeon,KR,,,,13,2
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,Jenny Hsu,Taipei City,TW,,,,15,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,Chloe Liu,Taipei City,TW,,,,16,
+300460020,300460259,WSDC Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300903220,Prelims,False,FOLLOWER,******* *******,*******,**,,,,17,
 300460020,300460251,Intermediate Strictly ,Strictly Intermediate,OPEN_COUPLE,300903605,Final,True,LEADER,Jeongbae Kim,Seoul,KR,******* *******,*******,**,1,
 300460020,300460251,Intermediate Strictly ,Strictly Intermediate,OPEN_COUPLE,300903605,Final,True,LEADER,Joun Young Lee,Namyangju-si,KR,Yihwa Yoon,Seoul,KR,2,
 300460020,300460251,Intermediate Strictly ,Strictly Intermediate,OPEN_COUPLE,300903605,Final,True,LEADER,Kiarash Razaghiaval,Kuala Lumpur,MY,Jungmi Park,Seoul,KR,3,

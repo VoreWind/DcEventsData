@@ -22,14 +22,14 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Kang June Lee,Seoulteugbyeolsi,KR,Hyunjoo Chang,Seoul,KR,20,2
 192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Yoichiro Tachibana,Tokyo,JP,Aya Sugihira,"Koto City, Tokyo",JP,22,2
 192000,611851,Novice Strictly,Strictly Novice,OPEN_COUPLE,759479,Novice Strictly Semi,False,LEADER,Yeon-Ho Jeong,Seoul,KR,Eunsook Kim,Seoul,KR,22,2
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Mira Choi,SEOUL,KR,Алексей Кочев,Владивосток,RU,1,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Svetlana Kocheva,Владивосток,RU,Kang June Lee,Seoulteugbyeolsi,KR,2,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,아름 강,Seoul,KR,Yeon-Ho Jeong,Seoul,KR,3,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Ji-Young Han,seoul,KR,Yeon-Ho Jeong,Seoul,KR,4,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,은주 이,Seoul,KR,Donghwan Seo,Seoul,KR,5,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,희영 최,Seoul,KR,Kang June Lee,Seoulteugbyeolsi,KR,6,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Masumi Seki,OSAKA,JP,Seong Ho Cho,Seoul,KR,7,
-192000,771240,Newcomer,Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Hanako Ishida,Nara,JP,Donghwan Seo,Seoul,KR,8,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Mira Choi,SEOUL,KR,Алексей Кочев,Владивосток,RU,1,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Svetlana Kocheva,Владивосток,RU,Kang June Lee,Seoulteugbyeolsi,KR,2,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,아름 강,Seoul,KR,Yeon-Ho Jeong,Seoul,KR,3,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Ji-Young Han,seoul,KR,Yeon-Ho Jeong,Seoul,KR,4,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,은주 이,Seoul,KR,Donghwan Seo,Seoul,KR,5,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,희영 최,Seoul,KR,Kang June Lee,Seoulteugbyeolsi,KR,6,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Masumi Seki,OSAKA,JP,Seong Ho Cho,Seoul,KR,7,
+192000,771240,Newcomer,Jack & Jill Novice,RANDOM_PARTNER,771290,Newcomer J&J Finals,True,FOLLOWER,Hanako Ishida,Nara,JP,Donghwan Seo,Seoul,KR,8,
 192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Markus Mast,Tampere,FI,Tuire Mast,Tampere,FI,1,
 192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Sergey Khakhlev,Москва,RU,Nam Lim Kim,South Korea,KR,2,
 192000,611850,Open Strictly,Strictly Open,OPEN_COUPLE,759472,Open Strictly Finals,True,LEADER,Kwangho Shin,Seoul,KR,jihyun park,,,3,
