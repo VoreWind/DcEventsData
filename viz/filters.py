@@ -255,6 +255,8 @@ _MENTION_COLUMNS = (
 def _mentions_index_cached(version: tuple) -> dict[str, list[dict]]:
     """Индекс упоминаний из единого participants-DataFrame DataStore."""
     store = data.load_all()
+    if store.participants.empty:  # нет ни одного participants-файла
+        return {}
     canonical_of, find = store.resolver
     index: dict[str, list[dict]] = defaultdict(list)
     frame = store.participants[list(_MENTION_COLUMNS)]
@@ -327,6 +329,8 @@ def person_display_names(store: data.DataStore | None = None) -> dict[str, dict]
 def _needs_review_by_person_cached(version: tuple) -> dict[str, list[dict]]:
     """Личность → пары из needs_review.csv: {"pair": (a, b), "reason", "decision"}."""
     store = data.load_all()
+    if store.needs_review.empty:  # файла нет — дублей не показываем (прежнее поведение)
+        return {}
     _, find = store.resolver
     by_person: dict[str, list[dict]] = defaultdict(list)
     frame = store.needs_review

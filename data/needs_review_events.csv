@@ -1,0 +1,23 @@
+event_a_id,name_a,years_a,location_a,event_b_id,name_b,years_b,location_b,reason,ratio,recommendation,decision
+300439991,Arousa Westie Fest 2025,2025,"Sanxenxo, Galicia",638250,Paris Westie Fest 2017,2017–2020,"Paris, France",fuzzy_cross_country,0.857,different,different
+1489730,Go West Swingfest,"2018–2019, 2024–2026","Fremantle, Western Australia",4290650,Go West Swingfest 2020 & Go West Bachatafest 2020,2020,"Fremantle, Western Australia",fuzzy_same_country,0.630,same,same
+1489730,Go West Swingfest,"2018–2019, 2024–2026","Fremantle, Western Australia",1601070,WesterOz Swing,"2018–2020, 2023, 2025","Perth, Australia",fuzzy_same_country,0.645,different,different
+8196920,HONEY FEST 2024,2024–2026,"Уфа, Россия",7495090,Honey Fest (Pre-WSDC),2023,Уфа,fuzzy_same_country,0.690,same,same
+8196920,HONEY FEST 2024,2024–2026,"Уфа, Россия",1373350,Kazan EL Fest 2018,"2018, 2023","Kazan, Russia",fuzzy_same_country,0.609,different,different
+1373350,Kazan EL Fest 2018,"2018, 2023","Kazan, Russia",300698151,Sea Dance Fest 2025,2025–2026,Московская область,fuzzy_same_country,0.667,different,different
+192000,Korea Westival,"2016, 2018–2020, 2023–2025","Seoul, South Korea",301273270,KOREA WESTIVAL 2026_10th Anniversary,2026,"Jeju Island, South Korea at Jeju Buyeong Hotel & Resort",fuzzy_same_country,0.622,same,same
+8086042,Korean Open WCS Championships 2024,2024–2025,"Incheon, South Korea",816230,Russian Open WCS Championship 2017,"2017–2019, 2021","Moscow, Russia",fuzzy_cross_country,0.862,different,different
+1072110,Moscow Westie Fest 2017,2017–2022,"Москва, Россия",7801530,Moscow Westie Fest: Gala edition 2023,"2023, 2025–2026","Москва, Россия",fuzzy_same_country,0.735,same,same
+1072110,Moscow Westie Fest 2017,2017–2022,"Москва, Россия",770,Westie Fest 2013,2013–2016,Москва,fuzzy_same_country,0.759,same,same
+2249070,New Year's Summer Swing Camp 2018/19,2018,"Great Lake Taupo, New Zealand",6184330,Summer Swing Camp 2020,2020,"Parua Bay, Whangarei, New Zealand",fuzzy_same_country,0.756,?,
+338710,New Zealand Open Swing Dance Championships,2015,"Auckland, New Zealand",701810,The NZ Open Swing Dance Championships 2016,2016–2019,"Auckland, NZ",fuzzy_same_country,0.835,same,same
+2537581,Odyssey West Coast Swing 2018,"2018–2020, 2023–2024","Gold Coast, Queensland",703090,"Odyssey West Coast Swing Gold Coast, Australia",2017,"Gold Coast, Queensland",fuzzy_same_country,0.696,same,same
+2537581,Odyssey West Coast Swing 2018,"2018–2020, 2023–2024","Gold Coast, Queensland",5786601,Simply Adelaide West Coast Swing 2019,2019–2026,"Adelaide, Australia",fuzzy_same_country,0.679,different,different
+630090,Riga Summer Swing,"2016–2019, 2024","Riga, Latvia",5800760,Riga Summer Swing 2020 - Cancelled!,2020,"Riga, Latvia",fuzzy_same_country,0.773,same,same
+778250,Shooba Dooba Swing 2017,2017–2025,"Москва, Россия",6023470,Shooba Dooba Swing без пяти минут 2020,2019,"Москва, Россия",fuzzy_same_country,0.706,same,same
+778250,Shooba Dooba Swing 2017,2017–2025,"Москва, Россия",301638680,Шуба Дуба Свинг,2026,"Москва, Россия",fuzzy_same_country+translit,0.765,same,same
+638251,Swing Escape 2017,2017–2020,Shoal Bay,427619,Swingsation 2016,"2016–2019, 2021, 2023–2026","Gold Coast, Australia",fuzzy_same_country,0.609,different,different
+427619,Swingsation 2016,"2016–2019, 2021, 2023–2026","Gold Coast, Australia",471220,Swingtimate 2016,"2016–2020, 2022","Gold Coast, Australia",fuzzy_same_country,0.636,different,different
+2313560,TLV SwingFest,2018,Tel Aviv,3904000,TLV SwingFest 2019 (WSDC),2019–2020,Tel Aviv,fuzzy_same_country,0.839,same,same
+6309220,The NZ Open 2020,"2020, 2022–2023","Auckland, NZ",701810,The NZ Open Swing Dance Championships 2016,2016–2019,"Auckland, NZ",manual_hint,0.458,same,same
+6309220,The NZ Open 2020,"2020, 2022–2023","Auckland, NZ",8357940,The NZ WCS Open 2024,2024–2026,"Auckland, NZ",fuzzy_same_country,0.846,same,same

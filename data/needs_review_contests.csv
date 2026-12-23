@@ -1,0 +1,47 @@
+key_a,contest_a,raw_a,events_a,key_b,contest_b,raw_b,events_b,reason,ratio,recommendation,decision
+35 jnj sophisticated,Sophisticated Jack & Jill 35,Sophisticated J&J 35+,3,jnj sophisticated,Sophisticated Jack & Jill,Sophisticated JnJ,69,fuzzy,0.955,different,different
+50 jnj masters,Masters Jack & Jill 50,Masters J&J 50+,2,jnj masters,Masters Jack & Jill,Master's Jack & Jill,36,fuzzy,0.938,different,different
+50 jnj masters,Masters Jack & Jill 50,Masters J&J 50+,2,jnj masters open,Masters Open Jack & Jill,Masters Open Jack & Jill,1,fuzzy,0.833,different,different
+a all australian j,All Australian J A,All Australian J & A!,1,all annie australian jack,All Australian Jack Annie,All Australian Jack and Annie,1,manual_hint,0.811,different,different
+a all australian j,All Australian J A,All Australian J & A!,1,all australian jnj,All Australian Jack & Jill,All Australian Jack & Jill,1,fuzzy,0.833,different,different
+a jnj switch,Switch Jack & Jill A,Switch J&J 'A',1,b jnj switch,Switch Jack & Jill B,Switch J&J 'B',1,fuzzy,0.933,same,same
+a jnj switch,Switch Jack & Jill A,Switch J&J 'A',1,it jnj switch up,Switch It Up Jack & Jill,Switch-It-Up Jack & Jill,1,fuzzy,0.848,same,same
+a jnj switch,Switch Jack & Jill A,Switch J&J 'A',1,jnj roles switch,Switch Roles Jack & Jill,Switch Roles Jack'n'Jill,10,fuzzy,0.824,same,same
+a jnj switch,Switch Jack & Jill A,Switch J&J 'A',1,jnj switch,Switch Jack & Jill,Switch Jack-N-Jill,2,fuzzy,0.966,same,same
+advanced all jnj,Advanced All Jack & Jill,Advanced/All-JNJ,1,advanced allstar jnj,Advanced All Star Jack & Jill,WSDC Advanced/All-Star Jack-N-Jill,39,fuzzy,0.905,same,same
+advanced all jnj,Advanced All Jack & Jill,Advanced/All-JNJ,1,advanced allstar jnj wcs,Advanced All Star WCS Jack & Jill,WSDC Advanced/All-Star WCS Jack-N-Jill,2,fuzzy,0.844,same,same
+advanced all jnj,Advanced All Jack & Jill,Advanced/All-JNJ,1,advanced jnj,Advanced Jack & Jill,Advanced Jack & Jill,172,fuzzy,0.914,same,same
+advanced allstar jnj,Advanced All Star Jack & Jill,WSDC Advanced/All-Star Jack-N-Jill,39,advanced allstar jnj wcs,Advanced All Star WCS Jack & Jill,WSDC Advanced/All-Star WCS Jack-N-Jill,2,fuzzy,0.939,different,different
+advanced allstar jnj,Advanced All Star Jack & Jill,WSDC Advanced/All-Star Jack-N-Jill,39,advanced jnj,Advanced Jack & Jill,Advanced Jack & Jill,172,fuzzy,0.821,different,different
+advanced intermediate jnj,Intermediate Advanced Jack & Jill,Intermediate/Advanced Jack and Jill,3,advanced intermediate jnj open,Open Jack & Jill Intermediate Advanced,Open JnJ (Intermediate + Advanced) ,1,manual_hint,0.667,same,same
+advanced intermediate jnj,Intermediate Advanced Jack & Jill,Intermediate/Advanced Jack and Jill,3,intermediate jnj,Intermediate Jack & Jill,Intermediate Jack & Jill,223,fuzzy,0.833,different,different
+advanced intermediate jnj,Intermediate Advanced Jack & Jill,Intermediate/Advanced Jack and Jill,3,intermediate jnj wcs,Intermediate WCS Jack & Jill,WSDC Intermediate WCS Jack-N-Jill,2,fuzzy,0.824,different,different
+all american jnj,All American Jack & Jill,All American Jack & Jill,3,all australian jnj,All Australian Jack & Jill,All Australian Jack & Jill,1,fuzzy,0.800,different,different
+all annie australian jack,All Australian Jack Annie,All Australian Jack and Annie,1,all australian jnj,All Australian Jack & Jill,All Australian Jack & Jill,1,fuzzy,0.837,different,different
+all da gatchi jnj level,Da Gatchi Jack & Jill All Level,Da Gatchi J&J (All-Levels),1,all dagachi jnj level,Dagachi Jack & Jill All Level,DaGaChi J&J (all levels),4,fuzzy,0.979,same,same
+all international,All International,All International,1,all international jnj,All International Jack & Jill,All-International Jack-N-Jill,5,fuzzy,0.800,same,same
+allstar champion jnj,All Star Champion Jack & Jill,All-Star/Champions Jack & Jill,13,champion jnj,Champion Jack & Jill,Champions Jack & Jill,10,fuzzy,0.821,different,different
+allstar jnj,All Star Jack & Jill,All-Star Jack & Jill,121,jnj masters,Masters Jack & Jill,Master's Jack & Jill,36,fuzzy,0.800,different,different
+am intermediate jnj novice pro,Pro Am Jack & Jill Intermediate Novice,ProAm Jack & Jill - Intermediate + Novice,2,am intermediate jnj pro,Pro Am Jack & Jill Intermediate,ProAm Jack-N-Jill Intermediate,1,fuzzy,0.893,different,different
+am jnj novice pro,Pro Am Jack & Jill Novice,Pro-Am Jack & Jill - Novice + Newcomer,4,am jnj pro,Pro Am Jack & Jill,ProAm Jack-N-Jill,13,fuzzy,0.812,different,different
+am jnj novice pro,Pro Am Jack & Jill Novice,Pro-Am Jack & Jill - Novice + Newcomer,4,jnj novice,Jack & Jill Novice,Jack'n'Jill Novice,228,fuzzy,0.848,different,different
+b jnj switch,Switch Jack & Jill B,Switch J&J 'B',1,it jnj switch up,Switch It Up Jack & Jill,Switch-It-Up Jack & Jill,1,fuzzy,0.848,same,same
+b jnj switch,Switch Jack & Jill B,Switch J&J 'B',1,jnj roles switch,Switch Roles Jack & Jill,Switch Roles Jack'n'Jill,10,fuzzy,0.824,same,same
+b jnj switch,Switch Jack & Jill B,Switch J&J 'B',1,jnj switch,Switch Jack & Jill,Switch Jack-N-Jill,2,fuzzy,0.966,same,same
+bzdc intermediate jnj zouk,Bzdc Intermediate Zouk Jack & Jill,BZDC Intermediate Zouk Jack-N-Jill,1,intermediate jnj,Intermediate Jack & Jill,Intermediate Jack & Jill,223,fuzzy,0.833,same,same
+bzdc intermediate jnj zouk,Bzdc Intermediate Zouk Jack & Jill,BZDC Intermediate Zouk Jack-N-Jill,1,intermediate jnj zouk,Intermediate Zouk Jack & Jill,Intermediate Zouk Jack-N-Jill,1,fuzzy,0.923,same,same
+bzdc jnj novice zouk,Bzdc Novice Zouk Jack & Jill,BZDC Novice Zouk Jack-N-Jill,1,jnj novice zouk,Novice Zouk Jack & Jill,Novice Zouk Jack-N-Jill,2,fuzzy,0.900,same,same
+dress jackpot jill up,Dress Up JackPot Jill,Dress up JackPot'n'Jill,2,dress jackpot up,Dress Up JackPot,Dress up JackPot,5,manual_hint,0.875,same,same
+intermediate jnj,Intermediate Jack & Jill,Intermediate Jack & Jill,223,intermediate jnj wcs,Intermediate WCS Jack & Jill,WSDC Intermediate WCS Jack-N-Jill,2,fuzzy,0.930,different,different
+intermediate jnj,Intermediate Jack & Jill,Intermediate Jack & Jill,223,intermediate jnj zouk,Intermediate Zouk Jack & Jill,Intermediate Zouk Jack-N-Jill,1,fuzzy,0.909,different,different
+intermediate jnj wcs,Intermediate WCS Jack & Jill,WSDC Intermediate WCS Jack-N-Jill,2,intermediate jnj zouk,Intermediate Zouk Jack & Jill,Intermediate Zouk Jack-N-Jill,1,fuzzy,0.851,different,different
+it jnj switch up,Switch It Up Jack & Jill,Switch-It-Up Jack & Jill,1,jnj switch,Switch Jack & Jill,Switch Jack-N-Jill,2,fuzzy,0.875,same,same
+jackpot,JackPot,JackPot,4,jackpot jill,JackPot Jill,JackPot & Jill,7,manual_hint,0.778,same,same
+jnj masters,Masters Jack & Jill,Master's Jack & Jill,36,jnj masters novice,Masters Novice Jack & Jill,Masters Novice Jack & Jill,1,fuzzy,0.833,different,different
+jnj masters,Masters Jack & Jill,Master's Jack & Jill,36,jnj masters open,Masters Open Jack & Jill,Masters Open Jack & Jill,1,fuzzy,0.882,different,different
+jnj masters novice,Masters Novice Jack & Jill,Masters Novice Jack & Jill,1,jnj masters open,Masters Open Jack & Jill,Masters Open Jack & Jill,1,fuzzy,0.800,different,different
+jnj nc novice pre,Pre Novice Jack & Jill Nc,Pre-Novice J&J (WSDC NC),1,jnj non novice,Novice Jack & Jill Non,Newcomer Jack-N-Jill (Non-WSDC),1,fuzzy,0.833,different,different
+jnj non novice,Novice Jack & Jill Non,Newcomer Jack-N-Jill (Non-WSDC),1,jnj novice wcs,Novice WCS Jack & Jill,Novice WCS Jack-N-Jill,3,fuzzy,0.824,different,different
+jnj non novice,Novice Jack & Jill Non,Newcomer Jack-N-Jill (Non-WSDC),1,jnj novice zouk,Novice Zouk Jack & Jill,Novice Zouk Jack-N-Jill,2,fuzzy,0.800,different,different
+jnj novice wcs,Novice WCS Jack & Jill,Novice WCS Jack-N-Jill,3,jnj novice zouk,Novice Zouk Jack & Jill,Novice Zouk Jack-N-Jill,2,fuzzy,0.800,different,different
+jnj roles switch,Switch Roles Jack & Jill,Switch Roles Jack'n'Jill,10,jnj switch,Switch Jack & Jill,Switch Jack-N-Jill,2,fuzzy,0.848,different,different
