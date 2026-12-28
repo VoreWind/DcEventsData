@@ -90,9 +90,9 @@ def render_sidebar(store: data.DataStore):
         format_func=lambda s: SCREEN_LABELS[s], key="screen",
     )
 
-    st.sidebar.header("Фильтры")
-    only_russia = st.sidebar.checkbox("Только Россия", value=True, key="only_russia")
-    events = filters.filter_events(filters.load_events(store), only_russia)
+    # Выборка всегда только страны constants.EVENT_COUNTRY (фильтр на уровне
+    # данных, viz/data.py) — отдельный чекбокс «Только Россия» больше не нужен.
+    events = filters.load_events(store)
     year = filters.year_selector(events)
 
     st.sidebar.header("Поиск участника")

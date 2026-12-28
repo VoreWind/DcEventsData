@@ -200,6 +200,10 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
     event_groups_path = path_of("processed/event_groups.csv")
     name_map_path = path_of("processed/name_map.csv")
     events = _cached_table(events_path, by_path.get(events_path, 0.0), _events_cached)
+    # Выборка только страны EVENT_COUNTRY (решение пользователя 2026-12-28):
+    # события и данные участников ограничиваются российскими мероприятиями.
+    events = events[events["country"] == constants.EVENT_COUNTRY]
+    selection_ids = set(events["event_id"])
     event_groups = _cached_table(event_groups_path, by_path.get(event_groups_path, 0.0),
                                  _text_table_cached)
     name_map = _cached_table(name_map_path, by_path.get(name_map_path, 0.0), _text_table_cached)
@@ -212,7 +216,10 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
     city_map_df = _cached_table(city_map_path, by_path.get(city_map_path, 0.0),
                                 _text_table_cached)
 
-    participant_keys = tuple(k for k in keys if "/participants_" in k[0])
+    participant_keys = tuple(
+        k for k in keys
+        if "/participants_" in k[0]
+        and k[0].rsplit("participants_", 1)[1].removesuffix(".csv") in selection_ids)
     participants = _participants_all_cached(participant_keys)
     if participants.empty:
         by_event: dict[str, pd.DataFrame] = {}

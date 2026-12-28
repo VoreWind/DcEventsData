@@ -58,24 +58,33 @@ def build_person_resolver():
     return find, same_pairs
 
 
-def load_event_years() -> dict[str, str]:
+def load_events_rows() -> list[dict]:
+    """Строки events.csv только страны EVENT_COUNTRY (решение 2026-12-28)."""
     events_path = constants.PROCESSED_DIR / "events.csv"
     if not events_path.exists():
         print("ОШИБКА: нет data/processed/events.csv — сначала выполните python -m src.fetch_events",
               file=sys.stderr)
         sys.exit(1)
     with open(events_path, encoding="utf-8", newline="") as fh:
-        return {r["event_id"]: r["year"] for r in csv.DictReader(fh)}
+        return [r for r in csv.DictReader(fh)
+                if r.get("country") == constants.EVENT_COUNTRY]
+
+
+def load_event_years() -> dict[str, str]:
+    return {r["event_id"]: r["year"] for r in load_events_rows()}
 
 
 def load_event_names() -> dict[str, str]:
-    events_path = constants.PROCESSED_DIR / "events.csv"
-    with open(events_path, encoding="utf-8", newline="") as fh:
-        return {r["event_id"]: r["name"] for r in csv.DictReader(fh)}
+    return {r["event_id"]: r["name"] for r in load_events_rows()}
 
 
 def collect_events_by_person(find) -> tuple[dict, set, int]:
-    """Имя личности → множества её мероприятий; плюс статистика масок."""
+    """Имя личности → множества её мероприятий; плюс статистика масок.
+
+    События ограничены выборкой EVENT_COUNTRY: participants-файлы и строки
+    остальных стран в отчёт не попадают (даже если файл на диске ещё есть).
+    """
+    allowed = set(load_event_years())
     name_map_path = constants.PROCESSED_DIR / "name_map.csv"
     if not name_map_path.exists():
         print("ОШИБКА: нет name_map.csv — сначала выполните python -m src.dedupe",
@@ -95,6 +104,8 @@ def collect_events_by_person(find) -> tuple[dict, set, int]:
         sys.exit(1)
     for path in paths:
         event_id = path.rsplit("participants_", 1)[1].removesuffix(".csv")
+        if event_id not in allowed:
+            continue
         with open(path, encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh):
                 for field in ("competitor_name", "partner_name"):
@@ -127,7 +138,7 @@ def main() -> int:
         events_per_year[year] += 1
 
     persons_per_year: dict[str, set] = defaultdict(set)
-    # Все 287 мероприятий обязательны в отчёте; у событий без конкурсов — 0.
+    # Все мероприятия выборки обязательны в отчёте; у событий без конкурсов — 0.
     persons_per_event: dict[str, set] = {event_id: set() for event_id in years_of}
     for person, event_ids in events_by_person.items():
         for event_id in event_ids:
@@ -153,7 +164,8 @@ def main() -> int:
 
     total_events = sum(events_per_year.values())
     print("=== Сводка (итерация 6) ===")
-    print(f"Мероприятий WSDC: {total_events} ({min(events_per_year)}–{max(events_per_year)})")
+    print(f"Мероприятий WSDC ({constants.EVENT_COUNTRY}): {total_events} "
+          f"({min(events_per_year)}–{max(events_per_year)})")
     print(f"Уникальных личностей: {len(all_persons)} "
           f"(слияний decision=same применено: {same_pairs})")
     print(f"Скрытых имён «***» не учитывалось: {masked_count} "

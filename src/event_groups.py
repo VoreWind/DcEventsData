@@ -84,7 +84,11 @@ def load_events() -> list[dict]:
               "и python -m src.enrich_events --write", file=sys.stderr)
         sys.exit(1)
     with open(EVENTS_CSV, encoding="utf-8", newline="") as fh:
-        rows = list(csv.DictReader(fh))
+        # Выборка только страны EVENT_COUNTRY (решение пользователя
+        # 2026-12-28): серии собираются по российским мероприятиям; решения
+        # в review-файле про события других стран просто не применяются.
+        rows = [r for r in csv.DictReader(fh)
+                if r.get("country") == constants.EVENT_COUNTRY]
     events = []
     for r in rows:
         events.append({
@@ -263,7 +267,8 @@ def apply_approved_decisions(info, uf, methods, rows: list[dict], warnings: list
         kb = id_to_key.get(row["event_b_id"])
         if ka is None or kb is None:
             warnings.append(f"review-пара {row['event_a_id']}↔{row['event_b_id']}: "
-                            "события не найдены в events.csv — решение пропущено")
+                            "событий нет в выборке (другая страна или их нет в "
+                            "events.csv) — решение пропущено")
             continue
         ra, rb = uf.find(ka), uf.find(kb)
         if ra != rb:

@@ -1,4 +1,7 @@
-"""Загрузка данных и общие фильтры (VIZ_SPEC.md): «только Россия», селектор года.
+"""Загрузка данных и общие фильтры (VIZ_SPEC.md): селектор года.
+
+Выборка всегда только страны constants.EVENT_COUNTRY — фильтр живёт в слое
+данных (viz/data.py), на уровне экранов его нет.
 
 Приложение только ЧИТАЕТ данные: все CSV загружаются один раз в viz.data
 через @st.cache_data (ключ — путь + mtime) в pandas-DataFrame на старте;
@@ -21,7 +24,6 @@ from src.dedupe import canonicalize
 from viz import data
 
 EVENTS_CSV = constants.PROCESSED_DIR / "events.csv"
-RUSSIA = "RU"
 _TEXT_COLUMNS = ("start_date", "end_date", "location", "country")
 
 
@@ -85,17 +87,10 @@ def event_dict(row) -> dict:
     }
 
 
-def filter_events(df: pd.DataFrame, only_russia: bool) -> pd.DataFrame:
-    """Фильтр «только Россия» по стране мероприятия (ISO alpha-2 из enrich_events)."""
-    if not only_russia:
-        return df
-    return df[df["country"] == RUSSIA]
-
-
 def year_selector(df: pd.DataFrame) -> int | None:
-    """Selectbox года по отфильтрованным данным; default — последний год.
+    """Selectbox года по данным выборки; default — последний год.
 
-    Если старый выбор пропал из списка (переключён фильтр России), состояние
+    Если старый выбор пропал из списка (данные изменились), состояние
     сбрасывается до создания виджета — иначе selectbox упал бы на устаревшем значении.
     """
     years = [int(y) for y in sorted(df["year"].unique())]

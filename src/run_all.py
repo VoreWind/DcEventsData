@@ -1,4 +1,4 @@
-"""Массовый сбор участников всех WSDC-мероприятий с resume.
+"""Массовый сбор участников WSDC-мероприятий страны EVENT_COUNTRY с resume.
 
 Запуск самостоятельно:
     python -m src.run_all [--limit N] [--force]
@@ -41,7 +41,11 @@ def main() -> int:
         log(f"ОШИБКА: нет {events_path} — сначала выполните python -m src.fetch_events")
         return 1
     with open(events_path, encoding="utf-8", newline="") as fh:
-        events = list(csv.DictReader(fh))
+        # Выборка только страны EVENT_COUNTRY (решение 2026-12-28): иностранные
+        # события не скачиваем, иначе повторный запуск вернул бы удалённые
+        # из processed foreign participants-CSV.
+        events = [r for r in csv.DictReader(fh)
+                  if r.get("country") == constants.EVENT_COUNTRY]
     if args.limit is not None:
         events = events[:args.limit]
 
