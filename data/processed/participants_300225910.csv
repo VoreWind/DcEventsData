@@ -21,11 +21,11 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 300225910,300234648,ProAm L,Pro Am L,PROAM_JNJ,300600870,Prelims,False,LEADER,******* *******,*******,**,,,,19,4
 300225910,300234648,ProAm L,Pro Am L,PROAM_JNJ,300600870,Prelims,False,LEADER,Данис Гумеров,Уфа,RU,,,,19,4
 300225910,300234648,ProAm L,Pro Am L,PROAM_JNJ,300600870,Prelims,False,LEADER,Александр Николаев,Казань,RU,,,,19,4
-300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,1,
+300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Ярослав Подколзин,*******,**,Liana Aminova,*******,**,1,
 300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Анастасия Шведчикова,Миасс,RU,Дарья Фëдорова,Уфа,RU,2,
 300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Олег Воронцов,"Ufa, Republic of Bashkortostan",RU,Валерия Леуш,Moscow,RU,3,
-300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Mikhail Kuznetsov,Москва,RU,******* *******,*******,**,4,
-300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,5,
+300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Mikhail Kuznetsov,Москва,RU,Айгуль Сабитова,*******,**,4,
+300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600904,Finals,True,LEADER,Алёна Косточкина,*******,**,Надежда Горовая,*******,**,5,
 300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600905,Prelims,False,LEADER,Ася Богдарина,Набережные Челны,RU,,,,6,
 300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600905,Prelims,False,LEADER,Азат Фазлыев,"Kazan, Republic of Tatarstan",RU,,,,7,
 300225910,300234643,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,300600905,Prelims,False,FOLLOWER,Лариса Гатауллина,Уфа,RU,,,,6,
@@ -122,7 +122,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Dmitriy Panov,Санкт-Петербург,RU,Екатерина Домбровская,"Saratov, Saratov Oblast",RU,4,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,5,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Svetlana Egorshina,Москва,RU,6,
-300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Илья Дуплин,Moscow,RU,******* *******,*******,**,7,
+300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Илья Дуплин,Moscow,RU,Анна Спиридонова,*******,**,7,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Азат Халимов,Уфа,RU,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,8,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Анна Жукова,Санкт-Петербург,RU,9,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600864,Finals,True,LEADER,Сергей Тарнопольский,Тула,RU,Полина Герасименко,Санкт-Петербург,RU,10,
@@ -163,7 +163,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600876,Prelims,False,FOLLOWER,Evgeniya Akhmadeeva,Moscow,RU,,,,28,
 300225910,300234644,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,300600876,Prelims,False,FOLLOWER,Анна Лиокумович,Москва,RU,,,,29,
 300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,Ilyas Galiev,Москва,RU,Anastasiya Ivanova,Санкт-Петербург,RU,1,
-300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,******* *******,*******,**,******* *******,*******,**,2,
+300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,Александр Пчелкин,*******,**,Елена Котельникова,*******,**,2,
 300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,Vasiliy Skurydin,Москва,RU,Янна Жданкина,Санкт-Петербург,RU,3,
 300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Anastasiya Yuzhakova,Москва,RU,4,
 300225910,300234645,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,300600907,Finals,True,LEADER,Илья Мелихов,Заря,RU,Анастасия Телегина,Москва,RU,5,

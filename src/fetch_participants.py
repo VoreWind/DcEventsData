@@ -13,6 +13,12 @@ results:renderData нет — весь ответ приходит одним JS
 скрытые «******* *******»). contest_canonical — каноническое название
 конкурса (итерация 9, src/contest_normalize.py): JnJ/Jack'n'Jill/J&J →
 «Jack & Jill ...»; словарь — data/processed/contest_map.csv.
+
+Примечание (итерация 15b): скрытые имена в финалах восстанавливаются из PDF
+раундов модулем src/mask_recovery.py (правка participants-CSV + name_map).
+Повторный запуск этого модуля/ run_all ПЕРЕЗАПИШЕТ participants-CSV из raw
+и сотрёт восстановления — затем повторный python -m src.mask_recovery --write
+(аналогично примечанию fetch_events про enrich_events).
 """
 from __future__ import annotations
 

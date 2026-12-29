@@ -83,6 +83,45 @@ def get_json(url: str, referer: str | None = None) -> dict | list:
     return _request("GET", url, referer=referer)
 
 
+def get_binary(url: str, referer: str | None = None) -> bytes:
+    """GET-запрос с той же задержкой/ретраями, что и JSON; возвращает байты.
+
+    Для файлов (PDF раундов): не-200 и сетевые ошибки обрабатываются так же,
+    как в _request (403/429 — прерывание, 5xx — повтор).
+    """
+    headers = dict(constants.HEADERS)
+    if referer:
+        headers["Referer"] = referer
+
+    last_error: str | None = None
+    for attempt in range(1, constants.MAX_RETRIES + 1):
+        _wait_slot()
+        try:
+            response = requests.get(url, headers=headers,
+                                    timeout=constants.REQUEST_TIMEOUT)
+        except requests.RequestException as exc:
+            last_error = f"сетевая ошибка: {exc}"
+        else:
+            if response.status_code in (403, 429):
+                raise ApiError(
+                    f"HTTP {response.status_code} для {url} — прерываю запуск "
+                    f"(возможно, устарели cookie/заголовки; см. API_NOTES.md)"
+                )
+            if response.status_code >= 500:
+                last_error = f"HTTP {response.status_code}"
+            elif response.status_code == 200:
+                return response.content
+            else:
+                last_error = f"HTTP {response.status_code}"
+        if attempt < constants.MAX_RETRIES:
+            delay = constants.BACKOFF_BASE * (2 ** (attempt - 1))
+            print(f"[api_client] попытка {attempt} не удалась ({last_error}), "
+                  f"повтор через {delay:.1f} с", file=sys.stderr)
+            time.sleep(delay)
+
+    raise ApiError(f"не удалось получить {url} за {constants.MAX_RETRIES} попыток: {last_error}")
+
+
 def post_form_json(url: str, form_data: dict, referer: str | None = None) -> dict | list:
     """POST с form-urlencoded телом, возвращающий JSON."""
     return _request("POST", url, referer=referer, form_data=form_data)
@@ -102,6 +141,24 @@ def save_raw(endpoint: str, raw_id: str | int, data: object, force: bool = False
     tmp_path = path.with_suffix(".json.tmp")
     with open(tmp_path, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=2)
+    tmp_path.replace(path)
+    return path
+
+
+def save_raw_bytes(endpoint: str, raw_id: str | int, data: bytes, suffix: str = ".pdf",
+                   force: bool = False) -> Path:
+    """Сохраняет бинарный сырой файл в data/raw/<endpoint>/<id><suffix>.
+
+    Аналог save_raw для байтов (PDF раундов); атомарная запись .tmp → replace.
+    Повторная запись только при force=True (AGENTS.md, правило 2).
+    """
+    path = constants.RAW_DIR / endpoint / f"{raw_id}{suffix}"
+    if path.exists() and not force:
+        return path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = path.with_suffix(suffix + ".tmp")
+    with open(tmp_path, "wb") as fh:
+        fh.write(data)
     tmp_path.replace(path)
     return path
 

@@ -1,6 +1,6 @@
 event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
 8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,Дарья Добровольская,Москва,RU,Анастасия Кокшарова,Уфа,RU,1,
-8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,Сергей Епифанцев,Уфа,RU,******* *******,*******,**,2,
+8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,Сергей Епифанцев,Уфа,RU,Yelena Stupina,*******,**,2,
 8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,Алена Иванова,Москва,RU,Наталья Ветчинова,Уфа,RU,3,
 8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,АЛИСА ПЕТРУШИНА,Самара,RU,Надежда Мерзлякова,Самара,RU,4,
 8421430,8420385,JnJ newcomer,Jack & Jill Novice,RANDOM_PARTNER,8729851,JnJ Newcomer. FINAL,True,LEADER,Дмитрий Гончаров,Тула,RU,Анастасия Несмелова,Химки,RU,5,
@@ -67,19 +67,19 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 8421430,8420679,JnJ sophisticated ,Sophisticated Jack & Jill,RANDOM_PARTNER,8743603,JnJ sophisticated. PRELIMS,False,FOLLOWER,Надежда Ехилевская,Москва,RU,,,,19,16
 8421430,8420679,JnJ sophisticated ,Sophisticated Jack & Jill,RANDOM_PARTNER,8743603,JnJ sophisticated. PRELIMS,False,FOLLOWER,Liliya Latyipova,Казань,RU,,,,19,16
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Михаил Шуфер,Moscow,RU,Наиля Голева,"Naberezhnye Chelny, Republic of Tatarstan",RU,1,
-8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Александр Парфененко,-,RU,******* *******,*******,**,2,
+8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Александр Парфененко,-,RU,Irina Dorogan,*******,**,2,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,Анастасия Андреева,Москва,RU,3,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Сергей Заболотный,Уфа,RU,Дарья Добровольская,Москва,RU,4,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Евгений Талаев,Moscow,RU,Валерия Макарова,Москва,RU,5,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Алексей Рудович,Минск,BY,Алёна Никольская,"Samara, Samara Oblast",RU,6,
-8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,******* *******,*******,**,Anastasiya Lishtovnaya,Санкт-Петербург,RU,7,
+8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Denis Gorbanyov,*******,**,Anastasiya Lishtovnaya,Санкт-Петербург,RU,7,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Александр Упоров,Екатеринбург,RU,Liliya Latyipova,Казань,RU,8,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Игорь Городничев,Москва,RU,Алена Иванова,Москва,RU,9,
-8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,******* *******,*******,**,******* *******,*******,**,10,
+8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Vasily Zaytsev,*******,**,Daria Morozova,*******,**,10,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Руслан Мукмензянов,Самара,RU,Анастасия Шведчикова,Миасс,RU,11,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Евгений Гальцев,Егорьевск,RU,Julia Kapustina,Saint Petersburg,RU,12,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Юрий Оводов,Москва,RU,Evgeniya Kilkis,"Moscow, Moscow",RU,13,
-8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,******* *******,*******,**,Полина Герасименко,Санкт-Петербург,RU,14,
+8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8729852,JnJ Novice. FINAL,True,LEADER,Aleksandr Patutinskiy,*******,**,Полина Герасименко,Санкт-Петербург,RU,14,
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8745212,JnJ novice. 1/2 FINALS,False,LEADER,Максим Родионов,Казань,RU,,,,15,3
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8745212,JnJ novice. 1/2 FINALS,False,LEADER,Антон Герасимов,Москва,RU,,,,15,3
 8421430,8420742,JnJ novice,Jack & Jill Novice,RANDOM_PARTNER,8745212,JnJ novice. 1/2 FINALS,False,LEADER,Валерий Пирогов,Самара,RU,,,,15,3
@@ -152,7 +152,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Александр Моздор,Москва,RU,Елизавета Иванова,Егорьевск,RU,7,
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Айдар Тукаев,Казань,RU,Юлия Прокопьева,Москва,RU,8,
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Илья Устинов,Yerevan,AM,Лариса Братковская,"Yekaterinburg, Sverdlovsk Oblast",RU,9,
-8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Борис Сизов,Москва,RU,******* *******,*******,**,10,
+8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Борис Сизов,Москва,RU,Anna Spiridonova,*******,**,10,
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745210,JnJ Intermediate. FINAL,True,LEADER,Игорь Ежов,Самара,RU,Марина Шенаева,Moscow,RU,11,
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745213,JnJ intermediate. 1/2 FINALS,False,LEADER,Максим Заидов,Самара,RU,,,,12,2
 8421430,8420678,JnJ intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,8745213,JnJ intermediate. 1/2 FINALS,False,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,,,,12,2
@@ -193,7 +193,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Maria Arkhandopulo,Moscow,RU,2,
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Илья Мелихов,Заря,RU,Svetlana Moskaleva,Saint Petersburg,RU,3,
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Максим Феоктистов,Москва,RU,Anastasiya Ivanova,Санкт-Петербург,RU,4,
-8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,******* *******,*******,**,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,5,
+8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Pavel Levchenko,*******,**,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,5,
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Ариэл Чёрный,Москва,RU,Elena Logashina,Saint Petersburg,RU,6,
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8729853,JnJ Advanced. FINAL,True,LEADER,Pavel Lipatov,Москва,RU,Anastasiya Yuzhakova,Москва,RU,7,
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8745410,JnJ advanced. PRELIMS,False,LEADER,Almaz XXL,"Kazan, Republic of Tatarstan",RU,,,,8,
@@ -207,7 +207,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 8421430,8420743,JnJ advanced,Advanced Jack & Jill,RANDOM_PARTNER,8745410,JnJ advanced. PRELIMS,False,FOLLOWER,Ксения Оськина,Тольятти,RU,,,,12,2
 8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Aleksey Vorotnikov,Заря,RU,Marina Motronenko,Moscow,RU,1,
 8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Yevgeniya Karachentsova,Санкт-Петербург,RU,2,
-8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,******* *******,*******,**,Marina Motronenko,Moscow,RU,3,
+8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Konstantin Baranov,*******,**,Marina Motronenko,Moscow,RU,3,
 8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Artem Shapovalov,Москва,RU,Anastasia Lokshina,Jouxtens-Mézery,CH,4,
 8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Pavel Katunin,Москва,RU,Daria Komkina,Санкт-Петербург,RU,5,
 8421430,8420386,JnJ all stars,All Star Jack & Jill,RANDOM_PARTNER,8743602,JnJ All stars. FINAL,True,LEADER,Andrey Shenayev,Москва,RU,Gulʹnara Arkhipova,Moscow,RU,6,

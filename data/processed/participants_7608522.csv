@@ -16,11 +16,11 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7608522,7610633,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7926421,Prelims,False,FOLLOWER,Алёна Абраженина,Moscow,RU,,,,10,
 7608522,7610633,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7926421,Prelims,False,FOLLOWER,Мария Тюхова,Москва,RU,,,,11,2
 7608522,7610633,Jack'n'Jill Newcomer,Jack & Jill Novice,RANDOM_PARTNER,7926421,Prelims,False,FOLLOWER,Екатерина Якушева,Москва,RU,,,,11,2
-7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Евгений Скориков,Moscow,RU,******* *******,*******,**,1,
+7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Евгений Скориков,Moscow,RU,Юлия Прокопьева,*******,**,1,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Владимир Рохин,Екатеринбург,RU,Дениза Онищенко,Санкт-Петербург,RU,2,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Михаил Шуфер,Moscow,RU,Дарья Ганина,Санкт-Петербург,RU,3,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Григорий Кочнев,Москва,RU,Evgenia Zemskova,Saint Petersburg,RU,4,
-7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Сергей Меркулов,Москва,RU,******* *******,*******,**,5,
+7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Сергей Меркулов,Москва,RU,Анна Жукова,*******,**,5,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,Svetlana Boychenko,Москва,RU,6,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Evgeniya Kilkis,"Moscow, Moscow",RU,7,
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926412,Finals,True,LEADER,Александр Борисенко,Екатеринбург,RU,Natalia Fomina,Kazan,RU,8,
@@ -90,8 +90,8 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926402,Prelims,False,FOLLOWER,Екатерина Чиж,Санкт-Петербург,RU,,,,36,7
 7608522,7610558,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,7926402,Prelims,False,FOLLOWER,Вера Шишова,Москва,RU,,,,36,7
 7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Tim Ejov,Самара,RU,Анастасия Найденова,Москва,RU,1,
-7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,******* *******,*******,**,Evgeniya Akhmadeeva,Moscow,RU,2,
-7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Mikhalina Malinovskaya,Санкт-Петербург,RU,******* *******,*******,**,3,
+7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Сергей Бычков,*******,**,Evgeniya Akhmadeeva,Moscow,RU,2,
+7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Mikhalina Malinovskaya,Санкт-Петербург,RU,Инна Нечаева,*******,**,3,
 7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Ekaterina Goryanaya,Moscow,RU,Екатерина Домбровская,"Saratov, Saratov Oblast",RU,4,
 7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Nikita Kavokine,Paris,FR,Юлия Устинова,"Samara, Samara Oblast",RU,5,
 7608522,7610631,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,7926420,Finals,True,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,Natalya Bykova,Москва,RU,6,
@@ -131,8 +131,8 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Ekaterina Goryanaya,Moscow,RU,1,
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Dmitrii Fionov,Саратов/Москва,RU,Mikhalina Malinovskaya,Санкт-Петербург,RU,2,
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Maria Arkhandopulo,Moscow,RU,3,
-7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Илья Мелихов,Заря,RU,******* *******,*******,**,4,
-7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,******* *******,*******,**,Elena Logashina,Saint Petersburg,RU,5,
+7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Илья Мелихов,Заря,RU,Анастасия Телегина,*******,**,4,
+7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926410,Finals,True,LEADER,Дмитрий Афонасов,*******,**,Elena Logashina,Saint Petersburg,RU,5,
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926411,Prelims,False,LEADER,Михаил Ермаков,Рязань,RU,,,,6,
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926411,Prelims,False,LEADER,Илия Тигин,Москва,RU,,,,7,
 7608522,7610556,Jack'n'Jill Advanced,Advanced Jack & Jill,RANDOM_PARTNER,7926411,Prelims,False,LEADER,Pavel Kozlov,Moscow,RU,,,,8,2
@@ -155,7 +155,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Михаил Шуфер,Moscow,RU,Ekaterina Grigorieva,Санкт-Петербург,RU,2,
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Дениза Онищенко,Санкт-Петербург,RU,3,
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Александр Борисенко,Екатеринбург,RU,Lilia Anchutina,Екатеринбург,RU,4,
-7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,******* *******,*******,**,5,
+7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Evgeniy Kutekin,Санкт-Петербург,RU,Анна Жукова,*******,**,5,
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Илья Крамаренко,Санкт-Петербург,RU,Полина Герасименко,Санкт-Петербург,RU,6,
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Евгений Лиштовный,"Saint Petersburg, Saint Petersburg",RU,Anastasiya Lishtovnaya,Санкт-Петербург,RU,7,
 7608522,7610630,Blind Strictly (Nov+Int),Blind Strictly Nov Intermediate,OPEN_COUPLE,7926405,Finals,True,LEADER,Игорь Ежов,Самара,RU,Дарья Ганина,Санкт-Петербург,RU,8,
@@ -194,4 +194,4 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 7608522,7945551,Switch Roles JnJ,Switch Roles Jack & Jill,RANDOM_PARTNER,7938294,Final,True,LEADER,Tim Ejov,Самара,RU,Pavel Levchenko,Санкт-Петербург,RU,2,
 7608522,7945551,Switch Roles JnJ,Switch Roles Jack & Jill,RANDOM_PARTNER,7938294,Final,True,LEADER,Ekaterina Goryanaya,Moscow,RU,Татьяна Бойкова,Москва,RU,3,
 7608522,7945551,Switch Roles JnJ,Switch Roles Jack & Jill,RANDOM_PARTNER,7938294,Final,True,LEADER,Anna Danilova,Москва,RU,Ilyas Galiev,Москва,RU,4,
-7608522,7945551,Switch Roles JnJ,Switch Roles Jack & Jill,RANDOM_PARTNER,7938294,Final,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,******* *******,*******,**,5,
+7608522,7945551,Switch Roles JnJ,Switch Roles Jack & Jill,RANDOM_PARTNER,7938294,Final,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Денис Горбанёв,*******,**,5,

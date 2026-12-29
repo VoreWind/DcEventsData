@@ -23,7 +23,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Алексей Миронов,Казань,RU,Юлия Устинова,"Samara, Samara Oblast",RU,3,
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Айдар Тукаев,Казань,RU,Kristine Krumberga,Riga,LV,4,
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Александр Черноусов,Екатеринбург,RU,Evgeniya Razumova,"Moscow, МО",RU,5,
-3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,******* *******,*******,**,Софья Волкова,Москва,RU,6,
+3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Georgiy Golev,*******,**,Софья Волкова,Москва,RU,6,
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,YEONJU CHO,Seoulteugbyeolsi,KR,7,
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Aleksandr Chushkin,Moscow,RU,Юлия Лень,Санкт-Петербург,RU,8,
 3194810,3194984,Jack'n'Jill Novice,Jack & Jill Novice,RANDOM_PARTNER,4311632,Final,True,LEADER,Андрей Каракотов,Yerevan,AM,Оксана Бойко,Краснодар,RU,9,
@@ -142,7 +142,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Евгений Данилов,Ljubljana,SI,Laurence Poillon,"Plan-les-Ouates, Geneve",CH,8,
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Руслан Мусякаев,Казань,RU,Hilma Kiuru,Helsinki,FI,9,
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Дмитрий Афонасов,Новосибирск,RU,Эльвира Гильманова,Казань,RU,10,
-3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,******* *******,*******,**,Gulʹnaz Leonova,Видное,RU,11,
+3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Alexander Karasev,*******,**,Gulʹnaz Leonova,Видное,RU,11,
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Илия Тигин,Москва,RU,Олеся Ярош,Санкт-Петербург,RU,12,
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Юран Скиба,Тула,RU,Misung Lee,-unspecified-,KR,13,
 3194810,3194980,Jack'n'Jill Intermediate,Intermediate Jack & Jill,RANDOM_PARTNER,4311635,Final,True,LEADER,Pavel Levchenko,Санкт-Петербург,RU,Evija Goldsteine,Riga,LV,14,
@@ -279,7 +279,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Александр Карпов,Москва,RU,Aleksandra Telenkova,Москва,RU,6,
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Сергей Смолин,Москва,RU,Aleksandra Kazakova,Moscow,RU,7,
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Петр Зобков,Москва,RU,Maria Arkhandopulo,Moscow,RU,8,
-3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,******* *******,*******,**,******* *******,*******,**,9,
+3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Georgiy Golev,*******,**,Alena Dudnichenko,*******,**,9,
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Joun Young Lee,Namyangju-si,KR,Nadia Qutaishat,Seoul,KR,10,
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311722,Final,True,LEADER,Михаил Виноградов,Москва,RU,Helen Lee,Seoul,KR,11,
 3194810,3194889,Strictly Novice,Strictly Novice,OPEN_COUPLE,4311723,Prelims,False,LEADER,Byeong Cheol Lee,Seoul,KR,Young Mi Park,Seoul,KR,12,4
@@ -317,7 +317,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Udi Eylat,Tel Aviv,IL,Hilma Kiuru,Helsinki,FI,7,
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Youngwan Kim,Yongin-si,KR,Carmen Hyunsook Kim,Seoul,KR,8,
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Yuri Erokhin,Zürich,CH,Olʹga Zenʹko,Saint Petersburg,RU,9,
-3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Роман Андреев,Саратов,RU,******* *******,*******,**,10,
+3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311724,Final,True,LEADER,Роман Андреев,Саратов,RU,Lyudmila Konygina,*******,**,10,
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,******* *******,*******,**,Галина Липатова,Саратов,RU,11,4
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,Jihun Chang,Seoul,KR,Jungeun Youn,Seoul,KR,11,4
 3194810,3194982,Strictly Intermediate,Strictly Intermediate,OPEN_COUPLE,4311725,Prelims,False,LEADER,******* *******,*******,**,Екатерина Емелина,Москва,RU,11,4
@@ -346,7 +346,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Daniel Pavlov,St. Petersburg,RU,Ольга Хван,Colorado,US,3,
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Piotr Lenart,Warsaw,PL,Maria Elizarova,Саратов,RU,4,
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Artur Radzikhovskiy,Москва,RU,Анна Дмитриева,Уфа,RU,5,
-3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,******* *******,*******,**,Heejung Jung,Seoul,KR,6,
+3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Sergey Khakhlev,*******,**,Heejung Jung,Seoul,KR,6,
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Andrey Navolotskiy,Санкт-Петербург,RU,Irina Popovichenko,Moscow,RU,7,
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311726,Final,True,LEADER,Pavel Katunin,Москва,RU,Maria Bileychik,Dallas,US,8,
 3194810,3194888,Strictly Open,Strictly Open,OPEN_COUPLE,4311727,Prelims,False,LEADER,Andrey Shenayev,Москва,RU,Olga Malafeevskaya,"Moscow, Moscow",RU,9,

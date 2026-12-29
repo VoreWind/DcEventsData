@@ -46,6 +46,16 @@ TRANSLIT_RU = {
 MAX_NAME_DISTANCE = 2
 MIN_NAME_PART_LEN = 3
 
+# Матчинг PDF↔CSV (src/pdf_match.py, итерация 15): кросс-скриптовые пары
+# (кириллица PDF ↔ латиница CSV и наоборот) допускают разницу до
+# CROSS_SCRIPT_FUZZY_MAX, но ТОЛЬКО в контексте пары: вторая сторона пары
+# должна совпасть точно/транслитом в той же строке CSV (иначе «+1/+2»
+# поднимали ambiguous с 18% до 79% — опыт 2026-12-28). Причина: механический
+# TRANSLIT_RU расходится с частыми латинскими написаниями («Семён» →
+# «semen» vs «Semion», lev=2-3). Все такие совпадения — degree=fuzzy,
+# т.е. попадают в needs_review_pdfs.csv, автосклейки нет.
+CROSS_SCRIPT_FUZZY_MAX = 4
+
 # Персональный профиль участника (src/profile.py).
 PROFILE_TOP_RESULTS = 12    # строк в таблице «Лучшие результаты»
 PROFILE_TOP_PARTNERS = 10   # партнёров перечисляем поимённо в разделе «Партнёры»
@@ -327,6 +337,7 @@ CONTEST_REVIEW_MANUAL_HINTS = {
 # Имена эндпоинтов — подкаталоги в data/raw.
 ENDPOINT_EVENTS_ARCHIVE = "eventsarchive_loadyear"
 ENDPOINT_EVENT_RESULTS = "eventpage_results"
+ENDPOINT_ROUNDSCORES = "roundscores"
 
 HEADERS = {
     "User-Agent": (

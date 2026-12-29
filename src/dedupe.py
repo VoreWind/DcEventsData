@@ -40,9 +40,19 @@ def transliterate(canonical: str) -> str:
     return "".join(constants.TRANSLIT_RU.get(ch, ch) for ch in canonical)
 
 
-def levenshtein(a: str, b: str) -> int:
-    if abs(len(a) - len(b)) > constants.MAX_NAME_DISTANCE:
-        return constants.MAX_NAME_DISTANCE + 1
+def levenshtein(a: str, b: str, limit: int | None = None) -> int:
+    """Расстояние Левенштейна; ранний выход по разнице длин.
+
+    limit — порог для раннего выхода (по умолчанию MAX_NAME_DISTANCE).
+    ВАЖНО: сентинел «слишком далеко» = limit+1; вызывающий код обязан
+    передавать свой порог, если он отличается (иначе чужой порог даёт
+    ложную близость — баг 2026-12-29: _cross_script_degree с порогом 4
+    получал сентинел 3 от порога 2 и считал любые кросс-скриптовые пары
+    с разницей длин 3–4 «близкими»)."""
+    if limit is None:
+        limit = constants.MAX_NAME_DISTANCE
+    if abs(len(a) - len(b)) > limit:
+        return limit + 1
     prev = list(range(len(b) + 1))
     for i, ca in enumerate(a, 1):
         cur = [i]

@@ -1,0 +1,385 @@
+event_id,year,round_id,rank,field,masked_value,restored_name,method,round_title
+310090,2015,405120,10,partner_name,******* *******,Мария Володеева,pair_check,Newcomer Jack-N-Jill - Finals
+310090,2015,405123,15,competitor_name,******* *******,Артем Кастелин,pair_check,Novice Jack-N-Jill - Finals
+288061,2016,475529,17,competitor_name,******* *******,Artem Kastelin,pair_check,Jack'n'Jill Novice - Final
+344380,2016,441416,4,partner_name,******* *******,Tatiana Kossianova,pair_check,WSDC Intermediate - Finals
+344380,2016,441416,6,partner_name,******* *******,Elena Kotelnikova,pair_check,WSDC Intermediate - Finals
+586621,2016,777629,3,competitor_name,******* *******,Илья Колодяжный,pair_check,Newcomer Jack-N-Jill - Finals
+586621,2016,779674,9,competitor_name,******* *******,Дмитрий Фионов,pair_check,Intermediate Jack-N-Jill - Finals
+586621,2016,779676,8,partner_name,******* *******,Алеся Ковалева,pair_check,Advanced Jack-N-Jill - Finals
+586621,2016,779684,3,competitor_name,******* *******,Вячеслав Санду,pair_check,Sophisticated Jack-N-Jill - Finals
+1072110,2017,1772800,4,competitor_name,******* *******,Dmitry Ashkadov,position,Jack'n'Jill Newcomer - Finals
+1072110,2017,1772800,4,partner_name,******* *******,Людмила Гарникова,position,Jack'n'Jill Newcomer - Finals
+1072110,2017,1772807,5,competitor_name,******* *******,Boris Borenko,pair_check,Jack'n'Jill Advanced - Finals
+1072110,2017,1772872,9,partner_name,******* *******,Татьяна Бычкова,pair_check,Intermediate Strictly Swing - Finals
+516130,2017,854104,10,competitor_name,******* *******,Артём Кастелин,pair_check,Jack'n'Jill Novice - Finals
+778250,2017,844151,10,competitor_name,******* *******,Артём Кастелин,pair_check,Novice Jack n' Jill - Finals
+778250,2017,844151,5,competitor_name,******* *******,Дмитрий Кузнецов,pair_check,Novice Jack n' Jill - Finals
+778250,2017,844154,2,partner_name,******* *******,Марина Игнатова,pair_check,Newcomer Jack n' Jill - Finals
+778250,2017,844154,4,competitor_name,******* *******,Илья Лялин,pair_check,Newcomer Jack n' Jill - Finals
+778250,2017,844158,5,competitor_name,******* *******,Alesya Kovaleva,pair_check,Advanced Jack n' Jill - Finals
+816230,2017,819621,2,partner_name,******* *******,Svetlana Potekhina,pair_check,Newcomer JnJ - Final
+816230,2017,819621,6,competitor_name,******* *******,Илья Лялин,pair_check,Newcomer JnJ - Final
+816230,2017,995180,6,partner_name,******* *******,Инна Миронова,pair_check,Sophisticated JnJ - Sophisticated JnJ / Final
+816230,2017,995180,7,partner_name,******* *******,Liliya Sergeeva,pair_check,Sophisticated JnJ - Sophisticated JnJ / Final
+816230,2017,995183,2,competitor_name,******* *******,Дмитрий Мартиросов,position,Strictly Shag - Final
+816230,2017,995183,2,partner_name,******* *******,Maria Ushakova,position,Strictly Shag - Final
+816230,2017,995184,6,competitor_name,******* *******,Сергей Бычков,position,Strictly Intermediate - Strictly Intermediate / Final
+816230,2017,995184,6,partner_name,******* *******,Татьяна Бычкова,position,Strictly Intermediate - Strictly Intermediate / Final
+816230,2017,997650,15,competitor_name,******* *******,Александр Мухин,pair_check,Novice JnJ - Final
+816230,2017,997650,6,competitor_name,******* *******,Артём Кастелин,pair_check,Novice JnJ - Final
+816230,2017,997653,2,competitor_name,******* *******,Сергей Бычков,pair_check,Intermediate JnJ - Final
+852360,2017,1053520,7,competitor_name,******* *******,Dmitry Ashkadov,pair_check,Jack'n'Jill Newcomer - Finals
+852360,2017,1053522,4,competitor_name,******* *******,Victor Khvan,pair_check,Jack'n'Jill Novice - Finals
+852360,2017,1053524,7,partner_name,******* *******,Ксения Костюкова,pair_check,Jack'n'Jill Intermediate - Finals
+852360,2017,1053526,3,partner_name,******* *******,Alesya Kovaleva,pair_check,Jack'n'Jill Advanced - Finals
+852360,2017,1109461,4,competitor_name,******* *******,Irina Avdeyeva,pair_check,Jack'n'Jill All Star - Finals
+885060,2017,1081402,1,competitor_name,******* *******,Irina Shishkina,pair_check,Jack & Jill Newcomer - Finals
+885060,2017,1081402,3,competitor_name,******* *******,Elina Khayrullina,pair_check,Jack & Jill Newcomer - Finals
+1614840,2018,2556450,5,partner_name,******* *******,Tatyana Bychkova,pair_check,Sophisticated JnJ - Sophisticated JnJ FInal
+1614840,2018,2556450,6,partner_name,******* *******,Natalya Lyakina,pair_check,Sophisticated JnJ - Sophisticated JnJ FInal
+1614840,2018,2556450,7,partner_name,******* *******,Svetlana Nevezhina,pair_check,Sophisticated JnJ - Sophisticated JnJ FInal
+1614840,2018,2556451,3,competitor_name,******* *******,Ilya Kolodyazhnyy,pair_check,Strictly Novice - Final
+1614840,2018,2556452,3,partner_name,******* *******,Tatyana Bychkova,pair_check,Strictly Intermediate - Final
+1614840,2018,2562270,6,partner_name,******* *******,Irina Okorochkova,pair_check,Newcomer JnJ - Final
+1614840,2018,2562272,9,competitor_name,******* *******,Ilya Kolodyazhnyy,pair_check,Novice JnJ - Final
+1614840,2018,2563142,2,partner_name,******* *******,Tatyana Bychkova,pair_check,Intermediate JnJ - Final
+1614840,2018,2563142,9,competitor_name,******* *******,Ivan Brykalov,pair_check,Intermediate JnJ - Final
+2484010,2018,3238042,7,competitor_name,******* *******,Dmitry Ashkadov,position,Jack'n'Jill Novice - Final
+2484010,2018,3238042,7,partner_name,******* *******,Valeriya Glukhova,position,Jack'n'Jill Novice - Final
+2484010,2018,3238042,9,competitor_name,******* *******,Roman Trifonov,pair_check,Jack'n'Jill Novice - Final
+2870240,2018,3927702,1,competitor_name,******* *******,Konstantin Vorobyev,pair_check,Jack'n'Jill Novice - Final
+2870240,2018,3927702,8,competitor_name,******* *******,Vyacheslav Sandu,pair_check,Jack'n'Jill Novice - Final
+2870240,2018,3927702,9,partner_name,******* *******,Natalya Gertseva,pair_check,Jack'n'Jill Novice - Final
+2870240,2018,3927705,1,partner_name,******* *******,Ekaterina Gayday,pair_check,Jack'n'Jill Intermediate - Final
+2870240,2018,3927705,7,partner_name,******* *******,Mariya Kudryavtseva,pair_check,Jack'n'Jill Intermediate - Final
+2870240,2018,3927707,3,competitor_name,******* *******,Vitaliy Zakharov,pair_check,Jack'n'Jill Advanced - Final
+2870240,2018,3927709,4,partner_name,******* *******,Yevgeniya Dudukina,pair_check,Jack'n'Jill All Star - Final
+2870240,2018,3927810,4,competitor_name,******* *******,Vyacheslav Sandu,pair_check,Novice Strictly Swing - Final
+2870240,2018,3927812,3,partner_name,******* *******,Yevgeniya Dudukina,pair_check,Open Strictly Swing - Final
+2870240,2018,3927814,5,partner_name,******* *******,Yuliya Lemayeva,pair_check,Rising Star Routines - Final
+2870240,2018,3927815,2,competitor_name,******* *******,Vyacheslav Sandu,pair_check,Pro/Am routines — Leaders - Final - Leaders
+924211,2018,2255040,1,partner_name,******* *******,Aiva Kukule,pair_check,Jack'n'Jill Newcomer - Finals
+924211,2018,2255200,9,competitor_name,******* *******,Евгения Дудукина,pair_check,Jack'n'Jill All Star - Finals
+924211,2018,2255205,2,partner_name,******* *******,Евгения Дудукина,pair_check,Strictly Open - Finals
+3194810,2019,4311632,6,competitor_name,******* *******,Georgiy Golev,pair_check,Jack'n'Jill Novice - Final
+3194810,2019,4311635,11,competitor_name,******* *******,Alexander Karasev,pair_check,Jack'n'Jill Intermediate - Final
+3194810,2019,4311722,9,competitor_name,******* *******,Georgiy Golev,position,Strictly Novice - Final
+3194810,2019,4311722,9,partner_name,******* *******,Alena Dudnichenko,position,Strictly Novice - Final
+3194810,2019,4311724,10,partner_name,******* *******,Lyudmila Konygina,pair_check,Strictly Intermediate - Final
+3194810,2019,4311726,6,competitor_name,******* *******,Sergey Khakhlev,pair_check,Strictly Open - Final
+3916910,2019,4955570,2,competitor_name,******* *******,Vyacheslav Sandu,pair_check,Pro/Am — Leaders - Final - Leaders
+3916910,2019,4955570,3,competitor_name,******* *******,Alexander Karasev,pair_check,Pro/Am — Leaders - Final - Leaders
+3916910,2019,4955571,2,competitor_name,******* *******,Alexander Karasev,pair_check,Sophisticated JnJ - Final
+3916910,2019,4955571,3,partner_name,******* *******,Tatyana Bychkova,pair_check,Sophisticated JnJ - Final
+3916910,2019,4955573,5,partner_name,******* *******,Katya Yezhova,pair_check,Strictly Novice - Final
+3916910,2019,4955573,7,partner_name,******* *******,Tatyana Samarina,pair_check,Strictly Novice - Final
+3916910,2019,4955577,2,partner_name,******* *******,Zhenya Dudukina,pair_check,Strictly Open - Final
+3916910,2019,4960151,1,partner_name,******* *******,Inna Gavrilina,pair_check,Novice JnJ - Final
+3916910,2019,4960151,14,partner_name,******* *******,Yuliya Tarasova,pair_check,Novice JnJ - Final
+3916910,2019,4960151,15,partner_name,******* *******,Ekaterina Orlova,pair_check,Novice JnJ - Final
+3916910,2019,4960154,10,partner_name,******* *******,Мarina Mironova,pair_check,Intermediate JnJ - Final
+3916910,2019,4960154,6,competitor_name,******* *******,Alexander Karasev,pair_check,Intermediate JnJ - Final
+3916910,2019,4960156,3,competitor_name,******* *******,Vitaliy Zakharov,pair_check,Advanced JnJ - Final
+3916910,2019,4960158,1,competitor_name,******* *******,Zhenya Dudukina,pair_check,All-Star JnJ - Final
+3916910,2019,4960158,5,competitor_name,******* *******,Anna Kondakova,pair_check,All-Star JnJ - Final
+3916910,2019,4960159,3,partner_name,******* *******,Мarina Mironova,pair_check,Rising Star routines - Final
+3916910,2019,4960159,5,competitor_name,******* *******,Maksim Anisimov,pair_check,Rising Star routines - Final
+3916911,2019,4378120,6,partner_name,******* *******,Екатерина Орлова,pair_check,Fun Strictly Swing - Final
+3916911,2019,4384510,7,competitor_name,******* *******,Константин Воробьев,pair_check,Novice JnJ - Final
+3916911,2019,4384517,5,competitor_name,******* *******,Виталий Захаров,pair_check,Advanced JnJ - Final
+4639100,2019,5469310,1,competitor_name,******* *******,Tomasz Fuchs,pair_check,Jack'n'Jill Novice - Final
+4639100,2019,5469310,11,competitor_name,******* *******,Oleg Fomin,pair_check,Jack'n'Jill Novice - Final
+4639100,2019,5469310,12,competitor_name,******* *******,Nail Motygullin,pair_check,Jack'n'Jill Novice - Final
+4639100,2019,5548922,9,partner_name,******* *******,Мarina Shenayeva,pair_check,Jack'n'Jill Intermediate - Final
+5267720,2019,6106342,10,partner_name,******* *******,Нина Бондарь,pair_check,Jack'n'Jill Novice - Final
+5267720,2019,6106345,3,competitor_name,******* *******,Дмитрий Афонасов,pair_check,Jack'n'Jill Intermediate - Final
+5267720,2019,6106345,9,competitor_name,******* *******,Александр Пчелкин,pair_check,Jack'n'Jill Intermediate - Final
+5267720,2019,6106349,2,competitor_name,******* *******,Сергей Хахлев,pair_check,Jack'n'Jill All Star - Final
+5267720,2019,6106351,1,competitor_name,******* *******,Дмитрий Афонасов,pair_check,Intermediate Strictly Swing - Final
+5267720,2019,6106352,4,competitor_name,******* *******,Сергей Хахлев,pair_check,Open Strictly Swing - Final
+5267720,2019,6106352,7,competitor_name,******* *******,Александр Пчелкин,pair_check,Open Strictly Swing - Final
+5267720,2019,6106356,7,competitor_name,******* *******,Александр Пчелкин,pair_check,Jack'n'Jill Sophisticated - Final
+6023470,2019,6259900,12,partner_name,******* *******,Marina Ugalskaya,pair_check,Novice JnJ - Finals
+6023470,2019,6259901,5,competitor_name,******* *******,Alesya Kovaleva,pair_check,All-Star JnJ - Finals
+6023470,2019,6264570,4,partner_name,******* *******,Alesya Kovaleva,pair_check,Open Strictly (легендарный Тапко-контест) - Final
+6023470,2019,6264571,3,competitor_name,******* *******,Vyacheslav Sandu,pair_check,Novice Strictly - Final
+6023470,2019,6264574,11,competitor_name,******* *******,Artem Kastelin,pair_check,Intermediate JnJ - Final
+6023470,2019,6264574,4,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,Intermediate JnJ - Final
+6023470,2019,6264576,5,partner_name,******* *******,Anna Kondakova,pair_check,Advanced JnJ - Final
+5629690,2020,5786350,13,partner_name,******* *******,Anna Ivanina,pair_check,Jack'n'Jill Novice - Final
+5629690,2020,6015744,5,partner_name,******* *******,Anna Dmitrieva,pair_check,Jack'n'Jill All Star - Final
+5629690,2020,6015746,9,competitor_name,******* *******,Ruslan Musyakaev,pair_check,Strictly Intermediate - Final
+5629690,2020,6015747,2,partner_name,******* *******,Anna Dmitrieva,pair_check,Strictly Open - Final
+6821320,2022,6866000,6,partner_name,******* *******,Татьяна Лопатникова,pair_check,Jack'n'Jill Novice - Finals
+7229412,2022,7290307,1,competitor_name,******* *******,Дмитрий Кудлай,pair_check,Pro-Am Routines — Leaders - Finals - Партнеры
+7155770,2023,7845306,4,competitor_name,******* *******,Иван Соколовский,pair_check,Jack'n'Jill Newcomer - Финал
+7155770,2023,7845319,10,competitor_name,******* *******,Денис Горбанёв,pair_check,Jack'n'Jill Novice - Финал
+7155770,2023,7845319,8,competitor_name,******* *******,Vasily Zaytsev,pair_check,Jack'n'Jill Novice - Финал
+7155770,2023,7845319,9,partner_name,******* *******,Светлана Егоршина,pair_check,Jack'n'Jill Novice - Финал
+7155770,2023,7845322,6,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Intermediate - Финал
+7155770,2023,7852504,5,partner_name,******* *******,Анна Спиридонова,pair_check,JnJ Sophisticated - Финал
+7229410,2023,7463794,3,partner_name,******* *******,Нина Ремезова,pair_check,Jack'n'Jill Newcomer - Finals
+7229410,2023,7463794,5,competitor_name,******* *******,Дмитрий Канев,pair_check,Jack'n'Jill Newcomer - Finals
+7229410,2023,7463795,1,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Novice - Finals
+7229410,2023,7463795,3,competitor_name,******* *******,Георгий Голев,pair_check,Jack'n'Jill Novice - Finals
+7229410,2023,7463795,5,competitor_name,******* *******,Сергей Ефремов,pair_check,Jack'n'Jill Novice - Finals
+7229410,2023,7463795,9,competitor_name,******* *******,Владимир Шиков,pair_check,Jack'n'Jill Novice - Finals
+7495090,2023,7723482,2,partner_name,******* *******,Viktoriya Tomilova,pair_check,Jack'n'Jill Newcomer - Finals
+7495090,2023,7723482,3,competitor_name,******* *******,Denis Yakimov,pair_check,Jack'n'Jill Newcomer - Finals
+7495090,2023,7723482,4,competitor_name,******* *******,Yaroslava Goryunova,pair_check,Jack'n'Jill Newcomer - Finals
+7495090,2023,7723482,5,partner_name,******* *******,Svetlana Dolya,pair_check,Jack'n'Jill Newcomer - Finals
+7495090,2023,7723483,5,competitor_name,******* *******,Vasily Zaytsev,pair_check,Jack'n'Jill Novice - Finals
+7495090,2023,7738936,7,partner_name,******* *******,Olga Kanevskaya,pair_check,Jack'n'Jill Sophisticated - Finals
+7608520,2023,8000863,2,partner_name,******* *******,Анна Спиридонова,pair_check,Novice + Intermediate Strictly - Finals
+7608520,2023,8000863,3,partner_name,******* *******,Анастасия Южакова,pair_check,Novice + Intermediate Strictly - Finals
+7608520,2023,8000863,5,competitor_name,******* *******,Илья Крамаренко,pair_check,Novice + Intermediate Strictly - Finals
+7608520,2023,8000873,8,partner_name,******* *******,Анастасия Южакова,pair_check,JnJ Intermediate - Finals
+7608520,2023,8000874,5,competitor_name,******* *******,Eлена Котельникова,pair_check,JnJ Advanced - Finals
+7608520,2023,8000874,8,competitor_name,******* *******,Maria Sukharenko,pair_check,JnJ Advanced - Finals
+7608520,2023,8000881,2,partner_name,******* *******,Maria Sukharenko,pair_check,Open Strictly - Finals
+7608520,2023,8000882,13,partner_name,******* *******,Liliya Latyipova,pair_check,JnJ Novice - Finals
+7608520,2023,8000882,6,competitor_name,******* *******,Растем Зарипов,pair_check,JnJ Novice - Finals
+7608522,2023,7926405,5,partner_name,******* *******,Анна Жукова,pair_check,Blind Strictly (Nov+Int) - Finals
+7608522,2023,7926410,4,partner_name,******* *******,Анастасия Телегина,pair_check,Jack'n'Jill Advanced - Finals
+7608522,2023,7926410,5,competitor_name,******* *******,Дмитрий Афонасов,pair_check,Jack'n'Jill Advanced - Finals
+7608522,2023,7926412,1,partner_name,******* *******,Юлия Прокопьева,pair_check,Jack'n'Jill Novice - Finals
+7608522,2023,7926412,5,partner_name,******* *******,Анна Жукова,pair_check,Jack'n'Jill Novice - Finals
+7608522,2023,7926420,2,competitor_name,******* *******,Сергей Бычков,pair_check,Jack'n'Jill Intermediate - Finals
+7608522,2023,7926420,3,partner_name,******* *******,Инна Нечаева,pair_check,Jack'n'Jill Intermediate - Finals
+7608522,2023,7938294,5,partner_name,******* *******,Денис Горбанёв,pair_check,Switch Roles JnJ - Final
+7801530,2023,8080397,2,competitor_name,******* *******,Василий Скурыдин,position,Strictly Novice - Finals
+7801530,2023,8080397,2,partner_name,******* *******,Светлана Егоршина,position,Strictly Novice - Finals
+7801530,2023,8080688,2,competitor_name,******* *******,Константин Покидаев,pair_check,Jack'n'Jill Newcomer - Finals
+7801530,2023,8080688,4,partner_name,******* *******,Ольга Покидаева,pair_check,Jack'n'Jill Newcomer - Finals
+7801530,2023,8080689,1,competitor_name,******* *******,Василий Скурыдин,pair_check,Jack'n'Jill Novice - Finals
+7801530,2023,8080689,15,competitor_name,******* *******,Денис Горбанёв,pair_check,Jack'n'Jill Novice - Finals
+7801530,2023,8080689,6,partner_name,******* *******,Светлана Егоршина,pair_check,Jack'n'Jill Novice - Finals
+7801530,2023,8080706,3,competitor_name,******* *******,Anastasiia Babakhan,pair_check,Jack'n'Jill All Star - Finals
+7801530,2023,8080706,5,competitor_name,******* *******,Анна Кондакова,pair_check,Jack'n'Jill All Star - Finals
+7801530,2023,8080707,1,partner_name,******* *******,Анна Кондакова,pair_check,Jack'n'Jill Sophisticated - Finals
+7801530,2023,8080707,4,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Sophisticated - Finals
+7801530,2023,8094090,3,competitor_name,******* *******,Александр Пчелкин,pair_check,Jack'n'Jill Advanced - Finals
+8059020,2023,8230750,8,partner_name,******* *******,Анна Спиридонова,pair_check,Sophisticated JnJ - Finals
+8059020,2023,8272800,1,competitor_name,******* *******,Василий Скурыдин,pair_check,Novice Strictly - Finals
+8059020,2023,8272800,2,competitor_name,******* *******,Игорь Городничев,pair_check,Novice Strictly - Finals
+8059020,2023,8272800,6,competitor_name,******* *******,Владимир Шиков,pair_check,Novice Strictly - Finals
+8059020,2023,8272805,4,competitor_name,******* *******,Дмитрий Афонасов,pair_check,Advanced JnJ - Finals
+8059020,2023,8272807,6,competitor_name,******* *******,Владимир Шиков,pair_check,Am Novice — Leaders - Finals - Партнеры
+8059020,2023,8272808,2,competitor_name,******* *******,Vasiliy Skurydin,pair_check,Am Intermediate — Leaders - Finals - Партнеры
+8059020,2023,8272810,5,competitor_name,******* *******,Дмитрий Афонасов,pair_check,JackPot & Jill - Finals
+8059020,2023,8272812,11,competitor_name,******* *******,Виталий Ермаков,position,Intermediate JnJ - Finals
+8059020,2023,8272812,11,partner_name,******* *******,Анна Спиридонова,position,Intermediate JnJ - Finals
+8059020,2023,8272820,1,competitor_name,******* *******,Виталий Ермаков,pair_check,Open Strictly - Finals
+8059020,2023,8272820,2,partner_name,******* *******,Анастасия Найденова,pair_check,Open Strictly - Finals
+8059020,2023,8272821,11,competitor_name,******* *******,Владимир Шиков,pair_check,Novice JnJ - Finals
+8059020,2023,8272821,14,competitor_name,******* *******,Vaysheslav Volkov,pair_check,Novice JnJ - Finals
+8059020,2023,8272821,5,competitor_name,******* *******,Василий Скурыдин,position,Novice JnJ - Finals
+8059020,2023,8272821,5,partner_name,******* *******,Татьяна Акулова,position,Novice JnJ - Finals
+8059020,2023,8272821,8,competitor_name,******* *******,Игорь Городничев,pair_check,Novice JnJ - Finals
+300093870,2024,300276220,7,partner_name,******* *******,Kseniya Yakimova,pair_check,Newcomer JnJ - Финал
+300093870,2024,300276225,9,competitor_name,******* *******,Павел Сыроваткин,pair_check,Sophisticated JnJ - Финал
+300093870,2024,300276235,3,competitor_name,******* *******,Виталий Захаров,pair_check,Advanced JnJ - Финал
+300093870,2024,300276235,8,competitor_name,******* *******,Павел Сыроваткин,pair_check,Advanced JnJ - Финал
+300093870,2024,300276243,4,partner_name,******* *******,Евгения Караченцова,pair_check,Open Strictly - Финал
+300093870,2024,300276244,5,partner_name,******* *******,Евгения Караченцова,pair_check,All star JnJ - Финал
+300093870,2024,300276245,5,competitor_name,******* *******,Денис Горбанёв,pair_check,AM Novice — Leaders - Финал - Партнеры
+300093870,2024,300276247,6,partner_name,******* *******,Евгения Караченцова,pair_check,JackPot & Jill - Финал
+8072780,2024,8337974,5,partner_name,******* *******,Екатерина Горяная,pair_check,Jack'n'Jill Advanced - Finals
+8072780,2024,8337974,6,competitor_name,******* *******,Алмаз Эль,pair_check,Jack'n'Jill Advanced - Finals
+8072780,2024,8337975,13,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Intermediate - Finals
+8072780,2024,8337975,4,competitor_name,******* *******,Виталий Ермаков,position,Jack'n'Jill Intermediate - Finals
+8072780,2024,8337975,4,partner_name,******* *******,Елизавета Романова,position,Jack'n'Jill Intermediate - Finals
+8072780,2024,8337976,2,partner_name,******* *******,Светлана Мулица,pair_check,Jack'n'Jill Newcomer - Finals
+8072780,2024,8337979,1,competitor_name,******* *******,Виталий Ермаков,pair_check,Strictly Open - Finals
+8072780,2024,8337979,4,partner_name,******* *******,Екатерина Горяная,pair_check,Strictly Open - Finals
+8072780,2024,8337979,8,competitor_name,******* *******,Алмаз Эль,pair_check,Strictly Open - Finals
+8072780,2024,8348605,1,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Jack'n'Jill Sophisticated - Finals
+8072780,2024,8348605,3,partner_name,******* *******,Анна Кондакова,pair_check,Jack'n'Jill Sophisticated - Finals
+8072780,2024,8348605,5,partner_name,******* *******,Марина Шенаева,pair_check,Jack'n'Jill Sophisticated - Finals
+8072780,2024,8348605,6,partner_name,******* *******,Елизавета Романова,pair_check,Jack'n'Jill Sophisticated - Finals
+8072780,2024,8348606,6,competitor_name,******* *******,Дмитрий Афонасов,pair_check,Dress Up JackPot - Finals
+8072780,2024,8348620,8,competitor_name,******* *******,Анна Кондакова,pair_check,Jack'n'Jill All Star - Finals
+8072780,2024,8348621,1,partner_name,******* *******,Татьяна Акулова,pair_check,Jack'n'Jill Novice - Finals
+8072780,2024,8348621,3,partner_name,******* *******,Наталья Дараева,pair_check,Jack'n'Jill Novice - Finals
+8072780,2024,8348621,4,partner_name,******* *******,Валентина Холина,pair_check,Jack'n'Jill Novice - Finals
+8072780,2024,8348622,10,partner_name,******* *******,Татьяна Акулова,pair_check,Strictly Novice - Finals
+8072780,2024,8348623,1,competitor_name,******* *******,Виталий Ермаков,pair_check,Strictly Intermediate - Finals
+8072780,2024,8348623,9,partner_name,******* *******,Елизавета Романова,pair_check,Strictly Intermediate - Finals
+8072780,2024,8367650,4,partner_name,******* *******,Елизавета Романова,pair_check,Rising Star routines - Finals
+8196920,2024,8521080,1,competitor_name,******* *******,Алексей Павлов,pair_check,Pro(F)Am(L) - Finals
+8196920,2024,8521121,5,partner_name,******* *******,Анна Спиридонова,pair_check,Strictly Intermediate - Finals
+8196920,2024,8521122,3,partner_name,******* *******,Ольга Покидаева,pair_check,Pro(L)Am(F) - Finals
+8196920,2024,8521140,6,competitor_name,******* *******,Александр Мухин,pair_check,Strictly Open - Finals
+8196920,2024,8521149,5,partner_name,******* *******,Ekaterina Gayday,pair_check,Jack'n'Jill Sophisticated - Finals
+8196920,2024,8525622,8,partner_name,******* *******,Наиля Яикова,pair_check,Jack'n'Jill Novice - Finals
+8196920,2024,8525622,9,competitor_name,******* *******,Денис Горбанёв,pair_check,Jack'n'Jill Novice - Finals
+8410280,2024,8716220,3,partner_name,******* *******,Юлия Волкова,pair_check,Jack'n'Jill Newcomer - Finals
+8410280,2024,8716220,5,partner_name,******* *******,Надежда Жураченко,pair_check,Jack'n'Jill Newcomer - Finals
+8410280,2024,8716220,6,competitor_name,******* *******,Алексей Пережогин,pair_check,Jack'n'Jill Newcomer - Finals
+8410280,2024,8716220,8,competitor_name,******* *******,Александр Орел,pair_check,Jack'n'Jill Newcomer - Finals
+8410280,2024,8716222,3,competitor_name,******* *******,Виталий Захаров,pair_check,Jack'n'Jill Advanced - Finals
+8410280,2024,8716222,7,competitor_name,******* *******,Александр Пчелкин,pair_check,Jack'n'Jill Advanced - Finals
+8410280,2024,8716222,8,competitor_name,******* *******,Александр Мухин,pair_check,Jack'n'Jill Advanced - Finals
+8410280,2024,8716234,3,competitor_name,******* *******,Mikhail Kalambet,pair_check,Blind Strictly Inter - Finals
+8410280,2024,8716235,1,competitor_name,******* *******,Константин Баранов,pair_check,Blind Strictly Open - Finals
+8410280,2024,8716236,3,partner_name,******* *******,Татьяна Бычкова,pair_check,Sophisticated JnJ - Finals
+8410280,2024,8716236,4,competitor_name,******* *******,Mikhail Kalambet,pair_check,Sophisticated JnJ - Finals
+8410280,2024,8716236,9,competitor_name,******* *******,Дмитрий Кудлай,pair_check,Sophisticated JnJ - Finals
+8410280,2024,8716240,11,partner_name,******* *******,Екатерина Егерева,pair_check,Jack'n'Jill Novice - Finals
+8410280,2024,8716240,8,competitor_name,******* *******,Максим Егерев,pair_check,Jack'n'Jill Novice - Finals
+8410280,2024,8716242,1,competitor_name,******* *******,Виталий Ермаков,position,Jack'n'Jill Intermediate - Finals
+8410280,2024,8716242,1,partner_name,******* *******,Анна Спиридонова,position,Jack'n'Jill Intermediate - Finals
+8410280,2024,8716242,8,competitor_name,******* *******,Дмитрий Кудлай,pair_check,Jack'n'Jill Intermediate - Finals
+8410280,2024,8716242,9,competitor_name,******* *******,Mikhail Kalambet,pair_check,Jack'n'Jill Intermediate - Finals
+8410280,2024,8716245,3,competitor_name,******* *******,Константин Баранов,pair_check,Jack'n'Jill All Star - Finals
+8421430,2024,8729851,2,partner_name,******* *******,Yelena Stupina,pair_check,JnJ newcomer - JnJ Newcomer. FINAL
+8421430,2024,8729852,10,competitor_name,******* *******,Vasily Zaytsev,position,JnJ novice - JnJ Novice. FINAL
+8421430,2024,8729852,10,partner_name,******* *******,Daria Morozova,position,JnJ novice - JnJ Novice. FINAL
+8421430,2024,8729852,14,competitor_name,******* *******,Aleksandr Patutinskiy,pair_check,JnJ novice - JnJ Novice. FINAL
+8421430,2024,8729852,2,partner_name,******* *******,Irina Dorogan,pair_check,JnJ novice - JnJ Novice. FINAL
+8421430,2024,8729852,7,competitor_name,******* *******,Denis Gorbanyov,pair_check,JnJ novice - JnJ Novice. FINAL
+8421430,2024,8729853,5,competitor_name,******* *******,Pavel Levchenko,pair_check,JnJ advanced - JnJ Advanced. FINAL
+8421430,2024,8743602,3,competitor_name,******* *******,Konstantin Baranov,pair_check,JnJ all stars - JnJ All stars. FINAL
+8421430,2024,8745210,10,partner_name,******* *******,Anna Spiridonova,pair_check,JnJ intermediate - JnJ Intermediate. FINAL
+300047750,2025,300341370,12,partner_name,******* *******,Ekaterina Ando,pair_check,Jack'n'Jill Newcomer - Finals
+300047750,2025,300341370,5,partner_name,******* *******,Солонкина Мария,pair_check,Jack'n'Jill Newcomer - Finals
+300047750,2025,300341370,7,competitor_name,******* *******,Владимир Сутковой,pair_check,Jack'n'Jill Newcomer - Finals
+300047750,2025,300341380,5,competitor_name,******* *******,Олег Фабрицкий,pair_check,Sophisticated Jack'n'Jill - Finals
+300047750,2025,300341382,1,competitor_name,******* *******,Денис Горбанёв,pair_check,Jack'n'Jill Novice - Finals
+300047750,2025,300341383,3,competitor_name,******* *******,Олег Фабрицкий,pair_check,Jack'n'Jill Intermediate - Finals
+300047750,2025,300341383,6,partner_name,******* *******,Ekaterina Kurganova,pair_check,Jack'n'Jill Intermediate - Finals
+300047750,2025,300341383,8,partner_name,******* *******,Нина Бондарь,pair_check,Jack'n'Jill Intermediate - Finals
+300047750,2025,300341386,10,partner_name,******* *******,Нина Бондарь,pair_check,Strictly Intermediate - Finals
+300047750,2025,300341388,2,partner_name,******* *******,Ekaterina Meleshko,pair_check,Switch Roles Jack'n'Jill - Finals
+300047750,2025,300341392,5,competitor_name,******* *******,Виталий Захаров,pair_check,Jack'n'Jill Advanced - Finals
+300047750,2025,300341392,7,partner_name,******* *******,Ekaterina Gayday,pair_check,Jack'n'Jill Advanced - Finals
+300047750,2025,300403800,4,competitor_name,******* *******,Олег Фабрицкий,pair_check,Rising Star Routines - Finals
+300139570,2025,300719401,3,partner_name,******* *******,Марина Чиненова,pair_check,JnJ newcomer - JnJ newcomer final
+300139570,2025,300719405,1,partner_name,******* *******,Анна Спиридонова,pair_check,JnJ intermediate - JnJ intermediate final
+300139570,2025,300719405,6,partner_name,******* *******,Alisa Kuznetsova,pair_check,JnJ intermediate - JnJ intermediate final
+300139570,2025,300719406,7,competitor_name,******* *******,Almaz Ale,pair_check,JnJ advanced - JnJ advanced final
+300139570,2025,300723510,1,partner_name,******* *******,Анна Спиридонова,pair_check,JnJ sophisticated - JnJ sophisticated final
+300139570,2025,300723511,2,partner_name,******* *******,Варя Хавторина,pair_check,JnJ novice - JnJ novice final
+300225910,2025,300600864,7,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Intermediate - Finals
+300225910,2025,300600904,1,competitor_name,******* *******,Ярослав Подколзин,position,Jack'n'Jill Newcomer - Finals
+300225910,2025,300600904,1,partner_name,******* *******,Liana Aminova,position,Jack'n'Jill Newcomer - Finals
+300225910,2025,300600904,4,partner_name,******* *******,Айгуль Сабитова,pair_check,Jack'n'Jill Newcomer - Finals
+300225910,2025,300600904,5,competitor_name,******* *******,Алёна Косточкина,position,Jack'n'Jill Newcomer - Finals
+300225910,2025,300600904,5,partner_name,******* *******,Надежда Горовая,position,Jack'n'Jill Newcomer - Finals
+300225910,2025,300600907,2,competitor_name,******* *******,Александр Пчелкин,position,Jack'n'Jill Advanced - Finals
+300225910,2025,300600907,2,partner_name,******* *******,Елена Котельникова,position,Jack'n'Jill Advanced - Finals
+300454680,2025,300487014,2,competitor_name,******* *******,Виталий Захаров,pair_check,Jack'n'Jill Advanced - Finals
+300454680,2025,300487014,4,competitor_name,******* *******,Александр Пчелкин,pair_check,Jack'n'Jill Advanced - Finals
+300454680,2025,300487051,3,competitor_name,******* *******,Alexander Linev,pair_check,Jack'n'Jill Newcomer - Finals
+300454680,2025,300487051,4,partner_name,******* *******,Яна Васева,pair_check,Jack'n'Jill Newcomer - Finals
+300454680,2025,300487053,8,partner_name,******* *******,Alisa Kuznetsova,pair_check,Jack'n'Jill Intermediate - Finals
+300454680,2025,300735663,1,competitor_name,******* *******,Роман Булыго,pair_check,Rising Star Routines - Finals
+300454680,2025,300735670,9,competitor_name,******* *******,Дмитрий Кудлай,pair_check,Sophisticated JnJ - Finals
+300632160,2025,301051060,1,partner_name,******* *******,Виктория Забровская,pair_check,Novice Jack'n'Jill - Finals
+300632160,2025,301051064,3,competitor_name,******* *******,Anas Davletgareev,pair_check,Newcomer Jack'n'Jill' - Final
+300632160,2025,301051064,4,partner_name,******* *******,Ольга Ускова,pair_check,Newcomer Jack'n'Jill' - Final
+300632160,2025,301051064,5,competitor_name,******* *******,Artur Galeev,pair_check,Newcomer Jack'n'Jill' - Final
+300632160,2025,301051064,6,competitor_name,******* *******,Алексей Городничев,pair_check,Newcomer Jack'n'Jill' - Final
+300632160,2025,301051070,1,competitor_name,******* *******,Елена Котельникова,pair_check,Intermediate Jack'n'Jill - Final
+300632160,2025,301051070,5,partner_name,******* *******,Нина Бондарь,pair_check,Intermediate Jack'n'Jill - Final
+300632160,2025,301051070,8,partner_name,******* *******,Alisa Kuznetsova,pair_check,Intermediate Jack'n'Jill - Final
+300632160,2025,301051073,3,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Sophisticated Jack'n'Jill - Final
+300632160,2025,301051073,6,partner_name,******* *******,Гульназ Убасева,pair_check,Sophisticated Jack'n'Jill - Final
+300632160,2025,301051074,3,partner_name,******* *******,Дарья Ганина,pair_check,Rising Star Routines - Finals
+300632160,2025,301051075,2,partner_name,******* *******,Нина Бондарь,pair_check,Strictly Intermediate - Finals
+300632160,2025,301051076,2,partner_name,******* *******,Валентина Холина,pair_check,Strictly Novice - Finals
+300632160,2025,301051081,10,partner_name,******* *******,Гульназ Убасева,pair_check,Advanced Jack'n'Jill - Finals
+300632160,2025,301051081,6,partner_name,******* *******,Елена Котельникова,pair_check,Advanced Jack'n'Jill - Finals
+300698151,2025,300920050,5,partner_name,******* *******,Ольга Ускова,pair_check,Jack'n'Jill Newcomer - Finals
+300698151,2025,300920050,7,partner_name,******* *******,Анна Убасева,pair_check,Jack'n'Jill Newcomer - Finals
+300698151,2025,300928310,4,partner_name,******* *******,Ekaterina Gayday,pair_check,Jack'n'Jill Advanced - Finals
+300698151,2025,300928310,5,competitor_name,******* *******,Павел Левченко,pair_check,Jack'n'Jill Advanced - Finals
+300698151,2025,300928312,4,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Jack'n'Jill Sophisticated - Finals
+300698151,2025,300928312,5,partner_name,******* *******,Ekaterina Gayday,pair_check,Jack'n'Jill Sophisticated - Finals
+300698151,2025,300928312,8,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Sophisticated - Finals
+300926550,2025,301126710,1,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Sophisticated JnJ - Finals
+300926550,2025,301126711,2,partner_name,******* *******,Yevgeniya Karachentsova,pair_check,All star JnJ - Finals
+300926550,2025,301126713,12,partner_name,******* *******,Alisa Kuznetsova,pair_check,Intermediate JnJ - Finals
+300926550,2025,301126713,6,partner_name,******* *******,Nina Bondar,pair_check,Intermediate JnJ - Finals
+300926550,2025,301126751,7,partner_name,******* *******,Oksana Aleksandrovich,pair_check,JackPot & Jill - Finals
+300926550,2025,301126753,1,partner_name,******* *******,Nina Bondar,pair_check,Intermediate Strictly - Finals
+300804490,2026,301198926,7,partner_name,******* *******,Мария Солонкина,pair_check,Rising Star Routines - Final
+300804490,2026,301198935,3,competitor_name,******* *******,Владимир Тарасов,position,Jack'n'Jill Newcomer - Final
+300804490,2026,301198935,3,partner_name,******* *******,Дарья Силютина,position,Jack'n'Jill Newcomer - Final
+300804490,2026,301198935,4,partner_name,******* *******,Evgenia Tarasova,pair_check,Jack'n'Jill Newcomer - Final
+300804490,2026,301198935,8,competitor_name,******* *******,Игорь Иванов,pair_check,Jack'n'Jill Newcomer - Final
+300804490,2026,301198936,5,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Sophisticated Jack'n'Jill - Final
+300804490,2026,301198946,1,competitor_name,******* *******,Эд Шевченко,pair_check,Jack'n'Jill Novice - Final
+300804490,2026,301198946,2,partner_name,******* *******,Дарья Фомченко,pair_check,Jack'n'Jill Novice - Final
+300804490,2026,301198946,5,partner_name,******* *******,Надежда Жирикова,pair_check,Jack'n'Jill Novice - Final
+300804490,2026,301198948,2,partner_name,******* *******,Alisa Kuznetsova,pair_check,Jack'n'Jill Intermediate - Final
+300804490,2026,301198948,5,competitor_name,******* *******,Федор Майборода,pair_check,Jack'n'Jill Intermediate - Final
+300804490,2026,301212101,1,competitor_name,******* *******,Эд Шевченко,pair_check,Strictly Novice - Final
+300804490,2026,301212101,2,partner_name,******* *******,Дарья Фомченко,pair_check,Strictly Novice - Final
+300804490,2026,301212102,5,partner_name,******* *******,Дарья Фомченко,pair_check,Strictly Intermediate - Final
+300804490,2026,301212102,6,competitor_name,******* *******,Федор Майборода,pair_check,Strictly Intermediate - Final
+300804490,2026,301212102,8,partner_name,******* *******,Alisa Kuznetsova,pair_check,Strictly Intermediate - Final
+300804490,2026,301212105,1,partner_name,******* *******,Михалина Малиновская,pair_check,Switch Roles Jack'n'Jill - Final
+300804490,2026,301212110,9,competitor_name,******* *******,Дмитрий Кудлай,pair_check,JackPot - Final
+301107621,2026,301316919,2,competitor_name,******* *******,Pavel Levchenko,pair_check,Strictly Open - Finals
+301107621,2026,301348698,1,competitor_name,******* *******,Pavel Levchenko,pair_check,Jack'n'Jill Advanced - Finals
+301107621,2026,301348698,4,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Jack'n'Jill Advanced - Finals
+301107621,2026,301348698,5,partner_name,******* *******,Екатерина Орлова,pair_check,Jack'n'Jill Advanced - Finals
+301107621,2026,301352613,7,partner_name,******* *******,Alisa Kuznetsova,pair_check,Jack'n'Jill Intermediate - Finals
+301107621,2026,301352780,1,partner_name,******* *******,Екатерина Орлова,pair_check,Jack'n'Jill Sophisticated - Finals
+301107621,2026,301352780,10,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Jack'n'Jill Sophisticated - Finals
+301107621,2026,301352780,6,partner_name,******* *******,Анна Спиридонова,pair_check,Jack'n'Jill Sophisticated - Finals
+301107621,2026,301352780,8,competitor_name,******* *******,Pavel Levchenko,pair_check,Jack'n'Jill Sophisticated - Finals
+301108262,2026,301457602,2,partner_name,******* *******,Irina Frolova,pair_check,JnJ newcomer - Finals
+301108262,2026,301459351,11,partner_name,******* *******,Galina Lipatova,pair_check,JnJ sophisticated - Finals
+301273271,2026,301381960,6,partner_name,******* *******,Валентина Холина,pair_check,Jack'n'Jill Novice - Finals
+301273271,2026,301381960,7,partner_name,******* *******,Екатерина Коровкина,pair_check,Jack'n'Jill Novice - Finals
+301273271,2026,301428852,2,competitor_name,******* *******,Robin Lysaker,pair_check,Sophisticated JnJ - Finals
+301273271,2026,301428854,5,competitor_name,******* *******,Владимир Леонов,pair_check,Blind Jack'n'Jill (Adv/AS) - Finals
+301273271,2026,301438380,4,partner_name,******* *******,Анастасия Рыбакова,pair_check,Rising Star Routines - Finals
+301273271,2026,301438390,10,competitor_name,******* *******,Николай Шпорт,pair_check,Jack'n'Jill Newcomer - Finals
+301273271,2026,301438390,2,competitor_name,******* *******,Denis Koshevoi,position,Jack'n'Jill Newcomer - Finals
+301273271,2026,301438390,2,partner_name,******* *******,Надежда Карпова,position,Jack'n'Jill Newcomer - Finals
+301273271,2026,301438392,1,competitor_name,******* *******,Эд Шевченко,pair_check,Jack'n'Jill Intermediate - Finals
+301273271,2026,301438396,3,partner_name,******* *******,Мария Солонкина,pair_check,Blind Strictly Novice - Finals
+301273271,2026,301438397,5,partner_name,******* *******,Владимир Леонов,pair_check,Switch Roles Jack'n'Jill - Finals
+301273271,2026,301478393,7,competitor_name,******* *******,Эд Шевченко,pair_check,Blind Strictly Open - Finals
+301399041,2026,30277404,5,partner_name,******* *******,Мария Солонкина,pair_check,Strictly Novice - Finals
+301399041,2026,30277404,8,partner_name,******* *******,Дарья Каргы,pair_check,Strictly Novice - Finals
+301399041,2026,30277418,1,partner_name,******* *******,Нина Бондарь,pair_check,Strictly Intermediate - Finals
+301399041,2026,30277418,5,partner_name,******* *******,Татьяна Бойкова,pair_check,Strictly Intermediate - Finals
+301399041,2026,30277430,7,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,Strictly Open - Finals
+301399041,2026,30277484,3,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,Advanced Jack'n'Jill - Finals
+301399041,2026,30277484,6,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Advanced Jack'n'Jill - Finals
+301399041,2026,30277503,10,partner_name,******* *******,Mariya Solonkina,pair_check,Novice Jack'n'Jill - Finals
+301399041,2026,30277503,12,partner_name,******* *******,Daria Kargy,pair_check,Novice Jack'n'Jill - Finals
+301399041,2026,30277516,3,partner_name,******* *******,Olga Shchetinina,pair_check,Newcomer Jack'n'Jill - Finals
+301399041,2026,30277533,11,partner_name,******* *******,Tatiana Boikova,pair_check,Intermediate Jack'n'Jill - Finals
+301399041,2026,30277533,5,partner_name,******* *******,Nina Bondar,pair_check,Intermediate Jack'n'Jill - Finals
+301399041,2026,30277568,6,partner_name,******* *******,Oksana Aleksandrovich,pair_check,Sophisticated Jack'n'Jill - Finals
+301439540,2026,30171307,2,partner_name,******* *******,Nina Bondar,pair_check,Strictly Intermediate + Novice - Finals
+301439540,2026,30171307,4,competitor_name,******* *******,Igor Ezhov,pair_check,Strictly Intermediate + Novice - Finals
+301439540,2026,30171310,5,partner_name,******* *******,Elena Afonasova,pair_check,Strictly Open - Finals
+301439540,2026,30172986,5,partner_name,******* *******,Yana Grebennikova,pair_check,Jack'n'Jill Novice - Finals
+301439540,2026,30173048,10,competitor_name,******* *******,Igor Ezhov,pair_check,Jack'n'Jill Intermediate - Finals
+301439540,2026,30173048,3,partner_name,******* *******,Anastasiya Pilgun,pair_check,Jack'n'Jill Intermediate - Finals
+301439540,2026,30173048,4,competitor_name,******* *******,Mikhail Shufer,pair_check,Jack'n'Jill Intermediate - Finals
+301439540,2026,30173048,6,partner_name,******* *******,Nina Bondar,pair_check,Jack'n'Jill Intermediate - Finals
+301439540,2026,30173108,1,partner_name,******* *******,Anna Spiridonova,pair_check,Jack'n'Jill Sophisticated - Finals
+301439540,2026,30173108,10,competitor_name,******* *******,Mikhail Shufer,pair_check,Jack'n'Jill Sophisticated - Finals
+301439540,2026,30173108,4,partner_name,******* *******,Elena Afonasova,pair_check,Jack'n'Jill Sophisticated - Finals
+301439540,2026,30173138,2,competitor_name,******* *******,Yana Grebennikova,pair_check,Jack'n'Jill Newcomer - Finals
+301439540,2026,30178031,4,competitor_name,******* *******,Алёна Косточкина,pair_check,Pro-Am Jack & Jill - Novice + Newcomer — Leaders - Finals -
+301638680,2026,30385656,6,partner_name,******* *******,Надежда Тарантина,pair_check,Novice Strictly - Finals
+301638680,2026,30386598,5,competitor_name,******* *******,Andy Gruzdev,pair_check,Beginners JnJ - Finals
+301638680,2026,30386603,1,competitor_name,******* *******,Andy Gruzdev,pair_check,Newcomer JnJ - Finals
+301638680,2026,30386605,12,partner_name,******* *******,Арина Смирнова,pair_check,Novice JnJ - Finals
+301638680,2026,30386605,3,competitor_name,******* *******,Иван Плеханов,pair_check,Novice JnJ - Finals
+301638680,2026,30386608,4,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,Advanced JnJ - Finals
+301638680,2026,30386639,1,competitor_name,******* *******,Эд Шевченко,pair_check,AM NI (Novice/Intermediate) — Leaders - Finals - Партнеры
+301638680,2026,30389927,10,competitor_name,******* *******,Эд Шевченко,pair_check,Intermediate JnJ - Finals
+301638680,2026,30394355,4,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,Sophisticated JnJ - Finals
+301638680,2026,30394358,5,partner_name,******* *******,Anna Kiryaeva,pair_check,Masters JnJ - Finals
+301638680,2026,30394358,6,competitor_name,******* *******,Сергей Дяченко,pair_check,Masters JnJ - Finals
+301638680,2026,30394387,4,competitor_name,******* *******,Aleksandr Pchelkin,pair_check,JackPot & Jill - Finals

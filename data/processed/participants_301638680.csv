@@ -3,7 +3,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Юрий Демин,"Central Administrative Okrug, Moscow",RU,Виктория Егорова,Moscow,RU,2,
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Mikhail Chudinov,"Moscow, Moscow",RU,Мария Затевалова,Moscow,RU,3,
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Даниил Баскаков,"Tver, Tver Oblast",RU,Юлия Крылова,"Reutov, МО",RU,4,
-301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,******* *******,*******,**,Дарья Устюжанина,"Central Administrative Okrug, Moscow",RU,5,
+301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Andy Gruzdev,*******,**,Дарья Устюжанина,"Central Administrative Okrug, Moscow",RU,5,
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Alexey Kelm,"Shchyolkovo, МО",RU,Polina Griflyuk,"Saint Petersburg, Saint Petersburg",RU,6,
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Вадим Волков,Moscow,RU,Olga Bukina,"Moscow, Moscow",RU,7,
 301638680,301639590,Beginners JnJ,Beginners Jack & Jill,RANDOM_PARTNER,30386598,Finals,True,LEADER,Андрей Попков,"Moscow, Moscow",RU,Varvara Frolova,"Moscow, Moscow",RU,8,
@@ -83,7 +83,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638852,AM NN (Newcomer/Novice),Am Nn Novice,PROAM_JNJ,30386601,Prelims,False,FOLLOWER,Ирина Баскакова,"Tver, Tver Oblast",RU,,,,30,17
 301638680,301638852,AM NN (Newcomer/Novice),Am Nn Novice,PROAM_JNJ,30386601,Prelims,False,FOLLOWER,Аяна Шелике,"Moscow, Moscow",RU,,,,30,17
 301638680,301638852,AM NN (Newcomer/Novice),Am Nn Novice,PROAM_JNJ,30386601,Prelims,False,FOLLOWER,Марина Чиненова,Москва,RU,,,,30,17
-301638680,301638818,AM NI (Novice/Intermediate),Am Ni Novice Intermediate,PROAM_JNJ,30386639,Finals,True,LEADER,******* *******,*******,**,101,,,1,
+301638680,301638818,AM NI (Novice/Intermediate),Am Ni Novice Intermediate,PROAM_JNJ,30386639,Finals,True,LEADER,Эд Шевченко,*******,**,101,,,1,
 301638680,301638818,AM NI (Novice/Intermediate),Am Ni Novice Intermediate,PROAM_JNJ,30386639,Finals,True,LEADER,Андрей Попов,"Krasnogorsk, МО",RU,115,,,2,
 301638680,301638818,AM NI (Novice/Intermediate),Am Ni Novice Intermediate,PROAM_JNJ,30386639,Finals,True,LEADER,Alexander Linev,Saint Petersburg,RU,325,,,3,
 301638680,301638818,AM NI (Novice/Intermediate),Am Ni Novice Intermediate,PROAM_JNJ,30386639,Finals,True,LEADER,Никита Моргось,Москва,RU,111,,,4,
@@ -131,7 +131,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Дмитрий Бурш,"Троицк, Москва",RU,Таисия Афанасьева,"Moscow, Moscow",RU,3,
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Юрий Оводов,Москва,RU,Вера Бровкина,Москва,RU,4,
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Александр Корнетов,"Moscow, Moscow",RU,Olga Khokhlova,Москва,RU,5,
-301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Alexander Linev,Saint Petersburg,RU,******* *******,*******,**,6,
+301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Alexander Linev,Saint Petersburg,RU,Надежда Тарантина,*******,**,6,
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Дмитрий Дамулин,Балашиха,RU,Юлия Волкова,Москва,RU,7,
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385656,Finals,True,LEADER,Екатерина Кошелева,"Balashikha, МО",RU,Ольга Ускова,"Moscow, Moscow",RU,8,
 301638680,301638813,Novice Strictly,Strictly Novice,OPEN_COUPLE,30385657,Prelims,False,LEADER,Ekaterina Gaiday,"South-Eastern Administrative District, Moscow",RU,Elena Lebedeva,Moscow,RU,9,
@@ -190,7 +190,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638850,Open Strictly,Strictly Open,OPEN_COUPLE,30386585,Prelims,False,LEADER,******* *******,*******,**,Нина Бондарь,Москва,RU,11,2
 301638680,301638850,Open Strictly,Strictly Open,OPEN_COUPLE,30386585,Prelims,False,LEADER,Konstantin Vorobyev,Санкт-Петербург,RU,Ekaterina Gaiday,"South-Eastern Administrative District, Moscow",RU,13,
 301638680,301638850,Open Strictly,Strictly Open,OPEN_COUPLE,30386585,Prelims,False,LEADER,Роман Елагин,Moscow,RU,******* *******,*******,**,14,
-301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386603,Finals,True,LEADER,******* *******,*******,**,Olga Melnik,"Moscow, Moscow",RU,1,
+301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386603,Finals,True,LEADER,Andy Gruzdev,*******,**,Olga Melnik,"Moscow, Moscow",RU,1,
 301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386603,Finals,True,LEADER,Вадим Волков,Moscow,RU,Olga Kelm,"Shchyolkovo, МО",RU,2,
 301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386603,Finals,True,LEADER,Юрий Демин,"Central Administrative Okrug, Moscow",RU,Varvara Frolova,"Moscow, Moscow",RU,3,
 301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386603,Finals,True,LEADER,Алёна Добромыслова,Москва,RU,Елена Бисерова,"Perm, Perm Krai",RU,4,
@@ -205,7 +205,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638811,Newcomer JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386604,Prelims,False,FOLLOWER,Евгения Воронова,"Moscow, Moscow",RU,,,,13,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Айрат Галлямов,Уфа,RU,Анастасия Кокшарова,Уфа,RU,1,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Александр Корнетов,"Moscow, Moscow",RU,Мария Маликова,"Moscow, Moscow",RU,2,
-301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,******* *******,*******,**,Daria Morozova,Moscow,RU,3,
+301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Иван Плеханов,*******,**,Daria Morozova,Moscow,RU,3,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Егор Конов,"Moscow, Moscow",RU,Надежда Исаенко,Moscow,RU,4,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Дмитрий Бурш,"Троицк, Москва",RU,Валерия Ефанова,Ярославль,RU,5,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Ekaterina Gaiday,"South-Eastern Administrative District, Moscow",RU,Эльвира Гафарова,"Moscow, Moscow",RU,6,
@@ -214,7 +214,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Юрий Оводов,Москва,RU,Olga Khokhlova,Москва,RU,9,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Renat Makhiuddin,Moscow,RU,Виктория Сафронова,Moscow,RU,10,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Мария Денисова,"Moscow, Moscow",RU,Анна Убасева,Москва,RU,11,
-301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Сергей Гизатуллин,Москва,RU,******* *******,*******,**,12,
+301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386605,Finals,True,LEADER,Сергей Гизатуллин,Москва,RU,Арина Смирнова,*******,**,12,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386607,Semifinals,False,LEADER,Мария Чичелёва,"Moscow, Moscow",RU,,,,13,
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386607,Semifinals,False,LEADER,Anas Davletgareev,"Moscow, Moscow",RU,,,,14,2
 301638680,301638748,Novice JnJ,Jack & Jill Novice,RANDOM_PARTNER,30386607,Semifinals,False,LEADER,Alexander Linev,Saint Petersburg,RU,,,,14,2
@@ -299,7 +299,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Natallia Mironova,Mogilev,BY,Анастасия Пильгун,Москва,RU,7,
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Михаил Борисов,Самара,RU,Наталия Бабак,Москва,RU,8,
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Игорь Городничев,Москва,RU,Софья Кравчук,"Vniissok, Moscow Oblast",RU,9,
-301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,******* *******,*******,**,Марина Гирина,Москва,RU,10,
+301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Эд Шевченко,*******,**,Марина Гирина,Москва,RU,10,
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Evgeny Borisov,St Petersburg,RU,Ekaterina Meleshko,"Samara, Ulyanovsk",RU,11,
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389927,Finals,True,LEADER,Клим Борисов,Москва,RU,Мария Чичелёва,"Moscow, Moscow",RU,12,
 301638680,301638749,Intermediate JnJ,Intermediate Jack & Jill,RANDOM_PARTNER,30389929,Semifinals,False,LEADER,Дмитрий Кудлай,Санкт-Петербург,RU,,,,13,3
@@ -351,7 +351,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Sergey Smirnov,Krasnodar,RU,Elena Logashina,Saint Petersburg,RU,1,
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Максим Феоктистов,Москва,RU,Natallia Mironova,Mogilev,BY,2,
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Pavel Kozlov,Moscow,RU,Ekaterina Gaiday,"South-Eastern Administrative District, Moscow",RU,3,
-301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,******* *******,*******,**,Татьяна Шмидт,Тула,RU,4,
+301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Aleksandr Pchelkin,*******,**,Татьяна Шмидт,Тула,RU,4,
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Artem Lebsak,Moscow,RU,Анастасия Телегина,Москва,RU,5,
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Владислав Калайчиди,Санкт-Петербург,RU,Янна Жданкина,Санкт-Петербург,RU,6,
 301638680,301638815,Advanced JnJ,Advanced Jack & Jill,RANDOM_PARTNER,30386608,Finals,True,LEADER,Михаил Ермаков,Рязань,RU,Гульназ Убасева,Казань,RU,7,
@@ -387,8 +387,8 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Pavel Lipatov,Москва,RU,Лариса Кондрусева,"Saint Petersburg, Saint Petersburg",RU,2,
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Максим Зайченко,Москва,RU,Tatiana Gladina,"Moscow, Moscow",RU,3,
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Всеволод Серебряный,Москва,RU,Svetlana Boychenko,Москва,RU,4,
-301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Alexey Kelm,"Shchyolkovo, МО",RU,******* *******,*******,**,5,
-301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,******* *******,*******,**,Наталья Стельмах,"Троицк, Москва",RU,6,
+301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Alexey Kelm,"Shchyolkovo, МО",RU,Anna Kiryaeva,*******,**,5,
+301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394358,Finals,True,LEADER,Сергей Дяченко,*******,**,Наталья Стельмах,"Троицк, Москва",RU,6,
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394359,Prelims,False,FOLLOWER,Марина Чиненова,Москва,RU,,,,7,2
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394359,Prelims,False,FOLLOWER,Елена Хабарова,"Moscow, Moscow",RU,,,,7,2
 301638680,301638817,Masters JnJ,Masters Jack & Jill,RANDOM_PARTNER,30394359,Prelims,False,FOLLOWER,Надежда Матюнина,"Moscow, Moscow",RU,,,,9,2
@@ -396,7 +396,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Pavel Kozlov,Moscow,RU,Olʹga Usmanova,Санкт-Петербург,RU,1,
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Elena Logashina,Saint Petersburg,RU,2,
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Татьяна Шмидт,Тула,RU,3,
-301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,******* *******,*******,**,Янна Жданкина,Санкт-Петербург,RU,4,
+301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Aleksandr Pchelkin,*******,**,Янна Жданкина,Санкт-Петербург,RU,4,
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Aleksey Grigoriev,Moscow,RU,Ekaterina Goryanaya,Moscow,RU,5,
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Sergey Smirnov,Krasnodar,RU,Гульназ Убасева,Казань,RU,6,
 301638680,301638816,Sophisticated JnJ,Sophisticated Jack & Jill,RANDOM_PARTNER,30394355,Finals,True,LEADER,Михаил Ермаков,Рязань,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,7,
@@ -438,7 +438,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Oleg Fabritskiy,Санкт-петербург,RU,Ekaterina Goryanaya,Moscow,RU,1,
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Artem Shapovalov,Москва,RU,Светлана Зырянова,Москва,RU,2,
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Евгений Перфильев,"Moscow, Moscow",RU,Янна Жданкина,Санкт-Петербург,RU,3,
-301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,******* *******,*******,**,Анастасия Кокшарова,Уфа,RU,4,
+301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Aleksandr Pchelkin,*******,**,Анастасия Кокшарова,Уфа,RU,4,
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Evgeny Borisov,St Petersburg,RU,Олеся Ярош,Санкт-Петербург,RU,5,
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Vladimir Leonov,"Видное, Moscow Oblast",RU,Яна Гребенникова,Москва,RU,6,
 301638680,301638810,JackPot & Jill,JackPot,RANDOM_COUPLE,30394387,Finals,True,LEADER,Вячеслав Волков,Moscow,RU,Валерия Захарчук,Москва,RU,7,

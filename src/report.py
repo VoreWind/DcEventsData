@@ -6,6 +6,7 @@
 Входы:
   - data/processed/name_map.csv        (итерация 5: raw → canonical)
   - data/needs_review.csv              (решения decision=same — явные слияния)
+  - data/processed/name_aliases.csv    (итерация 15d: алиасы решений ревью имён)
   - data/processed/participants_*.csv  (итерация 4)
   - data/processed/events.csv          (итерация 2: event_id → год)
 
@@ -22,6 +23,7 @@ import sys
 from collections import defaultdict
 
 from src import constants
+from src.dedupe import canonicalize
 
 TOP_OVERLAPS = 50
 
@@ -55,7 +57,20 @@ def build_person_resolver():
             if (row.get("decision") or "").strip().lower() == "same":
                 union(row["name_a"], row["name_b"])
                 same_pairs += 1
-    return find, same_pairs
+    # алиасы решений ревью имён (итерация 15d): raw→canonical из
+    # name_aliases.csv (пишет src.name_decisions --apply); PDF-формы, которых
+    # нет на сайте, дают no-op, но фиксируют решение для будущих восстановлений
+    aliases_path = constants.PROCESSED_DIR / "name_aliases.csv"
+    alias_pairs = 0
+    if aliases_path.exists():
+        with open(aliases_path, encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                raw = (row.get("raw_name") or "").strip()
+                canon = (row.get("canonical_name") or "").strip()
+                if raw and canon:
+                    union(canonicalize(raw), canonicalize(canon))
+                    alias_pairs += 1
+    return find, same_pairs, alias_pairs
 
 
 def load_events_rows() -> list[dict]:
@@ -128,7 +143,7 @@ def collect_events_by_person(find) -> tuple[dict, set, int]:
 
 
 def main() -> int:
-    find, same_pairs = build_person_resolver()
+    find, same_pairs, alias_pairs = build_person_resolver()
     years_of = load_event_years()
     names_of = load_event_names()
     events_by_person, events_with_masks, masked_count = collect_events_by_person(find)
@@ -167,7 +182,7 @@ def main() -> int:
     print(f"Мероприятий WSDC ({constants.EVENT_COUNTRY}): {total_events} "
           f"({min(events_per_year)}–{max(events_per_year)})")
     print(f"Уникальных личностей: {len(all_persons)} "
-          f"(слияний decision=same применено: {same_pairs})")
+          f"(слияний decision=same применено: {same_pairs} + алиасов: {alias_pairs})")
     print(f"Скрытых имён «***» не учитывалось: {masked_count} "
           f"(в {len(events_with_masks)} мероприятиях они встречаются)")
     print("\nГод → мероприятий → уникальных личностей:")

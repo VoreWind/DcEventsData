@@ -1,7 +1,7 @@
 event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_name,is_final,role,competitor_name,competitor_city,competitor_country,partner_name,partner_city,partner_country,rank,interval
 586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Владимир Погорелов,Краснодар,RU,Юлия Смирнова,Краснодар,RU,1,
 586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Станислав Костенко,Ростов-на-Дону,RU,Anastasia Gordienko,Москва,RU,2,
-586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,******* *******,*******,**,Natalia Aksenova,Москва,RU,3,
+586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Илья Колодяжный,*******,**,Natalia Aksenova,Москва,RU,3,
 586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Вадим Малютин,Москва,RU,Елизавета Суворова,Ростов-на-Дону,RU,4,
 586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Дмитрий Петров,Санкт-Петербург,RU,Анна Ефименкова,Москва,RU,5,
 586621,586143,Newcomer Jack-N-Jill,Jack & Jill Novice,RANDOM_PARTNER,777629,Finals,True,LEADER,Nikolay Kuznetsov,Moscow,RU,Мария Сибилёва,Москва,RU,6,
@@ -136,7 +136,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Andrey Shenayev,Москва,RU,Ольга Евграфова,Казань,RU,6,
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Виталий Захаров,Москва,RU,Оксана Чуднова,Moscow,RU,7,
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Роман Андреев,Саратов,RU,Ekaterina Gaiday,"South-Eastern Administrative District, Moscow",RU,8,
-586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,******* *******,*******,**,Анастасия Телегина,Москва,RU,9,
+586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Дмитрий Фионов,*******,**,Анастасия Телегина,Москва,RU,9,
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Sergey Smirnov,Krasnodar,RU,Tatiana Kucherova,Москва,RU,10,
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Александр Белокопытов,Саратов,RU,Мария Кандакова,Казань,RU,11,
 586621,587110,Intermediate Jack-N-Jill,Intermediate Jack & Jill,RANDOM_PARTNER,779674,Finals,True,LEADER,Дмитрий Щербаков,Москва,RU,Tatiana Kossianova,Москва,RU,12,
@@ -172,7 +172,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779676,Finals,True,LEADER,Ариэл Чёрный,Москва,RU,Svetlana Moskaleva,Saint Petersburg,RU,5,
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779676,Finals,True,LEADER,Daric Lion,Jouxtens-Mézery,CH,Oksana Aleksandrovich,Saint Petersburg,RU,6,
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779676,Finals,True,LEADER,Jon-Arne Pedersen,Oslo,NO,Марина Немковская,Тула,RU,7,
-586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779676,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,******* *******,*******,**,8,
+586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779676,Finals,True,LEADER,Artur Radzikhovskiy,Москва,RU,Алеся Ковалева,*******,**,8,
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779677,Prelims,False,LEADER,Artem Dmitriyev,Сестрорецк,RU,,,,9,
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779677,Prelims,False,LEADER,Anatoliy Kurichev,Екатеринбург,RU,,,,10,3
 586621,587111,Advanced Jack-N-Jill,Advanced Jack & Jill,RANDOM_PARTNER,779677,Prelims,False,LEADER,Михаил Жуков,Санкт-петербург,RU,,,,10,3
@@ -235,7 +235,7 @@ event_id,contest_id,contest_name,contest_canonical,division_type,round_id,round_
 586621,586146,Rising Star Routines,Rising Star Routines,PERM_COUPLE,779683,Finals,True,LEADER,Dmitriy Gordiyenko,Moscow,RU,Юлия Шаповалова,"Красногорск, Moscow Oblast",RU,4,
 586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,Дмитрий Щербаков,Москва,RU,Liubov Romanova,"Belo Horizonte, MG",BR,1,
 586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,Сергей Жарков,Рига,LV,Наталья Миронова,Зеленоград,RU,2,
-586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,******* *******,*******,**,Наталья Лякина,Минск,BY,3,
+586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,Вячеслав Санду,*******,**,Наталья Лякина,Минск,BY,3,
 586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,Максим Зайченко,Москва,RU,Ksenia Chuykova,Москва,RU,4,
 586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779684,Finals,True,LEADER,Дмитрий Устинин,Yerevan,AM,Ольга Демидова,Саратов,RU,5,
 586621,586142,Sophisticated Jack-N-Jill,Sophisticated Jack & Jill,RANDOM_PARTNER,779685,Prelims,False,FOLLOWER,Екатерина Богданова,Уссурийск,RU,,,,6,3

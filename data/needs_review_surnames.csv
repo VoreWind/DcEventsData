@@ -1,0 +1,63 @@
+group_id,group_key,pdf_name,csv_name,hint,n_rows,n_rounds,years,events,recommendation,decision,note
+1,surname|гульнара абдрашитова|gulnara arkhipova,Гульнара Абдрашитова,Gulʹnara Arkhipova,смена фамилии (имя то же),25,25,2015–2024,19,?,same,подтверждено пользователем 2026-12-28 (смена фамилии)
+2,surname|анна оськина|анна тарасенко,Анна Оськина,Анна Тарасенко,смена фамилии (имя то же),15,15,2022–2026,13,?,same,
+3,surname|gulnara abdrashitova|gulnara arkhipova,Gulnara Abdrashitova,Gulʹnara Arkhipova,смена фамилии (имя то же),13,13,2016–2024,10,?,same,подтверждено пользователем 2026-12-28 (смена фамилии)
+4,surname|евгения романенкова|evgeniya kilkis,Евгения Романенкова,Evgeniya Kilkis,смена фамилии (имя то же),13,13,2021–2025,11,?,same,
+5,surname|алена спицина|alena kozlova,Алёна Спицина,Alena Kozlova,смена фамилии (имя то же),12,12,2020–2022,5,?,same,
+6,surname|татьяна иванова|татьяна канева,Татьяна Иванова,Татьяна Канева,смена фамилии (имя то же),11,11,2024–2025,7,?,same,
+7,surname|юлия лемаева|юлия шаповалова,Юлия Лемаева,Юлия Шаповалова,смена фамилии (имя то же),10,10,2015–2019,8,?,same,подтверждено пользователем 2026-12-28 (смена фамилии)
+8,surname|yuliya lemayeva|юлия шаповалова,Yuliya Lemayeva,Юлия Шаповалова,смена фамилии (имя то же),9,9,2017–2020,8,?,same,подтверждено пользователем 2026-12-28 (смена фамилии)
+9,surname|алена щербакова|алена никольская,Алёна Щербакова,Алёна Никольская,смена фамилии (имя то же),8,8,2023–2025,6,?,same,
+10,surname|ekaterina egorova|ekaterina wolff,Ekaterina Egorova,Ekaterina Wolff,смена фамилии (имя то же),7,7,2015–2018,5,?,same,
+11,surname|elena rozhkova|elena zakharenko,Elena Rozhkova,Elena Zakharenko,смена фамилии (имя то же),7,7,2017–2018,6,?,same,
+12,surname|larisa arkayeva|лариса братковская,Larisa Arkayeva,Лариса Братковская,смена фамилии (имя то же),6,6,2019–2024,5,?,same,
+13,surname|лариса аркаева|лариса братковская,Лариса Аркаева,Лариса Братковская,смена фамилии (имя то же),6,6,2022–2024,5,?,same,
+14,surname|мarina mironova|мarina shenayeva,Мarina Mironova,Мarina Shenayeva,смена фамилии (имя то же),6,6,2017–2019,5,?,same,
+15,surname|анна морозова|anna zvereva,Анна Морозова,Anna Zvereva,смена фамилии (имя то же),5,5,2016–2018,5,?,same,
+16,surname|alëna spitsina|alena kozlova,Alëna Spitsina,Alena Kozlova,смена фамилии (имя то же),4,4,2021,2,?,same,
+17,surname|olesya ulanova|олеся ярош,Olesya Ulanova,Олеся Ярош,смена фамилии (имя то же),4,4,2016–2019,4,?,same,
+18,surname|tatyana bimatova|татьяна киселева,Tatyana Bimatova,Татьяна Киселева,смена фамилии (имя то же),4,4,2019–2021,3,?,same,
+19,surname|yekaterina kurganova|екатерина домбровская,Yekaterina Kurganova,Екатерина Домбровская,смена фамилии (имя то же),4,4,2016–2018,2,?,same,подтверждено пользователем 2026-12-29
+20,surname|yelena fedotova|елена афонасова,Yelena Fedotova,Елена Афонасова,смена фамилии (имя то же),4,4,2017–2021,4,?,same,
+21,surname|yuliya rodionova|юлия устинова,Yuliya Rodionova,Юлия Устинова,смена фамилии (имя то же),4,4,2019–2020,3,?,same,
+22,surname|екатерина курганова|екатерина домбровская,Екатерина Курганова,Екатерина Домбровская,смена фамилии (имя то же),4,4,2016–2025,4,?,same,
+23,surname|anastasia tsumanova|anastasia gordienko,Anastasia Tsumanova,Anastasia Gordienko,смена фамилии (имя то же),3,3,2016–2017,3,?,same,подтверждено пользователем 2026-12-29
+24,surname|anastasiya babakhanova|anastasiia babakhan,Anastasiya Babakhanova,Anastasiia Babakhan,смена фамилии (имя то же),3,3,2017–2018,2,?,same,
+25,surname|evgeniya romanenkova|evgeniya kilkis,Evgeniya Romanenkova,Evgeniya Kilkis,смена фамилии (имя то же),3,3,2021–2024,2,?,same,подтверждено пользователем 2026-12-29
+26,surname|nailya yaikova|наиля голева,Nailya Yaikova,Наиля Голева,смена фамилии (имя то же),3,3,2023–2024,2,?,same,
+27,surname|елена федотова|елена афонасова,Елена Федотова,Елена Афонасова,смена фамилии (имя то же),3,3,2019–2020,2,?,same,
+28,surname|almaz ale|almaz xxl,Almaz Ale,Almaz XXL,смена фамилии (имя то же),2,2,2020–2023,2,?,same,
+29,surname|alyona shcherbakova|алена никольская,Alyona Shcherbakova,Алёна Никольская,смена фамилии (имя то же),2,2,2023–2024,2,?,same,
+30,surname|anastasiia babakhanova|anastasiia babakhan,Anastasiia Babakhanova,Anastasiia Babakhan,смена фамилии (имя то же),2,2,2018,1,?,same,
+31,surname|anna oskina|анна тарасенко,Anna Oskina,Анна Тарасенко,смена фамилии (имя то же),2,2,2023–2026,2,?,same,
+32,surname|daria alekseeva|daria komkina,Daria Alekseeva,Daria Komkina,смена фамилии (имя то же),2,2,2017,1,?,same,
+33,surname|darya alekseyeva|daria komkina,Darʹya Alekseyeva,Daria Komkina,смена фамилии (имя то же),2,2,2016,1,?,same,
+34,surname|veronika makarevich|veronika michel,Veronika Makarevich,Veronika Michel,смена фамилии (имя то же),2,2,2020,1,?,same,
+35,surname|yuliya andriyashkina|юлия феоктистова,Yuliya Andriyashkina,Юлия Феоктистова,смена фамилии (имя то же),2,2,2019,1,?,same,подтверждено пользователем 2026-12-29
+36,surname|александра ананина|александра воронова,Александра Ананина,Александра Воронова,смена фамилии (имя то же),2,2,2018–2019,2,?,same,
+37,surname|виктория пигас|виктория провоторова,Виктория Пигас,Виктория Провоторова,смена фамилии (имя то же),2,2,2016–2017,2,?,same,
+38,surname|марина миронова|мarina shenayeva,Марина Миронова,Мarina Shenayeva,смена фамилии (имя то же),2,2,2016–2017,2,?,same,
+39,surname|татьяна биматова|татьяна киселева,Татьяна Биматова,Татьяна Киселева,смена фамилии (имя то же),2,2,2016–2019,2,?,same,
+40,surname|(гульнара абдрашитова)|gulnara arkhipova,(Гульнара Абдрашитова),Gulʹnara Arkhipova,смена фамилии (имя то же),1,1,2023,1,?,same,подтверждено пользователем 2026-12-28 (смена фамилии)
+41,surname|anna gimaldinova|анна каспранская,Anna Gimaldinova,Анна Каспранская,смена фамилии (имя то же),1,1,2018,1,?,same,подтверждено пользователем 2026-12-29
+42,surname|anna morozova|anna zvereva,Anna Morozova,Anna Zvereva,смена фамилии (имя то же),1,1,2018,1,?,same,
+43,surname|evija kaparkaleja|evija goldsteine,Evija Kaparkaleja,Evija Goldsteine,смена фамилии (имя то же),1,1,2019,1,?,same,
+44,surname|kimberley burton|kimberley patrick,Kimberley Burton,Kimberley Patrick,смена фамилии (имя то же),1,1,2017,1,?,same,
+45,surname|mariya berezina|мария куричева,Mariya Berezina,Мария Куричева,смена фамилии (имя то же),1,1,2018,1,?,same,
+46,surname|mariya yerokhina|мария ерохина,Mariya Yerokhina,Мария Ерохина,смена фамилии (имя то же),1,1,2018,1,?,same,
+47,surname|polina shunina|полина белокобыльская,Polina Shunina,Полина Белокобыльская,смена фамилии (имя то же),1,1,2020,1,?,same,
+48,surname|tatiana miaskovskaia|tatiana leonteva,Tatiana Miaskovskaia,Tatiana Leonteva,смена фамилии (имя то же),1,1,2024,1,?,same,подтверждено пользователем 2026-12-29
+49,surname|yekaterina mikhaylova-|екатерина михайлова-смольнякова,Yekaterina Mikhaylova-,Екатерина Михайлова-Смольнякова,смена фамилии (имя то же),1,1,2026,1,?,same,
+50,surname|yevgeniya kamysheva|evgeniya kilkis,Yevgeniya Kamysheva,Evgeniya Kilkis,смена фамилии (имя то же),1,1,2017,1,?,same,подтверждено пользователем 2026-12-29
+51,surname|анастасия бабаханова|anastasiia babakhan,Анастасия Бабаханова,Anastasiia Babakhan,смена фамилии (имя то же),1,1,2017,1,?,same,
+52,surname|анна гимальдинова|анна каспранская,Анна Гимальдинова,Анна Каспранская,смена фамилии (имя то же),1,1,2017,1,?,same,
+53,surname|антонина коростелева|антонина сутковая,Антонина Коростелёва,Антонина Сутковая,смена фамилии (имя то же),1,1,2025,1,?,same,
+54,surname|дарья алексеева|daria komkina,Дарья Алексеева,Daria Komkina,смена фамилии (имя то же),1,1,2016,1,?,same,
+55,surname|дмитрий криворотов|дмитрий петров,Дмитрий Криворотов,Дмитрий Петров,смена фамилии (имя то же),1,1,2016,1,?,same,
+56,surname|евгения камышева|evgeniya kilkis,Евгения Камышева,Evgeniya Kilkis,смена фамилии (имя то же),1,1,2016,1,?,same,
+57,surname|злата черемных|злата валиахметова,Злата Черемных,Злата Валиахметова,смена фамилии (имя то же),1,1,2023,1,?,same,
+58,surname|мария березина|мария куричева,Мария Березина,Мария Куричева,смена фамилии (имя то же),1,1,2017,1,?,same,
+59,surname|наиля яикова|наиля голева,Наиля Яикова,Наиля Голева,смена фамилии (имя то же),1,1,2024,1,?,same,
+60,surname|олеся уланова|олеся ярош,Олеся Уланова,Олеся Ярош,смена фамилии (имя то же),1,1,2018,1,?,same,
+61,surname|полина яновская|полина ботаногова,Полина Яновская,Полина Ботаногова,смена фамилии (имя то же),1,1,2015,1,?,same,подтверждено пользователем 2026-12-29
+62,surname|эллина зорина|эллина калинина,Эллина Зорина,Эллина Калинина,смена фамилии (имя то же),1,1,2025,1,?,same,
