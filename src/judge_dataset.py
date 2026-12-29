@@ -61,19 +61,28 @@ VERDICTS_CSV = constants.PROCESSED_DIR / "judge_verdicts.csv"
 VIZ_VERDICTS_CSV = constants.PROCESSED_DIR / "judge_verdicts_viz.csv"
 STATS_CSV = constants.PROCESSED_DIR / "judge_stats.csv"
 PERSONS_REVIEW_CSV = constants.DATA_DIR / "needs_review_judge_persons.csv"
+# Ревью near-дублей имён судей (lev≤2 по script-free формам, правило 5
+# AGENTS.md — не угадывать): name_a/name_b = script-free ключи.
+JUDGES_REVIEW_CSV = constants.DATA_DIR / "needs_review_judges.csv"
+# Таблица кодов судей событий, где в PDF имён нет (Shooba Dooba 2018):
+# пользователь заполняет judge_name — при следующем --build имена
+# подставляются в датасет (event_id → {judge_code: judge_name}).
+CODE_NAMES_CSV = constants.DATA_DIR / "needs_review_judge_codes.csv"
 
 # Компактная выжимка для витрины (Streamlit Cloud): только колонки блока
 # «Судейство» карточки участника (~10–12 МБ вместо 36 МБ полного датасета);
 # synthetic-«нет» — обычные строки (решение пользователя 2026-12-29:
-# «синтетические нет — это такие же нет»).
+# «синтетические нет — это такие же нет»). judge_key — ключ дедупликации
+# имён судей (script-free или code:<код>), judge_name — каноническое отображение.
 VIZ_COLUMNS = ["person_canon", "event_id", "contest_name", "round_id",
-               "round_kind", "judge_code", "judge_name", "verdict_norm",
-               "row_result_norm", "n_couples"]
+               "round_kind", "judge_code", "judge_key", "judge_name",
+               "verdict_norm", "row_result_norm", "n_couples"]
 
 VERDICT_COLUMNS = ["event_id", "event_name", "year", "contest_name",
                    "division_type", "round_id", "round_name", "round_kind",
                    "section_role", "person_raw", "person_canon", "judge_code",
-                   "judge_name", "scale", "verdict_raw", "verdict_norm",
+                   "judge_name", "judge_key", "judge_display", "scale",
+                   "verdict_raw", "verdict_norm",
                    "row_result_raw", "row_result_norm", "n_couples",
                    "synthetic"]
 STATS_COLUMNS = ["judge_key", "judge_name", "n_events", "n_yes", "n_alt",
@@ -81,6 +90,10 @@ STATS_COLUMNS = ["judge_key", "judge_name", "n_events", "n_yes", "n_alt",
                  "mean_place", "mean_norm_place"]
 REVIEW_COLUMNS = ["kind", "event_id", "round_id", "raw_name", "detail",
                   "n_seen"]
+JUDGE_REVIEW_COLUMNS = ["name_a", "name_b", "verdicts_a", "verdicts_b",
+                        "recommendation", "decision", "note"]
+CODE_TABLE_COLUMNS = ["event_id", "judge_code", "n_verdicts", "contests",
+                      "candidates", "judge_name", "note"]
 
 SELECTION_KINDS = ("prelim", "semi")
 
@@ -289,13 +302,36 @@ def _parse_pdf(round_id: str, audit: _Audit):
         return None
 
 
+def _load_code_names() -> dict[str, dict[str, str]]:
+    """event_id → {judge_code: judge_name} из ЗАПОЛНЕНОЙ таблицы кодов
+    (needs_review_judge_codes.csv): для событий, где в PDF имён судей нет."""
+    table: dict[str, dict[str, str]] = {}
+    if not CODE_NAMES_CSV.exists():
+        return table
+    with open(CODE_NAMES_CSV, encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh):
+            event_id = (row.get("event_id") or "").strip()
+            code = (row.get("judge_code") or "").strip()
+            name = (row.get("judge_name") or "").strip()
+            if event_id and code and name:
+                table.setdefault(event_id, {})[code] = name
+    return table
+
+
 def build():
-    """(вердикты, статистика, ревью-строки, аудит). Детерминированная сборка."""
+    """(вердикты, статистика, ревью-строки, ревью судей, таблица кодов, аудит).
+
+    Детерминированная сборка. Дедупликация имён судей (2026-12-29):
+    script-free ключ — детерминированная личность (кириллица↔латиница, ё/е,
+    регистр); near-пары (lev≤2 + стражи частей) — в needs_review_judges.csv
+    (правило 5 AGENTS.md: не угадывать), decision=same сливает ключи
+    (union-find), отображение = самое частое сырое имя группы."""
     audit = _Audit()
     events = _load_ru_events()
     contests = _load_contests(events)
     index, canon_set, aliases = _load_person_indexes()
     find, _, _ = build_person_resolver()
+    code_names_by_event = _load_code_names()
 
     verdicts: list[dict] = []
     review: dict[tuple, dict] = {}
@@ -362,6 +398,19 @@ def build():
             judges_map = {j["code"]: j["name"] for j in parsed.get("judges", [])}
             if not judges_map:
                 audit.bump("round_no_judges", rid)
+            # таблица кодов (needs_review_judge_codes.csv): имена судей для
+            # событий, где PDF их не печатает (Shooba Dooba 2018). Имя из PDF
+            # приоритетнее; конфликт — в аудит, не молча.
+            for code, filled in code_names_by_event.get(contest["event_id"], {}).items():
+                pdf_name = (judges_map.get(code) or "").strip()
+                if not pdf_name:
+                    judges_map[code] = filled
+                    audit.bump("judge_code_name_applied",
+                               f"{contest['event_id']}:{code}")
+                elif pdf_name != filled.strip():
+                    audit.bump("judge_code_name_conflict",
+                               f"{contest['event_id']}:{code}: "
+                               f"PDF={pdf_name!r} таблица={filled!r}")
             main_tables = [t for t in parsed["tables"] if t["kind"] == "main"]
             n_couples = sum(len(t["rows"]) for t in main_tables)
 
@@ -522,49 +571,150 @@ def build():
                 synthetic_rows += 1
     audit.counters["synthetic_rows"] = synthetic_rows
 
+    # ---- дедупликация имён судей (2026-12-29) -------------------------------
+    # script-free ключ — детерминированная личность («Ilmira Galieva» =
+    # «Ильмира Галиева»: кириллица↔латиница, ё/е, регистр). near-пары (lev≤2
+    # + стражи частей: 2 токена по ≥3 симв.) — НЕ угадываем (правило 5
+    # AGENTS.md), а пишем в needs_review_judges.csv (recommendation=same);
+    # decision=same сливает ключи union-find'ом, отображение группы = самое
+    # частое сырое имя (при равенстве — лексикографически, детерминированно).
+    named_keys = {k: v for k, v in judge_names.items()
+                  if not k.startswith("code:")}
+    key_total = {k: sum(v.values()) for k, v in named_keys.items()}
+
+    near_pairs: list[tuple[str, str]] = []
+    keys_sorted = sorted(named_keys)
+    for i, a in enumerate(keys_sorted):
+        for b in keys_sorted[i + 1:]:
+            if abs(len(a) - len(b)) > 2:
+                continue
+            if levenshtein(a, b, limit=2) > 2:
+                continue
+            at, bt = a.split(), b.split()
+            if len(at) != 2 or len(bt) != 2 or len(at[0]) < 3 or len(at[1]) < 3:
+                continue
+            same_surname = at[1] == bt[1]
+            first_close = levenshtein(at[0], bt[0], limit=2) <= 2
+            surname_lev = levenshtein(at[1], bt[1], limit=2) <= 2
+            if ((same_surname and first_close)
+                    or (at[0] == bt[0] and surname_lev)
+                    or levenshtein(a, b, limit=2) <= 1):
+                near_pairs.append((a, b))
+
+    old_judge_decisions: dict[tuple[str, str], dict] = {}
+    if JUDGES_REVIEW_CSV.exists():
+        with open(JUDGES_REVIEW_CSV, encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                ka = (row.get("name_a") or "").strip()
+                kb = (row.get("name_b") or "").strip()
+                if ka and kb:
+                    old_judge_decisions[tuple(sorted((ka, kb)))] = row
+
+    judge_review_rows: list[dict] = []
+    for a, b in near_pairs:
+        prev = old_judge_decisions.get(tuple(sorted((a, b))), {})
+        judge_review_rows.append({
+            "name_a": a, "name_b": b,
+            "verdicts_a": key_total.get(a, 0),
+            "verdicts_b": key_total.get(b, 0),
+            "recommendation": "same",
+            "decision": (prev.get("decision") or "").strip(),
+            "note": prev.get("note", ""),
+        })
+
+    jparent: dict[str, str] = {}
+
+    def jfind(x: str) -> str:
+        jparent.setdefault(x, x)
+        root = x
+        while jparent[root] != root:
+            root = jparent[root]
+        while jparent[x] != root:
+            jparent[x], x = root, jparent[x]
+        return root
+
+    applied_merges = 0
+    for row in judge_review_rows:
+        if (row.get("decision") or "").strip().lower() == "same":
+            ra, rb = jfind(row["name_a"]), jfind(row["name_b"])
+            if ra != rb:
+                jparent[ra] = rb
+            applied_merges += 1
+    audit.counters["judge_keys_script_free"] = len(named_keys)
+    audit.counters["judge_name_pairs_review"] = len(judge_review_rows)
+    audit.counters["judge_name_merges_applied"] = applied_merges
+
+    raw_by_root: dict[str, Counter] = defaultdict(Counter)
+    for k, cnt in named_keys.items():
+        raw_by_root[jfind(k)].update(cnt)
+    display_by_root = {
+        root: sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        for root, cnt in raw_by_root.items()
+    }
+
+    for v in verdicts:
+        jn = (v.get("judge_name") or "").strip()
+        if jn:
+            root = jfind(_script_free(jn))
+            v["judge_key"] = root
+            v["judge_display"] = display_by_root.get(root, jn)
+        else:
+            v["judge_key"] = f"code:{v.get('judge_code', '')}"
+            v["judge_display"] = ""
+
+    # ---- таблица кодов событий без имён судей в PDF --------------------------
+    code_table_rows = _build_code_table(verdicts)
+
     # ---- статистика судей ---------------------------------------------------
     # «Зрительское Голосование» (код «зр») — не судья: в вердиктах остаётся,
     # в статистику судей и топ-3 не попадает (решение 2026-12-29, грабля
-    # датасета: попадало в топ-3 «худших»).
-    stats = []
+    # датасета: попадало в топ-3 «худших»). Ключи — root'ы дедупликации.
+    merged: dict[str, dict] = {}
     all_keys = set(judge_names) | set(judge_sel) | set(judge_final)
-    for jkey in sorted(all_keys):
-        sel = judge_sel.get(jkey, Counter())
-        n_yes, n_alt, n_no = sel.get("yes", 0), sel.get("alt", 0), sel.get("no", 0)
-        n_sel = n_yes + n_alt + n_no
+    for jkey in all_keys:
+        root = jfind(jkey)
+        m = merged.setdefault(root, {"sel": Counter(), "places": 0,
+                                     "sum_place": 0.0, "sum_norm": 0.0,
+                                     "events": set(), "rounds": set()})
+        m["sel"].update(judge_sel.get(jkey, Counter()))
         fin = judge_final.get(jkey)
-        name_display = (judge_names[jkey].most_common(1)[0][0]
-                        if judge_names.get(jkey) else "")
+        if fin:
+            m["places"] += fin["places"]
+            m["sum_place"] += fin["sum_place"]
+            m["sum_norm"] += fin["sum_norm"]
+        m["events"].update(judge_events.get(jkey, ()))
+        m["rounds"].update(final_rounds.get(jkey, ()))
+    stats = []
+    for root in sorted(merged):
+        m = merged[root]
+        n_yes = m["sel"].get("yes", 0)
+        n_alt = m["sel"].get("alt", 0)
+        n_no = m["sel"].get("no", 0)
+        n_sel = n_yes + n_alt + n_no
+        name_display = display_by_root.get(root, "")
         if "зрительск" in name_display.lower():
             audit.bump("audience_excluded_from_stats", name_display)
             continue
         stats.append({
-            "judge_key": jkey, "judge_name": name_display,
-            "n_events": len(judge_events.get(jkey, ())),
+            "judge_key": root, "judge_name": name_display,
+            "n_events": len(m["events"]),
             "n_yes": n_yes, "n_alt": n_alt, "n_no": n_no, "n_sel": n_sel,
             "yes_rate": f"{n_yes / n_sel:.3f}" if n_sel else "",
-            "n_final_rounds": len(final_rounds.get(jkey, ())),
-            "n_places": fin["places"] if fin else 0,
-            "mean_place": (f"{fin['sum_place'] / fin['places']:.2f}"
-                           if fin and fin["places"] else ""),
-            "mean_norm_place": (f"{fin['sum_norm'] / fin['places']:.3f}"
-                                if fin and fin["places"] else ""),
+            "n_final_rounds": len(m["rounds"]),
+            "n_places": m["places"],
+            "mean_place": (f"{m['sum_place'] / m['places']:.2f}"
+                           if m["places"] else ""),
+            "mean_norm_place": (f"{m['sum_norm'] / m['places']:.3f}"
+                                if m["places"] else ""),
         })
-
-    # near-дубли судей (lev≤2 по script-free формам) — в ревью, не сливать
-    keys = sorted(k for k in judge_names if not k.startswith("code:"))
-    for i, a in enumerate(keys):
-        for b in keys[i + 1:]:
-            if levenshtein(a, b, limit=2) <= 2:
-                add_review("judge_variant", "", "", a, b)
 
     verdicts.sort(key=lambda v: (v["event_id"], str(v["year"]), v["contest_name"],
                                  v["round_id"], v["round_kind"], v["person_canon"],
-                                 v["person_raw"], v["judge_code"]))
+                                 v["person_raw"], v["judge_code"], v["judge_key"]))
     review_rows = sorted(review.values(),
                          key=lambda r: (r["kind"], r["raw_name"],
                                         r["event_id"], r["round_id"]))
-    return verdicts, stats, review_rows, audit
+    return verdicts, stats, review_rows, judge_review_rows, code_table_rows, audit
 
 
 def _top3(stats: list[dict], reverse: bool) -> list[dict]:
@@ -617,6 +767,69 @@ def _write(path: Path, rows: list[dict], columns: list[str]) -> None:
     tmp.replace(path)
 
 
+def _build_code_table(verdicts: list[dict]) -> list[dict]:
+    """Таблица кодов судей для событий, где PDF не печатает имена
+    (Shooba Dooba 2018 — итерация 18/PLAN.md).
+
+    Строки: (event_id, judge_code) текущих безымянных вердиктов + строки старой
+    таблицы (заполненные пользователем judge_name/note СОХРАНЯЮТСЯ между
+    пересборками). candidates — дедуплицированные имена судей с этим кодом в
+    ДРУГИХ событиях (топ-3 со счётчиками): коды судей стабильны между
+    событиями (скилет имени), поэтому кандидаты — подсказка для заполнения.
+    """
+    stats_by_code: dict[tuple[str, str], dict] = {}
+    cand_by_code_event: dict[tuple[str, str], Counter] = defaultdict(Counter)
+    nameless_pairs: set[tuple[str, str]] = set()
+    for v in verdicts:
+        code = (v.get("judge_code") or "").strip()
+        eid = v.get("event_id", "")
+        if not code:
+            continue
+        st = stats_by_code.setdefault((eid, code),
+                                      {"n": 0, "contests": Counter()})
+        st["n"] += 1
+        st["contests"][v.get("contest_name", "")] += 1
+        disp = (v.get("judge_display") or "").strip()
+        if disp:
+            cand_by_code_event[(code, eid)][disp] += 1
+        else:
+            nameless_pairs.add((eid, code))
+
+    old_rows: dict[tuple[str, str], dict] = {}
+    if CODE_NAMES_CSV.exists():
+        with open(CODE_NAMES_CSV, encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                key = ((row.get("event_id") or "").strip(),
+                       (row.get("judge_code") or "").strip())
+                if all(key):
+                    old_rows[key] = row
+
+    rows = []
+    for key in sorted(nameless_pairs | set(old_rows)):
+        eid, code = key
+        st = stats_by_code.get(key)
+        old = old_rows.get(key, {})
+        cands: Counter = Counter()
+        for (c2, e2), cnt in cand_by_code_event.items():
+            if c2 == code and e2 != eid:
+                cands.update(cnt)
+        cand_str = "; ".join(
+            f"{name} ({n}×)" for name, n in
+            sorted(cands.items(), key=lambda kv: (-kv[1], kv[0]))[:3])
+        rows.append({
+            "event_id": eid,
+            "judge_code": code,
+            "n_verdicts": st["n"] if st else old.get("n_verdicts", ""),
+            "contests": (", ".join(f"{c} ({n})"
+                                   for c, n in st["contests"].most_common())
+                         if st else old.get("contests", "")),
+            "candidates": cand_str,
+            "judge_name": old.get("judge_name", ""),
+            "note": old.get("note", ""),
+        })
+    return rows
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Датасет «судья × танцор»: judge_verdicts.csv + judge_stats.csv "
@@ -624,20 +837,32 @@ def main() -> int:
     parser.add_argument("--build", action="store_true",
                         help="записать CSV (иначе только отчёт-аудит)")
     args = parser.parse_args()
-    verdicts, stats, review_rows, audit = build()
+    verdicts, stats, review_rows, judge_review_rows, code_table_rows, audit = build()
     _report(verdicts, stats, review_rows, audit)
     if args.build:
         _write(VERDICTS_CSV, verdicts, VERDICT_COLUMNS)
-        _write(STATS_CSV, stats, STATS_COLUMNS)
-        viz_rows = [{c: v.get(c, "") for c in VIZ_COLUMNS} for v in verdicts]
+        viz_rows = []
+        for v in verdicts:
+            row = {c: v.get(c, "") for c in VIZ_COLUMNS}
+            row["judge_name"] = v.get("judge_display", "")
+            viz_rows.append(row)
         _write(VIZ_VERDICTS_CSV, viz_rows, VIZ_COLUMNS)
+        _write(STATS_CSV, stats, STATS_COLUMNS)
         if review_rows:
             _write(PERSONS_REVIEW_CSV, review_rows, REVIEW_COLUMNS)
+        if judge_review_rows:
+            _write(JUDGES_REVIEW_CSV, judge_review_rows, JUDGE_REVIEW_COLUMNS)
+        if code_table_rows:
+            _write(CODE_NAMES_CSV, code_table_rows, CODE_TABLE_COLUMNS)
         print(f"\nСохранено:\n  {VERDICTS_CSV} ({len(verdicts)})"
               f"\n  {STATS_CSV} ({len(stats)})"
               f"\n  {VIZ_VERDICTS_CSV} ({len(viz_rows)})")
         if review_rows:
             print(f"  {PERSONS_REVIEW_CSV} ({len(review_rows)})")
+        if judge_review_rows:
+            print(f"  {JUDGES_REVIEW_CSV} ({len(judge_review_rows)})")
+        if code_table_rows:
+            print(f"  {CODE_NAMES_CSV} ({len(code_table_rows)})")
     else:
         print("\n(отчёт; для записи: --build)")
     return 1 if audit.errors else 0
