@@ -16,6 +16,7 @@ import pandas as pd
 import streamlit as st
 
 from src import city_normalize, constants
+from src.dedupe import canonicalize
 
 _EVENT_TEXT_COLUMNS = ("start_date", "end_date", "location", "country")
 _CITY_COLUMNS = ("competitor_city", "partner_city")
@@ -23,8 +24,10 @@ _STATIC_FILES = (
     "processed/events.csv",
     "processed/event_groups.csv",
     "processed/name_map.csv",
+    "processed/name_aliases.csv",
     "processed/contest_map.csv",
     "processed/city_map.csv",
+    "processed/judge_verdicts_viz.csv",
     "needs_review.csv",
 )
 _KEY_TTL = 60
@@ -44,6 +47,7 @@ class DataStore:
     resolver: tuple[dict[str, str], Callable[[str], str]]
     city_display: dict[str, str]
     city_map: dict[str, str]
+    judge_verdicts: pd.DataFrame  # judge_verdicts_viz.csv (итерация 18); пусто — файла нет
 
     def participants_of(self, event_id: str) -> pd.DataFrame:
         """DataFrame участников события без колонки event_id (пусто → пустой DataFrame)."""
@@ -164,8 +168,14 @@ def _cached_table(path_str: str, mtime: float, loader) -> pd.DataFrame:
 
 
 def _build_resolver(name_map: pd.DataFrame,
-                    needs_review: pd.DataFrame) -> tuple[dict[str, str], Callable[[str], str]]:
-    """(raw→canonical, find слияний decision=same) — как в src/report.py."""
+                    needs_review: pd.DataFrame,
+                    name_aliases: pd.DataFrame | None = None) -> tuple[dict[str, str], Callable[[str], str]]:
+    """(raw→canonical, find слияний decision=same) — как в src/report.py.
+
+    name_aliases.csv (итерация 15d/18): слияния raw→canonical из решений
+    ревью имён. Порядок слияний ВАЖЕН: сначала needs_review.csv, потом
+    алиасы — ровно как в report.build_person_resolver, иначе root'ы личностей
+    разойдутся с person_canon датасета судей (judge_verdicts_viz.csv)."""
     canonical_of = dict(zip(name_map["raw_name"], name_map["canonical_name"]))
     parent: dict[str, str] = {}
 
@@ -187,6 +197,13 @@ def _build_resolver(name_map: pd.DataFrame,
         rec = dict(zip(needs_review.columns, row))
         if (rec.get("decision") or "").strip().lower() == "same":
             union(rec["name_a"], rec["name_b"])
+    if name_aliases is not None and not name_aliases.empty:
+        for row in name_aliases.itertuples(index=False, name=None):
+            rec = dict(zip(name_aliases.columns, row))
+            raw = canonicalize(rec.get("raw_name", ""))
+            canon = rec.get("canonical_name", "")
+            if raw and canon:
+                union(raw, canonicalize(canon))
     return canonical_of, find
 
 
@@ -215,6 +232,12 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
     city_map_path = path_of("processed/city_map.csv")
     city_map_df = _cached_table(city_map_path, by_path.get(city_map_path, 0.0),
                                 _text_table_cached)
+    aliases_path = path_of("processed/name_aliases.csv")
+    name_aliases = _cached_table(aliases_path, by_path.get(aliases_path, 0.0),
+                                 _text_table_cached)
+    judge_path = path_of("processed/judge_verdicts_viz.csv")
+    judge_verdicts = _cached_table(judge_path, by_path.get(judge_path, 0.0),
+                                   _text_table_cached)
 
     participant_keys = tuple(
         k for k in keys
@@ -235,9 +258,10 @@ def _store_cached(keys: tuple[tuple[str, float], ...]) -> DataStore:
         contest_map=contest_map,
         participants=participants,
         participants_by_event=by_event,
-        resolver=_build_resolver(name_map, needs_review),
+        resolver=_build_resolver(name_map, needs_review, name_aliases),
         city_display=build_city_display(participants),
         city_map=build_city_map(city_map_df),
+        judge_verdicts=judge_verdicts,
     )
 
 

@@ -26,6 +26,9 @@
   data/processed/judge_verdicts.csv    — long-формат: одна оценка судьи
       одному танцору (строки synthetic=1 — фиктивные «нет» по примечанию 1;
       В СТАТИСТИКУ СУДЕЙ НЕ ПОПАДАЮТ);
+  data/processed/judge_verdicts_viz.csv — компактная выжимка для витрины
+      (итерация 18): 10 колонок блока «Судейство», synthetic — обычные
+      строки «нет»; деплоится (Streamlit Cloud), полный датасет — нет;
   data/processed/judge_stats.csv       — статистика судей (отборы + финалы);
   data/needs_review_judge_persons.csv  — нерезолвленные имена / near-дубли
       судей (правило 5 AGENTS.md: не угадывать).
@@ -55,8 +58,17 @@ from src.pdf_review import _script_free
 from src.report import build_person_resolver
 
 VERDICTS_CSV = constants.PROCESSED_DIR / "judge_verdicts.csv"
+VIZ_VERDICTS_CSV = constants.PROCESSED_DIR / "judge_verdicts_viz.csv"
 STATS_CSV = constants.PROCESSED_DIR / "judge_stats.csv"
 PERSONS_REVIEW_CSV = constants.DATA_DIR / "needs_review_judge_persons.csv"
+
+# Компактная выжимка для витрины (Streamlit Cloud): только колонки блока
+# «Судейство» карточки участника (~10–12 МБ вместо 36 МБ полного датасета);
+# synthetic-«нет» — обычные строки (решение пользователя 2026-12-29:
+# «синтетические нет — это такие же нет»).
+VIZ_COLUMNS = ["person_canon", "event_id", "contest_name", "round_id",
+               "round_kind", "judge_code", "judge_name", "verdict_norm",
+               "row_result_norm", "n_couples"]
 
 VERDICT_COLUMNS = ["event_id", "event_name", "year", "contest_name",
                    "division_type", "round_id", "round_name", "round_kind",
@@ -607,7 +619,8 @@ def _write(path: Path, rows: list[dict], columns: list[str]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Датасет «судья × танцор»: judge_verdicts.csv + judge_stats.csv")
+        description="Датасет «судья × танцор»: judge_verdicts.csv + judge_stats.csv "
+                    "+ judge_verdicts_viz.csv (выжимка для витрины)")
     parser.add_argument("--build", action="store_true",
                         help="записать CSV (иначе только отчёт-аудит)")
     args = parser.parse_args()
@@ -616,10 +629,13 @@ def main() -> int:
     if args.build:
         _write(VERDICTS_CSV, verdicts, VERDICT_COLUMNS)
         _write(STATS_CSV, stats, STATS_COLUMNS)
+        viz_rows = [{c: v.get(c, "") for c in VIZ_COLUMNS} for v in verdicts]
+        _write(VIZ_VERDICTS_CSV, viz_rows, VIZ_COLUMNS)
         if review_rows:
             _write(PERSONS_REVIEW_CSV, review_rows, REVIEW_COLUMNS)
         print(f"\nСохранено:\n  {VERDICTS_CSV} ({len(verdicts)})"
-              f"\n  {STATS_CSV} ({len(stats)})")
+              f"\n  {STATS_CSV} ({len(stats)})"
+              f"\n  {VIZ_VERDICTS_CSV} ({len(viz_rows)})")
         if review_rows:
             print(f"  {PERSONS_REVIEW_CSV} ({len(review_rows)})")
     else:
