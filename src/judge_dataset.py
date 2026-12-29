@@ -74,11 +74,13 @@ CODE_NAMES_CSV = constants.DATA_DIR / "needs_review_judge_codes.csv"
 # synthetic-«нет» — обычные строки (решение пользователя 2026-12-29:
 # «синтетические нет — это такие же нет»). judge_key — ключ дедупликации
 # имён судей (script-free или code:<код>), judge_name — каноническое отображение.
-VIZ_COLUMNS = ["person_canon", "event_id", "contest_name", "round_id",
+VIZ_COLUMNS = ["person_canon", "event_id", "contest_name", "contest_canonical",
+               "round_id",
                "round_kind", "judge_code", "judge_key", "judge_name",
                "verdict_norm", "row_result_norm", "n_couples"]
 
 VERDICT_COLUMNS = ["event_id", "event_name", "year", "contest_name",
+                   "contest_canonical",
                    "division_type", "round_id", "round_name", "round_kind",
                    "section_role", "person_raw", "person_canon", "judge_code",
                    "judge_name", "judge_key", "judge_display", "scale",
@@ -318,6 +320,23 @@ def _load_code_names() -> dict[str, dict[str, str]]:
     return table
 
 
+def _load_contest_map() -> dict[str, str]:
+    """raw_contest_name → contest_canonical из contest_map.csv (итерация 9:
+    дедупликация написаний конкурсов + решения needs_review_contests).
+    Покрытие contest_name датасета судей проверено 2026-12-29: 139/139 —
+    точное строковое совпадение; непокрытые — в аудит (contest_canonical="")."""
+    mapping: dict[str, str] = {}
+    path = constants.PROCESSED_DIR / "contest_map.csv"
+    if path.exists():
+        with open(path, encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                raw = row.get("raw_contest_name")
+                canon = row.get("contest_canonical")
+                if raw and canon:
+                    mapping[raw] = canon
+    return mapping
+
+
 def build():
     """(вердикты, статистика, ревью-строки, ревью судей, таблица кодов, аудит).
 
@@ -332,6 +351,13 @@ def build():
     index, canon_set, aliases = _load_person_indexes()
     find, _, _ = build_person_resolver()
     code_names_by_event = _load_code_names()
+    # канон конкурса (итерация 19): фильтр «только рейтинговые» карточки
+    contest_map = _load_contest_map()
+    for contest in contests:
+        contest["contest_canonical"] = contest_map.get(contest["contest_name"], "")
+        if not contest["contest_canonical"]:
+            audit.bump("contest_unmapped",
+                       contest["contest_name"][:40])
 
     verdicts: list[dict] = []
     review: dict[tuple, dict] = {}
@@ -504,6 +530,7 @@ def build():
                                 "event_name": contest["event_name"],
                                 "year": contest["year"],
                                 "contest_name": contest["contest_name"],
+                                "contest_canonical": contest["contest_canonical"],
                                 "division_type": contest["division_type"],
                                 "round_id": rid, "round_name": rnd["round_name"],
                                 "round_kind": kind, "section_role": role,
@@ -558,6 +585,7 @@ def build():
                     "event_name": contest["event_name"],
                     "year": contest["year"],
                     "contest_name": contest["contest_name"],
+                    "contest_canonical": contest["contest_canonical"],
                     "division_type": contest["division_type"],
                     "round_id": "",
                     "round_name": "(synthetic: нет в PDF отборов конкурса)",

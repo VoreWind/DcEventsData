@@ -15,6 +15,7 @@ import html
 import pandas as pd
 import streamlit as st
 
+from src import constants
 from viz import charts, filters
 from viz.data import DataStore
 
@@ -197,8 +198,10 @@ def _judging_block(person: str, store: DataStore) -> None:
     имён: «Ilmira Galieva» = «Ильмира Галиева» — одна строка, 2026-12-29);
     старый файл без judge_key — фолбэк на judge_name. Synthetic-«нет»
     (примечание 1) учитываются как обычные «нет» — решение пользователя
-    2026-12-29. Блок скрывается, если файла нет или по личности нет вердиктов
-    (Cloud не падает на рассинхроне)."""
+    2026-12-29. Чекбокс «Только рейтинговые номинации» (итерация 19, по
+    умолчанию выключен) фильтрует сводку и детализацию по contest_canonical ∈
+    constants.RATING_JNJ_CANONICAL. Блок скрывается, если файла нет или по
+    личности нет вердиктов (Cloud не падает на рассинхроне)."""
     dv = store.judge_verdicts
     if dv.empty or "person_canon" not in dv.columns:
         return
@@ -206,9 +209,30 @@ def _judging_block(person: str, store: DataStore) -> None:
     if mine.empty:
         return
     meta = _event_meta(store)
-    with st.expander(f"Судейство ({len(mine)} вердиктов)", expanded=False):
-        selection = mine[mine["round_kind"].isin(("prelim", "semi", "synthetic"))]
-        finals = mine[mine["round_kind"] == "final"]
+    # «Только рейтинговые» (итерация 19): рейтинговые = JnJ {Newcomer, Novice,
+    # Intermediate, Advanced, All Star} и их написания (канон contest_map;
+    # Newcomer ≡ Novice слит детерминированно, итерация 9); набор —
+    # constants.RATING_JNJ_CANONICAL (решение пользователя 2026-12-29,
+    # включая «Advanced All Star»). По умолчанию ВЫКЛЮЧЕН.
+    rating_only = False
+    if "contest_canonical" in mine.columns:
+        rating_only = st.checkbox(
+            "Только рейтинговые номинации "
+            "(JnJ: Newcomer/Novice/Intermediate/Advanced/All Star)",
+            value=False, key="judging_rating_only")
+    else:
+        st.caption("Фильтр «только рейтинговые» недоступен: в выжимке нет "
+                   "колонки contest_canonical — пересоберите датасет "
+                   "(python -m src.judge_dataset --build) и задеплойте витрину.")
+    view = mine
+    if rating_only:
+        view = mine[mine["contest_canonical"].isin(constants.RATING_JNJ_CANONICAL)]
+        if view.empty:
+            st.info("У этого танцора нет вердиктов в рейтинговых номинациях.")
+            return
+    with st.expander(f"Судейство ({len(view)} вердиктов)", expanded=False):
+        selection = view[view["round_kind"].isin(("prelim", "semi", "synthetic"))]
+        finals = view[view["round_kind"] == "final"]
         key_col = "judge_key" if "judge_key" in mine.columns else "judge_name"
         judges = sorted(set(selection[key_col]) | set(finals[key_col]))
         summary_rows: list[tuple[tuple, dict]] = []
@@ -270,7 +294,7 @@ def _judging_block(person: str, store: DataStore) -> None:
         st.caption("Отборы — да/alt/нет судей PDF (в т.ч. synthetic-«нет» — "
                    "такие же «нет», решение 2026-12-29). Финалы — места судей "
                    "парам этого танцора; нормир. место = место / размер поля.")
-        detail = mine.copy()
+        detail = view.copy()
         detail["Год"] = detail["event_id"].map(
             lambda e: meta.get(e, {}).get("year", "?"))
         detail["Мероприятие"] = detail["event_id"].map(

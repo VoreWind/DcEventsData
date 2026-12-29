@@ -68,6 +68,21 @@ CONTEST_LEVELS = (
     ("Novice", ("novice", "newcomer")),
 )
 
+# Рейтинговые номинации (решение пользователя 2026-12-29, итерация 19 PLAN.md):
+# Jack&Jill {Newcomer, Novice, Intermediate, Advanced, All Star} и написания —
+# канонические строки contest_map.csv (порядок слов РАЗНЫЙ — legacy канонизации,
+# не нормализовать!). Newcomer ≡ Novice уже слит детерминированно (алиас
+# newcomer→novice, итерация 9); «Advanced All Star» добавлен по решению
+# пользователя («WSDC Advanced/All-Star», MDC 2016). Фильтр «только
+# рейтинговые» карточки судейства (judge_verdicts_viz.contest_canonical).
+RATING_JNJ_CANONICAL = frozenset({
+    "Jack & Jill Novice",
+    "Intermediate Jack & Jill",
+    "Advanced Jack & Jill",
+    "All Star Jack & Jill",
+    "Advanced All Star",
+})
+
 # Определение страны мероприятия по тексту location (src/enrich_events.py).
 # COUNTRY_TOKENS — сопоставление подстрокой (нижний регистр, после html.unescape).
 # COUNTRY_BOUNDARY_TOKENS — только на границах слова (короткие/однозначно опасные:
